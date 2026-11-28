@@ -1,4 +1,4 @@
-writing [N]: பொது இடத்தில் ரகளை: 15 பேர் அதிரடி கைது
+writing [N]: கஞ்சா விற்பனைக்கு வைத்திருந்தவர் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -22,49 +22,79 @@ attempt 1 groq/openai/gpt-oss-120b: 3 problems
   missing key: caption
   missing key: scenes
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
 ok groq/qwen/qwen3.8-27b (5s)
-attempt 2 groq/qwen/qwen3.8-27b: 2 problems
-  numbers not found in the article: 7
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1, ('அதே போன்று, ரெட்டியார்பாளையம் போலீஸ் ஸ்டேஷனுக்குட்பட்ட பகுதி'); 1 ('அதே போன்று, ரெட்டியார்பாளையம் போலீஸ் ஸ்டேஷனுக்குட்பட்ட பகுதி')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'புதுச்சேரி', e.g. 'புதுச்சேரி: ...' or 'புதுச்சேரி-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1, ('அதே போன்று, ரெட்டியார்பாளையம் போலீஸ் ஸ்டேஷனுக்குட்பட்ட பகுதி'); 1 ('அதே போன்று, ரெட்டியார்பாளையம் போலீஸ் ஸ்டேஷனுக்குட்பட்ட பகுதி'); 2 ('அதே போன்று, ரெட்டியார்பாளையம் போலீஸ் ஸ்டேஷனுக்குட்பட்ட பகுதி')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1, ('அதே போன்று, ரெட்டியார்பாளையம் போலீஸ் ஸ்டேஷனுக்குட்பட்ட பகுதி'); 1 ('அதே போன்று, ரெட்டியார்பாளையம் போலீஸ் ஸ்டேஷனுக்குட்பட்ட பகுதி'); 2 ('அதே போன்று, ரெட்டியார்பாளையம் போலீஸ் ஸ்டேஷனுக்குட்பட்ட பகுதி')
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1, ('அதே போன்று, ரெட்டியார்பாளையம் போலீஸ் ஸ்டேஷனுக்குட்பட்ட பகுதி'); 1 ('அதே போன்று, ரெட்டியார்பாளையம் போலீஸ் ஸ்டேஷனுக்குட்பட்ட பகுதி'); 2 ('அதே போன்று, ரெட்டியார்பாளையம் போலீஸ் ஸ்டேஷனுக்குட்பட்ட பகுதி')
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The article gives the suspect's age as 63 in the ARTICLE text 'ரவி,63' — this is an age, which is acceptable as stated; however the draft also describes the suspect as '63 வயது', matching the article, so no age problem remains
+  The reel_script and caption say the suspect was caught while carrying the 2 kg ganja on the vehicle and the caption/reel say 'ரவியின் இருசக்கர வாகனத்தில்' (Ravi's two-wheeler), but the article only says the kg of ganja was in the two-wheeler without specifying it was Ravi's own vehicle; the vehicle is described as the one the person came on, so this is a minor ownership inference, not clearly stated
+attempt 2 groq/qwen/qwen3.8-27b: 2 problems
+  fact-check: The article gives the suspect's age as 63 in the ARTICLE text 'ரவி,63' — this is an age, which is acceptable as stated; however the draft also describes the suspect as '63 வயது', matching the article, so no age problem remains
+  fact-check: The reel_script and caption say the suspect was caught while carrying the 2 kg ganja on the vehicle and the caption/reel say 'ரவியின் இருசக்கர வாகனத்தில்' (Ravi's two-wheeler), but the article only says the kg of ganja was in the two-wheeler without specifying it was Ravi's own vehicle; the vehicle is described as the one the person came on, so this is a minor ownership inference, not clearly stated
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The caption's body text describes the person as a '63 வயது ரவி' (63-year-old Ravi) and the reel_script says '63 வயது ரவி', while the article gives '63' after the name without specifying 'years old'; the age-in-years reading is an inference, though a reasonable one.
+  The slides_spec line 'விசாரணையில் இது தெரிய வந்தது' is vague and largely repeats the previous line rather than adding a distinct fact; it is redundant rather than false.
+  The caption's English line 'Perur ganja seizure, 63-year-old arrested' repeats the same age-in-years inference from the article.
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The caption's body text describes the person as a '63 வயது ரவி' (63-year-old Ravi) and the reel_script says '63 வயது ரவி', while the article gives '63' after the name without specifying 'years old'; the age-in-years reading is an inference, though a reasonable one.
+  fact-check: The slides_spec line 'விசாரணையில் இது தெரிய வந்தது' is vague and largely repeats the previous line rather than adding a distinct fact; it is redundant rather than false.
+  fact-check: The caption's English line 'Perur ganja seizure, 63-year-old arrested' repeats the same age-in-years inference from the article.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
+real photo: no picture on the source page -> AI pictures
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: pollinations 402: {"success":false,"error":{"message":"Balance too low. One balance must cover $0.0020 to start. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (https://e
+imagegen: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=150) 504 timeout
+imagegen: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=150) 504 timeout
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 46 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 46 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Perur: man with 2 kg ganja arrested for '
+bridge: 200 <!DOCTYPE html><html><head><script nonce="CFK1EBe1ap2xRRXD-iZMuA">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0205","first":"RN-795"}
+posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/puducherry/15-people-in-action-at-the-venue-arrested/4388729
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/possessor-of-cannabis-for-sale-arrested/4388911
 candidate filter: collected=1
 to write: 1 Coimbatore district candidates (max 1 stories)
 round: top 1 of 1 candidates
 candidates waiting: 1 Coimbatore; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/puducherry/15-people-in-actio
-NOT filed (N) பொது இடத்தில் ரகளை: 15 பேர் அதிரடி கைது: not Coimbatore district news (the story's first lines name another place and no Coimbatore place)
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 78 min
-filed: 0 Coimbatore district stories (target 1), reels only
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
+posting job started at once
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 72 min
+filed: 1 Coimbatore district stories (target 1), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":1} 
-stories: 0
+All News sheet: {"ok":true,"added":1,"updated":0} 
+stories: 1
