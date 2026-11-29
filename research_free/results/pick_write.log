@@ -1,8 +1,8 @@
-writing [N]: யானை முகாமை எதிர்த்து கருப்புக்கொடி போராட்டம்
-writing [N]: யானை தாக்கி விவசாயி படுகாயம்
+writing [N]: மாவட்டம் முழுவதும் சோதனை 2000 போதை மாத்திரைகள் பறிமுதல்
+writing [N]: கிரைம் கார்னர்: கோயம்புத்தூர்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
@@ -38,77 +38,75 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message"
 dead for this round: groq/openai/gpt-oss-120b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-dead for this round: groq/qwen/qwen3.8-27b
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-dead for this round: groq/qwen/qwen3.8-27b
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 91 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 46 ('சரவணம்பட்டி : சின்னவேடம்பட்டி சுண்ணாம்பு காலவாய் அருகே உள்ள '); சரவணம்பட்டி ('சரவணம்பட்டி : சின்னவேடம்பட்டி சுண்ணாம்பு காலவாய் அருகே உள்ள '); 20, ('இதேபோல் ரத்தினபுரி, துடியலூர், சுந்தராபுரம் போலீசார் புகையில'); 33, ('இதேபோல் ரத்தினபுரி, துடியலூர், சுந்தராபுரம் போலீசார் புகையில'); 33 ('இதேபோல் ரத்தினபுரி, துடியலூர், சுந்தராபுரம் போலீசார் புகையில'); துடியலூர் ('இதேபோல் ரத்தினபுரி, துடியலூர், சுந்தராபுரம் போலீசார் புகையில')
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('நெகமம், தடாகம், செட்டிபாளையம் மற்றும் சுல்தான்பேட்டை போலீஸ் ')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
   hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  numbers not found in the article: 6
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 84 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 27, ('சரவணம்பட்டி போலீசார் தஞ்சாவூர் திருவோணத்தை சேர்ந்த சுப்பு, 2'); 48 ('சரவணம்பட்டி போலீசார் தஞ்சாவூர் திருவோணத்தை சேர்ந்த சுப்பு, 2')
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script and caption say 'காட்டு யானை' (wild elephant), but the article only says 'ஒற்றை யானை' (single elephant); 'wild' is an added descriptor.
-  The caption's English line 'Rayakottai farmer injured in wild elephant attack' repeats the 'wild' detail not stated in the article.
-  The slides_spec line 'ஊடேதுர்க்கம் காப்புக்காடு அருகே யானை தாக்குதல்' places the attack near the reserve forest, which the article does not directly state as the attack location (the article only says the man went to a nearby farm/garden), so the location of the attack is partly inferred.
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script and caption say 'காட்டு யானை' (wild elephant), but the article only says 'ஒற்றை யானை' (single elephant); 'wild' is an added descriptor.
-  fact-check: The caption's English line 'Rayakottai farmer injured in wild elephant attack' repeats the 'wild' detail not stated in the article.
-  fact-check: The slides_spec line 'ஊடேதுர்க்கம் காப்புக்காடு அருகே யானை தாக்குதல்' places the attack near the reserve forest, which the article does not directly state as the attack location (the article only says the man went to a nearby farm/garden), so the location of the attack is partly inferred.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'மேட்டுப்பாளையத்தில் கருப்புக்கொடி போராட்டம்' -> 'மேட்டுப்பாளையத்தில் போராட்டம்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): சூலூர் ('மதுக்கரை, கிணத்துக்கடவு, வால்பாறை, சிறுமுகை, சூலூர், செட்டிப'); கிணத்துக்கடவு ('மதுக்கரை, கிணத்துக்கடவு, வால்பாறை, சிறுமுகை, சூலூர், செட்டிப'); மதுக்கரை ('மதுக்கரை, கிணத்துக்கடவு, வால்பாறை, சிறுமுகை, சூலூர், செட்டிப'); வால்பாறை ('மதுக்கரை, கிணத்துக்கடவு, வால்பாறை, சிறுமுகை, சூலூர், செட்டிப'); கருமத்தம்பட்டி ('மதுக்கரை, கிணத்துக்கடவு, வால்பாறை, சிறுமுகை, சூலூர், செட்டிப')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'ராயக்கோட்டையில் யானை தாக்கி விவசாயி படுகாயம்' -> 'ராயக்கோட்டையில் யானை விவசாயி படுகாயம்'
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 46 ('சரவணம்பட்டி : சின்னவேடம்பட்டி சுண்ணாம்பு காலவாய் அருகே உள்ள '); 20, ('இதேபோல் ரத்தினபுரி, துடியலூர், சுந்தராபுரம் போலீசார் புகையில'); 33, ('இதேபோல் ரத்தினபுரி, துடியலூர், சுந்தராபுரம் போலீசார் புகையில'); 33 ('இதேபோல் ரத்தினபுரி, துடியலூர், சுந்தராபுரம் போலீசார் புகையில'); துடியலூர் ('இதேபோல் ரத்தினபுரி, துடியலூர், சுந்தராபுரம் போலீசார் புகையில'); 54, ('இதேபோல், சாய்பாபா காலனி, ராமநாதபுரம், குனியமுத்தூர், சுந்தரா')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
+ok groq/qwen/qwen3.8-27b (3s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok groq/qwen/qwen3.8-27b (5s)
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread by groq/qwen/qwen3.8-27b: 2 problems
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
 real photo: vision check out of free quota
-ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Black flag protest against elephant camp'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-2036","first":"RN-821"}
+images made: 2 for 'Drug raids across Coimbatore district: 2'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-2231","first":"RN-822"}
 posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/black-flag-protest-against-elephant-camp/4389493
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/farmer-seriously-injured-in-elephant-attack/4389189
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/2000-drug-tablets-tested-across-the-district-seized/4389585
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/crime-corner-coimbatore/4389590
 candidate filter: collected=2
 to write: 2 Coimbatore district candidates (max 2 stories)
 round: top 2 of 2 candidates
 candidates waiting: 2 Coimbatore; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+NOT filed (N) கிரைம் கார்னர்: கோயம்புத்தூர்: duplicate after write
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-NOT filed (N) யானை தாக்கி விவசாயி படுகாயம்: not Coimbatore district news (the story's first lines name another place and no Coimbatore place)
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 1}, time left 79 min
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 1}, time left 78 min
 filed: 1 Coimbatore district stories (target 2), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":2,"updated":0} 
