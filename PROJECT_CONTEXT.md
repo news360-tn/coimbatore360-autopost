@@ -85,6 +85,19 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-29 | `e2ba462` | Safe first: Facebook 8 news a day an hour apart on the six limited pages (urgent news spaced too, owner news first); YouTube never above 10 uploads in a rolling 24 hours on the capped channels, no wasted tries after a refusal, the real reason for a 403 |
+| 2026-11-29 | `7582077` | stories shared / Instagram pause |
+| 2026-11-29 | `166cbac` | comments: normal comments recorded (not e-mailed) |
+| 2026-11-29 | `3226ce2` | stories shared / Instagram pause |
+| 2026-11-29 | `6849a03` | stories shared / Instagram pause |
+| 2026-11-29 | `9f4323a` | pick: written and posted |
+| 2026-11-29 | `88e449e` | facebook RN-810 |
+| 2026-11-29 | `7aead4c` | posted RN-810 |
+| 2026-11-29 | `6979cb7` | facebook RN-811 |
+| 2026-11-29 | `725660a` | posted RN-811 |
+| 2026-11-29 | `98d30a8` | autofix: corrected held news |
+| 2026-11-29 | `7105f01` | stories shared / Instagram pause |
+| 2026-11-29 | `33f6cd3` | pick: picked news saved |
 | 2026-11-29 | `cac9189` | Facebook news caption names its source (owner 29 Nov): it ended with the stray heading line and named no source on every news - the short text took the heading instead of the Source line |
 | 2026-11-29 | `a3fe726` | pick: picked news saved |
 | 2026-11-29 | `75b4afb` | pick: list sent |
@@ -102,17 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-11-29 | `9ec6226` | stories shared / Instagram pause |
 | 2026-11-29 | `1ae0b77` | stories shared / Instagram pause |
 | 2026-11-29 | `3b12620` | facebook RN-807 |
-| 2026-11-29 | `e0cdd2c` | posted RN-807 |
-| 2026-11-29 | `0502fe4` | stories shared / Instagram pause |
-| 2026-11-29 | `fd618ac` | pick: picked news saved |
-| 2026-11-29 | `be92a2c` | pick: picked news saved |
-| 2026-11-29 | `cd9ad40` | pick: list sent |
-| 2026-11-29 | `a0d6ea0` | stories shared / Instagram pause |
-| 2026-11-29 | `69132d0` | stories shared / Instagram pause |
-| 2026-11-29 | `26f4e07` | pick: written and posted |
-| 2026-11-29 | `5ad9408` | stories shared / Instagram pause |
-| 2026-11-29 | `8dd05f9` | facebook RN-805 |
-| 2026-11-29 | `aaf7faa` | posted RN-805 |
-| 2026-11-29 | `08f4d2a` | stories shared / Instagram pause |
-| 2026-11-29 | `9ba4795` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
