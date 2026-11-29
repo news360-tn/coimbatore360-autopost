@@ -1,59 +1,51 @@
-writing [N]: பனிப்பொழிவு அதிகரிப்பால் வெற்றிலை அறுவடை பாதிப்பு: ஒரு கட்டு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-writing [N]: விபத்தில் பலியான வங்கி ஊழியர் குடும்பத்துக்கு 1.50 கோடி இழப்
-writing [N]: த.வெ.க., ஆட்சியின் சாயம் 6 மாதத்திலேயே வெளுத்தது: முன்னாள் அ
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: கருமலை அருவியில் குறைந்து வரும் தண்ணீர் வரத்து - Dinakaran க
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.6-flash for 10 min
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-ok gemini/gemini-3.5-flash (45s)
-attempt 1 gemini/gemini-3.5-flash: 2 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 50 ('கோவை: விபத்தில் பலியான வங்கி ஊழியர் குடும்பத்துக்கு, 1.50கோட'); 50 ('விபத்தில் பலியான வங்கி ஊழியர் குடும்பத்துக்கு 1.50 கோடி இழப்')
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+writing [N]: ஹாக்கியில் சென்னை பல்கலை கோல் மழை கோவை கற்பகம் அணியை வீழ்த்த
+writing [N]: ஆழியாறு சோதனைச்சாவடியில் மோப்பநாயுடன் சோதனை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (8s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  caption needs 5 hashtags (Instagram max), has 6
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok gemini/gemini-3-flash-preview (10s)
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  caption needs 5 hashtags (Instagram max), has 6
-  numbers not found in the article: 500, 800
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3000 ('கடந்த மாதம் இறுதியிலிருந்து சில வாரமாக முகூர்த்த விஷேச நாட்க'); 6 ('இதனால், குறைந்த விலைக்கு வெற்றிலை கட்டுகள் ஏலம்போனது.கடந்த ஒ'); 2800 ('பனிப்பொழிவு அதிகரிப்பால் வெற்றிலை அறுவடை பாதிப்பு: ஒரு கட்டு')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (12s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 19 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (12s)
-attempt 2 gemini/gemini-3-flash-preview: 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (13s)
-attempt 3 gemini/gemini-3-flash-preview: 2 problems
-  caption needs 5 hashtags (Instagram max), has 6
-  hl1 (the first headline on screen) must name the place 'பொள்ளாச்சி', e.g. 'பொள்ளாச்சி: ...' or 'பொள்ளாச்சி-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  sentence 1 (one-line story) has 18 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('மற்ற போட்டிகளில், தமிழ்நாடு உடற்கல்வி மற்றும் விளையாட்டு பல்'); 8 ('மற்ற போட்டிகளில், தமிழ்நாடு உடற்கல்வி மற்றும் விளையாட்டு பல்'); 4 ('தெலுங்கானா மகாத்மா காந்தி பல்கலை அணி 4 – 3 என்ற கோல் கணக்கில'); 3 ('தெலுங்கானா மகாத்மா காந்தி பல்கலை அணி 4 – 3 என்ற கோல் கணக்கில'); 3 ('உஸ்மானியா பல்கலை அணி 3 – 0 என்ற கோல் கணக்கில் சவிதா பல்கலை அ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (10s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+ok gemini/gemini-3-flash-preview (19s)
+attempt 2 gemini/gemini-3-flash-preview: 1 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (19s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
@@ -65,206 +57,180 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 switching away from gemini/gemini-3-flash-preview for 10 min
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+ok groq/openai/gpt-oss-120b (3s)
+factcheck by groq/openai/gpt-oss-120b: 2 problems
+  Draft claims that “daily many tourists” visit the Aliyar‑Valparai route, which is not stated in the article
+  Reel script does not mention the article’s fact that plastic items found in vehicles are confiscated by the forest department
+attempt 2 gemini/gemini-3-flash-preview: 2 problems
+  fact-check: Draft claims that “daily many tourists” visit the Aliyar‑Valparai route, which is not stated in the article
+  fact-check: Reel script does not mention the article’s fact that plastic items found in vehicles are confiscated by the forest department
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 6 ('த.வெ.க., ஆட்சியின் சாயம் 6 மாதத்திலேயே வெளுத்தது: முன்னாள் அ')
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+switching away from gemini/gemini-3-flash-preview for 10 min
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  The caption includes a specific date '28 நவம்பர் 2026' which is not present in the article (the article only says 'yesterday').
+  The caption footer contains the English text 'Coimbatore news', which is not in the article and is factually incorrect as the event is in Chennai.
+attempt 2 gemini/gemini-3-flash-preview: 2 problems
+  fact-check: The caption includes a specific date '28 நவம்பர் 2026' which is not present in the article (the article only says 'yesterday').
+  fact-check: The caption footer contains the English text 'Coimbatore news', which is not in the article and is factually incorrect as the event is in Chennai.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (2s)
-factcheck by groq/qwen/qwen3.8-27b: 19 problems
-  The headline and reel_script state the compensation is 1.50 crore, but the article states the court ordered 1.47 crore (the 1.50 figure appears to be a rounded or erroneous figure in the article's own headline, but the specific court order mentioned in the text is 1.47). The draft mixes these or relies on the article's potentially inconsistent headline while the body text specifies 1.47. More critically, the article's headline says 1.50 but the body says 1.47. The draft uses 1.50 in the headline/script but 1.47 in the script body/slides. This inconsistency within the draft (headline vs body) and the discrepancy with the specific court order amount (1.47) is a problem. The article text explicitly says '1.47 கோடி ரூபாய் இழப்பீடு வழங்க... உத்தரவிட்டார்'. The draft's headline says 1.50. This is a mismatch.
-  The reel_script and caption state the accident happened in 'Pollachi' (implied by location tag and context), but the article specifies the accident occurred at 'Karpagam College junction, Coimbatore-Pollachi Road'. While Pollachi is the district, the specific location is the junction. However, the bigger issue is the amount. Let's look closer at the amount. Article Headline: 1.50. Article Body: 1.47. Draft Headline: 1.50. Draft Script: 1.50 (start) then 1.47 (court order). Draft Slides: 1.50 (hl2) then 1.47 (slide 3). The draft is internally inconsistent and potentially misleading by using 1.50 in the main headline when the specific court order cited is 1.47. Fact-checking against the article's *body* (which details the order) shows the amount is 1.47. The article's own headline is 1.50. Usually, the specific detail (1.47) is the accurate court order. The draft presents 1.50 as the main fact in the headline, which contradicts the specific order amount of 1.47 mentioned in the text. This is a discrepancy.
-  Actually, looking at the article again: '1.50கோடி ரூபாய் இழப்பீடு வழங்க உத்தரவிடப் பட்டது' is in the first paragraph. Later it says '1.47 கோடி ரூபாய் இழப்பீடு வழங்க... உத்தரவிட்டார்'. The article itself is contradictory. The draft follows the article's contradiction. However, typically the specific figure in the judgment paragraph (1.47) is the precise one. The draft uses 1.50 in the headline. Is this a 'problem'? The prompt asks to check against the ARTICLE. The article contains both. But the draft's headline says 1.50, while the script says the court ordered 1.47. This is a lack of clarity/consistency. Let's look for other errors.
-  The article states the lawyer filed the case in 'Coimbatore M.C.O.P. District Special Court (No. 1)'. The draft says 'Coimbatore M C O P District Special Court'. This is fine.
-  The article says 'Judge Kannan'. The draft says 'Judge Kannan'. Fine.
-  The article says 'Oriental Insurance'. The draft says 'Oriental Insurance'. Fine.
-  The article says '2021 Jan 2'. The draft says '2021 Jan 2'. Fine.
-  The article says 'Lokanathan, 32'. The draft says 'Lokanathan (32)'. Fine.
-  The article says 'Wife Kalaiwani and 2.5 year old child'. The draft says 'Wife Kalaiwani and 2.5 year old child'. Fine.
-  The article says 'Container lorry from Kerala'. The draft says 'Container lorry from Kerala'. Fine.
-  The article says 'Karpagam College junction'. The draft says 'Karpagam College junction'. Fine.
-  The article says 'Lokanathan died at the scene'. The draft says 'Lokanathan died at the scene'. Fine.
-  The article says 'Wife and child injured'. The draft says 'Wife and child injured'. Fine.
-  The article says 'Lawyer Deepakumar filed the case on behalf of Kalaiwani'. The draft says 'Lawyer Deepakumar filed the case on behalf of Kalaiwani'. Fine.
-  The article says 'Case filed against Oriental Insurance'. The draft says 'Case filed against Oriental Insurance'. Fine.
-  The article says 'Judge Kannan ordered 1.47 crore compensation'. The draft script says 'Judge Kannan ordered 1.47 crore compensation'. Fine.
-  The article says '7.5% interest'. The draft says '7.5% interest'. Fine.
-  Is there a missing fact? The article mentions the case number (No. 1). The draft omits it. Is it 'important'? Probably not for a reel.
-  Let's re-evaluate the 1.50 vs 1.47 issue. The article's *headline* says 1.50. The *body* says 1.47. The draft's *headline* says 1.50. The draft's *script* says 1.50 in the first sentence ('...1.50 crore compensation ordered') but then later says '1.47 crore compensation ordered'. This is a direct contradiction within the draft itself. The first sentence of the reel script claims the court ordered 1.50, but the later part says the court ordered 1.47. This is an internal inconsistency and a factual error relative to the specific court order detail in the article body. The article body is the source of the specific order. The 1.50 in the article headline might be a rounding or error, but the draft repeats the error in the headline and the first line of the script, while correctly stating 1.47 later. This inconsistency is a problem.
-claude rewrite 1 anthropic/claude-haiku-5-5: 19 problems
-  fact-check: The headline and reel_script state the compensation is 1.50 crore, but the article states the court ordered 1.47 crore (the 1.50 figure appears to be a rounded or erroneous figure in the article's own headline, but the specific court order mentioned in the text is 1.47). The draft mixes these or relies on the article's potentially inconsistent headline while the body text specifies 1.47. More critically, the article's headline says 1.50 but the body says 1.47. The draft uses 1.50 in the headline/script but 1.47 in the script body/slides. This inconsistency within the draft (headline vs body) and the discrepancy with the specific court order amount (1.47) is a problem. The article text explicitly says '1.47 கோடி ரூபாய் இழப்பீடு வழங்க... உத்தரவிட்டார்'. The draft's headline says 1.50. This is a mismatch.
-  fact-check: The reel_script and caption state the accident happened in 'Pollachi' (implied by location tag and context), but the article specifies the accident occurred at 'Karpagam College junction, Coimbatore-Pollachi Road'. While Pollachi is the district, the specific location is the junction. However, the bigger issue is the amount. Let's look closer at the amount. Article Headline: 1.50. Article Body: 1.47. Draft Headline: 1.50. Draft Script: 1.50 (start) then 1.47 (court order). Draft Slides: 1.50 (hl2) then 1.47 (slide 3). The draft is internally inconsistent and potentially misleading by using 1.50 in the main headline when the specific court order cited is 1.47. Fact-checking against the article's *body* (which details the order) shows the amount is 1.47. The article's own headline is 1.50. Usually, the specific detail (1.47) is the accurate court order. The draft presents 1.50 as the main fact in the headline, which contradicts the specific order amount of 1.47 mentioned in the text. This is a discrepancy.
-  fact-check: Actually, looking at the article again: '1.50கோடி ரூபாய் இழப்பீடு வழங்க உத்தரவிடப் பட்டது' is in the first paragraph. Later it says '1.47 கோடி ரூபாய் இழப்பீடு வழங்க... உத்தரவிட்டார்'. The article itself is contradictory. The draft follows the article's contradiction. However, typically the specific figure in the judgment paragraph (1.47) is the precise one. The draft uses 1.50 in the headline. Is this a 'problem'? The prompt asks to check against the ARTICLE. The article contains both. But the draft's headline says 1.50, while the script says the court ordered 1.47. This is a lack of clarity/consistency. Let's look for other errors.
-  fact-check: The article states the lawyer filed the case in 'Coimbatore M.C.O.P. District Special Court (No. 1)'. The draft says 'Coimbatore M C O P District Special Court'. This is fine.
-  fact-check: The article says 'Judge Kannan'. The draft says 'Judge Kannan'. Fine.
-  fact-check: The article says 'Oriental Insurance'. The draft says 'Oriental Insurance'. Fine.
-  fact-check: The article says '2021 Jan 2'. The draft says '2021 Jan 2'. Fine.
-  fact-check: The article says 'Lokanathan, 32'. The draft says 'Lokanathan (32)'. Fine.
-  fact-check: The article says 'Wife Kalaiwani and 2.5 year old child'. The draft says 'Wife Kalaiwani and 2.5 year old child'. Fine.
-  fact-check: The article says 'Container lorry from Kerala'. The draft says 'Container lorry from Kerala'. Fine.
-  fact-check: The article says 'Karpagam College junction'. The draft says 'Karpagam College junction'. Fine.
-  fact-check: The article says 'Lokanathan died at the scene'. The draft says 'Lokanathan died at the scene'. Fine.
-  fact-check: The article says 'Wife and child injured'. The draft says 'Wife and child injured'. Fine.
-  fact-check: The article says 'Lawyer Deepakumar filed the case on behalf of Kalaiwani'. The draft says 'Lawyer Deepakumar filed the case on behalf of Kalaiwani'. Fine.
-  fact-check: The article says 'Case filed against Oriental Insurance'. The draft says 'Case filed against Oriental Insurance'. Fine.
-  fact-check: The article says 'Judge Kannan ordered 1.47 crore compensation'. The draft script says 'Judge Kannan ordered 1.47 crore compensation'. Fine.
-  fact-check: The article says '7.5% interest'. The draft says '7.5% interest'. Fine.
-  fact-check: Is there a missing fact? The article mentions the case number (No. 1). The draft omits it. Is it 'important'? Probably not for a reel.
-  fact-check: Let's re-evaluate the 1.50 vs 1.47 issue. The article's *headline* says 1.50. The *body* says 1.47. The draft's *headline* says 1.50. The draft's *script* says 1.50 in the first sentence ('...1.50 crore compensation ordered') but then later says '1.47 crore compensation ordered'. This is a direct contradiction within the draft itself. The first sentence of the reel script claims the court ordered 1.50, but the later part says the court ordered 1.47. This is an internal inconsistency and a factual error relative to the specific court order detail in the article body. The article body is the source of the specific order. The 1.50 in the article headline might be a rounding or error, but the draft repeats the error in the headline and the first line of the script, while correctly stating 1.47 later. This inconsistency is a problem.
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 92 words; need 95-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 500
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2800 ('பனிப்பொழிவு அதிகரிப்பால் வெற்றிலை அறுவடை பாதிப்பு: ஒரு கட்டு')
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The article does not say the checks were for 'போதைப்பொருள்' specifically in the headline; it says checks for drugs, banned tobacco and liquor, but the reel and headline frame the check as a drug search only, which omits the other targets in the headline (minor framing issue).
+  The reel_script says the checks covered 'வாகனங்களில்' generally while the article says the search was for vehicles going to Valparai; the reel states vehicles bound for Valparai, which matches, so no error here.
+  The reel_script says tourists come from abroad as well as other districts and states, which matches the article, so no error here.
+  The reel_script omits that the search was a sudden (திடீர்) check made without prior notice; it does include 'திடீர் சோதனை', so no omission here.
+  The slide 'வால்பாறைக்கு அதிக சுற்றுலா பயணியர் வருகின்றனர்' and the caption's 'முழு விவரம்' are consistent with the article.
+  Slide 2 line 'வால்பாறைக்கு அதிக சுற்றுலா பயணியர் வருகின்றனர்' appears under the 'எதற்காக சோதனை?' title, which mixes the reason for the check with a general tourism fact, so the slide conflates two different points.
+claude rewrite 1 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The article does not say the checks were for 'போதைப்பொருள்' specifically in the headline; it says checks for drugs, banned tobacco and liquor, but the reel and headline frame the check as a drug search only, which omits the other targets in the headline (minor framing issue).
+  fact-check: The reel_script says the checks covered 'வாகனங்களில்' generally while the article says the search was for vehicles going to Valparai; the reel states vehicles bound for Valparai, which matches, so no error here.
+  fact-check: The reel_script says tourists come from abroad as well as other districts and states, which matches the article, so no error here.
+  fact-check: The reel_script omits that the search was a sudden (திடீர்) check made without prior notice; it does include 'திடீர் சோதனை', so no omission here.
+  fact-check: The slide 'வால்பாறைக்கு அதிக சுற்றுலா பயணியர் வருகின்றனர்' and the caption's 'முழு விவரம்' are consistent with the article.
+  fact-check: Slide 2 line 'வால்பாறைக்கு அதிக சுற்றுலா பயணியர் வருகின்றனர்' appears under the 'எதற்காக சோதனை?' title, which mixes the reason for the check with a general tourism fact, so the slide conflates two different points.
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 6 ('த.வெ.க., ஆட்சியின் சாயம் 6 மாதத்திலேயே வெளுத்தது: முன்னாள் அ')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5enxj94ehaa58b82eyehvhp` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1364. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 94 words; need 95-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 800
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3000 ('கடந்த மாதம் இறுதியிலிருந்து சில வாரமாக முகூர்த்த விஷேச நாட்க')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  slide 2 line 1 longer than 60 characters
-  hl1 (the first headline on screen) must name the place 'கோவை - பொள்ளாச்சி சாலை', e.g. 'கோவை - பொள்ளாச்சி சாலை: ...' or 'கோவை - பொள்ளாச்சி சாலை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 50 ('கோவை: விபத்தில் பலியான வங்கி ஊழியர் குடும்பத்துக்கு, 1.50கோட'); 50 ('விபத்தில் பலியான வங்கி ஊழியர் குடும்பத்துக்கு 1.50 கோடி இழப்')
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 93 words; need 95-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 500, 800
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok groq/qwen/qwen3.8-27b (3s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (3s)
-proofread rejected (2 problems)
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 50 ('கோவை: விபத்தில் பலியான வங்கி ஊழியர் குடும்பத்துக்கு, 1.50கோட'); 50 ('விபத்தில் பலியான வங்கி ஊழியர் குடும்பத்துக்கு 1.50 கோடி இழப்')
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (36s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 dead for this round: groq/qwen/qwen3.8-27b
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  reel_script states the tournament is happening in Chennai ('சென்னையில் நடைபெறும்'), but the article specifies it is being held in Ezhumaloor (எழும்பூரில்).
+  reel_script omits the results for Telangana Mahatma Gandhi University, Osmania University, and Gandhigram Rural University, which are included in the article and the caption.
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: reel_script states the tournament is happening in Chennai ('சென்னையில் நடைபெறும்'), but the article specifies it is being held in Ezhumaloor (எழும்பூரில்).
+  fact-check: reel_script omits the results for Telangana Mahatma Gandhi University, Osmania University, and Gandhigram Rural University, which are included in the article and the caption.
 ok anthropic/claude-haiku-5-5
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
-ok anthropic/claude-haiku-5-5
-real photo: vision check unavailable: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=40)
-image match: False The photo does not feature former minister Pollachi Jayaraman or an AIADMK press conference/event; it shows an unidentif
-image match: False The photo does not depict AIADMK leader Pollachi Jayaraman or an AIADMK event; it shows a different speaker standing bef
-images made: 1 for 'Former minister Pollachi Jayaraman says '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1436","first":"RN-812"}
-posting job started at once
-writing [N]: வாலிபர் பலி: உறவினர்கள் சாலை மறியல்
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  Headline and reel_script say tourists and devotees are disappointed (சுற்றுலா பயணிகள் ஏமாற்றம் அடைந்துள்ளனர்), but the article never mentions disappointment.
+  Slide 2 line 'பக்தர்கள் மற்றும் சுற்றுலா பயணிகள் ஏமாற்றம்' repeats the invented claim of disappointment.
+  Caption's ℹ️ line states that visitors are disappointed, which is not in the article.
+  Headline's 'சுற்றுலா பயணிகள் ஏமாற்றம்' framing is an invented detail not supported by the article.
+  The article describes the falls as a 'அழகிய அருவி' tied to the monsoon; the draft's claim that visitors are disappointed is an invented consequence.
+attempt 3 gemini/gemini-3-flash-preview: 5 problems
+  fact-check: Headline and reel_script say tourists and devotees are disappointed (சுற்றுலா பயணிகள் ஏமாற்றம் அடைந்துள்ளனர்), but the article never mentions disappointment.
+  fact-check: Slide 2 line 'பக்தர்கள் மற்றும் சுற்றுலா பயணிகள் ஏமாற்றம்' repeats the invented claim of disappointment.
+  fact-check: Caption's ℹ️ line states that visitors are disappointed, which is not in the article.
+  fact-check: Headline's 'சுற்றுலா பயணிகள் ஏமாற்றம்' framing is an invented detail not supported by the article.
+  fact-check: The article describes the falls as a 'அழகிய அருவி' tied to the monsoon; the draft's claim that visitors are disappointed is an invented consequence.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'வடுவூர்', e.g. 'வடுவூர்: ...' or 'வடுவூர்-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 49 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  reel_script says the incident happened in Vaduvur (திருவாரூர் மாவட்டம் வடுவூரில்), but the article says the victim is from Adicheri; the place of the electrocution is not stated as Vaduvur in the article
-  reel_script and slides_spec say the victim was taken to Mannargudi hospital and died on the way, which matches the article, but the reel_script omits the detail that the victim was electrocuted while trying to switch on the motor, and the 'thooki veesappattar' (thrown) phrasing in the reel_script is acceptable; however, the slide 'ஏன் உயிரிழப்பு?' line 'தஞ்சாவூர் தனியார் கல்லூரியில் பி.சி.ஏ. மூன்றாம்' is an incomplete/ungrammatical sentence with no clear meaning
-  slides_spec line 'அடிச்சேரி விக்னேஸ்வரன், 19 வயது, மின்சாரம் பாய்ந்து பாதிப்பு' is ungrammatical and mixes the victim's name, age and cause into a sentence without a clear verb
-  reel_script says the incident happened on 'நேற்றுமுன்தினம்' (day before yesterday) but the article gives this timing relative to the article date, which is consistent; the caption repeats it, so no issue there
-  reel_script omits the important fact that the relatives' road blockade was against the absence of doctors at the Vaduvur government primary health centre specifically (it says generically 'டாக்டர்கள் பணியில் இல்லாததைக்'), a minor omission of who/where
-  reel_script states the victim was taken to the health centre and then to Mannargudi, but says the death occurred 'வழியிலேயே' (on the way), while the article says he died after being taken to Mannargudi hospital; this is a mismatch of where death occurred
-claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: reel_script says the incident happened in Vaduvur (திருவாரூர் மாவட்டம் வடுவூரில்), but the article says the victim is from Adicheri; the place of the electrocution is not stated as Vaduvur in the article
-  fact-check: reel_script and slides_spec say the victim was taken to Mannargudi hospital and died on the way, which matches the article, but the reel_script omits the detail that the victim was electrocuted while trying to switch on the motor, and the 'thooki veesappattar' (thrown) phrasing in the reel_script is acceptable; however, the slide 'ஏன் உயிரிழப்பு?' line 'தஞ்சாவூர் தனியார் கல்லூரியில் பி.சி.ஏ. மூன்றாம்' is an incomplete/ungrammatical sentence with no clear meaning
-  fact-check: slides_spec line 'அடிச்சேரி விக்னேஸ்வரன், 19 வயது, மின்சாரம் பாய்ந்து பாதிப்பு' is ungrammatical and mixes the victim's name, age and cause into a sentence without a clear verb
-  fact-check: reel_script says the incident happened on 'நேற்றுமுன்தினம்' (day before yesterday) but the article gives this timing relative to the article date, which is consistent; the caption repeats it, so no issue there
-  fact-check: reel_script omits the important fact that the relatives' road blockade was against the absence of doctors at the Vaduvur government primary health centre specifically (it says generically 'டாக்டர்கள் பணியில் இல்லாததைக்'), a minor omission of who/where
-  fact-check: reel_script states the victim was taken to the health centre and then to Mannargudi, but says the death occurred 'வழியிலேயே' (on the way), while the article says he died after being taken to Mannargudi hospital; this is a mismatch of where death occurred
-hl1 shortened at a natural break: 'வடுவூர்: டாக்டர்கள் இல்லாததால் வாலிபர் உயிரிழப்பு' -> 'வடுவூர்: டாக்டர்கள் வாலிபர் உயிரிழப்பு'
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'எழும்பூர்' and the news itself, e.g. 'எழும்பூர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+dead for this round: groq/qwen/qwen3.8-27b
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
 ok anthropic/claude-haiku-5-5
-real photo: 2 watermark / logo mark(s) removed
-real photo used (1152x573, sharpness 83.9, The photo shows traditional betel leaf bundles wrapped in dr): https://www.dinakaran.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kaW
-real photo not this news (The image is a graphic logo/icon, not a real photograph related to betel leaf ha): https://publish.dinakaran.com/wp-content/uploads/2025/07/astrology.png
-real photo not this news (The image is a graphic icon of an open book, not a real photo of betel leaf harv): https://publish.dinakaran.com/wp-content/uploads/2025/07/magazine-1.png
-real photo not this news (The image is entirely black and contains no photograph or visual content.): https://publish.dinakaran.com/wp-content/uploads/2025/07/newspaper.png
-real photos used for 'Frost reduces betel leaf harvest at Poll' (Dinakaran)
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1439","first":"RN-813"}
-real photo: no picture on the source page -> AI pictures
-image match: False The photo shows regular daytime traffic on a road near a building, not a road crash, court proceeding, or specific news 
-image match: False The photo shows generic moving road traffic with vehicles driving normally, not a road crash scene, court building, or s
-image match: False The image is an AI-generated stock illustration depicting a car crash with legal documents, not an actual photo of the 2
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
+real photo: vision check out of free quota
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says the police conducted a 'திடீர் சோதனை' (surprise check), but the article only says the search was done suddenly ('திடீரென') — minor wording, acceptable
+  reel_script says the sweep checked for drugs and tobacco/liquor; article says checks were for drugs, banned tobacco products and liquor, consistent
+  reel_script says 'இதையடுத்து' linking the check to the tourism facts, and then states plastic items are seized at the checkpost; the article says plastic seizure is an existing routine by the forest department, not a fact of this operation, so the sentence mixes two different facts (the existing plastic-seizure routine presented as part of the check narrative)
+  reel_script says the check was carried out in a 'போலீசார்' surprise check but omits that the operation was jointly done with the forest department in the sentence about the sniffer dog; this is actually stated, so no issue
+  slides_spec 'வால்பாறைக்கு அதிக சுற்றுலா பயணியர் வந்து செல்கின்றனர்' under 'எதற்காக சோதனை?' presents tourist volume as a reason for the search, which the article does not state as the cause
+proofread rejected (5 problems)
+  fact-check: reel_script says the police conducted a 'திடீர் சோதனை' (surprise check), but the article only says the search was done suddenly ('திடீரென') — minor wording, acceptable
+  fact-check: reel_script says the sweep checked for drugs and tobacco/liquor; article says checks were for drugs, banned tobacco products and liquor, consistent
+  fact-check: reel_script says 'இதையடுத்து' linking the check to the tourism facts, and then states plastic items are seized at the checkpost; the article says plastic seizure is an existing routine by the forest department, not a fact of this operation, so the sentence mixes two different facts (the existing plastic-seizure routine presented as part of the check narrative)
+  fact-check: reel_script says the check was carried out in a 'போலீசார்' surprise check but omits that the operation was jointly done with the forest department in the sentence about the sniffer dog; this is actually stated, so no issue
+  fact-check: slides_spec 'வால்பாறைக்கு அதிக சுற்றுலா பயணியர் வந்து செல்கின்றனர்' under 'எதற்காக சோதனை?' presents tourist volume as a reason for the search, which the article does not state as the cause
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Coimbatore court orders Rs 1.47 crore co'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1441","first":"RN-814"}
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Water flow decreases at Karumalai waterf'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1622","first":"RN-815"}
+posting job started at once
+real photo: vision check resting (free quota busy)
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Chennai University beats Coimbatore Karp'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1622","first":"RN-816"}
+real photo: vision check resting (free quota busy)
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Sudden search with sniffer dog at Aliyar'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1622","first":"RN-817"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/youth-killed-in-road-mishap/4389190
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/15-crore-compensation-to-the-family-of-the-bank-employee-who-died-in-the-accident/4389194
-manual link added: https://www.dinakaran.com/news/impact_betel_leaf_harvest
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/tvk-regime-s-colour-faded-in-6-months-alleges-ex-minister/4389182
-candidate filter: collected=4
-to write: 4 Coimbatore district candidates (max 4 stories)
-round: top 4 of 4 candidates
-candidates waiting: 4 Coimbatore; time left 79 min
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/in-hockey-chennai-university-beat-coimbatore-karpakam-in-a-goalless-draw/4389238
+manual link added: https://www.dinakaran.com/news/water_inflow_karumalai_falls
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/snakebite-at-aliyar-check-post/4389218
+candidate filter: collected=3
+to write: 3 Coimbatore district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Coimbatore; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dinakaran.com/news/impact_betel_leaf_harvest
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.dinakaran.com/news/water_inflow_karumalai_falls
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-chen
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-real photo from the source (Dinakaran) for 'Frost reduces betel leaf harvest at Poll'
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-NOT filed (N) வாலிபர் பலி: உறவினர்கள் சாலை மறியல்: not Coimbatore district news (the story's first lines name another place and no Coimbatore place)
-candidate loop ended: left 0, tried={'N': 4}, done={'N': 3}, time left 69 min
-filed: 3 Coimbatore district stories (target 4), reels only
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
+filed: 3 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":4,"updated":0} 
+All News sheet: {"ok":true,"added":3,"updated":0} 
 stories: 3
