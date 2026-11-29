@@ -85,6 +85,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-29 | `31b0482` | Backend Add news: a news added in the backend is started by hand - it posts at once, no gap (owner 28 Nov rule for manual news; 29 Nov Coimbatore RN-806 waited in line) |
+| 2026-11-29 | `ba9278d` | stories shared / Instagram pause |
+| 2026-11-29 | `a57e0d0` | history posted |
+| 2026-11-29 | `fdfa6ef` | stories shared / Instagram pause |
+| 2026-11-29 | `b7e43bb` | stories shared / Instagram pause |
 | 2026-11-29 | `d8eb294` | history workflow: no Google voice key on this page (the page speaks with the free Valluvar voice only - the existing voice rule test) |
 | 2026-11-29 | `90fb0ae` | stories shared / Instagram pause |
 | 2026-11-29 | `3bf5538` | history reel on this page (owner 29 Nov: "history reels as all pages") - one sourced story a day at 07:15 IST, made here because this repository holds the page's Instagram and Facebook access; the same job as on the Namakkal page (history/, lanes/), the news voice, no approval hold; the watchdog starts it when GitHub skips the schedule |
@@ -110,9 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-11-29 | `b42dae7` | facebook RN-798 |
 | 2026-11-29 | `e407135` | posted RN-798 |
 | 2026-11-29 | `79e3c0c` | pick: picked news saved |
-| 2026-11-29 | `1cd3ef1` | pick: list sent |
-| 2026-11-29 | `89e4f14` | stories shared / Instagram pause |
-| 2026-11-29 | `3586746` | pick: written and posted |
-| 2026-11-29 | `8c10614` | stories shared / Instagram pause |
-| 2026-11-29 | `4079482` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
