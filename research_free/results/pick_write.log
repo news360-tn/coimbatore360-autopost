@@ -1,4 +1,4 @@
-writing [N]: கோவை மத்திய சிறையில் கைதியிடமிருந்து கஞ்சா பறிமுதல்
+writing [N]: சிறுமிக்கு பாலியல் வன்கொடுமை தொழிலாளிக்கு 20 ஆண்டு சிறை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -16,69 +16,67 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+ok groq/openai/gpt-oss-120b (7s)
+attempt 1 groq/openai/gpt-oss-120b: 3 problems
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('தண்டனைக் கைதியான இவா், கடந்த நவம்பா் 21-ஆம் தேதி முதல் கோவை ')
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  numbers not found in the article: 9
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('குற்றவாளி கணேசமூர்த்திக்கு, 20 ஆண்டு சிறை, 10 ஆயிரம் ரூபாய் ')
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  Slide 3 title 'எப்படி கொண்டு' is an incomplete/ungrammatical phrase with no clear meaning
-  Slide 3 line 'நீதிமன்றம் சென்றபோது கஞ்சாவை மறைத்து எடுத்து வந்தது தெரிய' is an incomplete/ungrammatical sentence
-  Slide 3 line 'சிறை அதிகாரி புகாரில் போலீஸ் வழக்குப் பதிவு' is ungrammatical and mixes the complaint and the case registration in one unclear line
-  Slide 2 line 'நவம்பர் 21 முதல் சிறையில் அடைக்கப்பட்டிருந்தார்' uses past tense while the article says he has been held since 21 November (ongoing status)
-  Caption adds 'நவம்பர் 28 (சோதனை)' as date of the search, which is consistent, but caption's 'நடவடிக்கை' line says 'வழக்குப் பதிவு, விசாரணை நடைபெறுகிறது' which is acceptable; no issue there
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: Slide 3 title 'எப்படி கொண்டு' is an incomplete/ungrammatical phrase with no clear meaning
-  fact-check: Slide 3 line 'நீதிமன்றம் சென்றபோது கஞ்சாவை மறைத்து எடுத்து வந்தது தெரிய' is an incomplete/ungrammatical sentence
-  fact-check: Slide 3 line 'சிறை அதிகாரி புகாரில் போலீஸ் வழக்குப் பதிவு' is ungrammatical and mixes the complaint and the case registration in one unclear line
-  fact-check: Slide 2 line 'நவம்பர் 21 முதல் சிறையில் அடைக்கப்பட்டிருந்தார்' uses past tense while the article says he has been held since 21 November (ongoing status)
-  fact-check: Caption adds 'நவம்பர் 28 (சோதனை)' as date of the search, which is consistent, but caption's 'நடவடிக்கை' line says 'வழக்குப் பதிவு, விசாரணை நடைபெறுகிறது' which is acceptable; no issue there
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('தண்டனைக் கைதியான இவா், கடந்த நவம்பா் 21-ஆம் தேதி முதல் கோவை ')
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'திருப்பூரில் சிறுமிக்கு கொடுமை: 20 ஆண்டு சிறை' -> 'திருப்பூரில் சிறுமிக்கு 20 ஆண்டு சிறை'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
+ok groq/qwen/qwen3.8-27b (3s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 ok anthropic/claude-haiku-5-5
-real photo skipped (photo uploaded 2025-01-31 (older than the news)): https://media.dinamani.com/dinamani/2025-01-31/wrepgrr1/covai-central-prison.jpg
-imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-imagegen: pollinations 402: {"success":false,"error":{"message":"This model needs a paid balance above the estimate ($0.0020) to start. Top up (https://enter.pollinations.ai/top-up?ref=agent_low_balance_topup).","code":"INSUFFIC
-imagegen: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=150) 504 timeout
-imagegen: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=150) 504 timeout
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says the 5-year-old girl and 9-year-old boy were alone at the relative's house, but the article only says they were alone at home; the draft's 'அந்த வீட்டில்' is fine, but the reel_script omits that the girl was taken away alone to be abused (partially covered) — main issue below
+  reel_script omits that the accused was arrested and sent to jail, which is an important fact (arrest under POCSO) present in the article; it does mention the arrest, so this is not missing — however the reel_script says 'ஐந்து வயது சிறுமியும், ஒன்பது வயது சிறுவனும்' while the article says the boy was the girl's brother, a relationship detail not mentioned
+  slides_spec 'என்ன நடந்தது?' slide says 'சிறுமியின் தாய்க்குத் தகவல் தெரிவித்தார்' which is accurate, but the 'கைது' slide line 'சிறையில் அடைக்கப்பட்டார்' is accurate; the slide 'சம்பவம்' line says 'பனியன் தொழிலாளி அத்துமீறல்' which is accurate
+  caption says the abuse was 'ஐந்து வயது சிறுமியிடம்' and that the girl told her mother, consistent with the article; caption omits the 9-year-old boy, which is not an error
+  caption English line 'Tiruppur POCSO case, 20 years jail | Coimbatore news' is an English tagline with no factual error in the article context
+proofread rejected (5 problems)
+  fact-check: reel_script says the 5-year-old girl and 9-year-old boy were alone at the relative's house, but the article only says they were alone at home; the draft's 'அந்த வீட்டில்' is fine, but the reel_script omits that the girl was taken away alone to be abused (partially covered) — main issue below
+  fact-check: reel_script omits that the accused was arrested and sent to jail, which is an important fact (arrest under POCSO) present in the article; it does mention the arrest, so this is not missing — however the reel_script says 'ஐந்து வயது சிறுமியும், ஒன்பது வயது சிறுவனும்' while the article says the boy was the girl's brother, a relationship detail not mentioned
+  fact-check: slides_spec 'என்ன நடந்தது?' slide says 'சிறுமியின் தாய்க்குத் தகவல் தெரிவித்தார்' which is accurate, but the 'கைது' slide line 'சிறையில் அடைக்கப்பட்டார்' is accurate; the slide 'சம்பவம்' line says 'பனியன் தொழிலாளி அத்துமீறல்' which is accurate
+  fact-check: caption says the abuse was 'ஐந்து வயது சிறுமியிடம்' and that the girl told her mother, consistent with the article; caption omits the 9-year-old boy, which is not an error
+  fact-check: caption English line 'Tiruppur POCSO case, 20 years jail | Coimbatore news' is an English tagline with no factual error in the article context
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 61 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 61 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Ganja seized from a convict at Coimbator'
-bridge: 200 <!DOCTYPE html><html><head><script nonce="pBZdri6YEEuJjSS8EwMb0w">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-0040","first":"RN-853"}
-posting job started at once
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (1s)
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Nov/30/கோவை-மத்திய-சிறையில்-கைதியிடமிருந்து-கஞ்சா-பறிமுதல்
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/labourer-sentenced-to-20-years-in-prison-for-sexually-assaulting-girl/4390744
 candidate filter: collected=1
 to write: 1 Coimbatore district candidates (max 1 stories)
 round: top 1 of 1 candidates
 candidates waiting: 1 Coimbatore; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
-posting job started at once
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 73 min
-filed: 1 Coimbatore district stories (target 1), reels only
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+NOT filed (N) சிறுமிக்கு பாலியல் வன்கொடுமை தொழிலாளிக்கு 20 ஆண்டு: not Coimbatore district news (the story's first lines name another place and no Coimbatore place)
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 78 min
+filed: 0 Coimbatore district stories (target 1), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":1,"updated":0} 
-stories: 1
+stories: 0
