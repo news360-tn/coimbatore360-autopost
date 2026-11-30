@@ -1,11 +1,8 @@
-writing [N]: பற்றியெரிகிறது! தணிக்கை அறிக்கை ஏற்படுத்திய பரபரப்பு  :  வரி
+writing [N]: கோத்தகிரி-மேட்டுப்பாளையம் சாலையில் காலை 8-இரவு 8 வரை கனரக வா
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-writing [N]: அத்துமீறி நிறுத்தப்படும் வாகனங்களால் இடையூறு
-writing [N]: சிங்காநல்லூர் பாலத்துக்கு நிலம் கையகப்படுத்த டிச. 15ல் நில உ
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: ரயில் புறப்படுவதற்கு 2 மணி நேரம் முன்பாக இறுதி முன்பதிவு நில
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
@@ -32,188 +29,153 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 dead for this round: groq/qwen/qwen3.8-27b
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-ok anthropic/claude-haiku-5-5
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+dead for this round: groq/qwen/qwen3.8-27b
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+writing [N]: ‘கத்தியின்றி ஆபரேஷன் செய்யும் இன்டர்வென்ஷனல் ரேடியாலஜி’
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The caption's 'மக்கள் கவனத்திற்கு' line adds a public advisory ('do not park in no-parking zones') that is not in the article; the article only says authorities should take action.
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The caption's 'மக்கள் கவனத்திற்கு' line adds a public advisory ('do not park in no-parking zones') that is not in the article; the article only says authorities should take action.
-ok gemini/gemini-3-flash-preview (11s)
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok gemini/gemini-3.6-flash (13s)
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 50 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 6 problems
-  The article does not say the loss was 'found' only in the audit's property-tax section as a headline total of ₹2,053 crore being the central figure; the reel_script and caption frame ₹2,053 crore as the headline loss, but the article's total is ₹2,300 crore with ₹2,053 crore from property tax alone, which is consistent, so no error there. However, the reel_script's claim that the 6 lakh property owners are the subject of the zonal inspection is an invented link: the article only says there are about 6 lakh property owners and does not say the inspection targets them.
-  The reel_script says the audit was held 'in the Coimbatore Corporation' during 2021-2026 but the article says it covered the DMK rule period; the phrase 'சிறப்புத் தணிக்கை' is present but the reel_script omits that the Dravida Munnetra Kazhagam (DMK) rule was the period audited, which is an important fact of the article missing from the reel_script.
-  The reel_script omits the demand for a Lanjha Olippu (anti-corruption) department investigation, an important fact of the article.
-  The slide 'வணிக இடங்களுக்கு வீடுகளுக்கான குடிநீர்: <b>ரூ.158.31' has an unclosed <b> tag and the wording is ungrammatical and the water-connection loss is described incompletely.
-  The caption states the inspection is being carried out 'in houses, commercial complexes, factories and educational institutions' as already started, which matches the article, but the caption says the commissioner ordered the inspection 'with the property owners', an invented detail not in the article.
-  The reel_script says the officials 'have started the first phase inspection' which is supported, but the caption and reel omit that officials are working in anxiety/tension and that failure to correct would make retirement difficult, which is a consequence in the article; this is a missing important fact.
-attempt 1 gemini/gemini-3.6-flash: 6 problems
-  fact-check: The article does not say the loss was 'found' only in the audit's property-tax section as a headline total of ₹2,053 crore being the central figure; the reel_script and caption frame ₹2,053 crore as the headline loss, but the article's total is ₹2,300 crore with ₹2,053 crore from property tax alone, which is consistent, so no error there. However, the reel_script's claim that the 6 lakh property owners are the subject of the zonal inspection is an invented link: the article only says there are about 6 lakh property owners and does not say the inspection targets them.
-  fact-check: The reel_script says the audit was held 'in the Coimbatore Corporation' during 2021-2026 but the article says it covered the DMK rule period; the phrase 'சிறப்புத் தணிக்கை' is present but the reel_script omits that the Dravida Munnetra Kazhagam (DMK) rule was the period audited, which is an important fact of the article missing from the reel_script.
-  fact-check: The reel_script omits the demand for a Lanjha Olippu (anti-corruption) department investigation, an important fact of the article.
-  fact-check: The slide 'வணிக இடங்களுக்கு வீடுகளுக்கான குடிநீர்: <b>ரூ.158.31' has an unclosed <b> tag and the wording is ungrammatical and the water-connection loss is described incompletely.
-  fact-check: The caption states the inspection is being carried out 'in houses, commercial complexes, factories and educational institutions' as already started, which matches the article, but the caption says the commissioner ordered the inspection 'with the property owners', an invented detail not in the article.
-  fact-check: The reel_script says the officials 'have started the first phase inspection' which is supported, but the caption and reel omit that officials are working in anxiety/tension and that failure to correct would make retirement difficult, which is a consequence in the article; this is a missing important fact.
+  The article says the seminar was held 'today (Nov. 29)', and the draft's reel_script and caption repeat that date, which is acceptable only if it matches the article's date; no invented date is present, so this is not an error.
+  The reel_script and caption say 'நவம்பர் 29ஆம் தேதி' / 'நவ. 29' and 'கோவை ரேஸ்கோர்ஸ்' — consistent with the article.
+  The reel_script states the surgery is done 'ஊசி துவாரம் வழியாக' — consistent with the article.
+  Missing fact: the reel_script omits that Dr. Bhaktavatsalam (கே.ஜி. மருத்துவமனை தலைவர்) gave the explanation; instead it says 'பக்தவத்சலம் தெரிவித்தார்' — this is present, so no problem.
+  The reel_script omits Dr. Sabaris? No — Dr. Sabaris and Dr. Rajarajan are both mentioned in reel_script, so nothing is missing.
+  The caption lists 'டாக்டர் சபரிஸ்' and 'டாக்டர் ராஜராஜன்' as 'டாக்டர்' which matches the article's 'டக்டர்கள்' (typo in article), so no problem.
+claude rewrite 1 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The article says the seminar was held 'today (Nov. 29)', and the draft's reel_script and caption repeat that date, which is acceptable only if it matches the article's date; no invented date is present, so this is not an error.
+  fact-check: The reel_script and caption say 'நவம்பர் 29ஆம் தேதி' / 'நவ. 29' and 'கோவை ரேஸ்கோர்ஸ்' — consistent with the article.
+  fact-check: The reel_script states the surgery is done 'ஊசி துவாரம் வழியாக' — consistent with the article.
+  fact-check: Missing fact: the reel_script omits that Dr. Bhaktavatsalam (கே.ஜி. மருத்துவமனை தலைவர்) gave the explanation; instead it says 'பக்தவத்சலம் தெரிவித்தார்' — this is present, so no problem.
+  fact-check: The reel_script omits Dr. Sabaris? No — Dr. Sabaris and Dr. Rajarajan are both mentioned in reel_script, so nothing is missing.
+  fact-check: The caption lists 'டாக்டர் சபரிஸ்' and 'டாக்டர் ராஜராஜன்' as 'டாக்டர்' which matches the article's 'டக்டர்கள்' (typo in article), so no problem.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 2 must have 2-3 lines
+  slide 4 must have 2-3 lines
+  sentence 1 (one-line story) has 17 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 9 problems
-  reel_script says the 1,395.40 sq m land is to be acquired 'in Uppilipalayam and Singanallur villages' by the central government's approval; article says acquisition is for fixing the accident spots (Vasantha Mill junction, Uzhavar Santhai junction) — the purpose of the flyover linkage is partly misrepresented as flyover land, which is a mixing of facts
-  reel_script states the 1,395.40 sq m acquisition is for the 2,400 m flyover itself, whereas the article ties this land to reshaping accident-prone junctions (Vasantha Mill and Uzhavar Santhai), not the whole flyover
-  reel_script says the Collector/District Revenue Officer is 'வருவாய் கோட்டாட்சியர்' (Revenue Divisional Officer); article says 'டி.ஆர்.ஓ.' (TRO/Special Tahsildar-level officer), so the designation is incorrect
-  reel_script says documents must be brought 'நேரில் வர வேண்டும்' and lists the 1975 encumbrance certificate without the article's specific rule that it runs from the original deed date or 1.1.1975, whichever is earlier; the 'from 1975' wording is incomplete/inaccurate
-  reel_script omits the article's 15-day deadline for submitting documents
-  reel_script omits the key fact that the service road must be built before flyover construction begins, as insisted by Collector Pavankumar
-  reel_script omits that 7 government poramboke land plots and 88 private plots are involved in a clearly stated way; it says '7 அரசு நிலங்களும், 88 பேருக்குச் சொந்தமான தனியார் நிலங்களும்' which is acceptable but the caption lists 88 as 'தனியார் நிலங்கள்' while the article says 'பேருக்கு சொந்தமான' (owned by 88 persons), a minor mismatch
-  slides_spec title 'விசாரணை எப்போது?' and line 'டிசம்பர் 15 காலை 11 மணிக்கு விசாரணை' are consistent, but slides_spec line 'வீடு இருந்தால் சொத்து வரி ரசீது கொண்டு வர வேண்டும்' is fine; no slides issue confirmed
-  caption describes 'மேற்கு மின்வாரிய அலுவலகம்' which matches the article, but the caption's 'மக்கள் கவனத்திற்கு' list adds 'டி.எஸ்.எல்.ஆர். நகல்' and omits the 15-day deadline, leaving the requirement incomplete relative to the article
-attempt 1 gemini/gemini-3-flash-preview: 9 problems
-  fact-check: reel_script says the 1,395.40 sq m land is to be acquired 'in Uppilipalayam and Singanallur villages' by the central government's approval; article says acquisition is for fixing the accident spots (Vasantha Mill junction, Uzhavar Santhai junction) — the purpose of the flyover linkage is partly misrepresented as flyover land, which is a mixing of facts
-  fact-check: reel_script states the 1,395.40 sq m acquisition is for the 2,400 m flyover itself, whereas the article ties this land to reshaping accident-prone junctions (Vasantha Mill and Uzhavar Santhai), not the whole flyover
-  fact-check: reel_script says the Collector/District Revenue Officer is 'வருவாய் கோட்டாட்சியர்' (Revenue Divisional Officer); article says 'டி.ஆர்.ஓ.' (TRO/Special Tahsildar-level officer), so the designation is incorrect
-  fact-check: reel_script says documents must be brought 'நேரில் வர வேண்டும்' and lists the 1975 encumbrance certificate without the article's specific rule that it runs from the original deed date or 1.1.1975, whichever is earlier; the 'from 1975' wording is incomplete/inaccurate
-  fact-check: reel_script omits the article's 15-day deadline for submitting documents
-  fact-check: reel_script omits the key fact that the service road must be built before flyover construction begins, as insisted by Collector Pavankumar
-  fact-check: reel_script omits that 7 government poramboke land plots and 88 private plots are involved in a clearly stated way; it says '7 அரசு நிலங்களும், 88 பேருக்குச் சொந்தமான தனியார் நிலங்களும்' which is acceptable but the caption lists 88 as 'தனியார் நிலங்கள்' while the article says 'பேருக்கு சொந்தமான' (owned by 88 persons), a minor mismatch
-  fact-check: slides_spec title 'விசாரணை எப்போது?' and line 'டிசம்பர் 15 காலை 11 மணிக்கு விசாரணை' are consistent, but slides_spec line 'வீடு இருந்தால் சொத்து வரி ரசீது கொண்டு வர வேண்டும்' is fine; no slides issue confirmed
-  fact-check: caption describes 'மேற்கு மின்வாரிய அலுவலகம்' which matches the article, but the caption's 'மக்கள் கவனத்திற்கு' list adds 'டி.எஸ்.எல்.ஆர். நகல்' and omits the 15-day deadline, leaving the requirement incomplete relative to the article
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The reel_script says the seminar was held on the 29th at 'ரேஸ்கோர்ஸில்' — the article places the venue at ITC hotel in Race Course, which is consistent, but the reel_script omits the article's key result/cause detail? (Checked: no arrest or result in article.) Main issue: the reel_script says 'இன்று கத்தி வைத்து ஆபரேஷன் செய்வது குறைந்துவிட்டது' (surgery with knives has decreased), while the article says 'இப்போது கத்தி வைத்தெல்லம் ஆபரேஷன் செய்வதில்லை' (now surgery with knives is not done at all), a differing claim.
+  The reel_script says Dr. Mathew Cherian is 'கே எம் சி ஹெச். மருத்துவமனை துறைத்தலைவர்' — consistent with the article, but the reel_script says 'டாக்டர் அன்பரசு ... கருத்துரை வழங்கினர்' ahead of mention of Dr. Anbarasu as 'இந்தியன் ரேடியாலஜி இமேஜிங் அசோசியேஷன் தலைவர்' — fine; however the reel_script states the seminar was organized by the two bodies and that Bhaktavatsalam presided, which matches.
+  The slides_spec line 'மூளை ரத்தக்கசிவையும் இந்த முறையில் எளிதாக அகற்ற முடியும்' and the caption state the brain hemorrhage removal as a general capability, which matches the article's example; no problem there.
+  The caption's English line 'Coimbatore seminar on interventional radiology, surgery without knife | Coimbatore news' is an added English line outside the Tamil text; it is a footer-like addition not in the article but is not a factual claim, so it is not a violation.
+  The reel_script calls the event 'ரேடியாலஜி இமேஜிங்' seminar and the caption repeats 'சிறப்பு கருத்தரங்கு'; consistent with the article.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The reel_script says the seminar was held on the 29th at 'ரேஸ்கோர்ஸில்' — the article places the venue at ITC hotel in Race Course, which is consistent, but the reel_script omits the article's key result/cause detail? (Checked: no arrest or result in article.) Main issue: the reel_script says 'இன்று கத்தி வைத்து ஆபரேஷன் செய்வது குறைந்துவிட்டது' (surgery with knives has decreased), while the article says 'இப்போது கத்தி வைத்தெல்லம் ஆபரேஷன் செய்வதில்லை' (now surgery with knives is not done at all), a differing claim.
+  fact-check: The reel_script says Dr. Mathew Cherian is 'கே எம் சி ஹெச். மருத்துவமனை துறைத்தலைவர்' — consistent with the article, but the reel_script says 'டாக்டர் அன்பரசு ... கருத்துரை வழங்கினர்' ahead of mention of Dr. Anbarasu as 'இந்தியன் ரேடியாலஜி இமேஜிங் அசோசியேஷன் தலைவர்' — fine; however the reel_script states the seminar was organized by the two bodies and that Bhaktavatsalam presided, which matches.
+  fact-check: The slides_spec line 'மூளை ரத்தக்கசிவையும் இந்த முறையில் எளிதாக அகற்ற முடியும்' and the caption state the brain hemorrhage removal as a general capability, which matches the article's example; no problem there.
+  fact-check: The caption's English line 'Coimbatore seminar on interventional radiology, surgery without knife | Coimbatore news' is an added English line outside the Tamil text; it is a footer-like addition not in the article but is not a factual claim, so it is not a violation.
+  fact-check: The reel_script calls the event 'ரேடியாலஜி இமேஜிங்' seminar and the caption repeats 'சிறப்பு கருத்தரங்கு'; consistent with the article.
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 52 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  slides_spec slide 2 line 'குடியிருப்புக்கான சொத்து வரி: வணிக வளாகம்' is an incomplete/ungrammatical fragment that drops the ₹87.17 crore figure and the fact that residential tax was levied on commercial complexes and factories
-  slides_spec slide 2 line 'வீட்டு குடிநீர் இணைப்பு: வணிக வளாகம், தொழிற்சாலைகளுக்கு' is an incomplete fragment that omits the ₹158.31 crore loss figure and the verb of what was done
-  reel_script omits the arrest-related/action facts? (no arrest is reported in the article, so not applicable) — however reel_script omits the article's note that officials failing to fix lapses may face difficulty retiring and recovery of loss from them, which is partially present; the mention of the Tamil Nadu 'பார்ட்டி பண்டில்' allegations is absent but is not a key factual claim
-  caption contains an English line 'Coimbatore Corporation audit finds Rs 2,300 crore loss | Coimbatore news' which is not in the article and is a non-Tamil addition beyond the footer
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: slides_spec slide 2 line 'குடியிருப்புக்கான சொத்து வரி: வணிக வளாகம்' is an incomplete/ungrammatical fragment that drops the ₹87.17 crore figure and the fact that residential tax was levied on commercial complexes and factories
-  fact-check: slides_spec slide 2 line 'வீட்டு குடிநீர் இணைப்பு: வணிக வளாகம், தொழிற்சாலைகளுக்கு' is an incomplete fragment that omits the ₹158.31 crore loss figure and the verb of what was done
-  fact-check: reel_script omits the arrest-related/action facts? (no arrest is reported in the article, so not applicable) — however reel_script omits the article's note that officials failing to fix lapses may face difficulty retiring and recovery of loss from them, which is partially present; the mention of the Tamil Nadu 'பார்ட்டி பண்டில்' allegations is absent but is not a key factual claim
-  fact-check: caption contains an English line 'Coimbatore Corporation audit finds Rs 2,300 crore loss | Coimbatore news' which is not in the article and is a non-Tamil addition beyond the footer
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 24 ('ஊட்டி: நீலகிரி மாவட்டத்தில் கடந்த மாதம் 24ம் தேதி பெய்த கனமழ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
 real photo: vision check out of free quota
-imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-imagegen: pollinations 402: {"success":false,"error":{"message":"Balance too low. One balance must cover $0.0020 to start. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (https://e
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 6 ('மாநகராட்சியில் சுமார் 6 லட்சம் சொத்து உரிமையாளர்கள் உள்ளனர்.')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('நகல், கட்டுமானம், வீடுகள் இருப்பின் கடைசியாக செலுத்திய சொத்த'); 1975 ('நகல், கட்டுமானம், வீடுகள் இருப்பின் கடைசியாக செலுத்திய சொத்த')
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  The reel_script says the corporation suffered a Rs 2,300 crore loss, but the article says the loss was Rs 2,300 crore total; this matches, but the caption and headline present Rs 2,053 crore as property tax loss which is correct. No mismatch found in amounts.
-  The reel_script says the property tax loss was for residential property tax imposed on commercial complexes and factories, but the article says the Rs 87.17 crore loss was for residential property tax levied on commercial complexes and factories, which matches; however the reel_script omits that the audit was a special audit of the 2021-2026 DMK rule period, which is stated.
-  The reel_script states the loss related to water connection given to houses for commercial complexes and factories, whereas the article says the water connection loss was for giving domestic water connections to commercial complexes and factories; the draft's phrasing 'வீட்டுக் குடிநீர் இணைப்பை வணிக வளாகம், தொழிற்சாலைகளுக்கு வழங்கியதில்' is semantically consistent.
-  The reel_script omits the article's key consequence that officials failing to correct the lapses may face difficulty in retirement and that losses would be recovered from officials; the script only says retirement will be complicated, so the recovery-from-officials fact is missing.
-  The reel_script states 'இழப்புகளைச் சரி செய்யாவிட்டால் சம்பந்தப்பட்ட அலுவலர்களின் பணி ஓய்வு சிக்கலாகும் என்று கூறப்படுகிறது' while the article presents this as a consequence without the claim that the shortfall would be recovered from officers, so an important fact is missing.
-  The caption's 'முதல் கட்டமாக ... உள்ள இழப்புகள்' and reel_script omit the article's mention that the story caused a stir and debate in Coimbatore, which is minor.
-claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: The reel_script says the corporation suffered a Rs 2,300 crore loss, but the article says the loss was Rs 2,300 crore total; this matches, but the caption and headline present Rs 2,053 crore as property tax loss which is correct. No mismatch found in amounts.
-  fact-check: The reel_script says the property tax loss was for residential property tax imposed on commercial complexes and factories, but the article says the Rs 87.17 crore loss was for residential property tax levied on commercial complexes and factories, which matches; however the reel_script omits that the audit was a special audit of the 2021-2026 DMK rule period, which is stated.
-  fact-check: The reel_script states the loss related to water connection given to houses for commercial complexes and factories, whereas the article says the water connection loss was for giving domestic water connections to commercial complexes and factories; the draft's phrasing 'வீட்டுக் குடிநீர் இணைப்பை வணிக வளாகம், தொழிற்சாலைகளுக்கு வழங்கியதில்' is semantically consistent.
-  fact-check: The reel_script omits the article's key consequence that officials failing to correct the lapses may face difficulty in retirement and that losses would be recovered from officials; the script only says retirement will be complicated, so the recovery-from-officials fact is missing.
-  fact-check: The reel_script states 'இழப்புகளைச் சரி செய்யாவிட்டால் சம்பந்தப்பட்ட அலுவலர்களின் பணி ஓய்வு சிக்கலாகும் என்று கூறப்படுகிறது' while the article presents this as a consequence without the claim that the shortfall would be recovered from officers, so an important fact is missing.
-  fact-check: The caption's 'முதல் கட்டமாக ... உள்ள இழப்புகள்' and reel_script omit the article's mention that the story caused a stir and debate in Coimbatore, which is minor.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('நகல், கட்டுமானம், வீடுகள் இருப்பின் கடைசியாக செலுத்திய சொத்த')
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  Reel_script omits that the seminar was held today/ the speakers (Dr. Anbarasu, Dr. Mathew Cherian, Dr. Sabaris, Dr. Rajarajan) who gave talks are not mentioned; the article's key fact that the seminar was organized and attended by the named experts is missing from the reel_script.
+  Reel_script says the seminar was held 'நவம்பர் 29ஆம் தேதி' and slides say 'நவ. 29 அன்று' — the article gives 'இன்று (நவ.,29)', so the date is consistent, but the caption's claim that the seminar was a 'சிறப்பு கருத்தரங்கு' with 'மருத்துவர்கள் அன்பரசு, மேத்யூ செரியன், சபரிஸ், ராஜராஜன் ஆகியோர் கருத்துரை வழங்கினர்' is accurate; however the caption states 'Dr. Anbarasu' as a doctor without noting he is president of the Indian Radiology Imaging Association, which is a minor role omission.
+  Slide 1 line 'கே.ஜி. மருத்துவமனை, இந்தியன் ரேடியாலஜி இமேஜிங் அசோசியேஷன்' is listed as a line without a verb or clear meaning in context, creating an incomplete sentence fragment that reads as ungrammatical in Tamil.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: Reel_script omits that the seminar was held today/ the speakers (Dr. Anbarasu, Dr. Mathew Cherian, Dr. Sabaris, Dr. Rajarajan) who gave talks are not mentioned; the article's key fact that the seminar was organized and attended by the named experts is missing from the reel_script.
+  fact-check: Reel_script says the seminar was held 'நவம்பர் 29ஆம் தேதி' and slides say 'நவ. 29 அன்று' — the article gives 'இன்று (நவ.,29)', so the date is consistent, but the caption's claim that the seminar was a 'சிறப்பு கருத்தரங்கு' with 'மருத்துவர்கள் அன்பரசு, மேத்யூ செரியன், சபரிஸ், ராஜராஜன் ஆகியோர் கருத்துரை வழங்கினர்' is accurate; however the caption states 'Dr. Anbarasu' as a doctor without noting he is president of the Indian Radiology Imaging Association, which is a minor role omission.
+  fact-check: Slide 1 line 'கே.ஜி. மருத்துவமனை, இந்தியன் ரேடியாலஜி இமேஜிங் அசோசியேஷன்' is listed as a line without a verb or clear meaning in context, creating an incomplete sentence fragment that reads as ungrammatical in Tamil.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-images made: 2 for 'Vehicles parked illegally in no-parking '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-1037","first":"RN-834"}
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Demand that railways send passengers the'
+bridge: 200 <!DOCTYPE html><html><head><script nonce="uhEUohLt5PNLKLVmWwzgsw">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-1235","first":"RN-837"}
 posting job started at once
-real photo: vision check resting (free quota busy)
-imagegen: black-forest-labs/flux.1-schnell 502: {"type":"about:blank","title":"Bad Gateway","status":502,"detail":"Upstream request failed."}
-
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-imagegen: black-forest-labs/flux.1-schnell no image (CONTENT_FILTERED): {'artifacts': [{'base64': '/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsKCwsNDhIQDQ4RDgsLEBYQERMUFRUVDA8XGBYUGBIUFRT/2wBDAQMEBAU
-imagegen: black-forest-labs/flux.1-schnell no image (CONTENT_FILTERED): {'artifacts': [{'base64': '/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsKCwsNDhIQDQ4RDgsLEBYQERMUFRUVDA8XGBYUGBIUFRT/2wBDAQMEBAU
-imagegen: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=150) 504 timeout
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Coimbatore Corporation audit flags Rs 2,'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-1040","first":"RN-835"}
 real photo: no picture on the source page -> AI pictures
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Land acquisition for Singanallur flyover'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-1040","first":"RN-836"}
+images made: 2 for 'Coimbatore seminar on interventional rad'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-1236","first":"RN-838"}
+real photo: vision check resting (free quota busy)
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Heavy vehicles banned on Kotagiri-Mettup'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-1236","first":"RN-839"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/obstructed-by-trespassing-vehicles/4389441
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/landowners-questioned-on-dec-15-for-land-acquisition-for-singanallur-bridge/4389621
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/burning-the-audit-report-has-caused-a-stir-investigations-are-being-intensified-to-correct-tax-losses/4389550
+manual link added: https://www.dinakaran.com/news/kotagiri_road_heavyvehicle_obstruction/amp
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/interventional-radiology-with-knife-free-surgery/4389734
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Nov/29/ரயில்-புறப்படுவதற்கு-2-மணி-நேரம்-முன்பாக-இறுதி-முன்பதிவு-நிலையை-தெரிவிக்க-வலியுறுத்தல்
 candidate filter: collected=3
 to write: 3 Coimbatore district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Coimbatore; time left 79 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-auto images: 1 of 1 stories ({'black-forest-labs/flux.1-schnell': 2})
+try (N) manual=True: https://www.dinakaran.com/news/kotagiri_road_heavyvehicle_ob
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux.1-schnell': 3, 'fal-ai/flux/schnell': 1})
-auto images: 1 of 1 stories ({'black-forest-labs/flux.1-schnell': 5, 'fal-ai/flux/schnell': 1})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 74 min
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
 filed: 3 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
