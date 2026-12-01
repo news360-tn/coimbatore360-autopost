@@ -1,14 +1,6 @@
-writing [N]: பஸ் ஸ்டாண்டில் மேற்கூரை அமைக்கும் பணி துவக்கம்
-writing [N]: கிரைம் கார்னர்: கோயம்புத்தூர்
+writing [N]: போதையில் இடையூறு செய்த 6 பேர் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -19,125 +11,51 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-dead for this round: groq/qwen/qwen3.8-27b
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-dead for this round: groq/qwen/qwen3.8-27b
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 33 ('புதுச்சேரி: கோரிமேடு கனரக வாகன முனையம் அருகே குடிபோதையில் பொ'); 37 ('மேட்டுப்பாளையம், ஐ.டி.ஐ., ரோடு, மின்துறை உதவி பொறியாளர் அலுவ'); 43 ('புதுசே்சரி, தக்கக்குட்டை, தனியார் ஒயின்ஷாப் அருகே குடிபோதையி'); 33 ('முத்தியால்பேட்டை, மஞ்சினி நகரில் குடிபோதையில் பொதுமக்களுக்கு'); 57 ('பெரிய காலாப்பட்டு, இ.சி.ஆர், தனியார் பார் அருகே போதையில் பொத'); 27 ('சந்தை புதுக்குப்பம், பெட்ரோல் பங்க் அருகே குடிபோதையில் பொதும')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'புதுச்சேரி', e.g. 'புதுச்சேரி: ...' or 'புதுச்சேரி-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 33 ('புதுச்சேரி: கோரிமேடு கனரக வாகன முனையம் அருகே குடிபோதையில் பொ'); 37 ('மேட்டுப்பாளையம், ஐ.டி.ஐ., ரோடு, மின்துறை உதவி பொறியாளர் அலுவ'); 43 ('புதுசே்சரி, தக்கக்குட்டை, தனியார் ஒயின்ஷாப் அருகே குடிபோதையி'); 33 ('முத்தியால்பேட்டை, மஞ்சினி நகரில் குடிபோதையில் பொதுமக்களுக்கு'); 57 ('பெரிய காலாப்பட்டு, இ.சி.ஆர், தனியார் பார் அருகே போதையில் பொத'); 27 ('சந்தை புதுக்குப்பம், பெட்ரோல் பங்க் அருகே குடிபோதையில் பொதும')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 50 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl1 (the first headline on screen) must name the place 'கோவை', e.g. 'கோவை: ...' or 'கோவை-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
+ok groq/openai/gpt-oss-120b (6s)
+proofread rejected (3 problems)
+  caption must contain the exact follow line
+  hl1 (the first headline on screen) must name the place 'புதுச்சேரி', e.g. 'புதுச்சேரி: ...' or 'புதுச்சேரி-இல் ...' - viewers share news of their own area
+  caption has no "📰 முழு விவரம்:" block - put the whole story (every fact) in the caption
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 8 problems
-  reel_script says the theft happened at the house 'in Perumal Kovil area' – the article says Perumal Kovil is in Thelungupalayam; acceptable, but slides say 'தெலுங்குபாளையம் பெருமாள் கோவில் பகுதி' which is fine. (No issue here.)
-  reel_script says the electrician 'was arrested by police' and the stolen items included 'வெள்ளிப் பொருட்கள' – matches article; however the slide hl2 '2 சவரன் நகை மீட்பு முயற்சி' (attempt to recover 2 sovereign gold) is an invented claim: the article says nothing about any recovery attempt.
-  reel_script states the electrician's theft was confirmed by police via complaint investigation and that he was 'the' thief; article supports arrest, so fine.
-  Caption says the electrician was arrested for 'திருடியது தெரியவந்ததால்' – consistent. But the caption and reel_script omit the liquor-sale arrests (குழந்தை வேல், அரூர் பிரகாஷன், 52 மது பாட்டில்கள பறிமுதல்) and the 14 public-drinking arrests, which are important arrest facts of the article – the reel_script leaves out these arrests entirely.
-  Caption attributes the death to 'கல்லூரி வளாகத்தில் கட்டட வேலை செய்த ... திடீரென மயங்கி விழுந்து' – acceptable; but reel_script says 'அரசு மருத்துவர்கள்' confirmed death; article says 'ஜி.எச்.டாக்டர்கள்' – GH is government hospital, acceptable.
-  Slide 'எலக்ட்ரீசியன் கைது' line 'திருடியது உறுதியானதால் அவர் கைது செய்யப்பட்டார்' is grammatically fine; 'புகாருக்குப் பின் போலீசார் விசாரணை நடத்தினர்' is fine.
-  Slide 'கட்டட தொழிலாளி' third line 'அரசு மருத்துவர்கள் உயிரிழப்பை உறுதி செய்தனர்; பீளமேடு' is cut off/ungrammatical – 'பீளமேடு' is a dangling fragment with no clear meaning (police investigating is not stated).
-  Slide line 'எலக்ட்ரிக்கல் வேலை நடந்தபோது திருட்டு நடந்தது' is fine; slide 1 line 'தெலுங்குபாளையம் பெருமாள் கோவில் பகுதி வீட்டில் திருட்டு' is an ungrammatical noun-phrase merge but readable.
-claude rewrite 2 anthropic/claude-haiku-5-5: 8 problems
-  fact-check: reel_script says the theft happened at the house 'in Perumal Kovil area' – the article says Perumal Kovil is in Thelungupalayam; acceptable, but slides say 'தெலுங்குபாளையம் பெருமாள் கோவில் பகுதி' which is fine. (No issue here.)
-  fact-check: reel_script says the electrician 'was arrested by police' and the stolen items included 'வெள்ளிப் பொருட்கள' – matches article; however the slide hl2 '2 சவரன் நகை மீட்பு முயற்சி' (attempt to recover 2 sovereign gold) is an invented claim: the article says nothing about any recovery attempt.
-  fact-check: reel_script states the electrician's theft was confirmed by police via complaint investigation and that he was 'the' thief; article supports arrest, so fine.
-  fact-check: Caption says the electrician was arrested for 'திருடியது தெரியவந்ததால்' – consistent. But the caption and reel_script omit the liquor-sale arrests (குழந்தை வேல், அரூர் பிரகாஷன், 52 மது பாட்டில்கள பறிமுதல்) and the 14 public-drinking arrests, which are important arrest facts of the article – the reel_script leaves out these arrests entirely.
-  fact-check: Caption attributes the death to 'கல்லூரி வளாகத்தில் கட்டட வேலை செய்த ... திடீரென மயங்கி விழுந்து' – acceptable; but reel_script says 'அரசு மருத்துவர்கள்' confirmed death; article says 'ஜி.எச்.டாக்டர்கள்' – GH is government hospital, acceptable.
-  fact-check: Slide 'எலக்ட்ரீசியன் கைது' line 'திருடியது உறுதியானதால் அவர் கைது செய்யப்பட்டார்' is grammatically fine; 'புகாருக்குப் பின் போலீசார் விசாரணை நடத்தினர்' is fine.
-  fact-check: Slide 'கட்டட தொழிலாளி' third line 'அரசு மருத்துவர்கள் உயிரிழப்பை உறுதி செய்தனர்; பீளமேடு' is cut off/ungrammatical – 'பீளமேடு' is a dangling fragment with no clear meaning (police investigating is not stated).
-  fact-check: Slide line 'எலக்ட்ரிக்கல் வேலை நடந்தபோது திருட்டு நடந்தது' is fine; slide 1 line 'தெலுங்குபாளையம் பெருமாள் கோவில் பகுதி வீட்டில் திருட்டு' is an ungrammatical noun-phrase merge but readable.
-ok anthropic/claude-haiku-5-5
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+ok groq/qwen/qwen3.8-27b (1s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  reel_script says the theft was from 'ஒரு வீட்டில்' without the article's detail that the house belonged to Kalidas (காளிதாஸ்); minor but the owner is omitted
-  reel_script has a typo/wrong word 'மாயமானன' (should be மாயமானது/மாயமாயின), which is ungrammatical Tamil
-  reel_script says 'பீளமேடு, தண்ணீர் பந்தல் ரோடு, இருகூர் ரோட்டில்' as the location of the liquor raid, mixing places; the article's raid was on those roads, but the caption and slides attribute 'ஒரு வீட்டில்' inconsistently
-  slides_spec line 'எலக்ட்ரிக்கல் வேலைக்கு வந்தவரே திருடியது தெரியவந்தது' and reel say the electrician came for work, but the article says he came to do electrical work, which is consistent; however the slide says 'ஒரு வீட்டில்' omitting Perumal Kovil house owner detail
-  reel_script omits the article's detail that the liquor sellers bought liquor at TASMAC and sold it at a higher price in the black market at specific roads — included, but the caption says 'பீளமேடு, வி.கே. ரோடு' which the article states as residence, and the reel does not mention their residence; minor
-  caption introduces 'சரவணம்பட்டி... காட்டூர்' places correctly, but the slide 'பொது இடங்களில் மது குடித்த 14 பேர் கைது' is accurate
-claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: reel_script says the theft was from 'ஒரு வீட்டில்' without the article's detail that the house belonged to Kalidas (காளிதாஸ்); minor but the owner is omitted
-  fact-check: reel_script has a typo/wrong word 'மாயமானன' (should be மாயமானது/மாயமாயின), which is ungrammatical Tamil
-  fact-check: reel_script says 'பீளமேடு, தண்ணீர் பந்தல் ரோடு, இருகூர் ரோட்டில்' as the location of the liquor raid, mixing places; the article's raid was on those roads, but the caption and slides attribute 'ஒரு வீட்டில்' inconsistently
-  fact-check: slides_spec line 'எலக்ட்ரிக்கல் வேலைக்கு வந்தவரே திருடியது தெரியவந்தது' and reel say the electrician came for work, but the article says he came to do electrical work, which is consistent; however the slide says 'ஒரு வீட்டில்' omitting Perumal Kovil house owner detail
-  fact-check: reel_script omits the article's detail that the liquor sellers bought liquor at TASMAC and sold it at a higher price in the black market at specific roads — included, but the caption says 'பீளமேடு, வி.கே. ரோடு' which the article states as residence, and the reel does not mention their residence; minor
-  fact-check: caption introduces 'சரவணம்பட்டி... காட்டூர்' places correctly, but the slide 'பொது இடங்களில் மது குடித்த 14 பேர் கைது' is accurate
-hl1 shortened at a natural break: 'தெலுங்குபாளையத்தில் நகை திருடிய எலக்ட்ரீசியன் கைது' -> 'தெலுங்குபாளையத்தில் எலக்ட்ரீசியன் கைது'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-real photo: no picture on the source page -> AI pictures
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 31 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 31 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Electrician arrested for stealing gold i'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-2232","first":"RN-881"}
-posting job started at once
+ok groq/qwen/qwen3.8-27b (1s)
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/crime-corner-coimbatore/4391339
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/roofing-work-begins-at-bus-stand/4391170
-candidate filter: collected=2
-to write: 2 Coimbatore district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Coimbatore; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-NOT filed (N) பஸ் ஸ்டாண்டில் மேற்கூரை அமைக்கும் பணி துவக்கம்: not Coimbatore district news (the story's first lines name another place and no Coimbatore place)
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
-posting job started at once
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 1}, time left 78 min
-filed: 1 Coimbatore district stories (target 2), reels only
+manual link added: https://www.dinamalar.com/news/puducherry/6-drug-addicts-arrested/4391615
+candidate filter: collected=1
+to write: 1 Coimbatore district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Coimbatore; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/puducherry/6-drug-addicts-arr
+NOT filed (N) போதையில் இடையூறு செய்த 6 பேர் கைது: not Coimbatore district news (the story's first lines name another place and no Coimbatore place)
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 79 min
+filed: 0 Coimbatore district stories (target 1), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 1
+All News sheet: {"ok":true,"added":1,"updated":0} 
+stories: 0
