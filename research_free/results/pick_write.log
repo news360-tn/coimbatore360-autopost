@@ -1,9 +1,17 @@
-writing [N]: ‘தண்ணீர் பாத்திரங்களை டைட்டாக மூடி வையுங்கள்
-writing [N]: எரியாத தெரு விளக்குகள்: மாநகராட்சி பாராமுகம்
+writing [N]: வாக்காளா் பட்டியல் சிறப்பு சுருக்க முறை திருத்தம்: 31 ஆயிரம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: மாநகராட்சி பள்ளியில் நடந்த ‘வர்ணம்’ விழா
+writing [N]: மாடுகள் பிளாஸ்டிக் உட்கொள்வதை இன்னும் வேடிக்கை பார்க்கலாமா
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -14,6 +22,16 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -21,56 +39,91 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-writing [N]: குடிநீர் கேட்டு கிராம மக்கள் காலிக்குடங்களுடன் முற்றுகை
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok groq/openai/gpt-oss-120b (7s)
+attempt 1 groq/openai/gpt-oss-120b: 3 problems
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'கோவை நகர்ப்புறம்', e.g. 'கோவை நகர்ப்புறம்: ...' or 'கோவை நகர்ப்புறம்-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (23s)
+attempt 1 gemini/gemini-3.6-flash: 5 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  stray Tamil sign '்' after 'ா' in «க்காளா் பட»
+  stray Tamil sign '்' after 'ா' in «00 போ் வி»
+  stray Tamil sign '்' after 'ா' in «ுள்ளனா். த»
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 31 ('கோவை மாவட்டத்தில் நடைபெற்று வரும் வாக்காளா் பட்டியல் சிறப்பு'); 10 ('ஏற்கெனவே நடைபெற்ற 2 முகாம்களில் சோ்த்தல், நீக்கம், திருத்தம'); 31 ('ஏற்கெனவே நடைபெற்ற 2 முகாம்களில் சோ்த்தல், நீக்கம், திருத்தம'); 31 ('வாக்காளா் பட்டியல் சிறப்பு சுருக்க முறை திருத்தம்: 31 ஆயிரம்')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 dead for this round: groq/qwen/qwen3.8-27b
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+ok groq/qwen/qwen3.8-27b (5s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  slides must have 3 or 4 items
-  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok gemini/gemini-3.6-flash (19s)
-attempt 1 gemini/gemini-3.6-flash: 2 problems
-  numbers not found in the article: 3919, 919
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 51 ('லாலிரோடு முதல் வடவள்ளி வரை 312 பழைய தெருவிளக்குகள் ரூ.51 லட்'); 1 ('ரூ.1.61 கோடியில் சுந்தராபுரம் முதல் மதுக்கரை ரோடு வரை மையத்த'); 61 ('ரூ.1.61 கோடியில் சுந்தராபுரம் முதல் மதுக்கரை ரோடு வரை மையத்த'); 356 ('ரூ.1.61 கோடியில் சுந்தராபுரம் முதல் மதுக்கரை ரோடு வரை மையத்த')
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 17 ('மேலும், குடிமங்கலம் ஒன்றியத்திலுள்ள, 17 கிராமங்களுக்கும், இங')
+  hl1 is 54 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 8 problems
+  reel_script says the prizes were given to 'மாணவிகள்' (girls) specifically, but the article only says prizes were given to people who excelled in sports and studies, without specifying girls
+  reel_script and slides say the prizes were given to students for sports and education, but the article's wording is that the people were honored (கவுரவிக்கப்பட்டது); the claim that the prize recipients were 'மாணவிகள்' in the headline is not supported by the article
+  tamil_headline says 'மாணவிகள் பரிசு பெற்றனர்' (girls received prizes), which is not stated in the article
+  caption says 'மாணவிகளுக்குப் பரிசு' and 'மாணவிகளின் ... பரிசுகள்' implying the prize recipients were girls; the article does not specify the gender of prize recipients
+  slides_spec 'பரிசு வழங்கல்' slide says 'தலைமையாசிரியை ஸ்ரீகலா பங்கேற்றார' – the article only lists her among those who participated, which is acceptable, but slide also lists 'விளையாட்டு, கல்வியில் சிறந்து விளங்கியவர்களுக்கு பரிசுகள்' under a 'பரிசு வழங்கல்' heading that is fine; however the caption states the prizes were given 'கவுரவிக்கப்பட்டனர்' to people, mixing the prize and honour acts with an invented group
+  caption misattributes the quote: it says முதல்வர் முருகேசன் 'ஆசிரியர்களுக்கு அடிபணியும் மாணவர்களுக்கு வெற்றி உறுதி என்று பேசினார்' which is the article's content, but the caption says 'ஆசிரியர்களுக்கு அடிபணியும்' correctly; no issue there
+  reel_script omits the key quoted message that success is assured for students who respect teachers and the message about aiming for a goal and perseverance is mentioned only partly; the important point that the principal said students of government schools have achieved great things is included, so no omission
+  reel_script 'இதையடுத்து' sequencing places prize-giving after the cultural events, which matches the article, so no problem there
+proofread rejected (8 problems)
+  fact-check: reel_script says the prizes were given to 'மாணவிகள்' (girls) specifically, but the article only says prizes were given to people who excelled in sports and studies, without specifying girls
+  fact-check: reel_script and slides say the prizes were given to students for sports and education, but the article's wording is that the people were honored (கவுரவிக்கப்பட்டது); the claim that the prize recipients were 'மாணவிகள்' in the headline is not supported by the article
+  fact-check: tamil_headline says 'மாணவிகள் பரிசு பெற்றனர்' (girls received prizes), which is not stated in the article
+  fact-check: caption says 'மாணவிகளுக்குப் பரிசு' and 'மாணவிகளின் ... பரிசுகள்' implying the prize recipients were girls; the article does not specify the gender of prize recipients
+  fact-check: slides_spec 'பரிசு வழங்கல்' slide says 'தலைமையாசிரியை ஸ்ரீகலா பங்கேற்றார' – the article only lists her among those who participated, which is acceptable, but slide also lists 'விளையாட்டு, கல்வியில் சிறந்து விளங்கியவர்களுக்கு பரிசுகள்' under a 'பரிசு வழங்கல்' heading that is fine; however the caption states the prizes were given 'கவுரவிக்கப்பட்டனர்' to people, mixing the prize and honour acts with an invented group
+  fact-check: caption misattributes the quote: it says முதல்வர் முருகேசன் 'ஆசிரியர்களுக்கு அடிபணியும் மாணவர்களுக்கு வெற்றி உறுதி என்று பேசினார்' which is the article's content, but the caption says 'ஆசிரியர்களுக்கு அடிபணியும்' correctly; no issue there
+  fact-check: reel_script omits the key quoted message that success is assured for students who respect teachers and the message about aiming for a goal and perseverance is mentioned only partly; the important point that the principal said students of government schools have achieved great things is included, so no omission
+  fact-check: reel_script 'இதையடுத்து' sequencing places prize-giving after the cultural events, which matches the article, so no problem there
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 97 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
 real photo: vision check out of free quota
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'உடுமலை அருகே குடிநீர் கேட்டு மக்கள் முற்றுகை' -> 'உடுமலை அருகே குடிநீர் மக்கள் முற்றுகை'
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script says the cattle are being let loose due to lack of grazing land, but the article's reason is that owners let them loose because of the lack of grazing; this is consistent — however the reel_script states that cattle 'உண்கின்றன' plastic bags 'along with' food waste; this matches the article.
+  The reel_script states plastic causes 'பால் உற்பத்தி குறைவு ஏற்படும்' as a certain outcome, while the article says these are impacts that occur; the draft's phrasing is acceptable.
+  The reel_script omits the article's statement that the vets said a surgery may be needed only if plastic accumulates heavily and that the article's point about humans avoiding throwing plastic waste is missing from the reel_script (only present in caption), which is an important fact to some degree but not core.
+  The caption's last line sentence 'Cows eating plastic in Coimbatore city, vet warning | Coimbatore news' is an English line not drawn from the article; it is a footer-like element but not an article claim, so it is not counted.
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script says the cattle are being let loose due to lack of grazing land, but the article's reason is that owners let them loose because of the lack of grazing; this is consistent — however the reel_script states that cattle 'உண்கின்றன' plastic bags 'along with' food waste; this matches the article.
+  fact-check: The reel_script states plastic causes 'பால் உற்பத்தி குறைவு ஏற்படும்' as a certain outcome, while the article says these are impacts that occur; the draft's phrasing is acceptable.
+  fact-check: The reel_script omits the article's statement that the vets said a surgery may be needed only if plastic accumulates heavily and that the article's point about humans avoiding throwing plastic waste is missing from the reel_script (only present in caption), which is an important fact to some degree but not core.
+  fact-check: The caption's last line sentence 'Cows eating plastic in Coimbatore city, vet warning | Coimbatore news' is an English line not drawn from the article; it is a footer-like element but not an article claim, so it is not counted.
+hl1 shortened at a natural break: 'கோவை நகர்ப்புறம்: மாடுகள் பிளாஸ்டிக் சாப்பிடும் ஆபத்து' -> 'கோவை நகர்ப்புறம் சாப்பிடும் ஆபத்து'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
@@ -78,46 +131,53 @@ gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemin
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 82 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Dengue prevention work intensified in al'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-0837","first":"RN-859"}
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 94 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('ஏற்கெனவே நடைபெற்ற 2 முகாம்களில் சோ்த்தல், நீக்கம், திருத்தம')
+images made: 2 for ''Varnam' annual function held at RS Pura'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-1034","first":"RN-861"}
 posting job started at once
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
+real photo: vision check resting (free quota busy)
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-real photo: vision check resting (free quota busy)
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Cows in Coimbatore city eating plastic w'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-1034","first":"RN-862"}
+real photo skipped (photo uploaded 2026-05-12 (older than the news)): https://media.dinamani.com/dinamani/2026-05-12/9ovpkudp/vote
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Coimbatore: street lights unlit on many '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-0837","first":"RN-860"}
+images made: 2 for 'Coimbatore voter list special revision: '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-1034","first":"RN-863"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/darkness-and-light-flameless-street-lights-municipal-corporation-baramugham/4390563
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/keep-water-containers-tightly-closed/4390142
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/villagers-stage-sit-in-protest-demanding-drinking-water/4390468
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/varnam-ceremony-held-at-municipal-school/4390410
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Nov/30/வாக்காளா்-பட்டியல்-சிறப்பு-சுருக்க-முறை-திருத்தம்-31-ஆயிரம்-போ்-விண்ணப்பம்
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/can-you-still-have-fun-with-cows-eating-plastic/4390110
 candidate filter: collected=3
 to write: 3 Coimbatore district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Coimbatore; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-NOT filed (N) குடிநீர் கேட்டு கிராம மக்கள் காலிக்குடங்களுடன் முற: not Coimbatore district news (the story's first lines name another place and no Coimbatore place)
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
-filed: 2 Coimbatore district stories (target 3), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":1} 
-stories: 2
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
