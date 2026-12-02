@@ -7083,3 +7083,242 @@ filed: 1 Coimbatore district stories (target 1), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":1,"updated":0} 
 stories: 1
+writing [N]: கோவை மாவட்டத்தில் நாளை மின்தடை: செங்கதுரை, காடன்பாடி, ஏரோ நக
+writing [N]: கோவை மாவட்டத்தில் நாளை (03-12-2026) மின்தடை: பல்வேறு பகுதிகள
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (2s)
+factcheck by groq/qwen/qwen3.8-27b: 4 problems
+  Caption footer incorrectly identifies the location as 'Coimbatore' (and 'Coimbatore news') whereas the article is about Coimbatore district (Kovai) and Udhagamandalam (Ooty); the specific areas listed (Sengathurai, etc.) are in Coimbatore, but the footer implies the entire news is from Coimbatore city or mislabels the district context, and more critically, the reel_script and slides omit several areas listed in the article (e.g., Urumandampalayam, G.N. Mill, Subramaniyampalayam, K.N.G. Pudur, Maniyakarampalayam, Lakshminagar, Nachimuthu Nagar, Jayaprakash Nagar, Annakudi, Police Colony, S.V. Puram is listed but others like Kallikottai, Madathur are in Ooty section which is partially covered but the Coimbatore section is incomplete in the script/slides compared to the full list in the article).
+  Reel script and slides omit multiple areas from the Coimbatore district list provided in the article (e.g., Urumandampalayam, G.N. Mill, Subramaniyampalayam, K.N.G. Pudur, Maniyakarampalayam, Lakshminagar, Nachimuthu Nagar, Jayaprakash Nagar).
+  Reel script and slides omit multiple areas from the Udhagamandalam list provided in the article (e.g., Annakudi, Police Colony, Kallikottai, Madathur is included but Kallikottai is missing, and others like Kallikottai, Madathur are there but the list is not exhaustive as per article).
+  Slide 4 line 3 claims 'Emergency announcements will be released by the Electricity Board' (மின் வாரியம் வெளியிடும்), but the article only advises readers to stay informed about emergency announcements and does not explicitly state that the board *will* release them as a future action in that specific context, though it is a reasonable inference, the strict fact-checking rule flags unverified specific actions. However, the main issue is the omission of locations.
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: Caption footer incorrectly identifies the location as 'Coimbatore' (and 'Coimbatore news') whereas the article is about Coimbatore district (Kovai) and Udhagamandalam (Ooty); the specific areas listed (Sengathurai, etc.) are in Coimbatore, but the footer implies the entire news is from Coimbatore city or mislabels the district context, and more critically, the reel_script and slides omit several areas listed in the article (e.g., Urumandampalayam, G.N. Mill, Subramaniyampalayam, K.N.G. Pudur, Maniyakarampalayam, Lakshminagar, Nachimuthu Nagar, Jayaprakash Nagar, Annakudi, Police Colony, S.V. Puram is listed but others like Kallikottai, Madathur are in Ooty section which is partially covered but the Coimbatore section is incomplete in the script/slides compared to the full list in the article).
+  fact-check: Reel script and slides omit multiple areas from the Coimbatore district list provided in the article (e.g., Urumandampalayam, G.N. Mill, Subramaniyampalayam, K.N.G. Pudur, Maniyakarampalayam, Lakshminagar, Nachimuthu Nagar, Jayaprakash Nagar).
+  fact-check: Reel script and slides omit multiple areas from the Udhagamandalam list provided in the article (e.g., Annakudi, Police Colony, Kallikottai, Madathur is included but Kallikottai is missing, and others like Kallikottai, Madathur are there but the list is not exhaustive as per article).
+  fact-check: Slide 4 line 3 claims 'Emergency announcements will be released by the Electricity Board' (மின் வாரியம் வெளியிடும்), but the article only advises readers to stay informed about emergency announcements and does not explicitly state that the board *will* release them as a future action in that specific context, though it is a reasonable inference, the strict fact-checking rule flags unverified specific actions. However, the main issue is the omission of locations.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (4s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (1s)
+real photo skipped (photo uploaded 2025-11-05 (older than the news)): https://feeds.abplive.com/onecms/images/uploaded-images/2025/11/05/57e7644fbd886fd750d957b
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('கோவை மாவட்டத்தில் நாளை (03-12-2026) மின்தடை: பல்வேறு பகுதிகள')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 03, ('கோவை மாவட்டம் - மின்தடை ஏற்படும் பகுதிகள்: பல்வேறு பகுதிகளில'); 03 ('கோவை மாவட்டத்தில் நாளை (03-12-2026) மின்தடை: பல்வேறு பகுதிகள'); 12 ('கோவை மாவட்டத்தில் நாளை (03-12-2026) மின்தடை: பல்வேறு பகுதிகள'); 03, ('கோவை மாவட்டத்தில் நாளை (03-12-2026) மின்தடை: பல்வேறு பகுதிகள')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  reel_script has 87 words; need 88-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('கோவை மாவட்டத்தில் நாளை (03-12-2026) மின்தடை: பல்வேறு பகுதிகள')
+hl1 shortened at a natural break: 'செங்கத்துரை, சரவணம்பட்டியில் நாளை மின்தடை' -> 'செங்கத்துரை நாளை மின்தடை'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (4s)
+proofread rejected (3 problems)
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+ok anthropic/claude-haiku-5-5
+imagegen: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=150) 504 timeout
+imagegen: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=150) 504 timeout
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 57 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 57 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Power cut tomorrow in Coimbatore distric'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1939","first":"RN-909"}
+posting job started at once
+real photo skipped (photo uploaded 2026-08-28 (older than the news)): https://feeds.abplive.com/onecms/images/uploaded-images/2026/08/28/45a1d73d701a62c6cf7e233
+writing [N]: நாளை 3.12.26 கோவையில் இங்கெல்லாம் மின்தடை ஏற்படும் - The Cov
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 57 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சரவணம்பட்டி' and the news itself, e.g. 'சரவணம்பட்டி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('அவ்வாறு நாளை (3.12.26) கோவை மாவட்டத்தில் உள்ள 2 துணை மின் நி'); 26 ('அவ்வாறு நாளை (3.12.26) கோவை மாவட்டத்தில் உள்ள 2 துணை மின் நி'); 12 ('குறிப்பு: மேற்கண்ட துணை மின்நிலையங்களில் 9 மணி முதல் மாலை 4 '); 26 ('குறிப்பு: மேற்கண்ட துணை மின்நிலையங்களில் 9 மணி முதல் மாலை 4 ')
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 57 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Power cut in Coimbatore district tomorro'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1939","first":"RN-910"}
+writing [N]: நாளைய(டிச.3) மின்தடை: கோயம்புத்தூர்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('அவ்வாறு நாளை (3.12.26) கோவை மாவட்டத்தில் உள்ள 2 துணை மின் நி'); 26 ('அவ்வாறு நாளை (3.12.26) கோவை மாவட்டத்தில் உள்ள 2 துணை மின் நி'); 12 ('குறிப்பு: மேற்கண்ட துணை மின்நிலையங்களில் 9 மணி முதல் மாலை 4 '); 26 ('குறிப்பு: மேற்கண்ட துணை மின்நிலையங்களில் 9 மணி முதல் மாலை 4 ')
+ok groq/qwen/qwen3.8-27b (4s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5enxj94ehaa58b82eyehvhp` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1702. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+ok anthropic/claude-haiku-5-5
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The reel_script says the work is at Saravanampatti substation ('பணிகள் நடைபெறுவதால் இந்த மின்தடை ஏற்படுகிறது'), and the caption repeats this cause; the article does not state a cause (it only names the substation) and does not say maintenance work is the reason.
+  The reel_script says 'மணியகாரம்பாளையம் பகுதி' (Maniyakarampalayam area) is affected, but the article lists it as 'மணியகாரம்பாளையம்(பகுதி)' (partial area), so the 'partial' qualifier is lost in the script.
+  The reel_script says 'கே என் ஜி புதூர்' and the caption says 'கே.என்.ஜி.புதூர்' - the slides and script otherwise list the same places; no mismatch here, but the reel_script's list of groups omits 'லட்சுமி நகர்' etc. only partially: the script lists 'லட்சுமி நகர், நாச்சிமுத்து நகர், ஜெயபிரகாஷ் நகர், கணபதிபுதூர், உடையாம்பாளையம், ஹவுசிங் யுனிட்' under 'பாதிப்புக்கு உள்ளாகும்' while the article gives no grouping, so the reel_script's split of areas into 'affected' groups is an invented categorization.
+  The caption says '🗓️ நாள்: டிசம்பர் 3' and the reel says 'டிசம்பர் 3ஆம் தேதி' while the headline says 'நாளை' (tomorrow); the article says 'நாளைய(டிச.3)', so this is consistent, but the caption's phrase 'நாளை மின்தடை' combined with the posting date is not a problem; however the reel_script states 'மின்சாரம் இல்லாமல் இருக்கும்' and the caption says 'மின்சாரம் இருக்காது' which is fine.
+  The caption says 'கோயம்புத்தூர் நகரில்' (in Coimbatore city) and the slide location is 'சரவணம்பட்டி, கோவை'; the article only states Coimbatore and the Saravanampatti substation, so 'நகரில்' (city) is an added detail not in the article.
+  The reel_script says 'மின்சார சாதனங்களை முன்செய்து வைத்துக்கொள்ளுங்கள்' ('prepare/arrange electrical appliances in advance'), a garbled and unclear phrase in Tamil; the caption repeats it with the same unclear wording, making the advice meaningless.
+attempt 1 groq/qwen/qwen3.8-27b: 6 problems
+  fact-check: The reel_script says the work is at Saravanampatti substation ('பணிகள் நடைபெறுவதால் இந்த மின்தடை ஏற்படுகிறது'), and the caption repeats this cause; the article does not state a cause (it only names the substation) and does not say maintenance work is the reason.
+  fact-check: The reel_script says 'மணியகாரம்பாளையம் பகுதி' (Maniyakarampalayam area) is affected, but the article lists it as 'மணியகாரம்பாளையம்(பகுதி)' (partial area), so the 'partial' qualifier is lost in the script.
+  fact-check: The reel_script says 'கே என் ஜி புதூர்' and the caption says 'கே.என்.ஜி.புதூர்' - the slides and script otherwise list the same places; no mismatch here, but the reel_script's list of groups omits 'லட்சுமி நகர்' etc. only partially: the script lists 'லட்சுமி நகர், நாச்சிமுத்து நகர், ஜெயபிரகாஷ் நகர், கணபதிபுதூர், உடையாம்பாளையம், ஹவுசிங் யுனிட்' under 'பாதிப்புக்கு உள்ளாகும்' while the article gives no grouping, so the reel_script's split of areas into 'affected' groups is an invented categorization.
+  fact-check: The caption says '🗓️ நாள்: டிசம்பர் 3' and the reel says 'டிசம்பர் 3ஆம் தேதி' while the headline says 'நாளை' (tomorrow); the article says 'நாளைய(டிச.3)', so this is consistent, but the caption's phrase 'நாளை மின்தடை' combined with the posting date is not a problem; however the reel_script states 'மின்சாரம் இல்லாமல் இருக்கும்' and the caption says 'மின்சாரம் இருக்காது' which is fine.
+  fact-check: The caption says 'கோயம்புத்தூர் நகரில்' (in Coimbatore city) and the slide location is 'சரவணம்பட்டி, கோவை'; the article only states Coimbatore and the Saravanampatti substation, so 'நகரில்' (city) is an added detail not in the article.
+  fact-check: The reel_script says 'மின்சார சாதனங்களை முன்செய்து வைத்துக்கொள்ளுங்கள்' ('prepare/arrange electrical appliances in advance'), a garbled and unclear phrase in Tamil; the caption repeats it with the same unclear wording, making the advice meaningless.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  reel_script says the power cut is in 'சரவணம்பட்டி பகுதி' and the headline says 'சரவணம்பட்டி பகுதிகளில்', but the article lists the Saravanampatti substation's area as a whole, which is a slightly different claim than a single local area (minor framing mismatch)
+  reel_script states the power cut is in the areas 'சரவணம்பட்டி, அம்மன் கோயில், ...' etc.; the article's list is what the substation covers, and the draft says 'மின்தடை இருக்கும்' for all of them, which matches the article, but the reel_script's first sentence asserts the cut covers only 'சரவணம்பட்டி பகுதியில', narrowing the article's multi-area scope
+  The article's reel-relevant fact that the outage is for the substation's area is partly conveyed, but the reel_script's 'மின்விநியோகம் இருக்காது' for 'சரவணம்பட்டி துணைமின் நிலையத்தின் கீழ் வரும் பகுதிகள்' is consistent; however the caption's 'மணியகாரம்பாளையம் (பகுதி)' and reel 'மணியகாரம்பாளையம் பகுதி' are fine, so no further invented facts were found
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: reel_script says the power cut is in 'சரவணம்பட்டி பகுதி' and the headline says 'சரவணம்பட்டி பகுதிகளில்', but the article lists the Saravanampatti substation's area as a whole, which is a slightly different claim than a single local area (minor framing mismatch)
+  fact-check: reel_script states the power cut is in the areas 'சரவணம்பட்டி, அம்மன் கோயில், ...' etc.; the article's list is what the substation covers, and the draft says 'மின்தடை இருக்கும்' for all of them, which matches the article, but the reel_script's first sentence asserts the cut covers only 'சரவணம்பட்டி பகுதியில', narrowing the article's multi-area scope
+  fact-check: The article's reel-relevant fact that the outage is for the substation's area is partly conveyed, but the reel_script's 'மின்விநியோகம் இருக்காது' for 'சரவணம்பட்டி துணைமின் நிலையத்தின் கீழ் வரும் பகுதிகள்' is consistent; however the caption's 'மணியகாரம்பாளையம் (பகுதி)' and reel 'மணியகாரம்பாளையம் பகுதி' are fine, so no further invented facts were found
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 1 problems
+  The caption's 'காரணம்' (cause) line says the outage is for maintenance work ('பராமரிப்புப் பணி'), but the article gives no cause for the power cut.
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: The caption's 'காரணம்' (cause) line says the outage is for maintenance work ('பராமரிப்புப் பணி'), but the article gives no cause for the power cut.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  reel_script says 'நாளை 5 மணி நேரம் மின் தடை' (a 5-hour power cut) — the article gives only the time window 10 AM to 3 PM, so the duration is an added detail, though it is arithmetically consistent with that window
+  reel_script says 'மின்விநியோகம் நிறுத்தப்படும்' and 'மின்தடை இருக்கும்' as a general statement about the area; the article lists the affected localities under the substation, so this is consistent, but the reel_script states the cut applies to 'சரவணம்பட்டி பகுதியில்' as a whole, which is broader than the listed areas
+  reel_script says the cut will happen 'சரவணம்பட்டி துணைமின் நிலையப் பகுதிக்கு உட்பட்ட இடங்களில்' and then lists localities including 'ஹவுசிங் யுனிட்' and 'உடையாம்பாளையம்' — consistent with the article
+  slides_spec 'எந்தப் பகுதிகள்?' slide ends with 'உட்பட' (including), implying a partial list, while the article gives a complete list; the wording is not an error of fact but the slide omits the full list, so readers may think other areas are not covered
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: reel_script says 'நாளை 5 மணி நேரம் மின் தடை' (a 5-hour power cut) — the article gives only the time window 10 AM to 3 PM, so the duration is an added detail, though it is arithmetically consistent with that window
+  fact-check: reel_script says 'மின்விநியோகம் நிறுத்தப்படும்' and 'மின்தடை இருக்கும்' as a general statement about the area; the article lists the affected localities under the substation, so this is consistent, but the reel_script states the cut applies to 'சரவணம்பட்டி பகுதியில்' as a whole, which is broader than the listed areas
+  fact-check: reel_script says the cut will happen 'சரவணம்பட்டி துணைமின் நிலையப் பகுதிக்கு உட்பட்ட இடங்களில்' and then lists localities including 'ஹவுசிங் யுனிட்' and 'உடையாம்பாளையம்' — consistent with the article
+  fact-check: slides_spec 'எந்தப் பகுதிகள்?' slide ends with 'உட்பட' (including), implying a partial list, while the article gives a complete list; the wording is not an error of fact but the slide omits the full list, so readers may think other areas are not covered
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
+real photo: vision check out of free quota
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 57 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 57 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Tomorrow (3 Dec) power cut from 10 AM to'
+bridge: 200 <!DOCTYPE html><html><head><script nonce="sVwNb3dlpaTwGOEgmiBkIw">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1941","first":"RN-911"}
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/today-s-power-outage-coimbatore/4392037
+manual link added: https://covaimail.com/power-shutdown-scheduled-to-take-place-in-coimbatore-on-3rd-december-2026
+manual link added: https://tamil.abplive.com/news/tamil-nadu/tamilnadu-power-shutdown-03-12-2026-kovai-tirupur-power-cut-areas-affected-281011/amp#district-section
+manual link added: https://tamil.abplive.com/news/coimbatore/coimbatore-power-cut-03-12-2026-know-timings-areas-affected-by-power-shutdown-281007/amp#district-section
+candidate filter: collected=4
+to write: 4 Coimbatore district candidates (max 4 stories)
+round: top 4 of 4 candidates
+candidates waiting: 4 Coimbatore; time left 39 min
+try (N) manual=True: https://tamil.abplive.com/news/coimbatore/coimbatore-power-c
+try (N) manual=True: https://tamil.abplive.com/news/tamil-nadu/tamilnadu-power-sh
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
+posting job started at once
+try (N) manual=True: https://covaimail.com/power-shutdown-scheduled-to-take-place
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+NOT filed (N) நாளை 3.12.26 கோவையில் இங்கெல்லாம் மின்தடை ஏற்படும்: duplicate after write
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 6})
+candidate loop ended: left 0, tried={'N': 4}, done={'N': 3}, time left 31 min
+filed: 3 Coimbatore district stories (target 4), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":4,"updated":0} 
+stories: 3
