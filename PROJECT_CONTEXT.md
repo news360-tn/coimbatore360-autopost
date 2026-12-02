@@ -85,34 +85,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-01 | `32785a0` | stories shared / Instagram pause |
-| 2026-12-01 | `5f8445a` | Facebook: no fixed 24 h wait after a Meta block - Meta's own time, else re-check in 15 min; a blocked news waits and posts when Facebook allows again |
-| 2026-12-01 | `5035a75` | stories shared / Instagram pause |
-| 2026-12-01 | `7f1086e` | stories shared / Instagram pause |
-| 2026-12-01 | `e4c6108` | stories shared / Instagram pause |
-| 2026-12-01 | `f7b2818` | stories shared / Instagram pause |
-| 2026-12-01 | `8499f6b` | stories shared / Instagram pause |
-| 2026-12-01 | `c079081` | stories shared / Instagram pause |
-| 2026-12-01 | `e74112e` | Pause YouTube auto-upload (Google Cloud YouTube project restricted); Instagram and Facebook unchanged |
-| 2026-12-01 | `e39de21` | stories shared / Instagram pause |
-| 2026-12-01 | `9dc2189` | stories shared / Instagram pause |
-| 2026-12-01 | `a6e7c49` | stories shared / Instagram pause |
-| 2026-12-01 | `5171619` | stories shared / Instagram pause |
-| 2026-12-01 | `0dba587` | stories shared / Instagram pause |
-| 2026-12-01 | `012506a` | stories shared / Instagram pause |
-| 2026-12-01 | `6d7230e` | stories shared / Instagram pause |
-| 2026-12-01 | `12822ab` | stories shared / Instagram pause |
-| 2026-12-01 | `c77888d` | stories shared / Instagram pause |
-| 2026-12-01 | `c31f3b5` | stories shared / Instagram pause |
-| 2026-12-01 | `e53f458` | stories shared / Instagram pause |
-| 2026-12-01 | `766b238` | stories shared / Instagram pause |
-| 2026-12-01 | `d24ada2` | stories shared / Instagram pause |
-| 2026-12-01 | `985ecd6` | stories shared / Instagram pause |
-| 2026-12-01 | `3bf7c6c` | stories shared / Instagram pause |
-| 2026-12-01 | `b2bfe44` | stories shared / Instagram pause |
-| 2026-12-01 | `8fe406c` | stories shared / Instagram pause |
-| 2026-12-01 | `1b1fec4` | stories shared / Instagram pause |
-| 2026-12-01 | `f41afe3` | pick: written and posted |
-| 2026-12-01 | `aa11199` | pick: picked news saved |
-| 2026-12-01 | `3107c72` | pick: picked news saved |
+| 2026-12-02 | `34000fd` | chore: remove unused torchaudio stub and stale copied docs |
+| 2026-12-02 | `251c34f` | stories shared / Instagram pause |
+| 2026-12-02 | `e9258cb` | stories shared / Instagram pause |
+| 2026-12-02 | `8c63588` | facebook RN-893 |
+| 2026-12-02 | `42416f8` | posted RN-893 |
+| 2026-12-02 | `396626b` | stories shared / Instagram pause |
+| 2026-12-02 | `6adfc2f` | stories shared / Instagram pause |
+| 2026-12-02 | `52bf41a` | stories shared / Instagram pause |
+| 2026-12-02 | `cc78d50` | stories shared / Instagram pause |
+| 2026-12-02 | `91bbfad` | goldrate posted |
+| 2026-12-02 | `7ea11fa` | stories shared / Instagram pause |
+| 2026-12-02 | `9bc59af` | stories shared / Instagram pause |
+| 2026-12-02 | `c3b224c` | stories shared / Instagram pause |
+| 2026-12-02 | `1beb4ba` | facebook RN-885 |
+| 2026-12-02 | `ef3057b` | posted RN-885 |
+| 2026-12-02 | `2a146a2` | pick: picked news saved |
+| 2026-12-02 | `c56aff5` | stories shared / Instagram pause |
+| 2026-12-02 | `5cfe538` | pick: picked news saved |
+| 2026-12-02 | `1ee473f` | pick: list sent |
+| 2026-12-02 | `5f52d15` | stories shared / Instagram pause |
+| 2026-12-02 | `6d16d9c` | stories shared / Instagram pause |
+| 2026-12-02 | `d397c10` | pick: written and posted |
+| 2026-12-02 | `40514aa` | facebook RN-890 |
+| 2026-12-02 | `79a7f42` | posted RN-890 |
+| 2026-12-02 | `c6def39` | stories shared / Instagram pause |
+| 2026-12-02 | `f39e70b` | stories shared / Instagram pause |
+| 2026-12-02 | `a91687e` | stories shared / Instagram pause |
+| 2026-12-02 | `2508978` | facebook RN-887 |
+| 2026-12-02 | `9482ef0` | posted RN-887 |
+| 2026-12-02 | `4bb3ef1` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
