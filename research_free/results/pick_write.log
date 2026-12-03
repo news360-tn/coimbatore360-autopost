@@ -1,14 +1,6 @@
-writing [N]: சம்பல்பூா் - போத்தனூா் இடையே வாராந்திர சிறப்பு ரயில்
-writing [N]: Sunil Anand | Coimbatore | சாலையோரம் குப்பை கொட்டுவதை தடுத்த
+writing [N]: 40 நாட்களுக்கு பிறகு மேட்டுப்பாளையம் - உதகை சாலையில் போக்குவ
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -19,16 +11,9 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
+writing [N]: ரூ.40 கோடியில் ‘ஒட்டு வேலை’ துவக்கியது நெடுஞ்சாலைத்துறை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -36,143 +21,117 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-dead for this round: groq/qwen/qwen3.8-27b
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-dead for this round: groq/qwen/qwen3.8-27b
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-writing [N]: கோவை போல திருப்பூரிலும் வரி விகிதம்: மேயர் வேண்டுகோள்
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  caption needs 5 hashtags (Instagram max), has 6
+  not grounded: place word 'மலைச்சாலையில்' is not in the article
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  slides must have 3 or 4 items
-  reel_script has 30 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 37 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  reel_script says the train 'runs via Podanur' and states the route as Podanur to Sambalpur; the article only says the train halts at Podanur (Pothanur), which is consistent, so no issue there—however the reel_script omits the intermediate stations Peramboor, Gudur, Nellore, Ongole, Tenali, Bhimavaram Town, Samalkot, Parvathipuram and Vizianagaram-area stations listed in the article; this is a dropped detail but not an error of fact.
-  reel_script describes the Sambalpur-to-Podanur arrival as 'வியாழக்கிழமை இரவு 1.30 மணிக்கு' which is accurate, but the slide 'எப்போது இயக்கம்?' and reel do not mention the train numbers 08311 and 08312, which are important identifiers from the article and are only partially included (numbers appear only on the third slide, not in the reel_script).
-  caption and reel_script omit that the Sambalpur-bound return train number is 08312 in the reel_script itself, while the caption mentions both numbers; minor omission of an important fact from the reel_script.
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: reel_script says the train 'runs via Podanur' and states the route as Podanur to Sambalpur; the article only says the train halts at Podanur (Pothanur), which is consistent, so no issue there—however the reel_script omits the intermediate stations Peramboor, Gudur, Nellore, Ongole, Tenali, Bhimavaram Town, Samalkot, Parvathipuram and Vizianagaram-area stations listed in the article; this is a dropped detail but not an error of fact.
-  fact-check: reel_script describes the Sambalpur-to-Podanur arrival as 'வியாழக்கிழமை இரவு 1.30 மணிக்கு' which is accurate, but the slide 'எப்போது இயக்கம்?' and reel do not mention the train numbers 08311 and 08312, which are important identifiers from the article and are only partially included (numbers appear only on the third slide, not in the reel_script).
-  fact-check: caption and reel_script omit that the Sambalpur-bound return train number is 08312 in the reel_script itself, while the caption mentions both numbers; minor omission of an important fact from the reel_script.
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 6 ('மேலும் 6 வேலைகளுக்கு டெண்டர் கோரியுள்ளோம்.'); 4 ('4 – 5 மீட்டர் ஆழத்துக்கு குழி தோண்டி விடுகிறார்கள்.'); 5 ('4 – 5 மீட்டர் ஆழத்துக்கு குழி தோண்டி விடுகிறார்கள்.')
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  slides must have 3 or 4 items
-  slide 2 line 1 is cut off mid-phrase ('ம்எல்ஏ சுனில் ஆனந்த்') - write a complete short phrase
-  reel_script has 35 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  known issue card_cut_mid_phrase: card cut off mid-phrase ('வை எம்எல்ஏ சுனில் ஆனந்த்') - rewrite so it does not happen again
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 53 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (1s)
+factcheck by groq/qwen/qwen3.8-27b: 3 problems
+  Caption footer incorrectly identifies the location as 'Coimbatore' (English text: 'Coimbatore road patchwork... Coimbatore news'), whereas the article is explicitly about Coimbatore (Kovai).
+  Reel script and slides omit the specific tender details mentioned in the article: '800 meters on Thudiyalur-Saravanampatti road' and '1.7 km on Murudamalai road' for the 8 km total tender.
+  Reel script states '26 கிலோமீட்டர் தூர சாலைகள், 12 பேக்கேஜ்களாக பிரிக்கப்பட்டு வேலை நடக்கிறது' (Work is being done on 26 km roads divided into 12 packages), which implies all 12 packages are currently active. The article states work is happening on 8 specific roads, while tenders are being sought for 7 more (8 km) and 6 others, meaning not all 12 packages are necessarily in the active 'patching' phase described in the headline.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: Caption footer incorrectly identifies the location as 'Coimbatore' (English text: 'Coimbatore road patchwork... Coimbatore news'), whereas the article is explicitly about Coimbatore (Kovai).
+  fact-check: Reel script and slides omit the specific tender details mentioned in the article: '800 meters on Thudiyalur-Saravanampatti road' and '1.7 km on Murudamalai road' for the 8 km total tender.
+  fact-check: Reel script states '26 கிலோமீட்டர் தூர சாலைகள், 12 பேக்கேஜ்களாக பிரிக்கப்பட்டு வேலை நடக்கிறது' (Work is being done on 26 km roads divided into 12 packages), which implies all 12 packages are currently active. The article states work is happening on 8 specific roads, while tenders are being sought for 7 more (8 km) and 6 others, meaning not all 12 packages are necessarily in the active 'patching' phase described in the headline.
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (3s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-real photo: no picture on the source page -> AI pictures
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): கவுண்டம்பாளையம் ('மருதமலை ரோடு, கணபதி – ஆவராம்பாளையம் ரோடு, கவுண்டம்பாளையம் – '); 4 ('4 – 5 மீட்டர் ஆழத்துக்கு குழி தோண்டி விடுகிறார்கள்.'); 5 ('4 – 5 மீட்டர் ஆழத்துக்கு குழி தோண்டி விடுகிறார்கள்.')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says the landslide happened in Mettupalayam - Ooty road / Mettupalayam - Kunnur road on Oct 23 and then names Burliar area: the article places the landslide at Burliar on the Kunnur-Mettupalayam hill road, but the draft's reel_script says 'பர்லியார் பகுதியில் பாதிப்புகள் ஆய்வு செய்யப்பட்டு' which mixes the inspection location, and the sentence 'அதுவரை மேட்டுப்பாளையம் - கோத்தகிரி வழித்தடத்தில் மட்டுமே' is fine but the Burliar reference is attached to the inspection/removal sentence in a way that is not stated in the article
+  slides_spec 'என்ன நடந்தது?' line 'பர்லியார் பகுதியில் மண்சரிவு, பாறைகள் உருண்டு விழுந்தன' attributes the landslide specifically to Burliar and merges the landslide and rock-fall into a single Burliar event, which the article does not state exactly
+  reel_script and slides say 'இன்று முதல்' / 'இன்று' as reopening date while the caption footer date is excluded; no conflict here, but the reel_script's closing sentence is a fixed exception and is not counted
+  reel_script omits the detail that the restriction was on the Mettupalayam-Kunnur hill road specifically and that the route had been limited to the Mettupalayam-Kothagiri route, which is included; however the article's statement that the district administration said the decision on buses/lorries depends on the national highways department report is preserved, so no omission there
+  caption says 'அக். 23 அன்று நிலச்சரிவு ஏற்பட்டது' and the slide says 'அக். 23 நிலச்சரிவால்' — consistent with article, no problem; caption line '👮 நடவடிக்கை' presents clearing of rocks as a police/administration action, which the article does not attribute to any police or official body
+proofread rejected (5 problems)
+  fact-check: reel_script says the landslide happened in Mettupalayam - Ooty road / Mettupalayam - Kunnur road on Oct 23 and then names Burliar area: the article places the landslide at Burliar on the Kunnur-Mettupalayam hill road, but the draft's reel_script says 'பர்லியார் பகுதியில் பாதிப்புகள் ஆய்வு செய்யப்பட்டு' which mixes the inspection location, and the sentence 'அதுவரை மேட்டுப்பாளையம் - கோத்தகிரி வழித்தடத்தில் மட்டுமே' is fine but the Burliar reference is attached to the inspection/removal sentence in a way that is not stated in the article
+  fact-check: slides_spec 'என்ன நடந்தது?' line 'பர்லியார் பகுதியில் மண்சரிவு, பாறைகள் உருண்டு விழுந்தன' attributes the landslide specifically to Burliar and merges the landslide and rock-fall into a single Burliar event, which the article does not state exactly
+  fact-check: reel_script and slides say 'இன்று முதல்' / 'இன்று' as reopening date while the caption footer date is excluded; no conflict here, but the reel_script's closing sentence is a fixed exception and is not counted
+  fact-check: reel_script omits the detail that the restriction was on the Mettupalayam-Kunnur hill road specifically and that the route had been limited to the Mettupalayam-Kothagiri route, which is included; however the article's statement that the district administration said the decision on buses/lorries depends on the national highways department report is preserved, so no omission there
+  fact-check: caption says 'அக். 23 அன்று நிலச்சரிவு ஏற்பட்டது' and the slide says 'அக். 23 நிலச்சரிவால்' — consistent with article, no problem; caption line '👮 நடவடிக்கை' presents clearing of rocks as a police/administration action, which the article does not attribute to any police or official body
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (5s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
+real photo: vision check out of free quota
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
 imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  reel_script says the Sambalpur-Podanur train departs Sambalpur 'on Wednesdays' from December 9 to January 20 and arrives Podanur Thursday night, which matches; however the reel_script says the return train runs 'from Podanur at 1 pm' on Fridays and arrives Sambalpur Saturday at 11.15 pm, which matches the article, so no error there; but the slide 'திரும்பும் ரயில்' and reel_script list only a partial set of stations, omitting Coimbatore-region stops such as Coimbatore-adjacent names is not an issue, however the reel_script omits key outcomes like Erode/Salem being listed while missing Jolarpettai-Katpadi listing completeness is acceptable—no hard error found beyond the following:
-  reel_script states the train 'இந்த ரயில் எண் 08311' and 08312 only after the timing sentences, which is fine, but the reel_script's first sentence says the train 'இயக்கப்பட உள்ளது' from Podanur to Sambalpur, while the article gives the route as Sambalpur-Podanur; the reel_script omits the Salem railway division announcement attribution accuracy is correct, so this is a minor ordering issue only
-  slides_spec hl2 says 'டிசம்பர் 9 முதல் ஜனவரி வரை', which drops the ending date and loosely merges the two different train schedules (December 9 start for one train and December 11 for the other) into one headline phrase
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: reel_script says the Sambalpur-Podanur train departs Sambalpur 'on Wednesdays' from December 9 to January 20 and arrives Podanur Thursday night, which matches; however the reel_script says the return train runs 'from Podanur at 1 pm' on Fridays and arrives Sambalpur Saturday at 11.15 pm, which matches the article, so no error there; but the slide 'திரும்பும் ரயில்' and reel_script list only a partial set of stations, omitting Coimbatore-region stops such as Coimbatore-adjacent names is not an issue, however the reel_script omits key outcomes like Erode/Salem being listed while missing Jolarpettai-Katpadi listing completeness is acceptable—no hard error found beyond the following:
-  fact-check: reel_script states the train 'இந்த ரயில் எண் 08311' and 08312 only after the timing sentences, which is fine, but the reel_script's first sentence says the train 'இயக்கப்பட உள்ளது' from Podanur to Sambalpur, while the article gives the route as Sambalpur-Podanur; the reel_script omits the Salem railway division announcement attribution accuracy is correct, so this is a minor ordering issue only
-  fact-check: slides_spec hl2 says 'டிசம்பர் 9 முதல் ஜனவரி வரை', which drops the ending date and loosely merges the two different train schedules (December 9 start for one train and December 11 for the other) into one headline phrase
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'திருப்பூரில் புதிய வரி விதிப்புக்கு எதிர்ப்பு' -> 'திருப்பூரில் விதிப்புக்கு எதிர்ப்பு'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  reel_script says the train will stop at Vijayawada etc. but omits the Bhimavaram Town, Samalkot and other stations? (minor, but reel_script lists only some stops — acceptable as summary, not a factual error)
-  reel_script omits the train numbers (08311 and 08312), which are part of the article's key details
-  reel_script mentions 'போத்தனூர் வழியாக சம்பல்பூருக்கு' which states the route but the article only says the train runs between Sambalpur and Podanur; no direct error, though 'Podanur' is in Coimbatore and the article does not say Podanur is a Coimbatore location (slides_spec 'loc: போத்தனூர், கோவை' adds Coimbatore, which is not stated in the article)
-  slides_spec 'லோக்' field adds 'கோவை' (Coimbatore), a place not in the article
-  slides_spec 'நிற்கும்' slide lists 'பெரம்பூர்' and 'பார்வதிபுரம்' etc. consistently, but the reel_script stop list omits several stations; the caption list also includes 'பீமாவரம் டவுன்' and 'சாமல்கோட்' correctly, so the reel/slides stop lists are incomplete relative to the article
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: reel_script says the train will stop at Vijayawada etc. but omits the Bhimavaram Town, Samalkot and other stations? (minor, but reel_script lists only some stops — acceptable as summary, not a factual error)
-  fact-check: reel_script omits the train numbers (08311 and 08312), which are part of the article's key details
-  fact-check: reel_script mentions 'போத்தனூர் வழியாக சம்பல்பூருக்கு' which states the route but the article only says the train runs between Sambalpur and Podanur; no direct error, though 'Podanur' is in Coimbatore and the article does not say Podanur is a Coimbatore location (slides_spec 'loc: போத்தனூர், கோவை' adds Coimbatore, which is not stated in the article)
-  fact-check: slides_spec 'லோக்' field adds 'கோவை' (Coimbatore), a place not in the article
-  fact-check: slides_spec 'நிற்கும்' slide lists 'பெரம்பூர்' and 'பார்வதிபுரம்' etc. consistently, but the reel_script stop list omits several stations; the caption list also includes 'பீமாவரம் டவுன்' and 'சாமல்கோட்' correctly, so the reel/slides stop lists are incomplete relative to the article
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
 imagegen: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=150) 504 timeout
 imagegen: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=150) 504 timeout
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'MLA Sunil Anand stops roadside garbage d'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-0834","first":"RN-922"}
+images made: 2 for 'Mettupalayam-Ooty road reopens to traffi'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-1036","first":"RN-925"}
 posting job started at once
-real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
-real photo: vision check out of free quota
+real photo: vision check resting (free quota busy)
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Tiruppur mayor asks for Coimbatore-style'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-0834","first":"RN-923"}
-real photo skipped (photo uploaded 2026-11-13 (older than the news)): https://media.dinamani.com/dinamani/2026-11-13/grocjsdy/Coramandel-express-Train-rail-edi.
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Weekly special train between Sambalpur a'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-0834","first":"RN-924"}
+images made: 2 for 'Coimbatore: Highways department starts R'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-1036","first":"RN-926"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/tax-rate-in-tiruppur-like-coimbatore-mayor-s-appeal/4392387
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/02/weekly-special-train-between-sambalpur-and-podanur
-manual link added: https://www.thanthitv.com/amp/story/news/politics/mla-sunil-anand-put-a-stop-to-the-dumping-of-trash-along-the-roadside
+manual link added: https://www.dailythanthi.com/news/tamilnadu/traffic-resumes-on-mettupalayam-uthagai-road-after-40-days
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/highways-department-launches-paste-work-at-a-cost-of-rs-40-crore/4392431
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/housing-board-chairman-inspects-multi-storeyed-building/4392360
 candidate filter: collected=3
 to write: 3 Coimbatore district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Coimbatore; time left 79 min
-try (N) manual=True: https://www.thanthitv.com/amp/story/news/politics/mla-sunil-
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/traffic-resumes-
+skip (N) could not open:  [https://www.dinamalar.com/news/tamil-nadu-district-news-coim] HTTPSConnectionPool(host='www.dinamalar.com', port=443): Read timed out. (read t
 auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 73 min
-filed: 3 Coimbatore district stories (target 3), reels only
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 73 min
+filed: 2 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+stories: 2
