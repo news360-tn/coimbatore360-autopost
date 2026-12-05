@@ -85,6 +85,22 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-05 | `84f89d5` | Power cut news is never dropped by age; e-mail alert when a power cut is not posted 1 hour after filing |
+| 2026-12-05 | `f62ed26` | stories shared / Instagram pause |
+| 2026-12-05 | `b993613` | stories shared / Instagram pause |
+| 2026-12-05 | `e7779f8` | stories shared / Instagram pause |
+| 2026-12-05 | `a3fb311` | stories shared / Instagram pause |
+| 2026-12-05 | `edb389a` | stories shared / Instagram pause |
+| 2026-12-05 | `80420ae` | stories shared / Instagram pause |
+| 2026-12-05 | `e4fb41e` | stories shared / Instagram pause |
+| 2026-12-05 | `8f0b64e` | stories shared / Instagram pause |
+| 2026-12-05 | `c5cd4b2` | stories shared / Instagram pause |
+| 2026-12-05 | `b5bc2bb` | stories shared / Instagram pause |
+| 2026-12-05 | `200ccdb` | stories shared / Instagram pause |
+| 2026-12-05 | `3962d58` | stories shared / Instagram pause |
+| 2026-12-05 | `dfc16c1` | stories shared / Instagram pause |
+| 2026-12-05 | `ef91c69` | stories shared / Instagram pause |
+| 2026-12-05 | `81681ff` | stories shared / Instagram pause |
 | 2026-12-05 | `ca251ba` | Old news is never posted: filed more than 24 h ago is expired on Instagram, Facebook and YouTube |
 | 2026-12-05 | `b67a1d4` | stories shared / Instagram pause |
 | 2026-12-05 | `06e60f4` | stories shared / Instagram pause |
@@ -99,20 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-05 | `a801a13` | stories shared / Instagram pause |
 | 2026-12-05 | `d2ab6dd` | powercut: notices written |
 | 2026-12-05 | `cdcd1de` | stories shared / Instagram pause |
-| 2026-12-05 | `3f3b3ee` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-05 | `eb126db` | stories shared / Instagram pause |
-| 2026-12-05 | `eef566a` | stories shared / Instagram pause |
-| 2026-12-05 | `ca6aac2` | stories shared / Instagram pause |
-| 2026-12-05 | `cdf9e23` | stories shared / Instagram pause |
-| 2026-12-05 | `929085d` | stories shared / Instagram pause |
-| 2026-12-05 | `b97e38a` | pick: written and posted |
-| 2026-12-05 | `f50225a` | pick: picked news saved |
-| 2026-12-05 | `37dcd0c` | stories shared / Instagram pause |
-| 2026-12-05 | `b323e28` | pick: picked news saved |
-| 2026-12-05 | `5cd4e23` | pick: list sent |
-| 2026-12-05 | `2b30477` | stories shared / Instagram pause |
-| 2026-12-05 | `3178134` | stories shared / Instagram pause |
-| 2026-12-05 | `3983c9c` | stories shared / Instagram pause |
-| 2026-12-05 | `f1bb386` | stories shared / Instagram pause |
-| 2026-12-05 | `8f53942` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
