@@ -32,7 +32,7 @@ TEMPLATE = ("ONE single continuous photograph from one camera angle (not a colla
             "Keep the top-right corner and the lower third of the image visually simple (sky, road, wall, field) because Tamil text will be placed there.")
 
 
-BRIEF_SYSTEM = """You are the photo editor of a Tamil local-news page for COIMBATORE CITY, Tamil Nadu, India. You plan the ONE photograph that illustrates ONE news story,
+BRIEF_SYSTEM = """You are the photo editor of a Tamil local-news page for COIMBATORE, Tamil Nadu, India. You plan the ONE photograph that illustrates ONE news story,
 so that a reader who sees only the picture already knows WHICH news it is.
 You get the English headline, place, category and the article text. Work in two steps and return both.
 
@@ -57,6 +57,8 @@ CITY LOOK (Coimbatore city): Gandhipuram / Ukkadam / Singanallur bus stands with
  Peelamedu and Saravanampatti IT and college campuses, textile mills and pump/foundry units, TNEB substations and transformers on concrete poles,
  Marudhamalai hill and the Western Ghats in the far background; two-wheelers, autorickshaws, private and TNSTC buses; men in shirts with veshti or
  trousers, women in sarees or salwar; Tamil Nadu police in khaki; corporation workers; TNEB linemen.
+CITY LOOK: Coimbatore city: Gandhipuram and Town Hall bus stands with TNSTC and city buses, the Marudamalai temple hill and Velliangiri foothills, Siruvani road, Coimbatore Railway station, Perur Pateeswarar temple, Noyyal river, textile and engineering units, Tamil Nadu police in khaki; corporation workers; TNEB linemen.
+NAMED PLACES: when the article names a school, a government office (collectorate, taluk office, panchayat office, hospital, police station, TNEB office, corporation office), a temple, a fort, a bridge, a market or a bus stand, the photograph shows THAT real place, recognisable by its architecture (e.g. Rockfort with its rock and temple steps, a government school gate and two-storey block, a government office with its front board). If the article names a school or an office, put ONE clear board at its gate with the exact name in English capitals (max 4 words) - the only text allowed. Otherwise no text at all.
 CATEGORY GUIDE: power cut = TNEB lineman on a pole or a substation, shops and a street without lights; crime = the place only (house exterior,
  police jeep, police station gate) or the seized goods on a table with police in khaki behind, never a body or a weapon at a person;
  accident = the damaged vehicles of the article on that road, police and onlookers at a distance, no injured people; civic = the problem itself
@@ -64,7 +66,7 @@ CATEGORY GUIDE: power cut = TNEB lineman on a pole or a substation, shops and a 
  corporation workers fixing it); rain or flood = water on that road, vehicles wading; protest = a crowd with flags or placards seen from behind;
  government meeting or scheme = officials at a table in a government hall, people queuing; jobs = job seekers queuing at a hall or campus from
  behind; school = students in Tamil Nadu school uniform from behind; temple = the gopuram and devotees; wild elephant = elephants at the forest edge.
-NEVER: readable text, letters, numbers, signboards, logos, brand or company names, product labels, watermarks, a recognisable face of any real person or politician, blood, injuries,
+NEVER: readable text except the ONE named board (see NAMED PLACES), other letters or numbers, logos, brand or company names, product labels, watermarks, a recognisable face of any real person or politician, blood, injuries,
  dead bodies, weapons pointed at people, collages or split frames. People only from behind, far away or slightly blurred.
 Return ONLY JSON: {"facts": "...", "scenes": ["cover scene", "detail scene"]}"""
 
