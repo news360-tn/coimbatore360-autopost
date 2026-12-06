@@ -1,4 +1,4 @@
-writing [N]: தங்கும் விடுதியில் தனியாா் ஊழியா் சடலம் மீட்பு
+writing [N]: எம்.எல்.ஏ.,வுக்கு கொலை மிரட்டல்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -18,82 +18,211 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
+writing [N]: கிராமத்தில் கலை நிகழ்ச்சிகள் நடத்தி போலீசார் பாராட்டு
+writing [N]: தினமும் செய்தித்தாள் படிக்க அறிவுறுத்தல்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 3 problems
-  Slide 1, line 2 is an incomplete sentence fragment ('சென்னை குரோம்பேட்டையைச் சேர்ந்த 49 வயது தனியார் நிறுவன') with no verb or object, making it ungrammatical and meaningless.
-  Slide 2 title 'எப்படித்' is an incomplete word/phrase, likely a typo for 'எப்படி?' or 'எப்படி தெரியவந்தது?'.
-  Slide 3, line 3 contains the invented detail 'விவரங்களை போலீஸார் வெளியிடுவதற்காக காத்திருங்கள்' (Wait for police to release details), which is not mentioned in the article.
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: Slide 1, line 2 is an incomplete sentence fragment ('சென்னை குரோம்பேட்டையைச் சேர்ந்த 49 வயது தனியார் நிறுவன') with no verb or object, making it ungrammatical and meaningless.
-  fact-check: Slide 2 title 'எப்படித்' is an incomplete word/phrase, likely a typo for 'எப்படி?' or 'எப்படி தெரியவந்தது?'.
-  fact-check: Slide 3, line 3 contains the invented detail 'விவரங்களை போலீஸார் வெளியிடுவதற்காக காத்திருங்கள்' (Wait for police to release details), which is not mentioned in the article.
-ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generati
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 400: {"error":{"message":"Failed to generate JSON. Ple
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+dead for this round: groq/qwen/qwen3.8-27b
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+dead for this round: groq/qwen/qwen3.8-27b
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+ok groq/qwen/qwen3.8-27b (4s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The slide 'எப்படி' and the reel script say the receptionist's name was Vijayakumar, which matches the article; no issue there. However, the slides_spec line 'சென்னை குரோம்பேட்டையைச் சேர்ந்த விஜய், தனியார் நிறுவன ஊழியர்' and the caption's 'சனிக்கிழமை மாலை வரை வெளியே வராததால் சந்தேகம்' (🗓️ நாள் line) wrongly present the Saturday evening detail as the date of the event, mixing the timing of the suspicion with a separate date claim
-  The caption's 'நாள்' line is a sentence with no clear meaning as a date: it labels Saturday evening as the day, which is not a date stated in the article
-  The reel_script omits that the dead man's body was found by breaking the door, which is in the article, but the phrase 'கதவு திறக்கப்படாததால்' is fine; however the reel_script does not state that the body was recovered (சடலம் மீட்பு) and the police investigation's result, which the article describes as ongoing, is presented consistently
-  The slide 'போலீஸ் நடவடிக்கை' adds 'மேலும் விவரங்கள் இதுவரை வெளியாகவில்லை', an invented claim that no further details have been released, which is not in the article
-  The caption's 'Coimbatore lodge employee found dead Gandhipuram' English line is not a checked Tamil claim but adds 'found dead' phrasing consistent with the article; no separate problem
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The slide 'எப்படி' and the reel script say the receptionist's name was Vijayakumar, which matches the article; no issue there. However, the slides_spec line 'சென்னை குரோம்பேட்டையைச் சேர்ந்த விஜய், தனியார் நிறுவன ஊழியர்' and the caption's 'சனிக்கிழமை மாலை வரை வெளியே வராததால் சந்தேகம்' (🗓️ நாள் line) wrongly present the Saturday evening detail as the date of the event, mixing the timing of the suspicion with a separate date claim
-  fact-check: The caption's 'நாள்' line is a sentence with no clear meaning as a date: it labels Saturday evening as the day, which is not a date stated in the article
-  fact-check: The reel_script omits that the dead man's body was found by breaking the door, which is in the article, but the phrase 'கதவு திறக்கப்படாததால்' is fine; however the reel_script does not state that the body was recovered (சடலம் மீட்பு) and the police investigation's result, which the article describes as ongoing, is presented consistently
-  fact-check: The slide 'போலீஸ் நடவடிக்கை' adds 'மேலும் விவரங்கள் இதுவரை வெளியாகவில்லை', an invented claim that no further details have been released, which is not in the article
-  fact-check: The caption's 'Coimbatore lodge employee found dead Gandhipuram' English line is not a checked Tamil claim but adds 'found dead' phrasing consistent with the article; no separate problem
+  reel_script says the MLA 'went to tell police' in the article's sense of informing them, but draft wording 'கேட்டுச் சென்றார்' (asked and went) slightly changes the act of informing police to requesting, which is a minor meaning shift
+  reel_script uses 'சட்டமன்ற உறுப்பினர்வை', an ungrammatical Tamil form (should be 'சட்டமன்ற உறுப்பினரை'), and the slide/caption also state the MLA was abused, not the reel_script wording
+  The 'MLA' in the article is the Valparai MLA Sudhakar; the reel_script omits the name, but this is not a factual error, so it is not reported as a problem
+  The article says the two TVK functionaries were abusing the MLA with obscene words and issuing death threats, but the reel_script says '(அவர்கள்) ... ஆபாசமாக பேசினர்' with the object missing ('சட்டமன்ற உறுப்பினர்வை'), making the sentence ungrammatical
+  slides_spec line 'அவர்கள் எம்.எல்.ஏ.வை ஆபாசமாக பேசினர்' is accurate, but the cause (the wrangle over the child's post-mortem) is stated only as a separate sentence rather than linked, which is acceptable
+attempt 1 groq/qwen/qwen3.8-27b: 5 problems
+  fact-check: reel_script says the MLA 'went to tell police' in the article's sense of informing them, but draft wording 'கேட்டுச் சென்றார்' (asked and went) slightly changes the act of informing police to requesting, which is a minor meaning shift
+  fact-check: reel_script uses 'சட்டமன்ற உறுப்பினர்வை', an ungrammatical Tamil form (should be 'சட்டமன்ற உறுப்பினரை'), and the slide/caption also state the MLA was abused, not the reel_script wording
+  fact-check: The 'MLA' in the article is the Valparai MLA Sudhakar; the reel_script omits the name, but this is not a factual error, so it is not reported as a problem
+  fact-check: The article says the two TVK functionaries were abusing the MLA with obscene words and issuing death threats, but the reel_script says '(அவர்கள்) ... ஆபாசமாக பேசினர்' with the object missing ('சட்டமன்ற உறுப்பினர்வை'), making the sentence ungrammatical
+  fact-check: slides_spec line 'அவர்கள் எம்.எல்.ஏ.வை ஆபாசமாக பேசினர்' is accurate, but the cause (the wrangle over the child's post-mortem) is stated only as a separate sentence rather than linked, which is acceptable
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script has numbers without their meaning (1); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1, ('பிளஸ் 1, பிளஸ் 2 பாட புத்தகங்களில் போட்டித் தேர்வுகளுக்கான ப'); 2 ('பிளஸ் 1, பிளஸ் 2 பாட புத்தகங்களில் போட்டித் தேர்வுகளுக்கான ப')
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (2s)
-factcheck by groq/qwen/qwen3.8-27b: 1 problems
-  The caption footer contains the English text 'Coimbatore lodge employee found dead Gandhipuram | Coimbatore news', which incorrectly identifies the location as Coimbatore, whereas the article and the rest of the draft correctly state the incident occurred in Coimbatore (Kovai) in the Gandhipuram area (which is in Coimbatore, but the English text is redundant and potentially confusing given the strict local news context, though the main issue is the location mismatch in the English tagline vs the Tamil text which is correct. Wait, Gandhipuram is in Coimbatore. The article says Kovai. The draft says Kovai. The caption footer says Coimbatore. This is consistent. Let's re-read carefully. Article: Kovai. Draft: Kovai. Caption footer: Coimbatore. This is consistent. Is there another error? Let's check the name. Article: Vijay (49). Draft: Vijay (49). Article: Vijaykumar (receptionist). Draft: Vijaykumar. Article: Kattur Police. Draft: Kattur Police. Article: Friday. Draft: Friday. Article: Saturday evening. Draft: Saturday evening. Article: 3rd Street. Draft: 3rd Street. Article: Crosscut Road. Draft: Crosscut Road. Article: Private company employee. Draft: Private company employee. Article: Personal work. Draft: Personal work. Article: Door broken. Draft: Door broken. Everything seems correct. Let's check the 'problems' definition again. 'a place, person role, number, amount, date, time or cause that is NOT in the article or differs from it'. The caption footer is explicitly excluded from being a problem ('NOT problems: the caption footer...'). So the English text in the footer is ignored. Are there any other issues? The reel script ends with the fixed closing sentence, which is excluded. The slides spec looks consistent. The headline is consistent. The caption body is consistent. Wait, let's look at the location in the slides_spec. loc: 'காந்திபுரம், கோவை'. This is correct. hl1: 'காந்திபுரம் விடுதியில் ஊழியர் உயிரிழப்பு'. Correct. Slide 1: 'காந்திபுரம் கிராஸ்கட் சாலையில் ஒரு தங்கும் விடுதியில் சடலம்'. Correct. Slide 2: 'சொந்த வேலையாக கோவைக்கு கடந்த வெள்ளிக்கிழமை வந்து அறை'. Correct. Slide 3: 'புகாரின்பேரில் காட்டூர் போலீஸார் வழக்குப் பதிவு செய்தனர்'. Correct. Is there any grammatical error? 'சொந்த வேலையாக கோவைக்கு கடந்த வெள்ளிக்கிழமை வந்து அறை' in Slide 2 line 1 is slightly awkward ('came for personal work to Kovai last Friday and [took] room'), but it's understandable. However, looking closely at the article: 'சொந்த வேலை காரணமாக கோவைக்கு கடந்த வெள்ளிக்கிழமை வந்துள்ளார்'. The draft says 'வந்து அறை' (came and room). This is a bit truncated but not necessarily a factual error. Let's check the caption again. 'சென்னை குரோம்பேட்டையைச் சேர்ந்த 49 வயது விஜய்'. Article says 'சென்னை, குரோம்பேட்டை விவேகானந்தா தெருவைச் சோ்ந்தவா் விஜய் (49)'. The draft omits 'Vivekananda Street'. Is omitting a street address a problem? The prompt says 'Report a problem for... a place... that is NOT in the article or differs from it'. It doesn't explicitly say 'missing detail' is a problem unless it's an 'important fact... missing from the reel_script'. The street name is not in the reel_script, but it is not in the caption either (except implied by 'Gandhipuram' in the footer which is excluded). The caption body says 'Gandhipuram Crosscut Road 3rd Street'. It does not mention Vivekananda Street. The article mentions Vivekananda Street as his residence in Chennai. The draft says 'Chennai, Krombattai'. This is a generalization, not a contradiction. Is it an 'invented detail'? No. Is it a 'missing important fact'? The residence street is likely not 'important' for the news of the death in the lodge. Let's look for subtle errors. Article: 'காந்திபுரம் கிராஸ்கட் சாலை 3-ஆவது வீதியில்'. Draft: 'காந்திபுரம் கிராஸ்கட் சாலை 3ஆவது வீதியில்'. Correct. Article: 'விஜய் (49)'. Draft: '49 வயது விஜய்'. Correct. Article: 'விஜயகுமார்' (receptionist). Draft: 'விஜயகுமார்'. Correct. Article: 'காட்டூர் போலீஸாா்'. Draft: 'காட்டூர் போலீஸாா்'. Correct. Article: 'சனிக்கிழமை மாலை வரை'. Draft: 'சனிக்கிழமை மாலை வரை'. Correct. Article: 'கதவை உடைத்து'. Draft: 'கதவை உடைத்து'. Correct. It seems the draft is factually accurate based on the article. The only potential issue is the omission of 'Vivekananda Street' in the caption, but usually, city/area level is sufficient for local news unless the specific street is crucial. The prompt asks to report problems for facts that are NOT in the article or DIFFER. Omission of a minor detail (street name of residence) is not a difference. Is there any ungrammatical sentence? 'சொந்த வேலையாக கோவைக்கு கடந்த வெள்ளிக்கிழமை வந்து அறை' in Slide 2 is grammatically incomplete ('came... room'). It should be 'வந்து அறை எடுத்து' or similar. 'வந்து அறை' means 'came room'. This is ungrammatical. Let's flag this.
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The caption footer contains the English text 'Coimbatore lodge employee found dead Gandhipuram | Coimbatore news', which incorrectly identifies the location as Coimbatore, whereas the article and the rest of the draft correctly state the incident occurred in Coimbatore (Kovai) in the Gandhipuram area (which is in Coimbatore, but the English text is redundant and potentially confusing given the strict local news context, though the main issue is the location mismatch in the English tagline vs the Tamil text which is correct. Wait, Gandhipuram is in Coimbatore. The article says Kovai. The draft says Kovai. The caption footer says Coimbatore. This is consistent. Let's re-read carefully. Article: Kovai. Draft: Kovai. Caption footer: Coimbatore. This is consistent. Is there another error? Let's check the name. Article: Vijay (49). Draft: Vijay (49). Article: Vijaykumar (receptionist). Draft: Vijaykumar. Article: Kattur Police. Draft: Kattur Police. Article: Friday. Draft: Friday. Article: Saturday evening. Draft: Saturday evening. Article: 3rd Street. Draft: 3rd Street. Article: Crosscut Road. Draft: Crosscut Road. Article: Private company employee. Draft: Private company employee. Article: Personal work. Draft: Personal work. Article: Door broken. Draft: Door broken. Everything seems correct. Let's check the 'problems' definition again. 'a place, person role, number, amount, date, time or cause that is NOT in the article or differs from it'. The caption footer is explicitly excluded from being a problem ('NOT problems: the caption footer...'). So the English text in the footer is ignored. Are there any other issues? The reel script ends with the fixed closing sentence, which is excluded. The slides spec looks consistent. The headline is consistent. The caption body is consistent. Wait, let's look at the location in the slides_spec. loc: 'காந்திபுரம், கோவை'. This is correct. hl1: 'காந்திபுரம் விடுதியில் ஊழியர் உயிரிழப்பு'. Correct. Slide 1: 'காந்திபுரம் கிராஸ்கட் சாலையில் ஒரு தங்கும் விடுதியில் சடலம்'. Correct. Slide 2: 'சொந்த வேலையாக கோவைக்கு கடந்த வெள்ளிக்கிழமை வந்து அறை'. Correct. Slide 3: 'புகாரின்பேரில் காட்டூர் போலீஸார் வழக்குப் பதிவு செய்தனர்'. Correct. Is there any grammatical error? 'சொந்த வேலையாக கோவைக்கு கடந்த வெள்ளிக்கிழமை வந்து அறை' in Slide 2 line 1 is slightly awkward ('came for personal work to Kovai last Friday and [took] room'), but it's understandable. However, looking closely at the article: 'சொந்த வேலை காரணமாக கோவைக்கு கடந்த வெள்ளிக்கிழமை வந்துள்ளார்'. The draft says 'வந்து அறை' (came and room). This is a bit truncated but not necessarily a factual error. Let's check the caption again. 'சென்னை குரோம்பேட்டையைச் சேர்ந்த 49 வயது விஜய்'. Article says 'சென்னை, குரோம்பேட்டை விவேகானந்தா தெருவைச் சோ்ந்தவா் விஜய் (49)'. The draft omits 'Vivekananda Street'. Is omitting a street address a problem? The prompt says 'Report a problem for... a place... that is NOT in the article or differs from it'. It doesn't explicitly say 'missing detail' is a problem unless it's an 'important fact... missing from the reel_script'. The street name is not in the reel_script, but it is not in the caption either (except implied by 'Gandhipuram' in the footer which is excluded). The caption body says 'Gandhipuram Crosscut Road 3rd Street'. It does not mention Vivekananda Street. The article mentions Vivekananda Street as his residence in Chennai. The draft says 'Chennai, Krombattai'. This is a generalization, not a contradiction. Is it an 'invented detail'? No. Is it a 'missing important fact'? The residence street is likely not 'important' for the news of the death in the lodge. Let's look for subtle errors. Article: 'காந்திபுரம் கிராஸ்கட் சாலை 3-ஆவது வீதியில்'. Draft: 'காந்திபுரம் கிராஸ்கட் சாலை 3ஆவது வீதியில்'. Correct. Article: 'விஜய் (49)'. Draft: '49 வயது விஜய்'. Correct. Article: 'விஜயகுமார்' (receptionist). Draft: 'விஜயகுமார்'. Correct. Article: 'காட்டூர் போலீஸாா்'. Draft: 'காட்டூர் போலீஸாா்'. Correct. Article: 'சனிக்கிழமை மாலை வரை'. Draft: 'சனிக்கிழமை மாலை வரை'. Correct. Article: 'கதவை உடைத்து'. Draft: 'கதவை உடைத்து'. Correct. It seems the draft is factually accurate based on the article. The only potential issue is the omission of 'Vivekananda Street' in the caption, but usually, city/area level is sufficient for local news unless the specific street is crucial. The prompt asks to report problems for facts that are NOT in the article or DIFFER. Omission of a minor detail (street name of residence) is not a difference. Is there any ungrammatical sentence? 'சொந்த வேலையாக கோவைக்கு கடந்த வெள்ளிக்கிழமை வந்து அறை' in Slide 2 is grammatically incomplete ('came... room'). It should be 'வந்து அறை எடுத்து' or similar. 'வந்து அறை' means 'came room'. This is ungrammatical. Let's flag this.
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says 'சட்டமன்ற உறுப்பினர்வை' (typo/ungrammatical; should be 'உறுப்பினரை'), a garbled word
+  reel_script states the MLA was 'சட்டமன்ற உறுப்பினர்' and the article names him as Sudhakar with the DMK party, but the DMK affiliation is omitted; not an error but the reel also says the threat was made 'அவர்கள்' which is accurate; main issue is the garbled word above
+  reel_script's 'சட்டமன்ற உறுப்பினர் சுதாகர்' text is consistent with the article, but the slide 'எம்.எல்.ஏ.வை ஆபாசமாக பேசியதாகக் கூறப்படுகிறது' is fine; no other factual mismatch found
+  reel_script omits that the MLA is from DMK and that he was going to the police to request the post-mortem being done immediately; the reel does say this, so no omission there
+  caption's 'அவர்கள் எம்.எல்.ஏ.வை ஆபாசமாகப் பேசியதோடு' is accurate; caption and headline do not contain invented facts
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script says 'சட்டமன்ற உறுப்பினர்வை' (typo/ungrammatical; should be 'உறுப்பினரை'), a garbled word
+  fact-check: reel_script states the MLA was 'சட்டமன்ற உறுப்பினர்' and the article names him as Sudhakar with the DMK party, but the DMK affiliation is omitted; not an error but the reel also says the threat was made 'அவர்கள்' which is accurate; main issue is the garbled word above
+  fact-check: reel_script's 'சட்டமன்ற உறுப்பினர் சுதாகர்' text is consistent with the article, but the slide 'எம்.எல்.ஏ.வை ஆபாசமாக பேசியதாகக் கூறப்படுகிறது' is fine; no other factual mismatch found
+  fact-check: reel_script omits that the MLA is from DMK and that he was going to the police to request the post-mortem being done immediately; the reel does say this, so no omission there
+  fact-check: caption's 'அவர்கள் எம்.எல்.ஏ.வை ஆபாசமாகப் பேசியதோடு' is accurate; caption and headline do not contain invented facts
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m5enxj94ehaa58b82eyehvhp` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 742, Requested 665. Please try again in 24.42s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has numbers without their meaning (1); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says 'ஆலாந்துறை அருகே' (near Alandurai), but the article places the event in ஜாகீர்நாயக்கன்பாளையத்தில் with Alandurai only as the dateline; 'near' is an invented location detail
+  reel_script and slides_spec call பவன்குமார் 'காவல் கண்காணிப்பாளர்' (SP) and slides call சுரேஷ் 'டி.எஸ்.பி.', while the caption says 'டி.எஸ்.பி. சுரேஷ்' and reel_script says 'காவல் துணை கண்காணிப்பாளர் சுரேஷ்' (the same DSP rank described two ways; the article only gives 'டி.எஸ்.பி.'), so the reel's title for Suresh is inconsistent with the caption
+  reel_script says 'ஒயிலாட்டம், ஜமாப் உள்ளிட்ட கலை நிகழ்ச்சிகளும் நடந்தன' without making clear they were performed by the public, which is the article's meaning ('பொதுமக்களின்'); the attribution is unclear and the article's point is blurred
+  reel_script omits the article's note that the SP asked villagers whether there were any complaints about law and order and women/children safety in a concise way is present, but it omits the fact that the event was held as awareness (விழிப்புணர்வு) combined with the 'உங்கள் ஊர் காவலன்' purpose clearly tied to the police-public interaction; this is minor
+  slides_spec line 'எஸ்.பி. பவன்குமார் குறைகள் கேட்டறிந்தார்' and 'டி.எஸ்.பி. சுரேஷ் உள்ளிட்டோர் பங்கேற்பு' are fine, but slide 1 line 'ஜாகீர்நாயக்கன்பாளையத்தில் நடந்தது' omits that the event was organised by the district police, which is repeated only in another line, so the slide mixes the location with the organiser without a clear link
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script says 'ஆலாந்துறை அருகே' (near Alandurai), but the article places the event in ஜாகீர்நாயக்கன்பாளையத்தில் with Alandurai only as the dateline; 'near' is an invented location detail
+  fact-check: reel_script and slides_spec call பவன்குமார் 'காவல் கண்காணிப்பாளர்' (SP) and slides call சுரேஷ் 'டி.எஸ்.பி.', while the caption says 'டி.எஸ்.பி. சுரேஷ்' and reel_script says 'காவல் துணை கண்காணிப்பாளர் சுரேஷ்' (the same DSP rank described two ways; the article only gives 'டி.எஸ்.பி.'), so the reel's title for Suresh is inconsistent with the caption
+  fact-check: reel_script says 'ஒயிலாட்டம், ஜமாப் உள்ளிட்ட கலை நிகழ்ச்சிகளும் நடந்தன' without making clear they were performed by the public, which is the article's meaning ('பொதுமக்களின்'); the attribution is unclear and the article's point is blurred
+  fact-check: reel_script omits the article's note that the SP asked villagers whether there were any complaints about law and order and women/children safety in a concise way is present, but it omits the fact that the event was held as awareness (விழிப்புணர்வு) combined with the 'உங்கள் ஊர் காவலன்' purpose clearly tied to the police-public interaction; this is minor
+  fact-check: slides_spec line 'எஸ்.பி. பவன்குமார் குறைகள் கேட்டறிந்தார்' and 'டி.எஸ்.பி. சுரேஷ் உள்ளிட்டோர் பங்கேற்பு' are fine, but slide 1 line 'ஜாகீர்நாயக்கன்பாளையத்தில் நடந்தது' omits that the event was organised by the district police, which is repeated only in another line, so the slide mixes the location with the organiser without a clear link
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The reel_script says the MLA's name is Sudhakar and that the complaint was raised by/against specific people, but the article's sentence structure is fine; however, the caption's English line 'Valparai MLA threatened with murder, police probe | Coimbatore news' is an added English tagline not in the article (the caption footer exemption covers only the 📍 place | posting-date line, Follow line and hashtags, so this extra line is a problem).
+  The reel_script says the abuse and murder threats were 'விடுத்ததாகக் கூறப்படுகிறது', which is consistent, but the slides_spec line 'சிறுத்தை தாக்கி உயிரிழந்த குழந்தையின் உடலுக்கு பிரேத' is cut mid-phrase and does not form a clear sentence, so it is ungrammatical/unclear Tamil.
+  The reel_script calls the MLA's name 'சட்டமன்ற உறுப்பினர்வை' in one place, which is an ungrammatical Tamil form (should be 'சட்டமன்ற உறுப்பினரை'), so the sentence is ungrammatical.
+  The slides_spec 'என்ன நடந்தது' slide's line 'வாக்குவாதம் ஏற்பட்டதாகக் கூறப்படுகிறது' and the 'அடுத்து என்ன' slide's line 'தகவல்கள் வெளியாகும்போது தொடர்ந்து தெரிவிக்கப்படும்' are invented promises not present in the article.
+  The slides_spec line 'எம்.எல்.ஏ.வை ஆபாசமாகப் பேசியதாகவும், கொலை மிரட்டல்' is truncated and does not form a clear meaning.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The reel_script says the MLA's name is Sudhakar and that the complaint was raised by/against specific people, but the article's sentence structure is fine; however, the caption's English line 'Valparai MLA threatened with murder, police probe | Coimbatore news' is an added English tagline not in the article (the caption footer exemption covers only the 📍 place | posting-date line, Follow line and hashtags, so this extra line is a problem).
+  fact-check: The reel_script says the abuse and murder threats were 'விடுத்ததாகக் கூறப்படுகிறது', which is consistent, but the slides_spec line 'சிறுத்தை தாக்கி உயிரிழந்த குழந்தையின் உடலுக்கு பிரேத' is cut mid-phrase and does not form a clear sentence, so it is ungrammatical/unclear Tamil.
+  fact-check: The reel_script calls the MLA's name 'சட்டமன்ற உறுப்பினர்வை' in one place, which is an ungrammatical Tamil form (should be 'சட்டமன்ற உறுப்பினரை'), so the sentence is ungrammatical.
+  fact-check: The slides_spec 'என்ன நடந்தது' slide's line 'வாக்குவாதம் ஏற்பட்டதாகக் கூறப்படுகிறது' and the 'அடுத்து என்ன' slide's line 'தகவல்கள் வெளியாகும்போது தொடர்ந்து தெரிவிக்கப்படும்' are invented promises not present in the article.
+  fact-check: The slides_spec line 'எம்.எல்.ஏ.வை ஆபாசமாகப் பேசியதாகவும், கொலை மிரட்டல்' is truncated and does not form a clear meaning.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has numbers without their meaning (1); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
-real photo skipped (photo uploaded 2026-01-18 (older than the news)): https://media.dinamani.com/dinamani/2026-01-18/d0kbkr94/202601183643019.jpg
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'ஜாகீர்நாயக்கன்பாளையத்தில் போலீஸ் கலை நிகழ்ச்சி' -> 'ஜாகீர்நாயக்கன்பாளையத்தில் கலை நிகழ்ச்சி'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
+real photo: vision check out of free quota
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
 imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
-imagegen: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=150) 504 timeout
-imagegen: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=150) 504 timeout
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  reel_script says the threat was made to the MLA Sudhakar, but the article only says the MLA was threatened; the 'Sudhakar' name is in the article so this is fine, but 'சட்டமன்ற உறுப்பினர்வை' is a garbled, ungrammatical word in reel_script
+  reel_script and slides mix the two facts: the MLA went to inform police about the child's post-mortem, and the threat, but slide 1 line 1 merges the MLA name with the post-mortem action into an unclear sentence ('வால்பாறை எம்.எல்.ஏ. சுதாகர் பிரேத பரிசோதனை'), mixing two facts into one line
+  slides_spec slide 1 line 2 is a truncated, incomplete sentence ('சிறுத்தை தாக்கி உயிரிழந்த குழந்தையின் உடலை உடனடியாகப் பிரேத') with no clear meaning
+  reel_script omits that the MLA went to police to request a post-mortem of the child's body in a clear way is present, but it omits that the incident occurred at the scene where the MLA was present and that the MLA was the DMK member (party detail present in article), which is an important detail missing from the reel_script
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: reel_script says the threat was made to the MLA Sudhakar, but the article only says the MLA was threatened; the 'Sudhakar' name is in the article so this is fine, but 'சட்டமன்ற உறுப்பினர்வை' is a garbled, ungrammatical word in reel_script
+  fact-check: reel_script and slides mix the two facts: the MLA went to inform police about the child's post-mortem, and the threat, but slide 1 line 1 merges the MLA name with the post-mortem action into an unclear sentence ('வால்பாறை எம்.எல்.ஏ. சுதாகர் பிரேத பரிசோதனை'), mixing two facts into one line
+  fact-check: slides_spec slide 1 line 2 is a truncated, incomplete sentence ('சிறுத்தை தாக்கி உயிரிழந்த குழந்தையின் உடலை உடனடியாகப் பிரேத') with no clear meaning
+  fact-check: reel_script omits that the MLA went to police to request a post-mortem of the child's body in a clear way is present, but it omits that the incident occurred at the scene where the MLA was present and that the MLA was the DMK member (party detail present in article), which is an important detail missing from the reel_script
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+imagegen: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=150) 504 timeout
+imagegen: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=150) 504 timeout
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Private firm employee found dead in Coim'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0338","first":"RN-995"}
+images made: 2 for 'Annur: free competitive exam coaching cl'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0433","first":"RN-996"}
 posting job started at once
+writing [N]: நாளைய மின்தடை: கவுண்டம்பாளையம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+real photo: vision check resting (free quota busy)
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  caption talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  reel_script has 75 words; need 94-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  known issue meta_article: caption talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Police awareness event with art performa'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0434","first":"RN-997"}
+real photo: no picture on the source page -> AI pictures
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Valparai MLA allegedly threatened with m'
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0434","first":"RN-998"}
+ok anthropic/claude-haiku-5-5
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/06/தங்கும்-விடுதியில்-தனியாா்-ஊழியா்-சடலம்-மீட்பு
-candidate filter: collected=1
-to write: 1 Coimbatore district candidates (max 1 stories)
-round: top 1 of 1 candidates
-candidates waiting: 1 Coimbatore; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/06/%E0%AE%A8%E0%AE%BE%E0%AE%B3%E0%AF%88%E0%AE%AF-%E0%AE%AE%E0%AE%BF%E0%AE%A9%E0%AF%8D%E0%AE%A4%E0%AE%9F%E0%AF%88-%E0%AE%95%E0%AE%B5%E0%AF%81%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%B3%E0%AF%88%E0%AE%AF%E0%AE%AE%E0%AF%8D-8
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/mla-gets-death-threat/4396501
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/police-felicitate-villagers-with-cultural-programmes/4396536
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/instruction-to-read-the-newspaper-daily/4396526
+candidate filter: collected=4
+to write: 4 Coimbatore district candidates (max 4 stories)
+round: top 4 of 4 candidates
+candidates waiting: 4 Coimbatore; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
 posting job started at once
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 73 min
-filed: 1 Coimbatore district stories (target 1), reels only
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 6})
+NOT filed (N) நாளைய மின்தடை: கவுண்டம்பாளையம்: duplicate after write
+candidate loop ended: left 0, tried={'N': 4}, done={'N': 3}, time left 73 min
+filed: 3 Coimbatore district stories (target 4), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":0} 
-stories: 1
+All News sheet: {"ok":true,"added":4,"updated":0} 
+stories: 3
