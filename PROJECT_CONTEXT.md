@@ -85,6 +85,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-06 | `5712424` | Tests: the owner hashtag regression test follows the 5-tag rule |
 | 2026-12-06 | `f0f2035` | Hashtags: the same 5 tags on every page |
 | 2026-12-06 | `684f787` | stories shared / Instagram pause |
 | 2026-12-06 | `512cd67` | stories shared / Instagram pause |
@@ -114,5 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-06 | `423d512` | stories shared / Instagram pause |
 | 2026-12-06 | `756e6ea` | stories shared / Instagram pause |
 | 2026-12-06 | `990a5bf` | stories shared / Instagram pause |
-| 2026-12-06 | `44d414f` | Dinamalar: write each story from its own article only |
 <!-- recent-changes:end -->
