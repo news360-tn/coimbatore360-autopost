@@ -85,6 +85,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-06 | `a588ce0` | Use 3 pictures per reel on every page |
+| 2026-12-06 | `7db6ef0` | stories shared / Instagram pause |
 | 2026-12-06 | `3137c5e` | Use one hashtag rule on Instagram, Facebook and YouTube |
 | 2026-12-06 | `4fb1933` | stories shared / Instagram pause |
 | 2026-12-06 | `e4728c1` | stories shared / Instagram pause |
@@ -113,6 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-06 | `fc4842c` | stories shared / Instagram pause |
 | 2026-12-06 | `a8e8f95` | stories shared / Instagram pause |
 | 2026-12-06 | `6f0bbd2` | history posted |
-| 2026-12-06 | `7861cb4` | stories shared / Instagram pause |
-| 2026-12-06 | `030b3cb` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
