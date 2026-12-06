@@ -85,6 +85,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-06 | `8e99a6c` | Brighter, district-specific news picture prompt |
+| 2026-12-06 | `72ec37e` | pick: picked news saved |
+| 2026-12-06 | `6fb7f09` | stories shared / Instagram pause |
+| 2026-12-06 | `d3ef12b` | pick: picked news saved |
+| 2026-12-06 | `3a52232` | pick: list sent |
 | 2026-12-06 | `a588ce0` | Use 3 pictures per reel on every page |
 | 2026-12-06 | `7db6ef0` | stories shared / Instagram pause |
 | 2026-12-06 | `3137c5e` | Use one hashtag rule on Instagram, Facebook and YouTube |
@@ -110,9 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-06 | `640403c` | pick: list sent |
 | 2026-12-06 | `1575f0d` | stories shared / Instagram pause |
 | 2026-12-06 | `ad4dc0d` | stories shared / Instagram pause |
-| 2026-12-06 | `69519f3` | stories shared / Instagram pause |
-| 2026-12-06 | `9a9348b` | stories shared / Instagram pause |
-| 2026-12-06 | `fc4842c` | stories shared / Instagram pause |
-| 2026-12-06 | `a8e8f95` | stories shared / Instagram pause |
-| 2026-12-06 | `6f0bbd2` | history posted |
 <!-- recent-changes:end -->
