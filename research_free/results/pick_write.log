@@ -1,6 +1,3 @@
-writing [N]: Leopard | விளையாடிக் கொண்டிருந்த குழந்தையை பதுங்கியிருந்து த
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 writing [N]: குழந்தையை கவ்வி சென்ற சிறுத்தை; வால்பாறையில் அதிர்ச்சி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
@@ -9,14 +6,17 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-writing [N]: இருப்பவர்களிடம் கேட்டு வாங்கி இல்லாதோர் பசி தீர்க்கும் மருதா
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+writing [N]: பெண் ஊழியரிடம் ஆபாச பேச்சு ஏட்டு ஆயுதப்படைக்கு மாற்றம்
+writing [N]: இருப்பவர்களிடம் கேட்டு வாங்கி இல்லாதோர் பசி தீர்க்கும் மருதா
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -27,56 +27,159 @@ dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 dead for this round: groq/qwen/qwen3.8-27b
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-claude rewrite failed: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go
-ok gemini/gemini-3.6-flash (21s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-factcheck unavailable: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_i
-attempt 1 gemini/gemini-3.6-flash: 1 problems
-  fact-check: could not be run
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  slides must have 3 or 4 items
+  reel_script has 29 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  slides_spec.loc 'கள்ளக்குறிச்சி மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 28 ('கடந்த 28ம் தேதி, கள்ளக்குறிச்சி நீதித்துறை நடுவர் நீதிமன்ற ந'); 2 ('திருநெல்வேலி போலீஸ் கமிஷனரிடம், ம.தி.மு.க., சட்டத்துறை வழக்க')
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free models unavailable: no free model answered: None
-claude rewrite failed: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go
+ok gemini/gemini-3-flash-preview (12s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption needs 5 hashtags (Instagram max), has 6
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  Caption says the courier was addressed to a youth and the police 'inspected the courier when receiving it' — article says the courier was checked during delivery; minor but acceptable. However, the caption's English hashtag line adds 'from Mumbai' and 'Coimbatore news' which is not a problem per footer rules.
+  Slide 'யார் சிக்கினார்?' and reel_script say 'சில மாதங்களாக வேடபட்டியில் தங்கியிருந்தார்' — matches article, no issue.
+  Slide 'என்ன நடந்தது?' first line says the company informed about suspicious item — matches article.
+  Reel script states Jeyakumar was 'விசாரணையில் சிக்கினார்' and the reel_script omits nothing important; no problem found in reel_script except that the article says the youth 'received' the courier, consistent with draft.
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: Caption says the courier was addressed to a youth and the police 'inspected the courier when receiving it' — article says the courier was checked during delivery; minor but acceptable. However, the caption's English hashtag line adds 'from Mumbai' and 'Coimbatore news' which is not a problem per footer rules.
+  fact-check: Slide 'யார் சிக்கினார்?' and reel_script say 'சில மாதங்களாக வேடபட்டியில் தங்கியிருந்தார்' — matches article, no issue.
+  fact-check: Slide 'என்ன நடந்தது?' first line says the company informed about suspicious item — matches article.
+  fact-check: Reel script states Jeyakumar was 'விசாரணையில் சிக்கினார்' and the reel_script omits nothing important; no problem found in reel_script except that the article says the youth 'received' the courier, consistent with draft.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  reel_script has 186 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('நீதிமன்றத்தில் நியாயத்தை எடுத்து வைத்து, நிரபராதி என வெளியே வருவோம்
+- வேலு, முன்னாள் அமைச்சர், தி.மு.க., @@quote@@ பெண் ஊழியரிடம் ஆபாச பேச்சு ஏட்டு ஆயுதப்படைக்க') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  hl1 (the first headline on screen) must name the place 'தியாகதுருகம்', e.g. 'தியாகதுருகம்: ...' or 'தியாகதுருகம்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('இதையடுத்து காலை, 10:20 மணிக்கு, கடலூர் மத்திய சிறைக்கு அழைத்'); 20 ('இதையடுத்து காலை, 10:20 மணிக்கு, கடலூர் மத்திய சிறைக்கு அழைத்')
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script says the child died 'in a short time' (சிறிது நேரத்தில்), which is not stated in the article.
+  The reel_script and caption say the child was 'taken' or 'carried' while 'eating and washing hands' were described, but the article says the child went out after eating to wash hands; the caption's 'சாப்பிட்டு கை கழுவச் சென்றபோது' matches, so this is fine, but the caption also says the child 'ரோகி' is the name, which the article gives as 'ரோகி,2' (name plus age), so the name is supported; no issue here.
+  The caption's 'Valparai leopard attack, 2-year-old child dies' English line and 📍-free footer are acceptable, but the caption also states 'இன்று இரவு 8 மணி' as the time while the article says 8 pm for the parents' dinner, not the attack itself; the attack time is implied but not explicitly stated as 8 pm.
+  The reel_script omits the detail that the parents and workers searched while forest department and police arrived, but it is present; however the article says the child was found dead in blood with injuries, which the reel_script includes. No omission of the core facts.
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script says the child died 'in a short time' (சிறிது நேரத்தில்), which is not stated in the article.
+  fact-check: The reel_script and caption say the child was 'taken' or 'carried' while 'eating and washing hands' were described, but the article says the child went out after eating to wash hands; the caption's 'சாப்பிட்டு கை கழுவச் சென்றபோது' matches, so this is fine, but the caption also says the child 'ரோகி' is the name, which the article gives as 'ரோகி,2' (name plus age), so the name is supported; no issue here.
+  fact-check: The caption's 'Valparai leopard attack, 2-year-old child dies' English line and 📍-free footer are acceptable, but the caption also states 'இன்று இரவு 8 மணி' as the time while the article says 8 pm for the parents' dinner, not the attack itself; the attack time is implied but not explicitly stated as 8 pm.
+  fact-check: The reel_script omits the detail that the parents and workers searched while forest department and police arrived, but it is present; however the article says the child was found dead in blood with injuries, which the reel_script includes. No omission of the core facts.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script says the courier arrived for the youth in Vedapatti and that police checked the courier 'with the youth' — minor, but the article says the courier was checked during delivery; reel_script states the youth was 'வாங்கிய' so this is consistent; however the reel_script omits the detail that the courier company notified police about a suspicious item, which it does include, so no omission there.
+  The caption and reel_script say the police 'inspected' the youth and courier; the article says the youth was caught and questioned after the courier was checked — the sequence wording is acceptable.
+  The slides_spec line 'திண்டுக்கல்லைச் சேர்ந்த ஜெயகுமார், 24 வயது' and the reel_script's 'திண்டுக்கல்லைச் சேர்ந்த 24 வயது ஜெயகுமார்' are accurate to the article.
+  The caption's 'Thondamuthur youth arrested for ganja courier from Mumbai' English line is not part of the Tamil claims but states the courier came from Mumbai, which the article supports.
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script says the courier arrived for the youth in Vedapatti and that police checked the courier 'with the youth' — minor, but the article says the courier was checked during delivery; reel_script states the youth was 'வாங்கிய' so this is consistent; however the reel_script omits the detail that the courier company notified police about a suspicious item, which it does include, so no omission there.
+  fact-check: The caption and reel_script say the police 'inspected' the youth and courier; the article says the youth was caught and questioned after the courier was checked — the sequence wording is acceptable.
+  fact-check: The slides_spec line 'திண்டுக்கல்லைச் சேர்ந்த ஜெயகுமார், 24 வயது' and the reel_script's 'திண்டுக்கல்லைச் சேர்ந்த 24 வயது ஜெயகுமார்' are accurate to the article.
+  fact-check: The caption's 'Thondamuthur youth arrested for ganja courier from Mumbai' English line is not part of the Tamil claims but states the courier came from Mumbai, which the article supports.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('நீதிமன்றத்தில் நியாயத்தை எடுத்து வைத்து, நிரபராதி என வெளியே வருவோம்
+- வேலு, முன்னாள் அமைச்சர், தி.மு.க., @@quote@@ பெண் ஊழியரிடம் ஆபாச பேச்சு ஏட்டு ஆயுதப்படைக்க') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 28 ('கடந்த 28ம் தேதி, கள்ளக்குறிச்சி நீதித்துறை நடுவர் நீதிமன்ற ந'); 13 ('இதற்கிடையில், அந்த பெண் அதிகாரி, நவம்பர் 13ம் தேதி கள்ளக்குற'); 2 ('இதற்கிடையில், அந்த பெண் அதிகாரி, நவம்பர் 13ம் தேதி கள்ளக்குற'); 12 ('நேற்று முன்தினம் நள்ளிரவு, 12:30 மணிக்கு, எம்.எல்.ஏ., வசந்தம'); 30 ('நேற்று முன்தினம் நள்ளிரவு, 12:30 மணிக்கு, எம்.எல்.ஏ., வசந்தம'); 7 ('போலீசார் அவரை சமாதானப்படுத்தி, காலை, 7:00 மணிக்கு, கள்ளக்குற')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image brief failed, using the writer's image prompt: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to acces
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script omits that the leopard was hiding in a bush (புதர்) — actually it includes this; however the reel_script and caption say the child was 'கவ்விச் சென்றது' consistent with article. Checking further: the reel_script says the attack was 'தாக்கியதில்' (in the headline and first sentence), while the article says the child was carried off by the leopard and found dead; the cause of death is not stated in the article beyond finding her with wounds.
+  The reel_script's first sentence states the child died from a leopard 'attack' (தாக்கியதில்) and the caption repeats this, which goes beyond the article's wording that she was found dead with bloody injuries.
+  The slide 'யார் இவர்கள்?' says 'குழந்தையின் பெயர் ரோகி' — the article gives the name as ரோகி with the number 2 next to it; calling the child's name 'ரோகி' is consistent, but the reel_script and caption describe ரோகி as a '2 வயது' child, which the article states only as '2' without the unit being explicit.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script omits that the leopard was hiding in a bush (புதர்) — actually it includes this; however the reel_script and caption say the child was 'கவ்விச் சென்றது' consistent with article. Checking further: the reel_script says the attack was 'தாக்கியதில்' (in the headline and first sentence), while the article says the child was carried off by the leopard and found dead; the cause of death is not stated in the article beyond finding her with wounds.
+  fact-check: The reel_script's first sentence states the child died from a leopard 'attack' (தாக்கியதில்) and the caption repeats this, which goes beyond the article's wording that she was found dead with bloody injuries.
+  fact-check: The slide 'யார் இவர்கள்?' says 'குழந்தையின் பெயர் ரோகி' — the article gives the name as ரோகி with the number 2 next to it; calling the child's name 'ரோகி' is consistent, but the reel_script and caption describe ரோகி as a '2 வயது' child, which the article states only as '2' without the unit being explicit.
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-image brief failed, using the writer's image prompt: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to acces
-real photo: no picture on the source page -> AI pictures
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The slide 'கோரிக்கை' contains the line 'எஸ்டேட் பகுதியில் மக்கள் கவனமாக இருங்கள்' (residents should be careful in the estate area), which is an advisory not stated in the article.
+  The caption's 🐆 நடவடிக்கை line says the action is a request to the forest department to trap the leopard, which the article presents only as a demand by the people, not as an action taken; wording overstates it as an action.
+  The reel_script omits the article's note that the parents and workers were shocked and the event shocked everyone present, a mild detail; more importantly it lacks the fact that the child was found dead rather than just described, which is covered, so this is minor.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The slide 'கோரிக்கை' contains the line 'எஸ்டேட் பகுதியில் மக்கள் கவனமாக இருங்கள்' (residents should be careful in the estate area), which is an advisory not stated in the article.
+  fact-check: The caption's 🐆 நடவடிக்கை line says the action is a request to the forest department to trap the leopard, which the article presents only as a demand by the people, not as an action taken; wording overstates it as an action.
+  fact-check: The reel_script omits the article's note that the parents and workers were shocked and the event shocked everyone present, a mild detail; more importantly it lacks the fact that the child was found dead rather than just described, which is covered, so this is minor.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
+real photo: vision check out of free quota
+ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match: False The photo shows forest officers patrolling a paved road lined with trees, rather than showing a child, a leopard attack,
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Tragedy near Valparai: 2.5-year-old girl'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-0856","first":"RN-971"}
+images made: 2 for 'Youth arrested in Thondamuthur for recei'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1034","first":"RN-972"}
 posting job started at once
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-free models unavailable: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read t
-claude rewrite failed: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.thanthitv.com/news/tamilnadu/a-leopard-lay-in-wait-and-snatched-away-a-child-who-was-playing
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/leopard-snatches-baby-shocker-in-valparai/4395723
 manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/harudasala-solves-the-hunger-of-those-who-do-not-buy-and-ask-for-those-who-do/4395432
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/pornography-of-woman-employee-transferred-to-armed-forces/4395558
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/leopard-snatches-baby-shocker-in-valparai/4395723
 candidate filter: collected=3
 to write: 3 Coimbatore district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Coimbatore; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/leopard-snatc
-try (N) manual=True: https://www.thanthitv.com/news/tamilnadu/a-leopard-lay-in-wa
-NOT filed (N) இருப்பவர்களிடம் கேட்டு வாங்கி இல்லாதோர் பசி தீர்க்: all free models failed: no usable answer from the models
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+NOT filed (N) பெண் ஊழியரிடம் ஆபாச பேச்சு ஏட்டு ஆயுதப்படைக்கு மாற: not Coimbatore district news (the story's first lines name another place and no Coimbatore place)
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-NOT filed (N) குழந்தையை கவ்வி சென்ற சிறுத்தை; வால்பாறையில் அதிர்: all free models failed: no usable answer from the models
+NOT filed (N) குழந்தையை கவ்வி சென்ற சிறுத்தை; வால்பாறையில் அதிர்: duplicate after write
 candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 78 min
 filed: 1 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
