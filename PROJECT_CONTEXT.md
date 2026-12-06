@@ -85,34 +85,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-05 | `6e398b2` | Improve image prompts with city look and named places |
-| 2026-12-05 | `4bc3669` | stories shared / Instagram pause |
-| 2026-12-05 | `a6594cd` | stories shared / Instagram pause |
-| 2026-12-05 | `218bdb0` | Sheet status Expired for news older than 24 h (Apps Script expire action) |
-| 2026-12-05 | `8c0af31` | stories shared / Instagram pause |
-| 2026-12-05 | `f555cfd` | stories shared / Instagram pause |
-| 2026-12-05 | `84f89d5` | Power cut news is never dropped by age; e-mail alert when a power cut is not posted 1 hour after filing |
-| 2026-12-05 | `f62ed26` | stories shared / Instagram pause |
-| 2026-12-05 | `b993613` | stories shared / Instagram pause |
-| 2026-12-05 | `e7779f8` | stories shared / Instagram pause |
-| 2026-12-05 | `a3fb311` | stories shared / Instagram pause |
-| 2026-12-05 | `edb389a` | stories shared / Instagram pause |
-| 2026-12-05 | `80420ae` | stories shared / Instagram pause |
-| 2026-12-05 | `e4fb41e` | stories shared / Instagram pause |
-| 2026-12-05 | `8f0b64e` | stories shared / Instagram pause |
-| 2026-12-05 | `c5cd4b2` | stories shared / Instagram pause |
-| 2026-12-05 | `b5bc2bb` | stories shared / Instagram pause |
-| 2026-12-05 | `200ccdb` | stories shared / Instagram pause |
-| 2026-12-05 | `3962d58` | stories shared / Instagram pause |
-| 2026-12-05 | `dfc16c1` | stories shared / Instagram pause |
-| 2026-12-05 | `ef91c69` | stories shared / Instagram pause |
-| 2026-12-05 | `81681ff` | stories shared / Instagram pause |
-| 2026-12-05 | `ca251ba` | Old news is never posted: filed more than 24 h ago is expired on Instagram, Facebook and YouTube |
-| 2026-12-05 | `b67a1d4` | stories shared / Instagram pause |
-| 2026-12-05 | `06e60f4` | stories shared / Instagram pause |
-| 2026-12-05 | `2145258` | stories shared / Instagram pause |
-| 2026-12-05 | `811c819` | stories shared / Instagram pause |
-| 2026-12-05 | `a44ba3b` | stories shared / Instagram pause |
-| 2026-12-05 | `77231e8` | powercut: notices written |
-| 2026-12-05 | `d608821` | stories shared / Instagram pause |
+| 2026-12-06 | `3137c5e` | Use one hashtag rule on Instagram, Facebook and YouTube |
+| 2026-12-06 | `4fb1933` | stories shared / Instagram pause |
+| 2026-12-06 | `e4728c1` | stories shared / Instagram pause |
+| 2026-12-06 | `2745062` | stories shared / Instagram pause |
+| 2026-12-06 | `b6cc39e` | goldrate posted |
+| 2026-12-06 | `b9b9866` | autofix: corrected held news |
+| 2026-12-06 | `3e71956` | stories shared / Instagram pause |
+| 2026-12-06 | `bd35cf4` | stories shared / Instagram pause |
+| 2026-12-06 | `dc2e733` | stories shared / Instagram pause |
+| 2026-12-06 | `0b89722` | stories shared / Instagram pause |
+| 2026-12-06 | `b21607b` | stories shared / Instagram pause |
+| 2026-12-06 | `1734910` | pick: written and posted |
+| 2026-12-06 | `98dfb9e` | pick: picked news saved |
+| 2026-12-06 | `dc80a82` | pick: picked news saved |
+| 2026-12-06 | `d2e2f69` | pick: list sent |
+| 2026-12-06 | `198c02c` | stories shared / Instagram pause |
+| 2026-12-06 | `228a67b` | pick: written and posted |
+| 2026-12-06 | `fb387dd` | stories shared / Instagram pause |
+| 2026-12-06 | `5b4888f` | pick: picked news saved |
+| 2026-12-06 | `736ea00` | pick: picked news saved |
+| 2026-12-06 | `640403c` | pick: list sent |
+| 2026-12-06 | `1575f0d` | stories shared / Instagram pause |
+| 2026-12-06 | `ad4dc0d` | stories shared / Instagram pause |
+| 2026-12-06 | `69519f3` | stories shared / Instagram pause |
+| 2026-12-06 | `9a9348b` | stories shared / Instagram pause |
+| 2026-12-06 | `fc4842c` | stories shared / Instagram pause |
+| 2026-12-06 | `a8e8f95` | stories shared / Instagram pause |
+| 2026-12-06 | `6f0bbd2` | history posted |
+| 2026-12-06 | `7861cb4` | stories shared / Instagram pause |
+| 2026-12-06 | `030b3cb` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
