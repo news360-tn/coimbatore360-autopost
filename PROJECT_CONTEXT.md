@@ -85,6 +85,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-07 | `1606711` | YouTube check: manual 'youtube_now' run uploads the top news now, also outside upload hours |
+| 2026-12-07 | `1e28480` | pick: written and posted |
+| 2026-12-07 | `0ca95e7` | pick: picked news saved |
+| 2026-12-07 | `f68f49f` | pick: picked news saved |
+| 2026-12-07 | `ec45539` | pick: list sent |
+| 2026-12-07 | `8ebd5ad` | stories shared / Instagram pause |
+| 2026-12-07 | `edfca7d` | pick: written and posted |
+| 2026-12-07 | `0d66d56` | stories shared / Instagram pause |
 | 2026-12-07 | `56c3d62` | YouTube: on again - 7 a day (5 news + rasipalan + gold rate), power cut always |
 | 2026-12-07 | `0ec5754` | facebook RN-1015 |
 | 2026-12-07 | `ce90191` | posted RN-1015 |
@@ -107,12 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-07 | `0038550` | pick: written and posted |
 | 2026-12-07 | `9e3681e` | stories shared / Instagram pause |
 | 2026-12-07 | `49f172e` | stories shared / Instagram pause |
-| 2026-12-07 | `d8808fb` | facebook RN-1017 |
-| 2026-12-07 | `7cbaac0` | posted RN-1017 |
-| 2026-12-07 | `9e08f82` | stories shared / Instagram pause |
-| 2026-12-07 | `27b7f4b` | stories shared / Instagram pause |
-| 2026-12-07 | `7411d08` | facebook RN-1012 |
-| 2026-12-07 | `845955f` | posted RN-1012 |
-| 2026-12-07 | `a44b893` | stories shared / Instagram pause |
-| 2026-12-07 | `58b582c` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
