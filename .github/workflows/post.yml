@@ -14,6 +14,10 @@ on:
         description: "Prebuild only: make every waiting carousel + reel now and keep them ready; nothing is posted (set dry_run to false). The next posting run publishes them at once."
         type: boolean
         default: false
+      youtube_now:
+        description: "YouTube check: upload the top news of every page now, also outside the upload hours (set dry_run to false)"
+        type: boolean
+        default: false
 
 concurrency:
   group: news360-post
@@ -63,6 +67,7 @@ env:
   POST_MAX_AGE_DAYS: "1"      # owner 13 Nov: today's and yesterday's news - the night's news waits for 08:00 and is never skipped
   DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '' }}
   PREBUILD: ${{ github.event_name == 'workflow_dispatch' && inputs.prebuild && '1' || '' }}
+  YT_NOW: ${{ github.event_name == 'workflow_dispatch' && inputs.youtube_now && '1' || '' }}
   PAUSED: ${{ vars.PAUSED }}
 
 jobs:
