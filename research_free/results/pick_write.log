@@ -1,36 +1,59 @@
-writing [N]: வீணாகும் குடிநீர்
-writing [N]: குழாய் சேதம்
+writing [N]: நெல் நடவு பணியில் வேளாண் மாணவியர்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: ‘அரிசி விலை கிலோவுக்கு 5 ரூபாய் குறைந்துள்ளது’
+writing [N]: ஒன்றியத்தில் புதிய கல்குவாரிகள் துவங்க எதிர்ப்பு! சொக்கனூர் 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 10 min
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-writing [N]: வீடு கட்டும் திட்டத்தில், 208 பேருக்கு ஆணை
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 10 min
+ok gemini/gemini-3-flash-preview (12s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  numbers not found in the article: 100, 250, 300, 400, 800
+  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (18s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  caption needs 5 hashtags (Instagram max), has 6
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (11s)
+attempt 2 gemini/gemini-3-flash-preview: 1 problems
+  caption needs 5 hashtags (Instagram max), has 6
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (11s)
+attempt 2 gemini/gemini-3-flash-preview: 2 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): பொள்ளாச்சி ('இதைத்தொடர்ந்து பொள்ளாச்சி சப்– கலெக்டர் ராமகிருஷ்ணசாமி மற்று')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -38,128 +61,244 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 dead for this round: groq/qwen/qwen3.8-27b
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-dead for this round: groq/qwen/qwen3.8-27b
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-ok groq/qwen/qwen3.8-27b (3s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  reel_script says 'இது கணபதி உடையாம்பாளையம் பார்க் டவுன் 5-வது வீதியில் நடந்து வருகிறது' which is fine, but slides_spec 'வார்டு' and place are consistent; however reel_script says 'அதே இடத்தில் மின்கம்பம்' linking the electric pole to the pipe-burst location, which the article does not explicitly state (article only says 'அங்கு' on the same street, so this is acceptable); main issue: slides_spec 'பிரச்சினைகள்' line 'அதிகாரிகளுக்கு 3 மாதமாக தெரிவித்தனர்' misstates the article, which says officials were informed and 3 months have passed since, not that they were informed for 3 months
-  slides_spec last slide line 'மக்கள் விரைவு கோருகின்றனர்' is ungrammatical/unclear Tamil; the intended meaning is 'people demand quick action'
-  caption 'மக்கள் கோரிக்கை: விரைந்து தீர்வு காண வேண்டும்' and reel_script both attribute the demand to people, which the article does not explicitly attribute to people (it is the writer's appeal to officials)
-  reel_script 'மக்கள் அதிகாரிகளுக்கு இந்தப் பிரச்சனையை 3 மாதங்களுக்கு முன் தெரிவித்தனர்' is a reasonable reading but the 'மக்கள்' subject is an inferred detail not stated in the article
-attempt 1 groq/qwen/qwen3.8-27b: 4 problems
-  fact-check: reel_script says 'இது கணபதி உடையாம்பாளையம் பார்க் டவுன் 5-வது வீதியில் நடந்து வருகிறது' which is fine, but slides_spec 'வார்டு' and place are consistent; however reel_script says 'அதே இடத்தில் மின்கம்பம்' linking the electric pole to the pipe-burst location, which the article does not explicitly state (article only says 'அங்கு' on the same street, so this is acceptable); main issue: slides_spec 'பிரச்சினைகள்' line 'அதிகாரிகளுக்கு 3 மாதமாக தெரிவித்தனர்' misstates the article, which says officials were informed and 3 months have passed since, not that they were informed for 3 months
-  fact-check: slides_spec last slide line 'மக்கள் விரைவு கோருகின்றனர்' is ungrammatical/unclear Tamil; the intended meaning is 'people demand quick action'
-  fact-check: caption 'மக்கள் கோரிக்கை: விரைந்து தீர்வு காண வேண்டும்' and reel_script both attribute the demand to people, which the article does not explicitly attribute to people (it is the writer's appeal to officials)
-  fact-check: reel_script 'மக்கள் அதிகாரிகளுக்கு இந்தப் பிரச்சனையை 3 மாதங்களுக்கு முன் தெரிவித்தனர்' is a reasonable reading but the 'மக்கள்' subject is an inferred detail not stated in the article
+ok gemini/gemini-3-flash-preview (13s)
+attempt 3 gemini/gemini-3-flash-preview: 2 problems
+  numbers not found in the article: 100, 250, 300, 400, 800
+  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 59 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கருமத்தம்பட்டி' and the news itself, e.g. 'கருமத்தம்பட்டி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('கடந்த சில மாதங்களுக்கு முன்பு நெ.10.முத்தூரில், 6 குவாரிகளில'); 100 ('கிணத்துக்கடவு ஒன்றியத்தில் உள்ள சில குவாரிகளில், விதிகளை மீற')
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+free models unavailable: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read t
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The caption says the 26 kg sanna rice bag fell from ₹2300 to ₹2100 under the 'ரூ.5 குறைவு' framing, but the article states the sanna rice price is per bag while the headline/slide claim ₹5 per kg — the draft's 'மொத்த விலையில் கிலோவுக்கு ரூ.5' is consistent with the article, so no issue there; however the reel_script states 'சில்லரை விற்பனையில் கிலோவுக்கு ரூ.3 அல்லது ரூ.4 அதிகம் விற்க வாய்ப்புள்ளது' which the article says as a possibility, acceptable.
+  The reel_script omits the article's statement that the rice price did not rise this month ('இந்த மாதம் அரிசி விலை உயரவில்லை'), which is present in the slides but missing from the reel script.
+  The reel_script says the Andhra/Karnataka paddy increase is 'the reason' the price fell ('காரணம்'), which is a causal framing stated more definitively than the article's 'அதற்கு காரணம்' — the article does attribute the cause to this, so this is consistent; no problem.
+  The caption and slides say the mottа rakam price is 'ரூ.1250, ரூ.1400' from ₹1800, but the article gives these as current prices, and the draft's 'ரூ.1800இலிருந்து ரூ.1250, ரூ.1400ஆக' is a mixing of the two different rice types' prices into one sentence, which conflates the stated old price with two new prices without clarifying the 1250 and 1400 variants.
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The caption says the 26 kg sanna rice bag fell from ₹2300 to ₹2100 under the 'ரூ.5 குறைவு' framing, but the article states the sanna rice price is per bag while the headline/slide claim ₹5 per kg — the draft's 'மொத்த விலையில் கிலோவுக்கு ரூ.5' is consistent with the article, so no issue there; however the reel_script states 'சில்லரை விற்பனையில் கிலோவுக்கு ரூ.3 அல்லது ரூ.4 அதிகம் விற்க வாய்ப்புள்ளது' which the article says as a possibility, acceptable.
+  fact-check: The reel_script omits the article's statement that the rice price did not rise this month ('இந்த மாதம் அரிசி விலை உயரவில்லை'), which is present in the slides but missing from the reel script.
+  fact-check: The reel_script says the Andhra/Karnataka paddy increase is 'the reason' the price fell ('காரணம்'), which is a causal framing stated more definitively than the article's 'அதற்கு காரணம்' — the article does attribute the cause to this, so this is consistent; no problem.
+  fact-check: The caption and slides say the mottа rakam price is 'ரூ.1250, ரூ.1400' from ₹1800, but the article gives these as current prices, and the draft's 'ரூ.1800இலிருந்து ரூ.1250, ரூ.1400ஆக' is a mixing of the two different rice types' prices into one sentence, which conflates the stated old price with two new prices without clarifying the 1250 and 1400 variants.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): பொள்ளாச்சி ('பொள்ளாச்சி அடுத்துள்ள, மணக்கடவு வாணவராயர் வேளாண் கல்லூரியை ச')
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  reel_script says the Mota rice was sold at ₹1800 and now at ₹1250 and ₹1400 as 'அரிசி' without the 26 kg sack unit, while the article states these are per-sack (சிப்பம்) prices; slides_spec correctly says 'சிப்பம்' but reel_script and caption omit it, leaving the unit unclear
+  slides_spec states the ₹2300 to ₹2100 Sanna rice change without mention that the 26 kg sack is the unit in the caption; minor, but reel_script says '26 கிலோ சிப்பம்' only for the first item, so the ₹1800 Mota price comparison lacks the stated unit
+  caption says 'மோட்டா ரக அரிசி ₹1800க்கு விற்கப்பட்டது' without specifying that the price was per 26 kg sack, which is a mismatch with the article's wording
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: reel_script says the Mota rice was sold at ₹1800 and now at ₹1250 and ₹1400 as 'அரிசி' without the 26 kg sack unit, while the article states these are per-sack (சிப்பம்) prices; slides_spec correctly says 'சிப்பம்' but reel_script and caption omit it, leaving the unit unclear
+  fact-check: slides_spec states the ₹2300 to ₹2100 Sanna rice change without mention that the 26 kg sack is the unit in the caption; minor, but reel_script says '26 கிலோ சிப்பம்' only for the first item, so the ₹1800 Mota price comparison lacks the stated unit
+  fact-check: caption says 'மோட்டா ரக அரிசி ₹1800க்கு விற்கப்பட்டது' without specifying that the price was per 26 kg sack, which is a mismatch with the article's wording
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 92 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('கடந்த சில மாதங்களுக்கு முன்பு நெ.10.முத்தூரில், 6 குவாரிகளில'); 6 ('கடந்த சில மாதங்களுக்கு முன்பு நெ.10.முத்தூரில், 6 குவாரிகளில'); 6 ('இதைத்தொடர்ந்து பொள்ளாச்சி சப்– கலெக்டர் ராமகிருஷ்ணசாமி மற்று'); பொள்ளாச்சி ('இதைத்தொடர்ந்து பொள்ளாச்சி சப்– கலெக்டர் ராமகிருஷ்ணசாமி மற்று')
+hl1 shortened at a natural break: 'கிணத்துக்கடவில் புதிய குவாரிக்கு எதிர்ப்பு' -> 'கிணத்துக்கடவில் குவாரிக்கு எதிர்ப்பு'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The article says the pipe 'has been damaged' (சேதம் அடைந்து உள்ளது) and that officials were informed, but the reel_script and caption add 'பலமுறை' (many times) in slides_spec, which overstates the article's single notification, which the article does not quantify.
-  The article does not say the pipe is 'drinking water pipe' only; the draft calls it 'குடிநீர் குழாய்', which matches, but the caption's English line 'Periyanaickenpalayam water pipe damaged, water wasted' is not a Tamil claim and is acceptable; however the reel_script's 'கழிவுநீர் கால்வாயில் கலந்து வீணாகி வருகிறது' places the water in the sewage canal, which matches the article.
-  The article is an appeal from residents/complainants, but the reel_script's phrasing 'அதிகாரிகள் உடனடியாக நடவடிக்கை எடுக்க வேண்டும்' adds 'உடனடியாக' (immediately), a word not present in the article.
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The article says the pipe 'has been damaged' (சேதம் அடைந்து உள்ளது) and that officials were informed, but the reel_script and caption add 'பலமுறை' (many times) in slides_spec, which overstates the article's single notification, which the article does not quantify.
-  fact-check: The article does not say the pipe is 'drinking water pipe' only; the draft calls it 'குடிநீர் குழாய்', which matches, but the caption's English line 'Periyanaickenpalayam water pipe damaged, water wasted' is not a Tamil claim and is acceptable; however the reel_script's 'கழிவுநீர் கால்வாயில் கலந்து வீணாகி வருகிறது' places the water in the sewage canal, which matches the article.
-  fact-check: The article is an appeal from residents/complainants, but the reel_script's phrasing 'அதிகாரிகள் உடனடியாக நடவடிக்கை எடுக்க வேண்டும்' adds 'உடனடியாக' (immediately), a word not present in the article.
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  reel_script says 'கருமத்தம்பட்டியில்' (in Karumathampatti) as the location of the work orders, but the article places the event at Kaniyur panchayat's Thanneer Pandhal government school; Karumathampatti is only the dateline.
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: reel_script says 'கருமத்தம்பட்டியில்' (in Karumathampatti) as the location of the work orders, but the article places the event at Kaniyur panchayat's Thanneer Pandhal government school; Karumathampatti is only the dateline.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
-real photo: vision check out of free quota
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 53 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  slides_spec line 'வேளாண் அதிகாரிகள் இதன் பயனை விளக்கினர' is ungrammatical/truncated (missing ending), so its meaning is unclear
+  Caption states the paddy planting took place in A.K. Pudur village, which matches the article, but the reel_script and slides say the planting was at A.K. Pudur only in one place and the headline/reel_script omit that the field work is under the 'Gram Thangal' program in Madathukulam — no factual error there
+  slides_spec line 'ஏ.கே. புதூர் கிராமத்தில் நடந்தது' is fine, but the caption's 'ஏ.கே. புதூர் கிராமத்தில்' places the event in the village while the headline says only 'மடத்துக்குளம் அருகே' — no conflict
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: slides_spec line 'வேளாண் அதிகாரிகள் இதன் பயனை விளக்கினர' is ungrammatical/truncated (missing ending), so its meaning is unclear
+  fact-check: Caption states the paddy planting took place in A.K. Pudur village, which matches the article, but the reel_script and slides say the planting was at A.K. Pudur only in one place and the headline/reel_script omit that the field work is under the 'Gram Thangal' program in Madathukulam — no factual error there
+  fact-check: slides_spec line 'ஏ.கே. புதூர் கிராமத்தில் நடந்தது' is fine, but the caption's 'ஏ.கே. புதூர் கிராமத்தில்' places the event in the village while the headline says only 'மடத்துக்குளம் அருகே' — no conflict
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:ge
+real photo: vision check out of free quota
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Villagers oppose new stone quarries in K'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-1438","first":"RN-1009"}
+posting job started at once
+writing [N]: வெற்றி திறன் பயிற்சி திட்டம் விண்ணப்பிக்க அழைப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+claude rewrite 1 anthropic/claude-haiku-5-5: 6 problems
+  reel_script has English words (candidate, gov, in, skillwallet) - the voice cannot read them; write them in Tamil letters
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('தகுதியுள்ள மனுதாரர்களுக்கு 6,000 முதல் 12 ஆயிரம் ரூபாய் வரை ')
+  known issue english_in_voice: voice script has English words the voice skips (candidate, gov, in, skillwallet) - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): கருமத்தம்பட்டி ('கருமத்தம்பட்டி: தமிழக அரசு சார்பில் வீடில்லா ஏழை மக்களுக்கு,')
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('தகுதியுள்ள மனுதாரர்களுக்கு 6,000 முதல் 12 ஆயிரம் ரூபாய் வரை ')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  reel_script has English words (candidate, gov, in, skillwallet) - the voice cannot read them; write them in Tamil letters
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'பெரியநாயக்கன்பாளையம்' and the news itself, e.g. 'பெரியநாயக்கன்பாளையம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  known issue english_in_voice: voice script has English words the voice skips (candidate, gov, in, skillwallet) - rewrite so it does not happen again
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-images made: 2 for 'Drinking water wasted for 3 months on Pa'
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-1155","first":"RN-1005"}
-posting job started at once
+images made: 2 for 'Agriculture college students do paddy tr'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-1439","first":"RN-1010"}
+real photo: no picture on the source page -> AI pictures
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Rice prices in Coimbatore drop by ₹5 per'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-1439","first":"RN-1011"}
+writing [N]: வெளிமாநிலங்களில் பனிப்பொழிவால் பொள்ளாச்சி இளநீர் விலை சரிவு 
+writing [N]: சபரிமலை சீசனையொட்டி வாழைத்தார் விற்பனை அதிகரிப்பு - Dinakara
+real photo: no picture on the source page -> AI pictures
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Vetri skill training: applications open '
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 72 words; need 84-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('இதில், 1 கிலோ செவ்வாழை ரூ.65 வரையிலும், பூவந்தார் ரூ.35வரையி')
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 86 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('இதனால், பண்ணை விலை தொடர்ந்து சரிந்துள்ளது.பொள்ளாச்சி மற்றும்')
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-1439","first":"RN-1012"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 81 words; need 84-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  reel_script says 'பொள்ளாச்சியில் ஒரு இளநீர் விலை ரூ.38க்கும் கீழ் சரிந்துள்ளது' — the article says the farm price fell to ₹35–38, i.e., at or below ₹38, not strictly 'below ₹38' as a fixed value; the 'கீழ்' wording overstates the article's range slightly (also repeated in slides_spec hl2 and caption).
+  reel_script says 'ஒரு மாதத்திற்கு முன்பு தோட்டங்களில் ஒரு இளநீர் ரூ.48 வரை விலை போனது' and the caption says '1 மாதம் முன் ரூ.48 வரை விற்ற' — the article says ₹48 was the direct farm price a month earlier, which is consistent, but the caption's 'ஒரே மாதத்தில் ரூ.10 வரை குறைந்துள்ளது' attaches the drop to the wrong comparison in one sentence mixing two facts (price range now and the monthly drop) in the same sentence structure, making the statement unclear.
+  reel_script says 'அக்டோபர் மாத இறுதிவரை தினமும் 2 லட்சம் வரை இளநீர் கனரக வாகனங்கள் மூலம் அனுப்பப்பட்டது' — the article says the 2 lakh-a-day shipments happened this year and continued until end of October, but the reel's sentence merges the monsoon cause and the shipment volume so the timing claim is partly reconstructed rather than stated.
+  reel_script's 'ஆந்திரா, கர்நாடகா, மகாராஷ்டிரா, டில்லி' list is attributed to 'தொடரும் பனிப்பொழிவால் இளநீர் அனுப்புவது குறைந்துள்ளது' — the article ties the decrease to the snowfall in those states, which matches, but the caption's phrase 'பனிப்பொழிவு அதிகரித்ததால்' omits that the decline was attributed to the farmers' explanation of multiple factors including rainfall in Tamil Nadu districts, which the reel drops entirely.
+  reel_script omits the rainfall cause mentioned by farmers ('தமிழகத்தின் சில மாவட்டங்களில் பரவலான மழையால், பொள்ளாச்சியிலிருந்து இளநீர் அனுப்பும் பணி கடந்த சில வாரமாக குறைந்தது') — an important cause present in the article but only partially reflected in the caption, not the reel_script.
+  The caption's line 'இந்நிலை சில வாரங்கள் தொடரலாம்' is a reasonable paraphrase of 'சிலவாரத்திற்கு தொடர்ந்திருக்கும்', but the caption's 'கடந்த சில வாரங்களாக இளநீர் அனுப்பும் பணி குறைந்தது' is attributed to rain in the same bullet as a general cause, merging the two causes into one sentence.
+claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: reel_script says 'பொள்ளாச்சியில் ஒரு இளநீர் விலை ரூ.38க்கும் கீழ் சரிந்துள்ளது' — the article says the farm price fell to ₹35–38, i.e., at or below ₹38, not strictly 'below ₹38' as a fixed value; the 'கீழ்' wording overstates the article's range slightly (also repeated in slides_spec hl2 and caption).
+  fact-check: reel_script says 'ஒரு மாதத்திற்கு முன்பு தோட்டங்களில் ஒரு இளநீர் ரூ.48 வரை விலை போனது' and the caption says '1 மாதம் முன் ரூ.48 வரை விற்ற' — the article says ₹48 was the direct farm price a month earlier, which is consistent, but the caption's 'ஒரே மாதத்தில் ரூ.10 வரை குறைந்துள்ளது' attaches the drop to the wrong comparison in one sentence mixing two facts (price range now and the monthly drop) in the same sentence structure, making the statement unclear.
+  fact-check: reel_script says 'அக்டோபர் மாத இறுதிவரை தினமும் 2 லட்சம் வரை இளநீர் கனரக வாகனங்கள் மூலம் அனுப்பப்பட்டது' — the article says the 2 lakh-a-day shipments happened this year and continued until end of October, but the reel's sentence merges the monsoon cause and the shipment volume so the timing claim is partly reconstructed rather than stated.
+  fact-check: reel_script's 'ஆந்திரா, கர்நாடகா, மகாராஷ்டிரா, டில்லி' list is attributed to 'தொடரும் பனிப்பொழிவால் இளநீர் அனுப்புவது குறைந்துள்ளது' — the article ties the decrease to the snowfall in those states, which matches, but the caption's phrase 'பனிப்பொழிவு அதிகரித்ததால்' omits that the decline was attributed to the farmers' explanation of multiple factors including rainfall in Tamil Nadu districts, which the reel drops entirely.
+  fact-check: reel_script omits the rainfall cause mentioned by farmers ('தமிழகத்தின் சில மாவட்டங்களில் பரவலான மழையால், பொள்ளாச்சியிலிருந்து இளநீர் அனுப்பும் பணி கடந்த சில வாரமாக குறைந்தது') — an important cause present in the article but only partially reflected in the caption, not the reel_script.
+  fact-check: The caption's line 'இந்நிலை சில வாரங்கள் தொடரலாம்' is a reasonable paraphrase of 'சிலவாரத்திற்கு தொடர்ந்திருக்கும்', but the caption's 'கடந்த சில வாரங்களாக இளநீர் அனுப்பும் பணி குறைந்தது' is attributed to rain in the same bullet as a general cause, merging the two causes into one sentence.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 77 words; need 84-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('இதில், 1 கிலோ செவ்வாழை ரூ.65 வரையிலும், பூவந்தார் ரூ.35வரையி')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+real photo: vision check resting (free quota busy)
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): ஆனைமலை ('இதனால், பண்ணை விலை தொடர்ந்து சரிந்துள்ளது.பொள்ளாச்சி மற்றும்'); ஆனைமலை ('அதுபோல், தமிழகத்தின் பல்வேறு மாவட்டங்களில் மட்டுமின்றி, வடமா')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Banana bunch prices rise at Pollachi Gan'
+bridge: 200 <!DOCTYPE html><html><head><script nonce="le1WRd8OhUxx_c7Mh-w8sw">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-1440","first":"RN-1013"}
 real photo: vision check resting (free quota busy)
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Atthikadavu drinking water pipe damaged '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-1156","first":"RN-1006"}
-real photo: no picture on the source page -> AI pictures
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 1 for 'Vetri Veedu scheme: 208 beneficiaries ge'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-1156","first":"RN-1007"}
+images made: 2 for 'Pollachi tender coconut farm price falls'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-1440","first":"RN-1014"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://pukaarpetti.dailythanthi.com/water/news-69107
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/208-people-have-been-given-orders-for-the-construction-of-houses/4396504
-manual link added: https://pukaarpetti.dailythanthi.com/water/news-69109
-candidate filter: collected=3
-to write: 3 Coimbatore district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Coimbatore; time left 79 min
-try (N) manual=True: https://pukaarpetti.dailythanthi.com/water/news-69109
+manual link added: https://www.dinakaran.com/news/tender-coconuts-pollachi-snowfall
+manual link added: https://www.dinakaran.com/news/increase-banana-bunches-sabarimala-season
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/call-to-apply-for-success-skills-training-program/4396524
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/chokanur-villagers-protest-against-new-kalkuvari-in-the-union/4396133
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/the-price-of-rice-has-come-down-by-rs-5-per-kg/4396531
+manual link added: https://www.dinamalar.com/news/kalvimalar-news/agricultural-students-engage-in-paddy-transplantation/84207
+candidate filter: collected=6
+to write: 6 Coimbatore district candidates (max 6 stories)
+round: top 6 of 6 candidates
+candidates waiting: 6 Coimbatore; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/kalvimalar-news/agricultural-
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://pukaarpetti.dailythanthi.com/water/news-69107
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Coimbatore district stories (target 3), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+try (N) manual=True: https://www.dinakaran.com/news/increase-banana-bunches-sabar
+try (N) manual=True: https://www.dinakaran.com/news/tender-coconuts-pollachi-snow
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 12})
+candidate loop ended: left 0, tried={'N': 6}, done={'N': 6}, time left 73 min
+filed: 6 Coimbatore district stories (target 6), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":1} 
-stories: 3
+All News sheet: {"ok":true,"added":3,"updated":3} 
+stories: 6
