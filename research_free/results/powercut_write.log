@@ -8547,3 +8547,108 @@ filed: 2 Coimbatore district stories (target 2), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":2,"updated":0} 
 stories: 2
+writing [N]: டிச.10 ல் மின்தடை: கோயம்புத்தூர்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (16s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  reel_script has 168 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (14s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  Location error in slides_spec: 'loc' is listed as 'பீளமேடு, கோவை' (Peelamedu, Coimbatore), but the article title and context specify 'கோயம்புத்தூர்' (Coimbatore), not 'கோவை' (Coimbatore/Kovai is a different city, though Peelamedu is in Coimbatore, the specific city name in the article is Coimbatore, and 'Kovai' is incorrect for this location).
+  Missing cause in article vs draft: The draft claims the power cut is due to 'மாதாந்திரப் பராமரிப்புப் பணிகள்' (monthly maintenance work), but the article does not mention the cause of the power cut, only the time and areas.
+attempt 2 gemini/gemini-3-flash-preview: 2 problems
+  fact-check: Location error in slides_spec: 'loc' is listed as 'பீளமேடு, கோவை' (Peelamedu, Coimbatore), but the article title and context specify 'கோயம்புத்தூர்' (Coimbatore), not 'கோவை' (Coimbatore/Kovai is a different city, though Peelamedu is in Coimbatore, the specific city name in the article is Coimbatore, and 'Kovai' is incorrect for this location).
+  fact-check: Missing cause in article vs draft: The draft claims the power cut is due to 'மாதாந்திரப் பராமரிப்புப் பணிகள்' (monthly maintenance work), but the article does not mention the cause of the power cut, only the time and areas.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  reel_script has English words (caption) - the voice cannot read them; write them in Tamil letters
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  numbers not found in the article: 40
+  known issue english_in_voice: voice script has English words the voice skips (caption) - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (4s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  reel_script says the power cut is on December 10 but the article gives the date as 'டிச.10' (Dec 10); this matches, so no issue there
+  reel_script states 'இதையடுத்து ... புலியகுளம், பாரதிபுரம், பங்கஜா மில் ஆகிய பகுதிகளிலும் மின்தடை இருக்கும்' and 'ராஜாஜி நகர், ராஜீவ்காந்தி நகர், ஸ்ரீபதி நகர், கள்ளிமடை ... ஆகிய இடங்களிலும் மின்சாரம் நிறுத்தப்படும்' which are all in the article list, so these are fine
+  reel_script omits the 'அத்திப்பாளையம் பிரிவு' and most of the other listed areas (e.g., பி.எஸ்.ஜி. மருத்துவமனை, நேரு வீதி, அண்ணா நகர, etc.); the wording 'உள்ளிட்ட பல பகுதிகள்' implies a partial list rather than the full list of affected areas, which is a claim not in the article
+  slides_spec 'எந்தப் பகுதிகள்?' slide says 'ராமநாதபுரம், திருவள்ளுவர் நகர் உள்ளிட்ட பல பகுதிகள்' and 'பட்டியல்' slide lists only a subset of the article's areas, so the slides present an incomplete list as if complete
+  reel_script says 'பீளமேடு பகுதியில் ... மின்தடை அமலுக்கு வரவுள்ளது' and slide says 'பீளமேடு துணை மின்நிலையப் பகுதி' — consistent with article, no issue
+  reel_script 'மின்விநியோகம் இல்லாமல் இருக்கும்' is an accurate paraphrase of a power cut, no issue
+proofread rejected (6 problems)
+  fact-check: reel_script says the power cut is on December 10 but the article gives the date as 'டிச.10' (Dec 10); this matches, so no issue there
+  fact-check: reel_script states 'இதையடுத்து ... புலியகுளம், பாரதிபுரம், பங்கஜா மில் ஆகிய பகுதிகளிலும் மின்தடை இருக்கும்' and 'ராஜாஜி நகர், ராஜீவ்காந்தி நகர், ஸ்ரீபதி நகர், கள்ளிமடை ... ஆகிய இடங்களிலும் மின்சாரம் நிறுத்தப்படும்' which are all in the article list, so these are fine
+  fact-check: reel_script omits the 'அத்திப்பாளையம் பிரிவு' and most of the other listed areas (e.g., பி.எஸ்.ஜி. மருத்துவமனை, நேரு வீதி, அண்ணா நகர, etc.); the wording 'உள்ளிட்ட பல பகுதிகள்' implies a partial list rather than the full list of affected areas, which is a claim not in the article
+  fact-check: slides_spec 'எந்தப் பகுதிகள்?' slide says 'ராமநாதபுரம், திருவள்ளுவர் நகர் உள்ளிட்ட பல பகுதிகள்' and 'பட்டியல்' slide lists only a subset of the article's areas, so the slides present an incomplete list as if complete
+  fact-check: reel_script says 'பீளமேடு பகுதியில் ... மின்தடை அமலுக்கு வரவுள்ளது' and slide says 'பீளமேடு துணை மின்நிலையப் பகுதி' — consistent with article, no issue
+  fact-check: reel_script 'மின்விநியோகம் இல்லாமல் இருக்கும்' is an accurate paraphrase of a power cut, no issue
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+real photo: no picture on the source page -> AI pictures
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 45 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 45 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Power cut in Coimbatore on 10 December f'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-1722","first":"RN-1040"}
+posting job started at once
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/tomorrow-barrier-coimbatore/4397709
+candidate filter: collected=1
+to write: 1 Coimbatore district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Coimbatore; time left 39 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+posting job started at once
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 36 min
+filed: 1 Coimbatore district stories (target 1), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":1,"updated":0} 
+stories: 1
