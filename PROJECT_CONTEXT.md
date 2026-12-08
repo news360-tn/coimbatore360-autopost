@@ -85,34 +85,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-07 | `196a92f` | YouTube: a page whose Google login is refused for good is switched off (no retries) until new keys; Tirupur off |
-| 2026-12-07 | `76f0eb0` | pick: written and posted |
-| 2026-12-07 | `834c302` | pick: picked news saved |
-| 2026-12-07 | `a71426f` | pick: picked news saved |
-| 2026-12-07 | `4d06e59` | pick: list sent |
-| 2026-12-07 | `1606711` | YouTube check: manual 'youtube_now' run uploads the top news now, also outside upload hours |
-| 2026-12-07 | `1e28480` | pick: written and posted |
-| 2026-12-07 | `0ca95e7` | pick: picked news saved |
-| 2026-12-07 | `f68f49f` | pick: picked news saved |
-| 2026-12-07 | `ec45539` | pick: list sent |
-| 2026-12-07 | `8ebd5ad` | stories shared / Instagram pause |
-| 2026-12-07 | `edfca7d` | pick: written and posted |
-| 2026-12-07 | `0d66d56` | stories shared / Instagram pause |
-| 2026-12-07 | `56c3d62` | YouTube: on again - 7 a day (5 news + rasipalan + gold rate), power cut always |
-| 2026-12-07 | `0ec5754` | facebook RN-1015 |
-| 2026-12-07 | `ce90191` | posted RN-1015 |
-| 2026-12-07 | `119aab6` | facebook RN-1008 |
-| 2026-12-07 | `682f4ac` | posted RN-1008 |
-| 2026-12-07 | `3a3b3b5` | stories shared / Instagram pause |
-| 2026-12-07 | `4108629` | facebook RN-1020 |
-| 2026-12-07 | `d02fb56` | posted RN-1020 |
-| 2026-12-07 | `9c7b89c` | stories shared / Instagram pause |
-| 2026-12-07 | `ee37ac8` | facebook RN-1003 |
-| 2026-12-07 | `c151efe` | posted RN-1003 |
-| 2026-12-07 | `db62c8a` | stories shared / Instagram pause |
-| 2026-12-07 | `1f1505e` | pick: picked news saved |
-| 2026-12-07 | `f4df668` | pick: picked news saved |
-| 2026-12-07 | `5ababda` | pick: list sent |
-| 2026-12-07 | `1e8ed37` | stories shared / Instagram pause |
-| 2026-12-07 | `127bdf5` | stories shared / Instagram pause |
+| 2026-12-08 | `024eb29` | Instagram / Facebook posting: Meta AI info label (is_ai_generated) set at posting time; never stops a post |
+| 2026-12-08 | `4145fde` | facebook RN-1026 |
+| 2026-12-08 | `4e1bb75` | posted RN-1026 |
+| 2026-12-08 | `60fb3ba` | history posted |
+| 2026-12-08 | `9fe26b2` | stories shared / Instagram pause |
+| 2026-12-08 | `0de1917` | rasipalan posted |
+| 2026-12-08 | `abc53e9` | pick: picked news saved |
+| 2026-12-08 | `468c5f5` | pick: picked news saved |
+| 2026-12-08 | `17aa11b` | pick: list sent |
+| 2026-12-08 | `162227f` | facebook RN-1021 |
+| 2026-12-08 | `159c6e7` | posted RN-1021 |
+| 2026-12-08 | `0d86a17` | stories shared / Instagram pause |
+| 2026-12-08 | `a99d497` | stories shared / Instagram pause |
+| 2026-12-08 | `6860ca4` | stories shared / Instagram pause |
+| 2026-12-08 | `0c3f84c` | stories shared / Instagram pause |
+| 2026-12-07 | `57bf248` | powercut: notices written |
+| 2026-12-07 | `682fbf6` | stories shared / Instagram pause |
+| 2026-12-07 | `463e695` | stories shared / Instagram pause |
+| 2026-12-07 | `91439e4` | powercut: notices written |
+| 2026-12-07 | `8dbbdc3` | stories shared / Instagram pause |
+| 2026-12-07 | `0ed5676` | pick: written and posted |
+| 2026-12-07 | `e43de6c` | pick: list sent |
+| 2026-12-07 | `ec8171d` | stories shared / Instagram pause |
+| 2026-12-07 | `6271ae8` | stories shared / Instagram pause |
+| 2026-12-07 | `0ac4f3f` | stories shared / Instagram pause |
+| 2026-12-07 | `d2ff4dc` | stories shared / Instagram pause |
+| 2026-12-07 | `81f44ed` | stories shared / Instagram pause |
+| 2026-12-07 | `4180134` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-07 | `3b785b6` | stories shared / Instagram pause |
+| 2026-12-07 | `e54ed27` | facebook RN-1022 |
 <!-- recent-changes:end -->
