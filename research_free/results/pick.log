@@ -1,98 +1,109 @@
-04:26:44 round 2026-12-08_04: news published 08 Dec 00:31 -> 08 Dec 04:26 (தினமலர், தினமணி, தினகரன், தினத்தந்தி, மாலைமலர், இந்து தமிழ், பாலிமர், விகடன், ஏபிபி நாடு, நியூஸ்18 தமிழ், இந்தியன் எக்ஸ்பிரஸ் தமிழ், புதிய தலைமுறை, தந்தி டிவி, சமயம் தமிழ் - Coimbatore)
-04:26:44    + news published since 07 Dec 04:26 that no earlier round found (listed / indexed late) - never one already listed or posted
-04:26:44 insights 2026-12-08T04:26+05:30 (903 reels): topic weights {'education': -0.47, 'civic': -0.13, 'jobs': -0.48, 'power_cut': 1.07, 'sports_culture': -0.4, 'politics': -0.44, 'crime': 1.23, 'weather': 0.06, 'accident': 0.81, 'poultry_agri': -0.19, 'temple': -0.16}; best openings ['🚨 கோவையில் அரசுப் பள்ளி மாணவிகளுக்கு பாலியல் தொல்லை: ஆசிரியர் கைது', '🚔 தொண்டாமுத்தூரில் 58 டபென்டடால் மாத்திரைகளுடன் வாலிபர் கைது']
-bridge 'recent' did not answer (try 1 of 3): HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=120)
-bridge 'recent' did not answer (try 2 of 3): HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=120)
-bridge 'recent' did not answer (try 3 of 3): HTTPSConnectionPool(host='script.googleusercontent.com', port=443): Read timed out. (read timeout=120)
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 540, in _make_request
-    response = conn.getresponse()
-               ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 638, in getresponse
-    httplib_response = super().getresponse()
-                       ^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 1443, in getresponse
-    response.begin()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 337, in begin
-    version, status, reason = self._read_status()
-                              ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 298, in _read_status
-    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/socket.py", line 718, in readinto
-    return self._sock.recv_into(b)
-           ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1327, in recv_into
-    return self.read(nbytes, buffer)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1179, in read
-    return self._sslobj.read(len, buffer)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-TimeoutError: The read operation timed out
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 696, in send
-    resp = conn.urlopen(
-           ^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 847, in urlopen
-    retries = retries.increment(
-              ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 510, in increment
-    raise reraise(type(error), error, _stacktrace)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/util.py", line 39, in reraise
-    raise value
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 793, in urlopen
-    response = self._make_request(
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 542, in _make_request
-    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
-    raise ReadTimeoutError(
-urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='script.googleusercontent.com', port=443): Read timed out. (read timeout=120)
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/coimbatore360-autopost/coimbatore360-autopost/research_free/pick.py", line 1014, in <module>
-    cmd_collect()
-  File "/home/runner/work/coimbatore360-autopost/coimbatore360-autopost/research_free/pick.py", line 569, in cmd_collect
-    recent = recent_rows()
-             ^^^^^^^^^^^^^
-  File "/home/runner/work/coimbatore360-autopost/coimbatore360-autopost/research_free/pick.py", line 548, in recent_rows
-    rr = bridge_get("recent")
-         ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/coimbatore360-autopost/coimbatore360-autopost/research_free/pick.py", line 532, in bridge_get
-    return collect.bridge(action, **kw)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/coimbatore360-autopost/coimbatore360-autopost/research_free/collect.py", line 147, in bridge
-    raise last
-  File "/home/runner/work/coimbatore360-autopost/coimbatore360-autopost/research_free/collect.py", line 140, in bridge
-    r = requests.get(BRIDGE_URL, params={"action": action, "key": BRIDGE_KEY, **kw}, timeout=120)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 87, in get
-    return request("get", url, params=params, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 71, in request
-    return session.request(method=method, url=url, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 651, in request
-    resp = self.send(prep, **send_kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 805, in send
-    history = [resp for resp in gen]
-              ^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 805, in <listcomp>
-    history = [resp for resp in gen]
-              ^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 292, in resolve_redirects
-    resp = self.send(
-           ^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 784, in send
-    r = adapter.send(request, **kwargs)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 742, in send
-    raise ReadTimeout(e, request=request)
-requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='script.googleusercontent.com', port=443): Read timed out. (read timeout=120)
+06:37:05 round 2026-12-08_06: news published 08 Dec 00:31 -> 08 Dec 06:37 (தினமலர், தினமணி, தினகரன், தினத்தந்தி, மாலைமலர், இந்து தமிழ், பாலிமர், விகடன், ஏபிபி நாடு, நியூஸ்18 தமிழ், இந்தியன் எக்ஸ்பிரஸ் தமிழ், புதிய தலைமுறை, தந்தி டிவி, சமயம் தமிழ் - Coimbatore)
+06:37:05    + news published since 07 Dec 06:37 that no earlier round found (listed / indexed late) - never one already listed or posted
+06:37:05 insights 2026-12-08T06:37+05:30 (904 reels): topic weights {'education': -0.47, 'civic': -0.14, 'jobs': -0.48, 'power_cut': 1.05, 'sports_culture': -0.4, 'politics': -0.44, 'crime': 1.22, 'weather': 0.05, 'accident': 0.79, 'poultry_agri': -0.2, 'temple': -0.16}; best openings ['🚨 கோவையில் அரசுப் பள்ளி மாணவிகளுக்கு பாலியல் தொல்லை: ஆசிரியர் கைது', '🚨 கோவையில் ரூ.1 கோடி பறிப்பு வழக்கில் மேலும் இருவருக்கு தொடர்பு']
+06:38:57 open search 'கோவை' (from_google): 65 links from our outlets
+06:38:57 town searches (பொள்ளாச்சி, மேட்டுப்பாளையம், சூலூர் (+Google), அன்னூர் (+Google), வால்பாறை, கிணத்துக்கடவு, மதுக்கரை, பேரூர்): 20 links from our outlets
+06:38:57 search links: 40 Google links decoded, 0 not decoded, 98 known from an earlier round, 26 left for the next round, 24 of another district by their headline (not opened)
+06:38:57 108 links on the two papers' Coimbatore pages
+06:39:43 skipped: not Coimbatore district=36, published before this window=27, checked in an earlier round=4, same event already posted=2, only a headline=2, already posted=2, state-wide / other district=1
+06:39:43    drop [published before this window] [2026-11-30T02:39] கோவையில் இளைஞர் கொலை: நீதிமன்ற ஊழியர்கள் 2 பேர் கைது | hindutamil.in/news/crime/you...r-in-coimbatore-2-court-staff-arrested
+06:39:43    drop [not Coimbatore district] காரைக்கால் ரயில் பகுதியாக ரத்து | dinamani.com/all-editions/ed...c/07/காரைக்கால்-ரயில்-பகுதியாக-ரத்து-4
+06:39:43    drop [not Coimbatore district] தண்ணீர் டேங்கர் டிராக்டர் பழுதாகி நின்றதால் போக்குவரத்து பாத | dinamalar.com/news/tamil-nad...s-water-tanker-tractor-collide/4397584
+06:39:43    drop [not Coimbatore district] துப்பாக்கிகளுடன் சிக்கிய நடிகை: பயங்கரவாதிகளுடன் தொடர்பா? | dinamalar.com/news/premium-n...ith-guns-related-to-terrorists/4397571
+06:39:43    drop [not Coimbatore district] மஹிந்திரா, அசோக் லேலண்ட் வாகனங்கள் விலை உயா்வு! | dinamani.com/trade/2026/Dec/...or-mahindra-and-ashok-leyland-vehicles
+06:39:43    drop [not Coimbatore district] சிறுமியை ஆபாசமாக படம் எடுத்த வழக்கில் வாலிபர் கைது | dinamalar.com/news/tamil-nad...scene-picture-of-girl-arrested/4397544
+06:39:43    drop [not Coimbatore district] கலெக்டர் அலுவலகத்தில் முன்னாள் படைவீரர் தேநீர் உபசரிப்பு நிக | dinakaran.com/district/trichy-081226-1
+06:39:43    drop [not Coimbatore district] அட்லெடிகோ மாட்ரிட்டை வென்றது ரியல் பெட்டிஸ்! | dinamani.com/sports/sports-n...026/Dec/07/betis-win-classic-in-madrid
+06:39:43    drop [not Coimbatore district] படைவீரர் கொடி நாள் நிதி - Dinakaran | dinakaran.com/district/thanjavur-081226-1
+06:39:43    drop [not Coimbatore district] குழந்தை பிறந்த மருத்துவமனையில் மட்டும் தங்க மோதிரம் வழங்க நட | dinakaran.com/district/pudukottai/pudukkottai-081226-2
+06:39:43    drop [not Coimbatore district] கருகிய பயிரில் இரைதேடும் மாடுகள் மெளண்ட் சீயோன் பள்ளியில் மக | dinakaran.com/district/pudukottai/pudukkottai-081226-1
+06:39:43    drop [not Coimbatore district] நிர்ணயிக்கப்பட்ட இலக்கை விட கூடுதலாக கொடிநாள் நிதி வசூலித்து | dinakaran.com/district/perambalur/perambalur-081226-2
+06:39:43    drop [not Coimbatore district] கீழப்பழுவூரில் இன்று மின் விநியோகம் நிறுத்தம் | dinakaran.com/district/ariyalur/ariyalur-081226-3/amp
+06:39:43    drop [not Coimbatore district] தொழிலாளி கொலை வழக்கில் மேலும் ஒருவா் கைது | dinamani.com/all-editions/ed...D-%E0%AE%95%E0%AF%88%E0%AE%A4%E0%AF%81
+06:39:43    drop [not Coimbatore district] கெட்டிசெவியூா் பகுதியில் குட்கா விற்பனை செய்தவா் கைது | dinamani.com/all-editions/ed...D-%E0%AE%95%E0%AF%88%E0%AE%A4%E0%AF%81
+06:39:43    drop [not Coimbatore district] காவலா்கள் மீதான அவதூறு புகாரை தள்ளுபடி செய்த உத்தரவு ரத்து | dinamani.com/all-editions/ed...B0%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81
+06:39:43    drop [not Coimbatore district] மிளகாய் பொடி தூவி நகைப் பறிப்பு: 4 போ் கைது | dinamani.com/all-editions/ed...D-%E0%AE%95%E0%AF%88%E0%AE%A4%E0%AF%81
+06:39:43    drop [not Coimbatore district] அனல் மின் திட்டங்கள், மின் கொள்முதலில் முறைகேடு மின்வாரியத்த | dinakaran.com/news/chief-secretary-inquiry-electricity-procurement
+06:39:43    drop [not Coimbatore district] பயிர்க்கடன் தள்ளுபடி சலுகைகளை பெற நாளை மறுநாள் கடைசி நாள் -  | dinakaran.com/news/tamilnadu_news/tomorrow-last-day-crop-loan
+06:39:43    drop [not Coimbatore district] குடிநீா் பிரச்னை: காலிக் குடங்களுடன் ஆட்சியா் அலுவலகத்தில் த | dinamani.com/all-editions/ed...A3%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D
+06:39:43    drop [not Coimbatore district] சூளை உரிமையாளரிடம் பணம் பறித்த 2 பேர் கைது - Dinakaran | dinakaran.com/district/salem-081226-1
+06:39:43    drop [not Coimbatore district] மக்கள் குறைதீர் முகாமில் 526 மனுக்கள் குவிந்தன - Dinakaran | dinakaran.com/district/namakkal-081226-3
+06:39:43    drop [not Coimbatore district] பொங்கல் பரிசு தொகுப்பில் மீண்டும் வெல்லம்; ஜவாஹிருல்லா கோரிக | dinakaran.com/news/jawahirullah-request-jaggery-pongal-gift/amp
+06:39:43    drop [not Coimbatore district] பள்ளி, கல்லூரி மாணவர்களுக்கு கவிதை, கட்டுரை, பேச்சு போட்டி - | dinakaran.com/district/namakkal-081226-2
+06:39:43    drop [not Coimbatore district] பனியின் தாக்கம் அதிகரிப்பால் கொள்ளு விளைச்சல் அமோகம் - Dinak | dinakaran.com/district/krishnagiri-081226-3
+06:39:43    drop [not Coimbatore district] பொதுப்பாதை ஆக்கிரமிப்புகளை அகற்றக்கோரி பொதுமக்கள் மனு - Dina | dinakaran.com/district/krishnagiri-081226-2
+06:39:43    drop [not Coimbatore district] மாவட்டத்தில் கடந்த ஆண்டு கொடி நாள் வசூல் ரூ.1.28 கோடி - Dina | dinakaran.com/district/krishnagiri-081226-1
+06:39:43    drop [not Coimbatore district] இருசக்கர வாகனம் மீது காட்டுப் பன்றி மோதியதில் வியாபாரி உயிரி | dinamani.com/all-editions/ed...B4%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81
+06:39:43    drop [not Coimbatore district] நாளைய மின்தடை: கோட்டமங்கலம் | dinamani.com/all-editions/ed...%E0%AE%95%E0%AE%B2%E0%AE%AE%E0%AF%8D-4
+06:39:44 list: 11 new + 58 earlier news not posted yet
+06:39:44    1. [குற்றம்] மாநகரில் 3 நாள்கள் காவல் துறை சோதனை: கஞ்சா, குட்கா விற்றவா்கள் உள்பட 3 (தினமணி)
+06:39:44    2. [குற்றம்] பேருந்தில் கடத்தப்பட்ட 10 கிலோ கஞ்சா பறிமுதல்: இருவா் கைது (தினமணி)
+06:39:44    3. [குற்றம்] மது அருந்த பணம் தர மறுப்பு: தாய்க்கு கொலை மிரட்டல் விடுத்த மகன் கைது (தினமணி)
+06:39:44    4. [குற்றம்] காவல் கட்டுப்பாட்டு அறைக்கு போலி மிரட்டல் அழைப்பு: முன்னாள் ராணுவ வீரா (தினமணி)
+06:39:44    5. [குற்றம்] சாலை விபத்தில் கா்ப்பிணி உயிரிழப்பு: கணவா் தூக்கிட்டுத் தற்கொலை (தினமணி)
+06:39:44    6. [சாலை] குன்னூா்- மேட்டுப்பாளையம் சாலையில் இன்றுமுதல் இருவழியாக அரசு மினி பேரு (தினமணி)
+06:39:44    7. [விபத்து] வால்பாறையில் யானை தாக்கி தொழிலாளி பலி (தினமலர்)
+06:39:44    8. [பொது] சிறுத்தையை கண்காணிக்க 6 இடங்களில் தானியங்கி கேமரா (தினமலர்) (published 07 Dec 22:24, found only now)
+06:39:44    9. [பொது] கோவை பெரியாா் அறிவுலகத்துக்கு 135 பணியிடங்கள் உருவாக்கம்: அரசாணை வெளிய (தினமணி)
+06:39:44   10. [ரயில்] டிசம்பர் 11 முதல் பிப்ரவரி 28 வரை மேட்டுப்பாளையம் - ஊட்டி இடையே சிறப்ப (இந்து தமிழ்)
+06:39:44   11. [பொது] மேட்டுப்பாளையம்-நெல்லை ரெயில் நீட்டிக்கப்படுமா? - பயணிகள் எதிர்பார்ப்ப (தினத்தந்தி)
+06:39:44   12. [குற்றம்] விபத்தில் மனைவி பலி சோகத்தில் கணவன் தற்கொலை (தினமலர்) (earlier)
+06:39:44   13. [குற்றம்] 30 கிலோ கஞ்சா பறிமுதல் கைதான 5 பேரிடம் விசாரணை (தினமலர்) (earlier)
+06:39:44   14. [குற்றம்] ஒரு கிலோ கஞ்சா பறிமுதல் (தினமலர்) (earlier)
+06:39:44   15. [பொது] வெளிமாநில தொழிலாளர்கள் அதிகரிப்பு: ஆவணங்களின்றி பணியமர்த்த கூடாது (தினமலர்) (earlier)
+06:39:44   16. [பொது] ‘லோக்அதாலத்’ விசாரணைக்கு 4,500 நிலுவை வழக்கு பரிந்துரை (தினமலர்) (earlier)
+06:39:44   17. [பொது] குன்னூர் – மேட்டுப்பாளையம் இன்று முதல் அரசு மினி பஸ்கள் (தினமலர்) (earlier)
+06:39:44   18. [மாநகராட்சி] உக்கடம் டெர்மினல்–2 முன்பாக ரவுண்டானா: விபத்தை தவிர்க்க மாநகராட்சிக்கு (தினமலர்) (earlier)
+06:39:44   19. [விலை] தங்கம் விலை சவரனுக்கு ரூ.840 குறைவு (தினமலர்) (earlier)
+06:39:44   20. [பொது] நடைபாதையில் இனி கடைவிரிக்க தடை: காந்திபுரம் வியாபாரிகளுக்கு எச்சரிக்கை (தினமலர்) (earlier)
+06:39:44   21. [பொது] ‘அடக்கப்பட்ட’ ஆறு குதிரைகள் (தினமலர்) (earlier)
+06:39:44   22. [பொது] மயானக்கூரை டைல்ஸ் சேதம் வனத்துறையினர் விசாரணை (தினமலர்) (earlier)
+06:39:44   23. [பொது] டெங்கு கொசு உற்பத்தி செய்தவர்களுக்கு அபராதம் (தினமலர்) (earlier)
+06:39:44   24. [பொது] நொய்யல் நீர்ப்பாசன கால்வாய்களில் கலக்கும் கழிவுநீர்; கலெக்டரிடம் புகார (தினமலர்) (earlier)
+06:39:44   25. [பொது] வனவிலங்குகளால் ‘வாக்கிங்’ செல்ல பயம் (தினமலர்) (earlier)
+06:39:44   26. [பொது] நடு நடுங்க வைக்குது... நஞ்சப்பா ரோடு! (தினமலர்) (earlier)
+06:39:44   27. [பொது] ‘பொங்கல் போனஸ் இன்னும் கிடைக்கலை’ (தினமலர்) (earlier)
+06:39:44   28. [கல்வி] டெங்கு பரவலை தடுக்க பள்ளியில் விழிப்புணர்வு (தினமலர்) (earlier)
+06:39:44   29. [பொது] ஏர்போர்ட் விரிவாக்க எல்லையில் 12 கி.மீ.க்கு சுற்றுச்சுவர்: 6 மாத இழுபற (தினமலர்) (earlier)
+06:39:44   30. [பொது] வெற்றி வீடு கட்டும் திட்டம்; மக்கள் ஆர்வம் (தினமலர்) (earlier)
+06:39:44   31. [விலை] கால்நடைத் தீவனங்களின் விலை 4 மடங்கு உயர்வு @ கோவை மாவட்டம் (இந்து தமிழ்) (earlier)
+06:39:44   32. [விலை] 15 கிலோ தக்காளி ரூ. 300 விலை சரிவால் அதிருப்தி (தினமலர்) (earlier)
+06:39:44   33. [கல்வி] நொய்யல் பள்ளியில் அறிவியல் கண்காட்சி (தினமலர்) (earlier)
+06:39:44   34. [பொது] என்.எம்.எம்.எஸ். தேர்வு 6,799 பேர் விண்ணப்பம் (தினமலர்) (earlier)
+06:39:44   35. [கல்வி] அரசுப் பள்ளி மாணவர்கள் பாடம் கற்க கூடுதல் பயிற்சி (தினமலர்) (earlier)
+06:39:44   36. [பொது] முன்னாள் மாணவர்கள் சந்தித்து நெகிழ்ச்சி (தினமலர்) (earlier)
+06:39:44   37. [கல்வி] மாநில அளவிலான போட்டியில் பங்கேற்ற அரசு தொண்டாமுத்தூர் பள்ளி மாணவர்கள் (தினமலர்) (earlier)
+06:39:44   38. [கல்வி] அரசு துவக்கப்பள்ளியில் அறுசுவை விருந்து (தினமலர்) (earlier)
+06:39:44   39. [பொது] தகுதி இருந்தும் தேசிய போட்டிக்கு தேர்வு இல்லை: நீச்சல் வீரர் புகார் (தினமலர்) (earlier)
+06:39:44   40. [பொது] ஹாஸ்டல் மாணவர்களுக்கும் பசிக்கும்ல! தொடர்கிறது லேட் உணவு வினியோகம் (தினமலர்) (earlier)
+06:39:44   41. [பொது] மூடப்பட்ட தபால் சேமிப்புக்கணக்குகளுக்கு வராத வட்டி ஜன.31 க்குள் கிடைக் (தினமலர்) (earlier)
+06:39:44   42. [பொது] பாதுகாப்பு இல்லாத சுரங்கபாலம் ; மக்கள் அதிருப்தி (தினமலர்) (earlier)
+06:39:44   43. [பொது] சிகிச்சை பெற முதியோர் கவலைப்பட வேண்டாம் (தினமலர்) (earlier)
+06:39:44   44. [பொது] மஹா பெரியவாளுக்கு சிறப்பு வழிபாடு (தினமலர்) (earlier)
+06:39:44   45. [பொது] சபரிமலை செல்லும் பக்தர்களுக்கு 24 மணி நேரமும் உதவி, சேவை (தினமலர்) (earlier)
+06:39:44   46. [பொது] பயன்படுத்த முடியாத வாகனங்களின் விற்பனை பணத்தை செலவழிக்க தடை (தினமலர்) (earlier)
+06:39:44   47. [ஆன்மிகம்] கோயில் நிலங்களில் உள்வாடகை முறைகேடு?; விசாரணை கோரி மனு (தினமலர்) (earlier)
+06:39:44   48. [ஆன்மிகம்] உழவாரப் பணியில் பங்கேற்க கோயில் நிர்வாகம் அழைப்பு (தினமலர்) (earlier)
+06:39:44   49. [பொது] அதிக பாரமுள்ள கனிமங்களை ஏற்றாதீங்க: டிப்பர் லாரி உரிமையாளர்கள் வலியுறு (தினமலர்) (earlier)
+06:39:44   50. [பொது] சூலக்கல் மாரியம்மன் கோவிலில் ராஜகோபுரம் கட்ட மண் பரிசோதனை (தினமலர்) (earlier)
+06:39:44   51. [பொது] கார்த்திகை சோமவார வழிபாடு (தினமலர்) (earlier)
+06:39:44   52. [பொது] அதிகரிக்கும் பிளக்ஸ் பேனர்கள் :அகற்றாமல் அதிகாரிகள் அலட்சியம் (தினமலர்) (earlier)
+06:39:44   53. [பொது] பணிபுரிந்தும் சம்பளமில்லை :ஒப்பந்த பணியாளர்கள் புகார் (தினமலர்) (earlier)
+06:39:44   54. [பொது] வேளாண் பொருட்கள் ஏற்றுமதி செய்ய பயிற்சி (தினமலர்) (earlier)
+06:39:44   55. [பொது] மின்நுகர்வோர் குறைதீர்ப்பு கூட்டம் (தினமலர்) (earlier)
+06:39:44   56. [பொது] செம்மொழி பூங்கா அரங்கம் இன்னும் முடியலை கட்டுமானம் (தினமலர்) (earlier)
+06:39:44   57. [பொது] கோர்ட் வளாகத்துக்கு தனி ஆம்புலன்ஸ் வசதி (தினமலர்) (earlier)
+06:39:44   58. [பொது] கோயம்புத்தூர் நாளைய(டிச.8)நிகழ்ச்சிகள் (தினமலர்) (earlier)
+06:39:44   59. [பொது] வேர்வாடல் நோய் பாதித்த தென்னந்தோப்புகளில் கள ஆய்வு! ஊட்டச்சத்து மேலாண் (தினமலர்) (earlier)
+06:39:44   60. [பொது] பிறப்பு, இறப்பு சான்று பெற பழைய நடைமுறை அமல்: மாஜிஸ்திரேட் கோர்ட்டை அண (தினமலர்) (earlier)
+06:39:44   61. [பொது] என்.டி.சி. தொழிலாளர்களுக்கு நிலுவை சம்பளம் எப்போது: தொழிற்சங்கங்கள் கே (தினமலர்) (earlier)
+06:39:44   62. [பொது] கார்த்திகை சோமவார சங்காபிேஷக வழிபாடு (தினமலர்) (earlier)
+06:39:44   63. [பொது] 2040 தொலைநோக்கு ஆவணம் தயாரிக்க ‘கிரடாய்’க்கு அழைப்பு (தினமலர்) (earlier)
+06:39:44   64. [பொது] கிரைம் கார்னர்: கோயம்புத்தூர் (தினமலர்) (earlier)
+06:39:44   65. [பொது] மீண்டும் மீண்டும்! கலெக்டரிடம் மனு அளிக்கும் மக்கள்: ஆனாலும் தீரவில்லை (தினமலர்) (earlier)
+06:39:44   66. [பொது] ஆட்டிசம் பாதிப்புக்கு ‘ஸ்டெம் செல் தெரபி’ பயனளிக்காது: தேசிய மருத்துவ  (தினமலர்) (earlier)
+06:39:44   67. [பொது] ஐயப்ப சுவாமி கோவிலில் மண்டல பூஜை க்கு பொருட்கள் (தினமலர்) (earlier)
+06:39:44   68. [பொது] பெண் குழந்தைகள் விருதுக்கு ஜன.15க்குள் விண்ணப்பிக்கலாம் (தினமலர்) (earlier)
+06:39:44   69. [பொது] மாவட்ட அளவிலான செஸ் போட்டியில் பங்கேற்க அழைப்பு (தினமலர்) (earlier)
+06:39:44 automatic pick (owner 2 Nov): no e-mail - the top 8 are written at once
+ROUND=2026-12-08_06
