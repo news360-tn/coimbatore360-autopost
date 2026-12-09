@@ -1,5 +1,5 @@
 name: sponsor sample (temporary)
-# one-time sample for a customer: the page's latest PUBLISHED news reel (with its voice) + the sponsor banner. Nothing is posted.
+# one-time sample (v2: positive news, R2 link) for a customer: the page's latest PUBLISHED news reel (with its voice) + the sponsor banner. Nothing is posted.
 on:
   push:
     branches: [claude/repo-audit-review-nuin14]
@@ -9,6 +9,11 @@ permissions:
 env:
   BRIDGE_URL: ${{ secrets.BRIDGE_URL }}
   BRIDGE_KEY: ${{ secrets.BRIDGE_KEY }}
+  R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+  R2_BUCKET: news360-media
+  R2_PUBLIC_URL: https://pub-ec316fa6a94f404c993596355ad19128.r2.dev
 jobs:
   sample:
     runs-on: ubuntu-24.04
@@ -30,11 +35,22 @@ jobs:
           python - <<'PY'
           import sys
           sys.path.insert(0, "poster")
-          import post, promo
+          import re, post, promo, r2host
+          SAD = re.compile(r"மரண|மரணம்|கொலை|கைது|விபத்து|பலி|தற்கொலை|உயிரிழ|சடலம்|பாலியல்|தாக்குதல்|மோசடி|திருட்டு|காயம்|தீ விபத்து|சாவு", re.I)
+          def pick(post, page):      # a positive / neutral PUBLISHED news reel - never a death / crime story under a sponsor
+              token = post.bridge_get("token", page=page)["token"]
+              data = post.ig("GET", "me/media", token, fields="id,caption,media_type,media_url,timestamp", limit=40).get("data") or []
+              for m in data:
+                  cap = m.get("caption") or ""
+                  if m.get("media_type") == "VIDEO" and m.get("media_url") and not promo.SKIP_REEL.search(cap) and not SAD.search(cap[:400]):
+                      return m["media_url"], cap.split("\n")[0].strip()
+              raise RuntimeError("no suitable news reel")
+          promo.latest_reel = pick
           p = {"id": "meyham_sample", "brand": "Meyham Sports Academy", "title": "MEYHAM SPORTS ACADEMY",
                "message": "தற்காப்புக் கலை & விளையாட்டுப் பயிற்சி • கே.வடமதுரை, கோவை • 77085 38250"}
           out, head = promo.make_sample(post, p, "coimbatore", "out/promo/meyham")
           print("SAMPLE_FILE", out)
+          print("SAMPLE_LINK", r2host.put_file(out, "video", page="coimbatore360"))
           print("NEWS_HEADLINE", head)
           PY
       - uses: actions/upload-artifact@v4
