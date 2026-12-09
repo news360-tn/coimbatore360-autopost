@@ -85,34 +85,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-09 | `ff19dc8` | Facebook limit: 6-hour pause; old news sent to the Sheet once |
-| 2026-12-09 | `abd82a1` | Remove the temporary sponsor sample workflow |
-| 2026-12-09 | `a3edcda` | pick: picked news saved |
-| 2026-12-09 | `768488a` | pick: picked news saved |
-| 2026-12-09 | `ffdf38e` | pick: list sent |
-| 2026-12-09 | `cf6a97a` | stories shared / Instagram pause |
-| 2026-12-09 | `552a491` | stories shared / Instagram pause |
-| 2026-12-09 | `17cd64d` | stories shared / Instagram pause |
-| 2026-12-09 | `6db3033` | stories shared / Instagram pause |
-| 2026-12-09 | `40972bd` | stories shared / Instagram pause |
-| 2026-12-09 | `23e98f0` | pick: written and posted |
-| 2026-12-09 | `54cbad3` | facebook RN-1069 |
-| 2026-12-09 | `a1514f2` | posted RN-1069 |
-| 2026-12-09 | `823d01b` | powercut: notices written |
-| 2026-12-09 | `d2da71d` | stories shared / Instagram pause |
-| 2026-12-09 | `d14649b` | stories shared / Instagram pause |
-| 2026-12-09 | `513626c` | powercut: notices written |
-| 2026-12-09 | `fe0d7e9` | stories shared / Instagram pause |
-| 2026-12-09 | `d0d09fc` | stories shared / Instagram pause |
-| 2026-12-09 | `528c0a3` | facebook RN-1070 |
-| 2026-12-09 | `2cb8ba1` | posted RN-1070 |
-| 2026-12-09 | `27dc71e` | goldrate posted |
-| 2026-12-09 | `0e3d4a3` | autofix: corrected held news |
-| 2026-12-09 | `fc54aa0` | stories shared / Instagram pause |
-| 2026-12-09 | `91821a2` | pick: picked news saved |
-| 2026-12-09 | `0724db5` | stories shared / Instagram pause |
-| 2026-12-09 | `c73a457` | pick: picked news saved |
-| 2026-12-09 | `81a5f33` | pick: list sent |
-| 2026-12-09 | `7244e4f` | stories shared / Instagram pause |
-| 2026-12-09 | `c0d4801` | stories shared / Instagram pause |
+| 2026-12-09 | `bb8d5e4` | Use AI pictures only: the source article's photo step is off |
+| 2026-12-09 | `8f606dc` | stories shared / Instagram pause |
+| 2026-12-09 | `dbd54d1` | stories shared / Instagram pause |
+| 2026-12-09 | `a35b091` | stories shared / Instagram pause |
+| 2026-12-09 | `57336a0` | stories shared / Instagram pause |
+| 2026-12-09 | `98afe4f` | stories shared / Instagram pause |
+| 2026-12-09 | `e02b29d` | pick: written and posted |
+| 2026-12-09 | `ce4bd95` | facebook RN-1074 |
+| 2026-12-09 | `ca6cf69` | posted RN-1074 |
+| 2026-12-09 | `3dbb7a7` | stories shared / Instagram pause |
+| 2026-12-09 | `792672c` | pick: picked news saved |
+| 2026-12-09 | `e121ded` | pick: picked news saved |
+| 2026-12-09 | `095b4f5` | pick: list sent |
+| 2026-12-09 | `4096844` | stories shared / Instagram pause |
+| 2026-12-09 | `d4d5bdd` | stories shared / Instagram pause |
+| 2026-12-09 | `27f9c0d` | stories shared / Instagram pause |
+| 2026-12-09 | `2bc78de` | Remove the temporary 5-theme sample job |
+| 2026-12-09 | `a3cad4a` | stories shared / Instagram pause |
+| 2026-12-09 | `7e982b5` | stories shared / Instagram pause |
+| 2026-12-09 | `a68c4bd` | stories shared / Instagram pause |
+| 2026-12-09 | `a7ccc10` | temporary: 5 border theme sample reels (removed after the run, never merged) |
+| 2026-12-09 | `aa49929` | stories shared / Instagram pause |
+| 2026-12-09 | `d0625d9` | Remove the temporary border theme sample job |
+| 2026-12-09 | `b4fc3bf` | stories shared / Instagram pause |
+| 2026-12-09 | `e270fcc` | temporary: border theme sample - upload under samples |
+| 2026-12-09 | `88761f8` | temporary: border theme sample reel (removed after the run, never merged) |
+| 2026-12-09 | `633844d` | stories shared / Instagram pause |
+| 2026-12-09 | `a06126e` | stories shared / Instagram pause |
+| 2026-12-09 | `406ce9b` | stories shared / Instagram pause |
+| 2026-12-09 | `67c4f44` | pick: written and posted |
 <!-- recent-changes:end -->
