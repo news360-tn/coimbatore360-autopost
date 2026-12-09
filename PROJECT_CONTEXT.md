@@ -85,6 +85,23 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-09 | `8bb9ef4` | Rasipalan: one reel per group on Instagram (1 page + 3 collaborators) |
+| 2026-12-09 | `03b14bd` | stories shared / Instagram pause |
+| 2026-12-09 | `f4ddcf4` | stories shared / Instagram pause |
+| 2026-12-09 | `816e408` | stories shared / Instagram pause |
+| 2026-12-09 | `812abaa` | stories shared / Instagram pause |
+| 2026-12-09 | `7c6a59a` | stories shared / Instagram pause |
+| 2026-12-09 | `bc350b0` | stories shared / Instagram pause |
+| 2026-12-09 | `1232189` | stories shared / Instagram pause |
+| 2026-12-09 | `4460dc2` | pick: written and posted |
+| 2026-12-09 | `526fad3` | pick: picked news saved |
+| 2026-12-09 | `f43c6ce` | pick: picked news saved |
+| 2026-12-09 | `2853035` | pick: list sent |
+| 2026-12-09 | `4c635c0` | stories shared / Instagram pause |
+| 2026-12-09 | `e096824` | stories shared / Instagram pause |
+| 2026-12-09 | `cb2c386` | Remove the temporary history-reel check job (owner: do not delete the old reels) |
+| 2026-12-09 | `6373a6b` | temporary: check the old history reels before deleting them (branch only, never merged) |
+| 2026-12-09 | `34f8650` | stories shared / Instagram pause |
 | 2026-12-09 | `ad496c3` | stories shared / Instagram pause |
 | 2026-12-09 | `da2bf0f` | Remove the history reel (நம்ம ஊர் வரலாறு) completely |
 | 2026-12-09 | `659119c` | stories shared / Instagram pause |
@@ -98,21 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-09 | `57336a0` | stories shared / Instagram pause |
 | 2026-12-09 | `98afe4f` | stories shared / Instagram pause |
 | 2026-12-09 | `e02b29d` | pick: written and posted |
-| 2026-12-09 | `ce4bd95` | facebook RN-1074 |
-| 2026-12-09 | `ca6cf69` | posted RN-1074 |
-| 2026-12-09 | `3dbb7a7` | stories shared / Instagram pause |
-| 2026-12-09 | `792672c` | pick: picked news saved |
-| 2026-12-09 | `e121ded` | pick: picked news saved |
-| 2026-12-09 | `095b4f5` | pick: list sent |
-| 2026-12-09 | `4096844` | stories shared / Instagram pause |
-| 2026-12-09 | `d4d5bdd` | stories shared / Instagram pause |
-| 2026-12-09 | `27f9c0d` | stories shared / Instagram pause |
-| 2026-12-09 | `2bc78de` | Remove the temporary 5-theme sample job |
-| 2026-12-09 | `a3cad4a` | stories shared / Instagram pause |
-| 2026-12-09 | `7e982b5` | stories shared / Instagram pause |
-| 2026-12-09 | `a68c4bd` | stories shared / Instagram pause |
-| 2026-12-09 | `a7ccc10` | temporary: 5 border theme sample reels (removed after the run, never merged) |
-| 2026-12-09 | `aa49929` | stories shared / Instagram pause |
-| 2026-12-09 | `d0625d9` | Remove the temporary border theme sample job |
-| 2026-12-09 | `b4fc3bf` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
