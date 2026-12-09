@@ -1,0 +1,44 @@
+name: sponsor sample (temporary)
+# one-time sample for a customer: the page's latest PUBLISHED news reel (with its voice) + the sponsor banner. Nothing is posted.
+on:
+  push:
+    branches: [claude/repo-audit-review-nuin14]
+    paths: [.github/workflows/sample_meyham_tmp.yml]
+permissions:
+  contents: read
+env:
+  BRIDGE_URL: ${{ secrets.BRIDGE_URL }}
+  BRIDGE_KEY: ${{ secrets.BRIDGE_KEY }}
+jobs:
+  sample:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "20"}
+      - name: Install
+        run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          pip install -q -r poster/requirements.txt
+          python -m playwright install --with-deps chromium
+          (cd kit && npm install --no-audit --no-fund)
+      - name: Make the sample (nothing is posted)
+        run: |
+          python - <<'PY'
+          import sys
+          sys.path.insert(0, "poster")
+          import post, promo
+          p = {"id": "meyham_sample", "brand": "Meyham Sports Academy", "title": "MEYHAM SPORTS ACADEMY",
+               "message": "தற்காப்புக் கலை & விளையாட்டுப் பயிற்சி • கே.வடமதுரை, கோவை • 77085 38250"}
+          out, head = promo.make_sample(post, p, "coimbatore", "out/promo/meyham")
+          print("SAMPLE_FILE", out)
+          print("NEWS_HEADLINE", head)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: meyham-sample
+          path: out/promo/meyham/*_sample.mp4
+          retention-days: 3
