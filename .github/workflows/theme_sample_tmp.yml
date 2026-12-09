@@ -1,5 +1,5 @@
 name: border theme sample (temporary)
-# one-time sample for the owner: a Coimbatore news reel made with the border's colours inside + the red-gold border. Nothing is posted.
+# one-time sample (v2: uploaded under 'samples') for the owner: a Coimbatore news reel made with the border's colours inside + the red-gold border. Nothing is posted.
 on:
   push:
     branches: [claude/repo-audit-review-nuin14]
@@ -103,6 +103,5 @@ jobs:
                           "[b]scale=1006:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2[v];[v][f]overlay=0:0:shortest=1[o]",
                           "-map", "[o]", "-map", "0:a?", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
                           "-c:a", "copy", "-movflags", "+faststart", "-shortest", str(out)], check=True)
-          print("THEME_ONLY_LINK", r2host.put_file(mp4, "video", page="coimbatore360"))
-          print("SAMPLE_LINK", r2host.put_file(out, "video", page="coimbatore360"))
+          print("SAMPLE_LINK", r2host.put_file(out, "video", page="samples"))
           PY
