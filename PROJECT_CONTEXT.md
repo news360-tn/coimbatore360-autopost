@@ -85,6 +85,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-09 | `ad496c3` | stories shared / Instagram pause |
+| 2026-12-09 | `da2bf0f` | Remove the history reel (நம்ம ஊர் வரலாறு) completely |
+| 2026-12-09 | `659119c` | stories shared / Instagram pause |
+| 2026-12-09 | `ff7a351` | stories shared / Instagram pause |
+| 2026-12-09 | `855207e` | stories shared / Instagram pause |
+| 2026-12-09 | `3536cee` | stories shared / Instagram pause |
 | 2026-12-09 | `bb8d5e4` | Use AI pictures only: the source article's photo step is off |
 | 2026-12-09 | `8f606dc` | stories shared / Instagram pause |
 | 2026-12-09 | `dbd54d1` | stories shared / Instagram pause |
@@ -109,10 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-09 | `aa49929` | stories shared / Instagram pause |
 | 2026-12-09 | `d0625d9` | Remove the temporary border theme sample job |
 | 2026-12-09 | `b4fc3bf` | stories shared / Instagram pause |
-| 2026-12-09 | `e270fcc` | temporary: border theme sample - upload under samples |
-| 2026-12-09 | `88761f8` | temporary: border theme sample reel (removed after the run, never merged) |
-| 2026-12-09 | `633844d` | stories shared / Instagram pause |
-| 2026-12-09 | `a06126e` | stories shared / Instagram pause |
-| 2026-12-09 | `406ce9b` | stories shared / Instagram pause |
-| 2026-12-09 | `67c4f44` | pick: written and posted |
 <!-- recent-changes:end -->
