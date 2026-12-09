@@ -1,0 +1,108 @@
+name: border theme sample (temporary)
+# one-time sample for the owner: a Coimbatore news reel made with the border's colours inside + the red-gold border. Nothing is posted.
+on:
+  push:
+    branches: [claude/repo-audit-review-nuin14]
+    paths: [.github/workflows/theme_sample_tmp.yml]
+permissions:
+  contents: read
+env:
+  BRIDGE_URL: ${{ secrets.BRIDGE_URL }}
+  BRIDGE_KEY: ${{ secrets.BRIDGE_KEY }}
+  R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+  R2_BUCKET: news360-media
+  R2_PUBLIC_URL: https://pub-ec316fa6a94f404c993596355ad19128.r2.dev
+  DRY_RUN: "1"
+  THEME_CSS: >-
+    body{--acc:#A80000 !important;--yellow:#F0A818 !important;--navy:#4A0000 !important}
+    #shade{background:linear-gradient(180deg,rgba(30,3,3,.80) 0%,rgba(30,3,3,.35) 18%,rgba(30,3,3,0) 34%,rgba(30,3,3,0) 50%,rgba(30,3,3,.30) 62%,rgba(30,3,3,.66) 78%,rgba(30,3,3,.88) 100%)}
+    #hdr .tag{background:linear-gradient(180deg,#C00000,#7A0000);border:2px solid #D89000}
+    #hdr .sub .ic,#hdr .src .ic{color:#F0A818;fill:#F0A818}
+    #plogo{border-color:#F0A818}
+    #pin{border:3px solid #D89000}
+    #pin .ic{color:#A80000}
+    #hook .h2{background:linear-gradient(180deg,#F7C04A,#D89000);color:#4A0000}
+    #mini{border-left-color:#F0A818}
+    .card{border:3px solid #D89000}
+    .card .ico{background:linear-gradient(180deg,#C00000,#7A0000);color:#F0A818}
+    .card .lb{color:#A80000}
+    #sum{border:3px solid #D89000}
+    #sum .st{background:linear-gradient(180deg,#C00000,#7A0000);border-bottom:3px solid #D89000}
+    #end{background:linear-gradient(180deg,rgba(70,0,0,.80),rgba(30,0,0,.90))}
+    #end img{border-color:#F0A818}
+    #end .fol,#end .e2{background:linear-gradient(180deg,#C00000,#7A0000);border:3px solid #F0A818}
+    #end .send{border:3px solid #D89000}
+jobs:
+  sample:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip, cache-dependency-path: reel/requirements.txt}
+      - uses: actions/setup-node@v4
+        with: {node-version: "20"}
+      - name: Tamil voice model (cached)
+        id: model
+        uses: actions/cache@v4
+        with: {path: reel/models/ta, key: indic-tts-ta-v1}
+      - name: Download voice model
+        if: steps.model.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p reel/models
+          curl -sL -o /tmp/ta.zip https://github.com/AI4Bharat/Indic-TTS/releases/download/v1-checkpoints-release/ta.zip
+          unzip -q /tmp/ta.zip -d reel/models && rm /tmp/ta.zip
+      - name: Install
+        run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r reel/requirements.txt -r poster/requirements.txt
+          python -m playwright install --with-deps chromium
+          (cd kit && npm install --no-audit --no-fund)
+      - name: Theme only for this run (the repo file is not changed)
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p = Path("reel/reel4.py"); s = p.read_text(encoding="utf-8")
+          old = '<style>{CSS}{STYLES.get(style, "")}</style>'
+          assert s.count(old) == 1
+          p.write_text(s.replace(old, '<style>{CSS}{STYLES.get(style, "")}{os.environ.get("THEME_CSS", "")}</style>'), encoding="utf-8")
+          PY
+      - name: Make the sample reel (nothing is posted)
+        run: |
+          python - <<'PY'
+          import sys, json, re, subprocess
+          from pathlib import Path
+          sys.path.insert(0, "poster"); sys.path.insert(0, "research_free")
+          import post, names, r2host
+          rows = []
+          for kind in ("recent", "queue"):
+              try:
+                  rows += post.bridge_get(kind).get("rows", [])
+              except Exception as e:
+                  print("rows", kind, "not read:", e)
+          ok = lambda r: r.get("slides_spec") and r.get("images")
+          SAD = re.compile(r"மரண|கொலை|கைது|விபத்து|பலி|தற்கொலை|உயிரிழ|சடலம்|பாலியல்|தாக்குதல்|மோசடி|திருட்டு|காயம்|சாவு")
+          c = [r for r in rows if ok(r) and "வால்பாறை" in (r.get("headline_ta") or "") and "யானை" in (r.get("headline_ta") or "")]
+          c = c or [r for r in rows if ok(r) and not SAD.search(r.get("headline_ta") or "")]
+          row = c[0]
+          print("STORY", row["story_id"], row.get("headline_ta"))
+          row["slides_spec"] = names.full_places(row["slides_spec"])
+          row["reel_script"] = names.spoken(row.get("reel_script") or "")
+          spec = json.loads(row["slides_spec"]); post._digits_in_spec(spec); spec["date"] = post.tamil_date_today()
+          work = Path("out/theme"); work.mkdir(parents=True, exist_ok=True)
+          images = post.fetch_images(row, work)
+          if len(images) == 1:
+              d = images[0].with_name("img2.jpg"); d.write_bytes(images[0].read_bytes()); images.append(d)
+          mp4 = post.render_reel(row, spec, images, work)
+          out = work / "Border_Theme_Sample.mp4"
+          subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp4), "-loop", "1", "-i", ".github/sample_tmp/border.png", "-filter_complex",
+                          "[1:v]scale=1080:1920:flags=lanczos[f];[0:v]split[a][b];[a]scale=1080:1920,boxblur=40:2,eq=brightness=-0.15[bg];"
+                          "[b]scale=1006:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2[v];[v][f]overlay=0:0:shortest=1[o]",
+                          "-map", "[o]", "-map", "0:a?", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+                          "-c:a", "copy", "-movflags", "+faststart", "-shortest", str(out)], check=True)
+          print("THEME_ONLY_LINK", r2host.put_file(mp4, "video", page="coimbatore360"))
+          print("SAMPLE_LINK", r2host.put_file(out, "video", page="coimbatore360"))
+          PY
