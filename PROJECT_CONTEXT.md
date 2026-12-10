@@ -85,6 +85,20 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-10 | `47a4ad4` | Posting hours from the per-page time study: 12:00-14:00 urgent only, per-page best blocks |
+| 2026-12-10 | `56a5e62` | autofix: corrected held news |
+| 2026-12-10 | `01d3114` | stories shared / Instagram pause |
+| 2026-12-10 | `2ee5916` | stories shared / Instagram pause |
+| 2026-12-10 | `f912f09` | top5 posted |
+| 2026-12-10 | `caeda5e` | stories shared / Instagram pause |
+| 2026-12-10 | `467e760` | stories shared / Instagram pause |
+| 2026-12-10 | `9162764` | stories shared / Instagram pause |
+| 2026-12-10 | `e9de5b6` | stories shared / Instagram pause |
+| 2026-12-10 | `0b742cb` | facebook RN-1098 |
+| 2026-12-10 | `0cd2976` | posted RN-1098 |
+| 2026-12-10 | `0a1066f` | pick: written and posted |
+| 2026-12-10 | `a6d6df3` | stories shared / Instagram pause |
+| 2026-12-10 | `2393f96` | pick: picked news saved |
 | 2026-12-10 | `203cf88` | Daily top 5: read each reel's cover from Instagram (it never posted on 6 pages) |
 | 2026-12-10 | `8862078` | pick: picked news saved |
 | 2026-12-10 | `ba8769f` | pick: list sent |
@@ -101,18 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-10 | `fbd41a0` | stories shared / Instagram pause |
 | 2026-12-10 | `5b154cb` | stories shared / Instagram pause |
 | 2026-12-10 | `2661b47` | stories shared / Instagram pause |
-| 2026-12-10 | `de91870` | pick: written and posted |
-| 2026-12-10 | `f5adcd4` | facebook RN-1096 |
-| 2026-12-10 | `151c989` | posted RN-1096 |
-| 2026-12-10 | `9c4ee01` | stories shared / Instagram pause |
-| 2026-12-10 | `aaf6226` | pick: picked news saved |
-| 2026-12-10 | `e17de34` | pick: picked news saved |
-| 2026-12-10 | `8e77dcc` | pick: list sent |
-| 2026-12-10 | `f09fc00` | stories shared / Instagram pause |
-| 2026-12-10 | `1225eb9` | stories shared / Instagram pause |
-| 2026-12-10 | `fcfa855` | stories shared / Instagram pause |
-| 2026-12-10 | `555e250` | stories shared / Instagram pause |
-| 2026-12-10 | `2184fea` | stories shared / Instagram pause |
-| 2026-12-10 | `0749996` | stories shared / Instagram pause |
-| 2026-12-10 | `773ace3` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
