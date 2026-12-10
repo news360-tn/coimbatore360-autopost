@@ -1,14 +1,19 @@
-writing [N]: ரூ.400 கோடி மாயம்: சைபர் மோசடி விவகாரத்தில் அமலாக்கத் துறை ர
+writing [N]: சத்தி ரோட்டில் மக்கள் அனுபவிப்பது கொஞ்சநஞ்சமல்ல! வடிகால் கட்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+writing [N]: சட்டவிரோதமாக குடியிருந்த வங்க தேசத்தினருக்கு சிறை
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-writing [N]: பெண்ணை கொன்ற தொழிலாளிக்கு சிறை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -19,34 +24,90 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+writing [N]: ‘மாஜி’ கூட்டாளியிடம் விசாரணை முடிந்தது: சிறையில் அடைப்பு
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 dead for this round: groq/qwen/qwen3.8-27b
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-writing [N]: மத்திய சிறையில் திடீர் சோதனை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+dead for this round: groq/qwen/qwen3.8-27b
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 56 ('கோவை: உக்கடம், பெருமாள் கோயில் வீதி கோவிந்தன்,56; கூலி தொழில'); 55 ('2025 செப்.8ல் அதே பகுதியில் வசித்து வந்த 55 வயது சாந்தி, அங்')
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 94 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2,500 ('சிறையில் தண்டனை மற்றும் விசாரணை கைதிகள் என, 2,500க்கும் மேற்')
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  Draft states the verdict was delivered on December 9 (டிசம்பர் 9) in slides_spec and caption, but the article only says 'நேற்று' (yesterday) with no date; the date is invented.
+  Caption gives the verdict date as 'டிசம்பர் 9, 2026', which is not stated in the article; the year and day are invented.
+  Slide text 'அரசு தரப்பில் வக்கீல் ராமர் ஆஜரானார' is missing the final 'ர்' (ஆஜரானார்) and is ungrammatical.
+  Caption says the court 'jails' the two (in the English line) and Tamil caption says 'சிறை தண்டனை விதித்துள்ளது' — acceptable, but the reel_script omits the arrest/court-case detail that the case was filed at the Coimbatore CJM court; this is present, so no issue there.
+  Caption's Tamil sentence says the court 'விதித்துள்ளது' regarding 2 years imprisonment for the brothers, which matches the article; however the sentence 'நீதிபதி ராஜலிங்கம் இருவருக்கும் தலா 11,000 ரூபாய் அபராதமும் விதித்து' drops the 2-year sentence for that sentence, which is fine, but the caption also says the brothers were 'இருவரும் சட்டவிரோதமாக இந்தியாவுக்குள் நுழைந்ததும்' which is accurate.
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: Draft states the verdict was delivered on December 9 (டிசம்பர் 9) in slides_spec and caption, but the article only says 'நேற்று' (yesterday) with no date; the date is invented.
+  fact-check: Caption gives the verdict date as 'டிசம்பர் 9, 2026', which is not stated in the article; the year and day are invented.
+  fact-check: Slide text 'அரசு தரப்பில் வக்கீல் ராமர் ஆஜரானார' is missing the final 'ர்' (ஆஜரானார்) and is ungrammatical.
+  fact-check: Caption says the court 'jails' the two (in the English line) and Tamil caption says 'சிறை தண்டனை விதித்துள்ளது' — acceptable, but the reel_script omits the arrest/court-case detail that the case was filed at the Coimbatore CJM court; this is present, so no issue there.
+  fact-check: Caption's Tamil sentence says the court 'விதித்துள்ளது' regarding 2 years imprisonment for the brothers, which matches the article; however the sentence 'நீதிபதி ராஜலிங்கம் இருவருக்கும் தலா 11,000 ரூபாய் அபராதமும் விதித்து' drops the 2-year sentence for that sentence, which is fine, but the caption also says the brothers were 'இருவரும் சட்டவிரோதமாக இந்தியாவுக்குள் நுழைந்ததும்' which is accurate.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 1 line 1 is cut off mid-phrase ('ல் கைதான கவி பிரசாத்') - write a complete short phrase
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('க்கில் கைதான கவி பிரசாத்') - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The article says the Bangladeshi men were 'வங்க தேசம்' nationals who entered India illegally and that the case was decided 'நேற்று' (yesterday); the draft's claim of 'இருவரும் வங்கதேசத்தைச் சேர்ந்த சகோதரர்கள்' is consistent, but the slide line 'இருவரும் வங்கதேசத்தைச் சேர்ந்த சகோதரர்கள்' is fine; however the reel_script omits the detail that the case was decided yesterday (the verdict date) and the sentence 'அவர்கள் வங்க தேசம்' ages are correct.
+  The reel_script states the arrest was made by 'போலீசார்' on 2025 மே 10, which matches the article, but the reel_script omits the key fact that the police investigation at Thudiyalur was triggered by a tip-off that the two were staying illegally, which is an important fact of who did what and where.
+  The slide line 'போலி ஆதார் அட்டை தயாரித்து பயன்படுத்தியதும் கண்டுபிடிப்பு' and the caption's 'போலி ஆதார் அட்டை' are accurate, but the headline 'சட்டவிரோதமாக குடியிருந்த வங்கதேசத்தினருக்கு 2 ஆண்டு சிறை' omits the 11,000 rupee fine, which is acceptable as a headline only if not claimed as complete; no false claim here.
+  The reel_script and caption describe the verdict as having been given by 'நீதிபதி ராஜலிங்கம்' on the 'சி ஜே எம் நீதிமன்றத்தில்' case, which matches the article; however the caption's phrase 'வழக்கு விசாரணை நடந்தது' omits that the verdict was delivered, creating an incomplete account of the result in the caption.
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The article says the Bangladeshi men were 'வங்க தேசம்' nationals who entered India illegally and that the case was decided 'நேற்று' (yesterday); the draft's claim of 'இருவரும் வங்கதேசத்தைச் சேர்ந்த சகோதரர்கள்' is consistent, but the slide line 'இருவரும் வங்கதேசத்தைச் சேர்ந்த சகோதரர்கள்' is fine; however the reel_script omits the detail that the case was decided yesterday (the verdict date) and the sentence 'அவர்கள் வங்க தேசம்' ages are correct.
+  fact-check: The reel_script states the arrest was made by 'போலீசார்' on 2025 மே 10, which matches the article, but the reel_script omits the key fact that the police investigation at Thudiyalur was triggered by a tip-off that the two were staying illegally, which is an important fact of who did what and where.
+  fact-check: The slide line 'போலி ஆதார் அட்டை தயாரித்து பயன்படுத்தியதும் கண்டுபிடிப்பு' and the caption's 'போலி ஆதார் அட்டை' are accurate, but the headline 'சட்டவிரோதமாக குடியிருந்த வங்கதேசத்தினருக்கு 2 ஆண்டு சிறை' omits the 11,000 rupee fine, which is acceptable as a headline only if not claimed as complete; no false claim here.
+  fact-check: The reel_script and caption describe the verdict as having been given by 'நீதிபதி ராஜலிங்கம்' on the 'சி ஜே எம் நீதிமன்றத்தில்' case, which matches the article; however the caption's phrase 'வழக்கு விசாரணை நடந்தது' omits that the verdict was delivered, creating an incomplete account of the result in the caption.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 97 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  slide 1 line 1 is cut off mid-phrase ('ல் கைதான கவி பிரசாத்') - write a complete short phrase
+  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('க்கில் கைதான கவி பிரசாத்') - rewrite so it does not happen again
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'துடியலூரில் சட்டவிரோத வங்கதேசத்தினருக்கு சிறை' -> 'துடியலூரில் வங்கதேசத்தினருக்கு சிறை'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
@@ -55,78 +116,50 @@ gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemin
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script has 78 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3.5-flash (31s)
-attempt 1 gemini/gemini-3.5-flash: 1 problems
-  reel_script writes ages as newspaper shorthand (பெறப்பட்டு, 4,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-ok anthropic/claude-haiku-5-5
 imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
 imagegen: black-forest-labs/flux.1-schnell 404: {"status":404,"title":"Not Found","detail":"Function id '105fe02c-924b-4dfa-9797-92d89c3936ad' version 'null': Specified function in account 'FquS_Ff0EmnZa2hqoRNoeBVRl923Sx13Li2fKm8B
 imagegen: black-forest-labs/flux.1-dev 404: {"status":404,"title":"Not Found","detail":"Function id '0c474133-6fd2-42f6-be29-8ebbbaeaaeb2' version 'null': Specified function in account 'FquS_Ff0EmnZa2hqoRNoeBVRl923Sx13Li2fKm8Bqp8'
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Surprise drug search at Coimbatore Centr'
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('இது தொடர்பாக, 1.64 லட்சம் பேர் அளித்த புகார்கள் மீது, 4,967 '); 64 ('இது தொடர்பாக, 1.64 லட்சம் பேர் அளித்த புகார்கள் மீது, 4,967 ')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  known issue repeated_words: word said twice in a row ('யார்') - rewrite so it does not happen again
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-0630","first":"RN-1081"}
+images made: 2 for 'Sathy Road drain work dragging on in Coi'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-0914","first":"RN-1084"}
 posting job started at once
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 255 ('மோசடி நபர்களின் வங்கி கணக்கில் இருந்த, 255 கோடி ரூபாய் முடக்')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Coimbatore labourer jailed 4 years for k'
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-0631","first":"RN-1082"}
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Enforcement Directorate conducts secret '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-0631","first":"RN-1083"}
+images made: 1 for 'Two Bangladeshi nationals jailed for 2 y'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-0914","first":"RN-1085"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/cyber-fraud-case-ed-conducts-raids-in-several-districts-after-rs-400-crore-goes-missing/4399157
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/labourer-jailed-for-killing-woman/4399045
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/surprise-raid-at-central-jail/4399063
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/maji-associate-s-interrogation-over-jailed/4398969
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/it-s-not-boring-for-people-to-enjoy-on-satti-road-drainage-construction-work-is-jawwu-/4398936
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/bangladeshis-jailed-for-living-illegally/4398707
 candidate filter: collected=3
 to write: 3 Coimbatore district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Coimbatore; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/cyber-fraud-c
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+NOT filed (N) ‘மாஜி’ கூட்டாளியிடம் விசாரணை முடிந்தது: சிறையில் அ: not Coimbatore district news (the story's first lines name another place and no Coimbatore place)
 auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Coimbatore district stories (target 3), reels only
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
+filed: 2 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+All News sheet: <!DOCTYPE html><html><head><script nonce="bIH4AdNcovEOpjl7Sz0u3Q">window['ppConfig'] = {productName: 
+stories: 2
