@@ -1,22 +1,21 @@
-writing [N]: கோவையில் பரிதாபம்: விளையாடிக் கொண்டிருந்த போது பக்கெட் நீரில
+writing [N]: செய்தி சாரல்: கோயம்புத்தூர்
+writing [N]: இப்படியும் செய்யலாமா தொழில்! ‘ஐடியா’க்களை அள்ளித் தெளிக்கும்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-writing [N]: குடிநீர் பிரச்னைக்கு தீர்வு காண திட்டம்: ஒன்றிய அதிகாரிகள் ந
-writing [N]: பளிச் என்று முகம் உடனே ஜொலிக்கணுமா?
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flashgemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+writing [N]: ஒவ்வொரு அறையும் நிறைகிறது வெவ்வேறு இசையால்..
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -27,183 +26,182 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-ok gemini/gemini-3-flash-preview (11s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோவை' and the news itself, e.g. 'கோவை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1993 ('ஆர்.எஸ்.புரத்தில் 1993ல் தொடங்கப்பட்ட கல்லூரி, தற்போது மலுமி'); 30 ('முதல்வர் விஜயராகவன் கூறுகையில், ஆண்டுதோறும் வெளியில் இருந்து')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (12s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption needs 5 hashtags (Instagram max), has 6
+  numbers not found in the article: 100
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+ok gemini/gemini-3-flash-preview (12s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (15s)
+attempt 2 gemini/gemini-3-flash-preview: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  numbers not found in the article: 100
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+ok gemini/gemini-3-flash-preview (10s)
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+attempt 2 gemini/gemini-3-flash-preview: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
+    "code": 429,
+    "message": "You exceeded your current quota, plea
 switching away from gemini/gemini-3-flash-preview for 10 min
-ok groq/openai/gpt-oss-120b (7s)
-attempt 1 groq/openai/gpt-oss-120b: 3 problems
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok gemini/gemini-3-flash-preview (17s)
+proofread rejected (2 problems)
+  hl1 is 49 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-switching away from gemini/gemini-3-flash-preview for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 73 words; need 89-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('குடிநீர் பிரச்னைக்கு தீர்வு காண திட்டம்: ஒன்றிய அதிகாரிகள் நடவடிக்கை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('சென்றாம்பாளையம் பிரிவில், 10 ஆயிரம் லிட்டர் குடிநீர் மேல் நி')
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  numbers not found in the article: 100
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோவை' and the news itself, e.g. 'கோவை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 84 words; need 89-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('குடிநீர் பிரச்னைக்கு தீர்வு காண திட்டம்: ஒன்றிய அதிகாரிகள் நடவடிக்கை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (1s)
-factcheck by groq/qwen/qwen3.8-27b: 2 problems
-  The article does not mention 'Kovai' (Coimbatore) or any specific location; the draft incorrectly adds this location to the headline, reel script, slides, and caption.
-  The reel script omits the specific step of applying yellow for brightness and blue to reduce yellow dominance, which are detailed in the article.
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The article does not mention 'Kovai' (Coimbatore) or any specific location; the draft incorrectly adds this location to the headline, reel script, slides, and caption.
-  fact-check: The reel script omits the specific step of applying yellow for brightness and blue to reduce yellow dominance, which are detailed in the article.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script must tell how the story ENDED, as the article's last lines say ('குடிநீர் பிரச்னைக்கு தீர்வு காண திட்டம்: ஒன்றிய அதிகாரிகள் நடவடிக்கை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('சென்றாம்பாளையம் பிரிவில், 10 ஆயிரம் லிட்டர் குடிநீர் மேல் நி')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  not grounded: location 'குறிப்பிடப்படவில்லை' is not a place: write the town or village the article names (never 'விவரம் இல்லை' / unknown)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (5s)
-proofread by groq/qwen/qwen3.8-27b: 2 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok groq/qwen/qwen3.8-27b (7s)
-proofread rejected (2 problems)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'கோவை', e.g. 'கோவை: ...' or 'கோவை-இல் ...' - viewers share news of their own area
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (1s)
+  reel_script writes ages as newspaper shorthand (நீர்வரத்தும், 1,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 72 ('பரம்பிக்குளம் அணையின், 72 அடி உயரத்தில், இன்றைய( டிச.,11) நி'); 120 ('ஆழியாறு அணையின், 120 அடி உயரத்தில், இன்றைய நிலவரப்படி, 63.10'); 60 ('திருமூர்த்தி அணையின், 60 அடி உயரத்தில், இன்றைய நிலவரப்படி, 3'); 90 ('அமராவதி அணையின், 90 அடி உயரத்தில், இன்றைய நிலவரப்படி, 62.16 ')
+ok groq/openai/gpt-oss-120b (2s)
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
 imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
 ok anthropic/claude-haiku-5-5
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The caption contains an English line 'Annur 2-year-old drowns in bucket | Coimbatore news' that is not in the article and is not part of the allowed footer.
-  The caption's safety advice 'இதுபோன்ற சம்பவங்களில் குழந்தைகளை கவனமாகப் பார்த்துக்கொள்ளுங்கள்' is an added claim/advice not in the article.
-  The caption says the girl was playing with her 3-year-old sister and fell into the bucket, but the article says she was playing in water with an elder sister near a small water bucket; the caption also wrongly implies the bucket was the child's only location of play, which is a mix of facts (the sister's age is stated as 3 in the reel_script too, which matches the article's 'மூன்று வயது மதிக்கத்தக்க')—acceptable, but the caption says 'பக்கெட்டில் தலைகீழாக விழுந்தார்' without the article's 'water' context, which is minor.
-  The reel_script omits the article's key fact that the police went to the spot and are investigating in the migrant workers' residential area; it only says 'விசாரணை நடத்தி வருகின்றனர' without the location of the investigation, which is a missing detail rather than an error.
-  The reel_script's slide 2 says 'தம்பதியின் 2 குழந்தைகளில் ஒன்று' which is accurate, but the slide 'எங்கே நடந்தது' mixes the 65+ workers fact into the location slide, combining two facts in one sentence (location and workforce count) in the slides_spec.
-claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The caption contains an English line 'Annur 2-year-old drowns in bucket | Coimbatore news' that is not in the article and is not part of the allowed footer.
-  fact-check: The caption's safety advice 'இதுபோன்ற சம்பவங்களில் குழந்தைகளை கவனமாகப் பார்த்துக்கொள்ளுங்கள்' is an added claim/advice not in the article.
-  fact-check: The caption says the girl was playing with her 3-year-old sister and fell into the bucket, but the article says she was playing in water with an elder sister near a small water bucket; the caption also wrongly implies the bucket was the child's only location of play, which is a mix of facts (the sister's age is stated as 3 in the reel_script too, which matches the article's 'மூன்று வயது மதிக்கத்தக்க')—acceptable, but the caption says 'பக்கெட்டில் தலைகீழாக விழுந்தார்' without the article's 'water' context, which is minor.
-  fact-check: The reel_script omits the article's key fact that the police went to the spot and are investigating in the migrant workers' residential area; it only says 'விசாரணை நடத்தி வருகின்றனர' without the location of the investigation, which is a missing detail rather than an error.
-  fact-check: The reel_script's slide 2 says 'தம்பதியின் 2 குழந்தைகளில் ஒன்று' which is accurate, but the slide 'எங்கே நடந்தது' mixes the 65+ workers fact into the location slide, combining two facts in one sentence (location and workforce count) in the slides_spec.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 65 ('கோவை: அன்னூர் அடுத்துள்ள கரியாம்பாளையம் பகுதியில் தனியாருக்க')
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
+  reel_script writes ages as newspaper shorthand (நீர்வரத்தும், 1,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
+ok groq/qwen/qwen3.8-27b (5s)
+factcheck by groq/qwen/qwen3.8-27b: 11 problems
+  reel_script claims the exhibition is held at 'கோவை கொடிசியா வளாகத்தில்' (Coimbatore Kodissia Complex), but the article states it is at 'கோவை கொடிசியா தொழிற்காட்சி வளாகத்தில்' (Coimbatore Kodissia Industrial Exhibition Complex); while minor, the draft omits the specific 'Industrial Exhibition' context which is part of the location name in the source.
+  reel_script states 'பச்சை பூண்டைப் பதப்படுத்தி, பல ஆண்டுகள் கெடாமல் வைக்கும் முறையை' (method of preserving green garlic for many years without spoiling), but the article specifies that the fermented white garlic turns black and does not spoil for 'ஒராண்டு' (one year), not 'many years' (பல ஆண்டுகள்). The article mentions 'பல ஆண்டுகள் பதப்படுத்தி' (aged for many years) but the shelf life claim is one year.
+  reel_script states 'சிறுதானியங்களையும் பருப்புகளையும்' (small grains and pulses), but the article lists specific items like 'சோளம், கம்பு, ராகி, தினை, குதிரை வாலி, மாப்பிள்ளை சம்பா, முந்திரி, பாதம்' (millet, ragi, horse tail, mapillai samba, cashew, badam). 'பாதம்' (badam/almond) is a nut, not a pulse (பருப்பு), and 'முந்திரி' is a nut. Grouping them as 'pulses' is factually inaccurate based on the list provided.
+  caption states 'PSG student innovation expo at Codissia, Coimbatore', but the article title and text refer to it as 'புராடெக்ஸ் ஆப் பி.எஸ்.ஜி. புராடக்ஸ் கண்காட்சி' (Protex of PSG Products Exhibition) or simply 'பி.எஸ்.ஜி. புராடக்ஸ் கண்காட்சி'. The term 'Innovation Expo' is a translation choice, but the draft's Tamil text uses 'புதுமைக் கண்காட்சி' (New/Innovation Exhibition) which is acceptable. However, the English caption says 'PSG student innovation expo', whereas the article says it is organized by 'பி.எஸ்.ஜி. கல்வி நிறுவனங்களில் படித்தவர்கள்' (people who studied in PSG institutions), not necessarily current 'students' (மாணவர்கள்) exclusively, though the headline uses 'மாணவர்கள்'. The article says 'பி.எஸ்.ஜி. படித்த மாணவர்கள்' in the intro, so 'student' is okay. The main issue is the location name precision in the reel script.
+  reel_script says 'வெள்ளியில் துப்பாக்கி, சைக்கிள், அம்மிக்கல், ஆட்டுக்கல் போன்ற பொருட்களும் செய்து காட்சிப்படுத்தப்பட்டுள்ளன' (Items like gun, cycle, mustard stone, goat stone made in silver are displayed). The article says 'வெள்ளியில் சின்ன சின்ன பொருட்களை மட்டுமல்ல, துப்பாக்கியையும் செய்து காட்சியுள்ளனர்... டம்ளர், தட்டு, கொலுசு என இல்லாமல், வேறு அம்மிக்கல், ஆட்டுக்கல், துப்பாக்கி, சைக்கிள் என நமக்கு விரும்பிய பொருட்களையும் செய்து வைத்துள்ளனர்.' The draft is accurate here.
+  reel_script says 'கோவை காளம்பாளையத்தைச் சேர்ந்த ஆர்என்ஜி சில்வர் நிறுவனத்தினர் பேன்களைச் செய்து ஓடவைத்தும் காட்டுகின்றனர்' (RNG Silver from Kallampalayam, Coimbatore, show running bikes). The article says 'கோவை காளம்பாளையத்தை சேர்ந்த ஆர்என்ஜி சில்வர் நிறுவனத்தின் இயக்குனர்கள் ரங்கராஜ், கார்த்திக், உதயா... இந்த காலத்து பேன்களையும் செய்து, அதை ஓட வைத்தும் காட்டுகின்றனர்'. The draft is accurate.
+  reel_script says 'ஜவ்வரிசியில் பல உணவுகளைச் செய்யலாம் என்பதை முன்னாள் மேலாண்மை மாணவி மித்ரா காட்டியுள்ளார்' (Mithra, former management student, shows that many foods can be made with wheat). The article says 'ஜவ்வரிசியில் என்னவெல்லாம் செய்யலாம்... காட்சிப்படுத்தியுள்ளார் முன்னாள் மேலாண்மை துறை மாணவி மித்ரா'. The draft is accurate.
+  reel_script says 'நூற்றுக்கும் மேற்பட்ட மருத்துவ இன்ஜினியரிங், விவசாய உபகரணங்கள், உணவு பதப்படுத்தும் இயந்திரங்களையும் இங்கே காணலாம்' (More than 100 medical engineering, agricultural equipment, food processing machines can be seen here). The article says 'நூற்றுக்கும் மேற்பட்ட மருத்துவ இன்ஜினியரிங், விவசாய உபகரணங்கள், உணவு பதப்படுத்தும் இயந்திரங்கள் என விதவிதமான பல்வேறு தயாரிப்புகளை இந்த கண்காட்சியில் காண முடியும்'. The draft is accurate.
+  caption says 'PSG student innovation expo at Codissia, Coimbatore today and tomorrow'. The article says 'இன்றும் நாளையும் நடக்கிறது' (Happening today and tomorrow). The draft is accurate.
+  caption says 'பச்சை பூண்டைப் பதப்படுத்தி ஓராண்டுக்கு மேல் கெடாமல் வைக்கும் முறையை' (Method of preserving green garlic for more than one year without spoiling). The article says 'அது ஓராண்டு ஆனாலும் கெடாது' (It does not spoil even if it is one year old). 'ஓராண்டுக்கு மேல்' (more than one year) is an exaggeration not supported by the text which says 'even if one year'.
+  reel_script says 'பல ஆண்டுகள் கெடாமல்' (without spoiling for many years) regarding garlic, which contradicts the article's 'ஒராண்டு' (one year) shelf life claim.
+claude rewrite 2 anthropic/claude-haiku-5-5: 11 problems
+  fact-check: reel_script claims the exhibition is held at 'கோவை கொடிசியா வளாகத்தில்' (Coimbatore Kodissia Complex), but the article states it is at 'கோவை கொடிசியா தொழிற்காட்சி வளாகத்தில்' (Coimbatore Kodissia Industrial Exhibition Complex); while minor, the draft omits the specific 'Industrial Exhibition' context which is part of the location name in the source.
+  fact-check: reel_script states 'பச்சை பூண்டைப் பதப்படுத்தி, பல ஆண்டுகள் கெடாமல் வைக்கும் முறையை' (method of preserving green garlic for many years without spoiling), but the article specifies that the fermented white garlic turns black and does not spoil for 'ஒராண்டு' (one year), not 'many years' (பல ஆண்டுகள்). The article mentions 'பல ஆண்டுகள் பதப்படுத்தி' (aged for many years) but the shelf life claim is one year.
+  fact-check: reel_script states 'சிறுதானியங்களையும் பருப்புகளையும்' (small grains and pulses), but the article lists specific items like 'சோளம், கம்பு, ராகி, தினை, குதிரை வாலி, மாப்பிள்ளை சம்பா, முந்திரி, பாதம்' (millet, ragi, horse tail, mapillai samba, cashew, badam). 'பாதம்' (badam/almond) is a nut, not a pulse (பருப்பு), and 'முந்திரி' is a nut. Grouping them as 'pulses' is factually inaccurate based on the list provided.
+  fact-check: caption states 'PSG student innovation expo at Codissia, Coimbatore', but the article title and text refer to it as 'புராடெக்ஸ் ஆப் பி.எஸ்.ஜி. புராடக்ஸ் கண்காட்சி' (Protex of PSG Products Exhibition) or simply 'பி.எஸ்.ஜி. புராடக்ஸ் கண்காட்சி'. The term 'Innovation Expo' is a translation choice, but the draft's Tamil text uses 'புதுமைக் கண்காட்சி' (New/Innovation Exhibition) which is acceptable. However, the English caption says 'PSG student innovation expo', whereas the article says it is organized by 'பி.எஸ்.ஜி. கல்வி நிறுவனங்களில் படித்தவர்கள்' (people who studied in PSG institutions), not necessarily current 'students' (மாணவர்கள்) exclusively, though the headline uses 'மாணவர்கள்'. The article says 'பி.எஸ்.ஜி. படித்த மாணவர்கள்' in the intro, so 'student' is okay. The main issue is the location name precision in the reel script.
+  fact-check: reel_script says 'வெள்ளியில் துப்பாக்கி, சைக்கிள், அம்மிக்கல், ஆட்டுக்கல் போன்ற பொருட்களும் செய்து காட்சிப்படுத்தப்பட்டுள்ளன' (Items like gun, cycle, mustard stone, goat stone made in silver are displayed). The article says 'வெள்ளியில் சின்ன சின்ன பொருட்களை மட்டுமல்ல, துப்பாக்கியையும் செய்து காட்சியுள்ளனர்... டம்ளர், தட்டு, கொலுசு என இல்லாமல், வேறு அம்மிக்கல், ஆட்டுக்கல், துப்பாக்கி, சைக்கிள் என நமக்கு விரும்பிய பொருட்களையும் செய்து வைத்துள்ளனர்.' The draft is accurate here.
+  fact-check: reel_script says 'கோவை காளம்பாளையத்தைச் சேர்ந்த ஆர்என்ஜி சில்வர் நிறுவனத்தினர் பேன்களைச் செய்து ஓடவைத்தும் காட்டுகின்றனர்' (RNG Silver from Kallampalayam, Coimbatore, show running bikes). The article says 'கோவை காளம்பாளையத்தை சேர்ந்த ஆர்என்ஜி சில்வர் நிறுவனத்தின் இயக்குனர்கள் ரங்கராஜ், கார்த்திக், உதயா... இந்த காலத்து பேன்களையும் செய்து, அதை ஓட வைத்தும் காட்டுகின்றனர்'. The draft is accurate.
+  fact-check: reel_script says 'ஜவ்வரிசியில் பல உணவுகளைச் செய்யலாம் என்பதை முன்னாள் மேலாண்மை மாணவி மித்ரா காட்டியுள்ளார்' (Mithra, former management student, shows that many foods can be made with wheat). The article says 'ஜவ்வரிசியில் என்னவெல்லாம் செய்யலாம்... காட்சிப்படுத்தியுள்ளார் முன்னாள் மேலாண்மை துறை மாணவி மித்ரா'. The draft is accurate.
+  fact-check: reel_script says 'நூற்றுக்கும் மேற்பட்ட மருத்துவ இன்ஜினியரிங், விவசாய உபகரணங்கள், உணவு பதப்படுத்தும் இயந்திரங்களையும் இங்கே காணலாம்' (More than 100 medical engineering, agricultural equipment, food processing machines can be seen here). The article says 'நூற்றுக்கும் மேற்பட்ட மருத்துவ இன்ஜினியரிங், விவசாய உபகரணங்கள், உணவு பதப்படுத்தும் இயந்திரங்கள் என விதவிதமான பல்வேறு தயாரிப்புகளை இந்த கண்காட்சியில் காண முடியும்'. The draft is accurate.
+  fact-check: caption says 'PSG student innovation expo at Codissia, Coimbatore today and tomorrow'. The article says 'இன்றும் நாளையும் நடக்கிறது' (Happening today and tomorrow). The draft is accurate.
+  fact-check: caption says 'பச்சை பூண்டைப் பதப்படுத்தி ஓராண்டுக்கு மேல் கெடாமல் வைக்கும் முறையை' (Method of preserving green garlic for more than one year without spoiling). The article says 'அது ஓராண்டு ஆனாலும் கெடாது' (It does not spoil even if it is one year old). 'ஓராண்டுக்கு மேல்' (more than one year) is an exaggeration not supported by the text which says 'even if one year'.
+  fact-check: reel_script says 'பல ஆண்டுகள் கெடாமல்' (without spoiling for many years) regarding garlic, which contradicts the article's 'ஒராண்டு' (one year) shelf life claim.
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Kinathukadavu: plan to solve drinking wa'
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 7 problems
-  The reel_script says the child was 'அன்னூர் அருகே' and the slide says 'அன்னூர் அருகே கரியாம்பாளையத்தில்' — the article places the incident in Kariampalayam area of Annur, which is acceptable, but the reel_script's 'இந்தச் சோகத்தில் உயிரிழந்தார்' (died in this tragedy) and the statement that the incident 'அந்தப் பகுதியை உலுக்கியுள்ளது' (shook the area) are invented details not in the article
-  The reel_script states the 65+ workers 'வசித்து வருகின்றனர்' and then says they are 'கூலித் தொழிலாளர்களாக' — the article says 'கூலித் தொழிலாளர்கள்' living at the hostel, so this is consistent; however the reel_script omits the detail that some workers live there with their families, which is relevant to the child's presence
-  The reel_script says the child 'அக்காவுடன் நீரில் விளையாடிக் கொண்டிருந்தபோது' without mentioning the sister's age of 3 years, which is an omission of a detail from the article but not a factual error
-  The slides_spec 'எங்கே நடந்தது?' line 'அங்கு வடமாநிலக் கூலித் தொழிலாளர்கள் <b>65க்கும்' is an unfinished/ungrammatical sentence with an unclosed tag and no clear meaning in Tamil
-  The slides_spec 'என்ன நடந்தது?' line 'கரியாம்பாளையத்தில் ஒரு சோகம்' is vague and the 'எப்படி நடந்தது?' line 'பெற்றோர், தொழிலாளர்கள் மீட்டு அன்னூர் அரசு மருத்துவமனைக்கு' is an incomplete sentence with no verb
-  The slides_spec 'எப்படி நடந்தது?' line 'சிறிய தண்ணீர் பக்கெட்டில் தலைகீழாக விழுந்தது' omits that the child drowned ('மூழ்கியது'), mixing the fall with the drowning cause without clear meaning
-  The slides_spec 'போலீஸ் விசாரணை' line 'சிறு குழந்தைகளை நீர் அருகில் தனியாக விடாதீர்கள்' is a safety advice not stated in the article, presented as part of the report
+  reel_script says the pans (பேன்கள்) are 'இந்தக் காலத்து' — fine, but slides/caption say 'பேன்களை ஓட' (incomplete/ungrammatical in slides_spec: 'காளம்பாளையம் ஆர்என்ஜி சில்வர் பேன்களை ஓட' is not a clear sentence)
+  reel_script states the garlic is preserved so that 'வாடை வராது' and that white garlic turns black and lasts a year — the article says it can be stored and that it turns black and does not spoil for a year; 'வாடை வராது' (no smell) is an invented claim not in the article, which only says one can eat it without the smell being an issue when preserved in this way is implied but not stated
+  reel_script attributes the 'குதிரை வாலி' and millet items as being ground into powder and offered as a drink by Aarovil — the article says the products are offered in a mix powder; the 'ஆரோக்கிய பானமாக' is present but the reel omits that these were the items mixed; minor, but 'பவுடராக்கி ஆரோக்கிய பானமாக தரும்' is only partially supported
+  reel_script says 'பயாசம், பாஸ்தா, கேக் செய்யலாம்' as if already made; the article says she plans to make pasta and cake in future (திட்டமிட்டு வருகிறேன்), so this is presented as current fact
+  reel_script says 'நூற்றுக்கும் மேற்பட்ட மருத்துவ, விவசாய, உணவு பதப்படுத்தும் இயந்திரங்கள்' — the article says over a hundred medical engineering, agricultural equipment and food processing machines, but the reel implies they are all displayed by the same groups; acceptable, but the 'இங்கே காணலாம்' is fine
+  Caption claims 'பேன்களைச் செய்து ஓட வைத்துக் காட்டுகின்றனர்' — the article says the pans are made and run, which matches, but the caption says the company makes these 'விளையாட்டாக' context is omitted; no major error
+  Missing from reel_script: the article's explicit mention that the exhibition's organisers are PSG graduates from arts, engineering, diploma, management and medicine — present; however the reel omits that the bicycle and grinding stone items are made in silver (வெள்ளியில), which is present; overall the key result (sales of lakhs of rupees across India by RNG Silver) is omitted from the reel
 claude rewrite 3 anthropic/claude-haiku-5-5: 7 problems
-  fact-check: The reel_script says the child was 'அன்னூர் அருகே' and the slide says 'அன்னூர் அருகே கரியாம்பாளையத்தில்' — the article places the incident in Kariampalayam area of Annur, which is acceptable, but the reel_script's 'இந்தச் சோகத்தில் உயிரிழந்தார்' (died in this tragedy) and the statement that the incident 'அந்தப் பகுதியை உலுக்கியுள்ளது' (shook the area) are invented details not in the article
-  fact-check: The reel_script states the 65+ workers 'வசித்து வருகின்றனர்' and then says they are 'கூலித் தொழிலாளர்களாக' — the article says 'கூலித் தொழிலாளர்கள்' living at the hostel, so this is consistent; however the reel_script omits the detail that some workers live there with their families, which is relevant to the child's presence
-  fact-check: The reel_script says the child 'அக்காவுடன் நீரில் விளையாடிக் கொண்டிருந்தபோது' without mentioning the sister's age of 3 years, which is an omission of a detail from the article but not a factual error
-  fact-check: The slides_spec 'எங்கே நடந்தது?' line 'அங்கு வடமாநிலக் கூலித் தொழிலாளர்கள் <b>65க்கும்' is an unfinished/ungrammatical sentence with an unclosed tag and no clear meaning in Tamil
-  fact-check: The slides_spec 'என்ன நடந்தது?' line 'கரியாம்பாளையத்தில் ஒரு சோகம்' is vague and the 'எப்படி நடந்தது?' line 'பெற்றோர், தொழிலாளர்கள் மீட்டு அன்னூர் அரசு மருத்துவமனைக்கு' is an incomplete sentence with no verb
-  fact-check: The slides_spec 'எப்படி நடந்தது?' line 'சிறிய தண்ணீர் பக்கெட்டில் தலைகீழாக விழுந்தது' omits that the child drowned ('மூழ்கியது'), mixing the fall with the drowning cause without clear meaning
-  fact-check: The slides_spec 'போலீஸ் விசாரணை' line 'சிறு குழந்தைகளை நீர் அருகில் தனியாக விடாதீர்கள்' is a safety advice not stated in the article, presented as part of the report
+  fact-check: reel_script says the pans (பேன்கள்) are 'இந்தக் காலத்து' — fine, but slides/caption say 'பேன்களை ஓட' (incomplete/ungrammatical in slides_spec: 'காளம்பாளையம் ஆர்என்ஜி சில்வர் பேன்களை ஓட' is not a clear sentence)
+  fact-check: reel_script states the garlic is preserved so that 'வாடை வராது' and that white garlic turns black and lasts a year — the article says it can be stored and that it turns black and does not spoil for a year; 'வாடை வராது' (no smell) is an invented claim not in the article, which only says one can eat it without the smell being an issue when preserved in this way is implied but not stated
+  fact-check: reel_script attributes the 'குதிரை வாலி' and millet items as being ground into powder and offered as a drink by Aarovil — the article says the products are offered in a mix powder; the 'ஆரோக்கிய பானமாக' is present but the reel omits that these were the items mixed; minor, but 'பவுடராக்கி ஆரோக்கிய பானமாக தரும்' is only partially supported
+  fact-check: reel_script says 'பயாசம், பாஸ்தா, கேக் செய்யலாம்' as if already made; the article says she plans to make pasta and cake in future (திட்டமிட்டு வருகிறேன்), so this is presented as current fact
+  fact-check: reel_script says 'நூற்றுக்கும் மேற்பட்ட மருத்துவ, விவசாய, உணவு பதப்படுத்தும் இயந்திரங்கள்' — the article says over a hundred medical engineering, agricultural equipment and food processing machines, but the reel implies they are all displayed by the same groups; acceptable, but the 'இங்கே காணலாம்' is fine
+  fact-check: Caption claims 'பேன்களைச் செய்து ஓட வைத்துக் காட்டுகின்றனர்' — the article says the pans are made and run, which matches, but the caption says the company makes these 'விளையாட்டாக' context is omitted; no major error
+  fact-check: Missing from reel_script: the article's explicit mention that the exhibition's organisers are PSG graduates from arts, engineering, diploma, management and medicine — present; however the reel omits that the bicycle and grinding stone items are made in silver (வெள்ளியில), which is present; overall the key result (sales of lakhs of rupees across India by RNG Silver) is omitted from the reel
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1638","first":"RN-1122"}
-posting job started at once
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5enxj94ehaa58b82eyehvhp` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1498. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (10s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for '50% surge in admissions at Malumichampat'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1837","first":"RN-1124"}
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+posting job started at once
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
 ok anthropic/claude-haiku-5-5
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: True The image features makeup and concealer/eyeshadow palettes displayed on a store counter, directly related to cosmetic pr
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
@@ -213,29 +211,51 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: True The image features a customer inspecting a cosmetic/concealer palette at a shop counter surrounded by makeup products, i
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Get instant face glow with concealer pal'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1639","first":"RN-1123"}
+images made: 2 for 'Pollachi dam water levels as of 11 Dec: '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1838","first":"RN-1125"}
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'PSG students' business exhibition at Cod'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1839","first":"RN-1126"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinakaran.com/news/coimbatore_child_dies_drowning
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/plan-to-solve-drinking-water-problem-union-officials/4400404
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/does-your-face-glow-immediately/4400375
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/source-coimbatore/4400399
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/each-room-is-filled-with-different-music/4400376
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/is-this-the-way-to-do-business/4400557
 candidate filter: collected=3
 to write: 3 Coimbatore district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Coimbatore; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dinakaran.com/news/coimbatore_child_dies_drownin
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
-NOT filed (N) கோவையில் பரிதாபம்: விளையாடிக் கொண்டிருந்த போது பக்: duplicate after write
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 77 min
-filed: 2 Coimbatore district stories (target 3), reels only
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 75 min
+filed: 3 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 2
+stories: 3
