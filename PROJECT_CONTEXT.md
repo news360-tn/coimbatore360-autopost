@@ -85,6 +85,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `b8841d3` | News carousel at 09:00 and 18:00 IST |
+| 2026-12-11 | `dbd57bc` | stories shared / Instagram pause |
+| 2026-12-11 | `36f1af8` | stories shared / Instagram pause |
+| 2026-12-11 | `ad41ed9` | stories shared / Instagram pause |
+| 2026-12-11 | `94fe924` | stories shared / Instagram pause |
+| 2026-12-11 | `888c789` | facebook RN-1109 |
+| 2026-12-11 | `85ab305` | posted RN-1109 |
+| 2026-12-11 | `2bd4966` | stories shared / Instagram pause |
 | 2026-12-11 | `f90184d` | Tests check: install numpy |
 | 2026-12-11 | `216b08d` | News carousel: political accusation news stays a reel |
 | 2026-12-11 | `14c559f` | stories shared / Instagram pause |
@@ -107,12 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `1cc5cd3` | posted RN-1105 |
 | 2026-12-11 | `2a094c9` | stories shared / Instagram pause |
 | 2026-12-11 | `3e5a3bd` | stories shared / Instagram pause |
-| 2026-12-11 | `a6410f3` | stories shared / Instagram pause |
-| 2026-12-11 | `eda2e39` | stories shared / Instagram pause |
-| 2026-12-11 | `00393d3` | facebook RN-1099 |
-| 2026-12-11 | `d2d7304` | posted RN-1099 |
-| 2026-12-11 | `7d6a576` | rasipalan posted |
-| 2026-12-11 | `d44890e` | stories shared / Instagram pause |
-| 2026-12-11 | `12f040c` | stories shared / Instagram pause |
-| 2026-12-11 | `082de05` | pick: written and posted |
 <!-- recent-changes:end -->
