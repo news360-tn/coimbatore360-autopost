@@ -21,4 +21,4 @@ jobs:
         run: python3 tools/imgcmp/run.py
       - run: |
           git config user.name "news360-bot"; git config user.email "news360-bot@users.noreply.github.com"
-          git add tools/imgcmp/out && git commit -qm "imgcmp results" && git push -q origin HEAD:claude/imgcmp-11dec || true
+          git add -f tools/imgcmp/res && git commit -qm "imgcmp results" && git push -q origin HEAD:claude/imgcmp-11dec || true
