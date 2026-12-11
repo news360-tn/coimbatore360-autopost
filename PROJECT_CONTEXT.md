@@ -85,6 +85,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `f81f082` | Power cuts: the posting job's watchdog starts the power-cut check every 50 min, 05:45-22:15 IST (owner 11 Dec: GitHub ran it only 2-6 times a day since 16 Nov, so our power-cut reels went out 6-15 h late) |
+| 2026-12-11 | `49ebe50` | stories shared / Instagram pause |
+| 2026-12-11 | `49341d6` | facebook RN-1097 |
+| 2026-12-11 | `0ecde81` | posted RN-1097 |
+| 2026-12-11 | `e118e7e` | stories shared / Instagram pause |
+| 2026-12-11 | `6fbb6e9` | autofix: corrected held news |
+| 2026-12-11 | `503a1dc` | stories shared / Instagram pause |
+| 2026-12-11 | `0d06795` | stories shared / Instagram pause |
+| 2026-12-11 | `b637fca` | stories shared / Instagram pause |
+| 2026-12-11 | `b504dff` | stories shared / Instagram pause |
 | 2026-12-11 | `27893a6` | Power-cut reels: animated advertise-with-us banner on every page |
 | 2026-12-11 | `d5f4d2c` | stories shared / Instagram pause |
 | 2026-12-11 | `0513c5b` | stories shared / Instagram pause |
@@ -105,14 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `a2c6b77` | pick: written and posted |
 | 2026-12-11 | `6d05305` | stories shared / Instagram pause |
 | 2026-12-11 | `66f0294` | pick: picked news saved |
-| 2026-12-11 | `77aab0c` | pick: picked news saved |
-| 2026-12-11 | `3dca1cd` | pick: list sent |
-| 2026-12-11 | `bfa96e8` | stories shared / Instagram pause |
-| 2026-12-11 | `beafa55` | pick: written and posted |
-| 2026-12-11 | `4d86550` | facebook RN-1116 |
-| 2026-12-11 | `200075e` | posted RN-1116 |
-| 2026-12-11 | `2da42d3` | stories shared / Instagram pause |
-| 2026-12-11 | `952daea` | stories shared / Instagram pause |
-| 2026-12-11 | `0bbd795` | stories shared / Instagram pause |
-| 2026-12-11 | `1903408` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
