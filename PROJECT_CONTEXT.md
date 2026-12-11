@@ -85,6 +85,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `27893a6` | Power-cut reels: animated advertise-with-us banner on every page |
+| 2026-12-11 | `d5f4d2c` | stories shared / Instagram pause |
+| 2026-12-11 | `0513c5b` | stories shared / Instagram pause |
+| 2026-12-11 | `3d45bed` | stories shared / Instagram pause |
 | 2026-12-11 | `8b3ec4c` | Coimbatore power-cut reels: animated advertise-with-us banner |
 | 2026-12-11 | `4ea2ae9` | stories shared / Instagram pause |
 | 2026-12-11 | `0cdad51` | stories shared / Instagram pause |
@@ -111,8 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `952daea` | stories shared / Instagram pause |
 | 2026-12-11 | `0bbd795` | stories shared / Instagram pause |
 | 2026-12-11 | `1903408` | stories shared / Instagram pause |
-| 2026-12-11 | `c947192` | stories shared / Instagram pause |
-| 2026-12-11 | `9617ba7` | stories shared / Instagram pause |
-| 2026-12-11 | `0bddc0d` | facebook RN-1117 |
-| 2026-12-11 | `de11747` | posted RN-1117 |
 <!-- recent-changes:end -->
