@@ -172,11 +172,15 @@ def wanted(cfg, page, spec):
     if not c.get("on") or page not in (c.get("pages") or []) or not (ART / "film.png").exists():
         return False
     import sys
-    poster = str(ROOT / "poster")
-    if poster not in sys.path:
-        sys.path.append(poster)
+    for d in ("poster", "research_free"):
+        if str(ROOT / d) not in sys.path:
+            sys.path.append(str(ROOT / d))
     import freshness
-    return bool(freshness.is_power_cut((spec or {}).get("cat"), (spec or {}).get("mini"), *((spec or {}).get("hook") or [])))
+    test = getattr(freshness, "is_power_cut", None)
+    if test is None:      # Namakkal: the power-cut test of its power-cut lane (research_free/powercut_compat.py), as reel4 uses
+        import powercut_compat
+        test = powercut_compat.is_power_cut
+    return bool(test((spec or {}).get("cat"), (spec or {}).get("mini"), *((spec or {}).get("hook") or [])))
 
 
 def add(page_html):
