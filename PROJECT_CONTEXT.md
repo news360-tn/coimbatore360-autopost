@@ -85,6 +85,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `0ebeabf` | Bug sweep: daily-cap waits are not 'not posted', stuck 'Awaiting images' news expires once |
+| 2026-12-11 | `0a9ef25` | stories shared / Instagram pause |
 | 2026-12-11 | `513ea63` | Source links: district guard by link and place, one post per source + event, Source line always, summary pages marked, aggregators refused |
 | 2026-12-11 | `60723c5` | Power cuts: read the cut day right, judge duplicates by day + areas, count writer failures, daily report |
 | 2026-12-11 | `81303cb` | stories shared / Instagram pause |
@@ -113,6 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `a13d903` | stories shared / Instagram pause |
 | 2026-12-11 | `2edda34` | stories shared / Instagram pause |
 | 2026-12-11 | `13b3d9e` | stories shared / Instagram pause |
-| 2026-12-11 | `1228ed9` | stories shared / Instagram pause |
-| 2026-12-11 | `30c1346` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
