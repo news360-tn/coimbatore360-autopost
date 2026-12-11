@@ -85,34 +85,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-11 | `b8841d3` | News carousel at 09:00 and 18:00 IST |
-| 2026-12-11 | `dbd57bc` | stories shared / Instagram pause |
-| 2026-12-11 | `36f1af8` | stories shared / Instagram pause |
-| 2026-12-11 | `ad41ed9` | stories shared / Instagram pause |
-| 2026-12-11 | `94fe924` | stories shared / Instagram pause |
-| 2026-12-11 | `888c789` | facebook RN-1109 |
-| 2026-12-11 | `85ab305` | posted RN-1109 |
-| 2026-12-11 | `2bd4966` | stories shared / Instagram pause |
-| 2026-12-11 | `f90184d` | Tests check: install numpy |
-| 2026-12-11 | `216b08d` | News carousel: political accusation news stays a reel |
-| 2026-12-11 | `14c559f` | stories shared / Instagram pause |
-| 2026-12-11 | `3770133` | stories shared / Instagram pause |
-| 2026-12-11 | `6025abc` | News carousel: read page settings without the rasipalan imports |
-| 2026-12-11 | `987e04d` | News carousel: dry run "as if at" a time for checks |
-| 2026-12-11 | `11747e7` | stories shared / Instagram pause |
-| 2026-12-11 | `be5221e` | News carousel for low-interest news, twice a day |
-| 2026-12-11 | `3607ffe` | facebook RN-1110 |
-| 2026-12-11 | `e0c35f1` | posted RN-1110 |
-| 2026-12-11 | `0b7f906` | stories shared / Instagram pause |
-| 2026-12-11 | `61c3549` | pick: picked news saved |
-| 2026-12-11 | `a8d7e34` | pick: picked news saved |
-| 2026-12-11 | `3cc27fe` | pick: list sent |
-| 2026-12-11 | `f0cdb3b` | stories shared / Instagram pause |
-| 2026-12-11 | `b3c176c` | stories shared / Instagram pause |
-| 2026-12-11 | `35bc91e` | stories shared / Instagram pause |
-| 2026-12-11 | `e18feda` | stories shared / Instagram pause |
-| 2026-12-11 | `d9dd2fa` | facebook RN-1105 |
-| 2026-12-11 | `1cc5cd3` | posted RN-1105 |
-| 2026-12-11 | `2a094c9` | stories shared / Instagram pause |
-| 2026-12-11 | `3e5a3bd` | stories shared / Instagram pause |
+| 2026-12-11 | `8b3ec4c` | Coimbatore power-cut reels: animated advertise-with-us banner |
+| 2026-12-11 | `4ea2ae9` | stories shared / Instagram pause |
+| 2026-12-11 | `0cdad51` | stories shared / Instagram pause |
+| 2026-12-11 | `e4f5399` | stories shared / Instagram pause |
+| 2026-12-11 | `ca2727d` | stories shared / Instagram pause |
+| 2026-12-11 | `1405089` | stories shared / Instagram pause |
+| 2026-12-11 | `8b033c1` | stories shared / Instagram pause |
+| 2026-12-11 | `b5f2619` | stories shared / Instagram pause |
+| 2026-12-11 | `0d8c2ee` | stories shared / Instagram pause |
+| 2026-12-11 | `a656f92` | stories shared / Instagram pause |
+| 2026-12-11 | `2d2cb5c` | stories shared / Instagram pause |
+| 2026-12-11 | `831daa1` | facebook RN-1119 |
+| 2026-12-11 | `118b00c` | posted RN-1119 |
+| 2026-12-11 | `a2c6b77` | pick: written and posted |
+| 2026-12-11 | `6d05305` | stories shared / Instagram pause |
+| 2026-12-11 | `66f0294` | pick: picked news saved |
+| 2026-12-11 | `77aab0c` | pick: picked news saved |
+| 2026-12-11 | `3dca1cd` | pick: list sent |
+| 2026-12-11 | `bfa96e8` | stories shared / Instagram pause |
+| 2026-12-11 | `beafa55` | pick: written and posted |
+| 2026-12-11 | `4d86550` | facebook RN-1116 |
+| 2026-12-11 | `200075e` | posted RN-1116 |
+| 2026-12-11 | `2da42d3` | stories shared / Instagram pause |
+| 2026-12-11 | `952daea` | stories shared / Instagram pause |
+| 2026-12-11 | `0bbd795` | stories shared / Instagram pause |
+| 2026-12-11 | `1903408` | stories shared / Instagram pause |
+| 2026-12-11 | `c947192` | stories shared / Instagram pause |
+| 2026-12-11 | `9617ba7` | stories shared / Instagram pause |
+| 2026-12-11 | `0bddc0d` | facebook RN-1117 |
+| 2026-12-11 | `de11747` | posted RN-1117 |
 <!-- recent-changes:end -->
