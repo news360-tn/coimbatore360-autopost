@@ -1,14 +1,6 @@
-writing [N]: லாரி மோதிய விபத்து மருமகன், மாமியார் காயம்
-writing [N]: 5 கிலோ கஞ்சாவுடன் ஓட்டல் தொழிலாளர்கள் கைது
+writing [N]: கணவனை கொன்று புதைத்த மனைவி உட்பட மூவர் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -19,23 +11,14 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+writing [N]: திருமணம் ஆனவர்கள் தடம் புரள்வது ஏன்?
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
@@ -45,71 +28,81 @@ fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Requ
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 50 ('அவர்களை பரிசோதித்ததில், விற்பனைக்கு வைத்திருந்த 50 ஆயிரம் ரூ')
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 50 ('அவர்களை பரிசோதித்ததில், விற்பனைக்கு வைத்திருந்த 50 ஆயிரம் ரூ')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  slide 2 line 1 longer than 60 characters
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (3s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The reel_script says the ganja was worth 50 thousand rupees and that police stated this value, which is consistent with the article; however the reel_script claims 'அன்னூரில்... கைது செய்யப்பட்டனர்' fine — but the caption states 'ரூ.50 ஆயிரம் மதிப்புள்ள 5 கிலோ கஞ்சா' which matches. No mismatch found in facts for the reel_script beyond this, so the only issue: the reel_script says 'போலீசார் தெரிவித்தனர்' (police stated), which is an attribution not present in the article
-proofread rejected (1 problems)
-  fact-check: The reel_script says the ganja was worth 50 thousand rupees and that police stated this value, which is consistent with the article; however the reel_script claims 'அன்னூரில்... கைது செய்யப்பட்டனர்' fine — but the caption states 'ரூ.50 ஆயிரம் மதிப்புள்ள 5 கிலோ கஞ்சா' which matches. No mismatch found in facts for the reel_script beyond this, so the only issue: the reel_script says 'போலீசார் தெரிவித்தனர்' (police stated), which is an attribution not present in the article
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 1 problems
-  Slide 1, Line 2 contains a typo: '<b>படுகாயம்</b்' has an extra character '்' after the closing tag, making it ungrammatical/meaningless.
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  slides_spec.loc 'கோயம்புத்தூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generati
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 400: {"error":{"message":"Failed to generate JSON. Ple
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 7 problems
+  The reel_script says the victim was killed in Sulur and that the killing and burial happened in Sulur, but the article only says the arrest/case was in Sulur (Sulur sub-district); the location of the crime is Lakshmi Naickenpalayam near Coimbatore.
+  The reel_script states Sundaravalli is from Theni district and the article lists her as the mother of the two boys; the reel_script omits that she is the mother of the two minors, which is an important link to the arrests.
+  The reel_script says 'பகாமுனி மற்றும் இரு வாலிபர்களை' were arrested but does not mention that the two boys' mother handed them over to Sultanpet police, and the sentence about the mother handing over her sons is attributed to Sundaravalli in a way that merges two events.
+  The reel_script says the body was dug out and sent for post-mortem but states the 'வழக்கில்' (case) arrest without the article's note that the wife, the 16-year-old and his 14-year-old brother were all implicated, which is a missing key fact of who did what (the 16-year-old and brother drank with the victim before the killing).
+  The slides_spec line 'கோவை அடுத்த பகுதி, சூலூர் அருகில்' places the crime near Sulur, which conflicts with the article's location of the crime at Lakshmi Naickenpalayam; the slide mixes the case location with the crime location.
+  The caption says the victim was killed 'கள்ளக்காதலை கண்டித்ததால்' and that the wife had a relationship with the 16-year-old; it says 'மனைவி பகாமுனி (22 வயது), மற்றும் 16 வயது வாலிபருக்கும் இடையே தகாத உறவு' which mixes the wife and the boy into one awkward sentence that does not clearly state the relationship is between the wife and the boy.
+  The caption says the post-mortem and arrests but does not clearly mention the husband was killed with a sickle (அரிவாள்) and says 'வெட்டிக்கொலை செய்யப்பட்டார்' without that detail, which is acceptable; however the caption's 'போலீசார் தெரிவித்தனர்' attributes the whole account to police, which the article does not state.
+claude rewrite 1 anthropic/claude-haiku-5-5: 7 problems
+  fact-check: The reel_script says the victim was killed in Sulur and that the killing and burial happened in Sulur, but the article only says the arrest/case was in Sulur (Sulur sub-district); the location of the crime is Lakshmi Naickenpalayam near Coimbatore.
+  fact-check: The reel_script states Sundaravalli is from Theni district and the article lists her as the mother of the two boys; the reel_script omits that she is the mother of the two minors, which is an important link to the arrests.
+  fact-check: The reel_script says 'பகாமுனி மற்றும் இரு வாலிபர்களை' were arrested but does not mention that the two boys' mother handed them over to Sultanpet police, and the sentence about the mother handing over her sons is attributed to Sundaravalli in a way that merges two events.
+  fact-check: The reel_script says the body was dug out and sent for post-mortem but states the 'வழக்கில்' (case) arrest without the article's note that the wife, the 16-year-old and his 14-year-old brother were all implicated, which is a missing key fact of who did what (the 16-year-old and brother drank with the victim before the killing).
+  fact-check: The slides_spec line 'கோவை அடுத்த பகுதி, சூலூர் அருகில்' places the crime near Sulur, which conflicts with the article's location of the crime at Lakshmi Naickenpalayam; the slide mixes the case location with the crime location.
+  fact-check: The caption says the victim was killed 'கள்ளக்காதலை கண்டித்ததால்' and that the wife had a relationship with the 16-year-old; it says 'மனைவி பகாமுனி (22 வயது), மற்றும் 16 வயது வாலிபருக்கும் இடையே தகாத உறவு' which mixes the wife and the boy into one awkward sentence that does not clearly state the relationship is between the wife and the boy.
+  fact-check: The caption says the post-mortem and arrests but does not clearly mention the husband was killed with a sickle (அரிவாள்) and says 'வெட்டிக்கொலை செய்யப்பட்டார்' without that detail, which is acceptable; however the caption's 'போலீசார் தெரிவித்தனர்' attributes the whole account to police, which the article does not state.
+ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: Slide 1, Line 2 contains a typo: '<b>படுகாயம்</b்' has an extra character '்' after the closing tag, making it ungrammatical/meaningless.
+  hl1 (the first headline on screen) must name the place 'கோவை நகரம்', e.g. 'கோவை நகரம்: ...' or 'கோவை நகரம்-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  hl1 (the first headline on screen) must name the place 'லட்சுமி நாயக்கன்பாளையம்', e.g. 'லட்சுமி நாயக்கன்பாளையம்: ...' or 'லட்சுமி நாயக்கன்பாளையம்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): சூலூர் ('சூலூர்: கோவையில், கள்ளக்காதலை கண்டித்ததால் ரகுநாத் மண்டி, 26')
+ok groq/qwen/qwen3.8-27b (4s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 16 ('அதே பண்ணையில், தேனி மாவட்டத்தைச் சேர்ந்த சுந்தரவல்லி என்பவரு'); 14 ('அதே பண்ணையில், தேனி மாவட்டத்தைச் சேர்ந்த சுந்தரவல்லி என்பவரு'); 16 ('பகாமுனிக்கும், 16 வயது வாலிபருக்கும் தகாத உறவு இருப்பதை அறிந'); 16 ('கடந்த, 9ம் தேதி இரவு ரகுநாத் மண்டியுடன், 16 வயது வாலிபரும், '); 14 ('கடந்த, 9ம் தேதி இரவு ரகுநாத் மண்டியுடன், 16 வயது வாலிபரும், ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5enxj94ehaa58b82eyehvhp` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1773. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (1s)
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
 imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-ok groq/qwen/qwen3.8-27b (8s)
-proofread by groq/qwen/qwen3.8-27b: 0 problems
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-ok groq/qwen/qwen3.8-27b (1s)
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -118,8 +111,8 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Two hotel workers from Bihar arrested wi'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-2037","first":"RN-1127"}
+images made: 2 for 'Why do married people go astray? A psych'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-2233","first":"RN-1129"}
 posting job started at once
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
@@ -141,23 +134,23 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Tipper lorry hits bike in Kinathukadavu;'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-2038","first":"RN-1128"}
+images made: 2 for 'Wife and two teenagers arrested for kill'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-2234","first":"RN-1130"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/5-kg-hotel-workers-with-cannabis-arrested/4400898
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/son-in-law-mother-in-law-killed-in-road-accident/4400714
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/three-including-the-wife-who-killed-and-buried-her-husband-arrested/4401062
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/married-people-trapping-why/4400713
 candidate filter: collected=2
 to write: 2 Coimbatore district candidates (max 2 stories)
 round: top 2 of 2 candidates
 candidates waiting: 2 Coimbatore; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/three-includi
 auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 76 min
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 77 min
 filed: 2 Coimbatore district stories (target 2), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":2,"updated":0} 
