@@ -85,6 +85,19 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `8e88ff4` | GitHub safety: posting runs started by the Apps Script timer never wait on a GitHub machine |
+| 2026-12-11 | `49ae1ed` | pick: written and posted |
+| 2026-12-11 | `d4aa5d1` | facebook RN-1121 |
+| 2026-12-11 | `aed2db9` | posted RN-1121 |
+| 2026-12-11 | `9a5d99a` | stories shared / Instagram pause |
+| 2026-12-11 | `f5a3a9a` | pick: picked news saved |
+| 2026-12-11 | `ccae8fc` | pick: picked news saved |
+| 2026-12-11 | `4c3e31d` | pick: list sent |
+| 2026-12-11 | `b1d1421` | stories shared / Instagram pause |
+| 2026-12-11 | `0218797` | stories shared / Instagram pause |
+| 2026-12-11 | `095edf3` | stories shared / Instagram pause |
+| 2026-12-11 | `8714ebc` | facebook RN-1115 |
+| 2026-12-11 | `5357d0d` | posted RN-1115 |
 | 2026-12-11 | `5206a18` | GitHub safety: an early gold run ends at once instead of sleeping for hours |
 | 2026-12-11 | `36de689` | stories shared / Instagram pause |
 | 2026-12-11 | `785626e` | stories shared / Instagram pause |
@@ -102,17 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `49341d6` | facebook RN-1097 |
 | 2026-12-11 | `0ecde81` | posted RN-1097 |
 | 2026-12-11 | `e118e7e` | stories shared / Instagram pause |
-| 2026-12-11 | `6fbb6e9` | autofix: corrected held news |
-| 2026-12-11 | `503a1dc` | stories shared / Instagram pause |
-| 2026-12-11 | `0d06795` | stories shared / Instagram pause |
-| 2026-12-11 | `b637fca` | stories shared / Instagram pause |
-| 2026-12-11 | `b504dff` | stories shared / Instagram pause |
-| 2026-12-11 | `27893a6` | Power-cut reels: animated advertise-with-us banner on every page |
-| 2026-12-11 | `d5f4d2c` | stories shared / Instagram pause |
-| 2026-12-11 | `0513c5b` | stories shared / Instagram pause |
-| 2026-12-11 | `3d45bed` | stories shared / Instagram pause |
-| 2026-12-11 | `8b3ec4c` | Coimbatore power-cut reels: animated advertise-with-us banner |
-| 2026-12-11 | `4ea2ae9` | stories shared / Instagram pause |
-| 2026-12-11 | `0cdad51` | stories shared / Instagram pause |
-| 2026-12-11 | `e4f5399` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
