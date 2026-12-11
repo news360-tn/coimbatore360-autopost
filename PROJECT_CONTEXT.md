@@ -85,34 +85,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-11 | `8e88ff4` | GitHub safety: posting runs started by the Apps Script timer never wait on a GitHub machine |
-| 2026-12-11 | `49ae1ed` | pick: written and posted |
-| 2026-12-11 | `d4aa5d1` | facebook RN-1121 |
-| 2026-12-11 | `aed2db9` | posted RN-1121 |
-| 2026-12-11 | `9a5d99a` | stories shared / Instagram pause |
-| 2026-12-11 | `f5a3a9a` | pick: picked news saved |
-| 2026-12-11 | `ccae8fc` | pick: picked news saved |
-| 2026-12-11 | `4c3e31d` | pick: list sent |
-| 2026-12-11 | `b1d1421` | stories shared / Instagram pause |
-| 2026-12-11 | `0218797` | stories shared / Instagram pause |
-| 2026-12-11 | `095edf3` | stories shared / Instagram pause |
-| 2026-12-11 | `8714ebc` | facebook RN-1115 |
-| 2026-12-11 | `5357d0d` | posted RN-1115 |
-| 2026-12-11 | `5206a18` | GitHub safety: an early gold run ends at once instead of sleeping for hours |
-| 2026-12-11 | `36de689` | stories shared / Instagram pause |
-| 2026-12-11 | `785626e` | stories shared / Instagram pause |
-| 2026-12-11 | `001adfe` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-11 | `1e65775` | Realistic news pictures and two writer rules from Kovai Minnal |
-| 2026-12-11 | `f022e8a` | stories shared / Instagram pause |
-| 2026-12-11 | `347c15e` | stories shared / Instagram pause |
-| 2026-12-11 | `45e908b` | Kovai Minnal's growth strategies on every page (owner 11 Dec): learning engine, one power cut = one reel, dates with நாளை |
-| 2026-12-11 | `2381938` | stories shared / Instagram pause |
-| 2026-12-11 | `e11cc52` | powercut: notices written |
-| 2026-12-11 | `3f22b21` | stories shared / Instagram pause |
-| 2026-12-11 | `a375090` | stories shared / Instagram pause |
-| 2026-12-11 | `f81f082` | Power cuts: the posting job's watchdog starts the power-cut check every 50 min, 05:45-22:15 IST (owner 11 Dec: GitHub ran it only 2-6 times a day since 16 Nov, so our power-cut reels went out 6-15 h late) |
-| 2026-12-11 | `49ebe50` | stories shared / Instagram pause |
-| 2026-12-11 | `49341d6` | facebook RN-1097 |
-| 2026-12-11 | `0ecde81` | posted RN-1097 |
-| 2026-12-11 | `e118e7e` | stories shared / Instagram pause |
+| 2026-12-11 | `f2f9a50` | Watchdog starts the 09:00 / 18:00 news carousel (GitHub started neither schedule today) |
+| 2026-12-11 | `15dc84c` | stories shared / Instagram pause |
+| 2026-12-11 | `4f84505` | stories shared / Instagram pause |
+| 2026-12-11 | `5e0a338` | stories shared / Instagram pause |
+| 2026-12-11 | `4c2ee45` | facebook RN-1124 |
+| 2026-12-11 | `e2634ce` | posted RN-1124 |
+| 2026-12-11 | `06128b5` | pick: picked news saved |
+| 2026-12-11 | `4390526` | stories shared / Instagram pause |
+| 2026-12-11 | `ce23286` | pick: picked news saved |
+| 2026-12-11 | `877d172` | pick: list sent |
+| 2026-12-11 | `0e04214` | powercut: notices written |
+| 2026-12-11 | `bc7be00` | stories shared / Instagram pause |
+| 2026-12-11 | `05588fd` | stories shared / Instagram pause |
+| 2026-12-11 | `6b84684` | stories shared / Instagram pause |
+| 2026-12-11 | `fbcded9` | stories shared / Instagram pause |
+| 2026-12-11 | `b9ee22f` | stories shared / Instagram pause |
+| 2026-12-11 | `9d4f06f` | stories shared / Instagram pause |
+| 2026-12-11 | `e5ff56b` | autofix: corrected held news |
+| 2026-12-11 | `1620a1d` | stories shared / Instagram pause |
+| 2026-12-11 | `ef2c309` | powercut: notices written |
+| 2026-12-11 | `2654c8b` | stories shared / Instagram pause |
+| 2026-12-11 | `70af7d3` | stories shared / Instagram pause |
+| 2026-12-11 | `993c235` | stories shared / Instagram pause |
+| 2026-12-11 | `991c69a` | stories shared / Instagram pause |
+| 2026-12-11 | `bdd9b18` | stories shared / Instagram pause |
+| 2026-12-11 | `b1b5325` | stories shared / Instagram pause |
+| 2026-12-11 | `5f41e54` | facebook RN-1122 |
+| 2026-12-11 | `43f0066` | posted RN-1122 |
+| 2026-12-11 | `6be03c2` | pick: written and posted |
+| 2026-12-11 | `a829169` | powercut: notices written |
 <!-- recent-changes:end -->
