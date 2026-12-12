@@ -85,6 +85,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-12 | `b385579` | First comment off (owner 12 Dec): no source comment on Instagram or Facebook; the 📰 Source line stays in the caption |
+| 2026-12-12 | `2a20a77` | stories shared / Instagram pause |
+| 2026-12-12 | `cace0bc` | stories shared / Instagram pause |
+| 2026-12-12 | `987a698` | stories shared / Instagram pause |
 | 2026-12-12 | `2d9dfa6` | Missed news (Kovai Minnal comparison, 12 Dec): Claude Haiku always writes when the free models fail (one more try after a transient error / bad JSON; no credit / wrong key stops Claude for the run, logged as an error, news kept for the next round); Groq 413 skips that model 30 min, one more Groq model; writer-busy news offered 4 times (was 2); Dinamalar own-story block read by newsid; a draft that shares no word with its article's headline is not filed; a story the paper filed on our district page is not refused for another place in its first lines |
 | 2026-12-12 | `10362b6` | stories shared / Instagram pause |
 | 2026-12-12 | `03159fd` | stories shared / Instagram pause |
@@ -111,8 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-12 | `bc76400` | stories shared / Instagram pause |
 | 2026-12-12 | `9d0fa50` | powercut: notices written |
 | 2026-12-12 | `5954377` | facebook RN-1155 |
-| 2026-12-12 | `fc13fba` | posted RN-1155 |
-| 2026-12-12 | `260145b` | Daily posted-news summary: sent once a day; the watchdog sends it from 00:40 IST when GitHub has not (11 Dec's came at 3:25 PM) |
-| 2026-12-12 | `a5c39f5` | Stop e-mails the owner does not need (12 Dec): no per-news POSTED e-mail, no YouTube details e-mail, no images-needed reminders; the watchdog no longer starts them |
-| 2026-12-12 | `a6afaa5` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
