@@ -85,6 +85,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-12 | `260145b` | Daily posted-news summary: sent once a day; the watchdog sends it from 00:40 IST when GitHub has not (11 Dec's came at 3:25 PM) |
 | 2026-12-12 | `a5c39f5` | Stop e-mails the owner does not need (12 Dec): no per-news POSTED e-mail, no YouTube details e-mail, no images-needed reminders; the watchdog no longer starts them |
 | 2026-12-12 | `a6afaa5` | stories shared / Instagram pause |
 | 2026-12-12 | `881036b` | stories shared / Instagram pause |
@@ -114,5 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-12 | `de47b57` | pick: list sent |
 | 2026-12-12 | `5585aa9` | stories shared / Instagram pause |
 | 2026-12-12 | `ead7ac3` | pick: written and posted |
-| 2026-12-12 | `93aace4` | pick: picked news saved |
 <!-- recent-changes:end -->
