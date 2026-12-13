@@ -85,6 +85,21 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `cf1a873` | stories shared / Instagram pause |
+| 2026-12-13 | `5892a19` | rasipalan / கிளி ஜோசியம்: starts 5:00 AM IST (owner 14 Dec) - same content, format and sources |
+| 2026-12-13 | `1690306` | stories shared / Instagram pause |
+| 2026-12-13 | `8ae6bc0` | stories shared / Instagram pause |
+| 2026-12-13 | `1d9a8d2` | stories shared / Instagram pause |
+| 2026-12-13 | `862a145` | stories shared / Instagram pause |
+| 2026-12-13 | `c3e0bf9` | stories shared / Instagram pause |
+| 2026-12-13 | `26a7e26` | stories shared / Instagram pause |
+| 2026-12-13 | `ae7ebd3` | stories shared / Instagram pause |
+| 2026-12-13 | `2814c30` | stories shared / Instagram pause |
+| 2026-12-13 | `4407d29` | stories shared / Instagram pause |
+| 2026-12-13 | `8d5a584` | stories shared / Instagram pause |
+| 2026-12-13 | `4611441` | stories shared / Instagram pause |
+| 2026-12-13 | `9132807` | stories shared / Instagram pause |
+| 2026-12-13 | `6614568` | stories shared / Instagram pause |
 | 2026-12-13 | `cfe4326` | Power-cut standard locked (owner 22:32): voice lists in one piece, long days split by substation, duplicates per area + day, neighbour listings / multi-district articles routed to their own page |
 | 2026-12-13 | `b5404a4` | stories shared / Instagram pause |
 | 2026-12-13 | `ccd0da2` | stories shared / Instagram pause |
@@ -100,19 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `19abb3c` | facebook RN-1183 |
 | 2026-12-13 | `b1a54e0` | posted RN-1183 |
 | 2026-12-13 | `44cc9c9` | Source links without their #fragment in captions, the Facebook text and the source comment (owner 13 Dec: '#district-section' showed as a hashtag) |
-| 2026-12-13 | `2c1d9fa` | stories shared / Instagram pause |
-| 2026-12-13 | `b719f12` | One-time: Dinamalar 4402517 day by day for this district (owner 13 Dec) |
-| 2026-12-13 | `18d6e0e` | Power cuts: cover fits (no cut text), split-day check without freshness.cut_day |
-| 2026-12-13 | `7307a58` | stories shared / Instagram pause |
-| 2026-12-13 | `904d519` | stories shared / Instagram pause |
-| 2026-12-13 | `6b5de49` | Power cuts (owner 13 Dec 21:58): opening '<district> <main area> பகுதியில் நாளை மின்தடை' in headline, voice and cover; area count in the caption; real page layout read (day in the title, headers without colon); lead area rule; no officer names |
-| 2026-12-13 | `b4917e9` | stories shared / Instagram pause |
-| 2026-12-13 | `c954f05` | Power cuts (owner 13 Dec 21:51-21:53): a notice laid out by day / substation is read substation by substation - each page posts only its own district's substations, one story per cut day, built from the notice (no AI text); never an officer's name or contact line; RN-1181 notice as a test fixture |
-| 2026-12-13 | `87e584d` | stories shared / Instagram pause |
-| 2026-12-13 | `ea6d339` | powercut: notices written |
-| 2026-12-13 | `7ae4f69` | One-time split: read the article first (owner 21:48) |
-| 2026-12-13 | `2d8fe6d` | One-time: RN-1181's notice as one story per cut day (owner 13 Dec) |
-| 2026-12-13 | `d40f293` | stories shared / Instagram pause |
-| 2026-12-13 | `1ed0158` | Power cuts (owner 13 Dec, RN-1181): one story per cut day of a several-day notice; owner pictures always on the reel; areas counted, not substations; both days named; cut-day date chip; district-first cover without a repeated town; 5 tags |
-| 2026-12-13 | `f0ea9d0` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
