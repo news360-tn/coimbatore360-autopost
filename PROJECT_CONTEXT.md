@@ -85,6 +85,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `4b5d18f` | Deep check 13 Dec: one news once per posting run (two outlets' copies went out together: Erode RN-695/696, Coimbatore 11 Dec power cut x2); numbers in words / ranges no longer hold correct news (RN-1162 100, RN-456 10000, RN-767 7-9) |
+| 2026-12-13 | `01fe76e` | stories shared / Instagram pause |
+| 2026-12-13 | `b1d93d4` | powercut: notices written |
+| 2026-12-13 | `015094a` | autofix: corrected held news |
+| 2026-12-13 | `939ebf5` | facebook RN-1180 |
+| 2026-12-13 | `c05fa69` | posted RN-1180 |
 | 2026-12-13 | `bc1218b` | Remove the one-time 14 Dec power-cut repost (done: RN-1177) |
 | 2026-12-13 | `b4db324` | stories shared / Instagram pause |
 | 2026-12-13 | `19e519b` | stories shared / Instagram pause |
@@ -109,10 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `43f0dfc` | facebook RN-1177 |
 | 2026-12-13 | `5d0a958` | posted RN-1177 |
 | 2026-12-13 | `e685426` | powercut: notices written |
-| 2026-12-13 | `fe0f67b` | stories shared / Instagram pause |
-| 2026-12-13 | `bea1f21` | stories shared / Instagram pause |
-| 2026-12-13 | `9a05450` | stories shared / Instagram pause |
-| 2026-12-13 | `022922a` | Power cuts use the owner's pictures: 5 per reel, cover turning with the story (owner 13 Dec) |
-| 2026-12-13 | `e13a9f6` | stories shared / Instagram pause |
-| 2026-12-13 | `da4672b` | facebook RN-1176 |
 <!-- recent-changes:end -->
