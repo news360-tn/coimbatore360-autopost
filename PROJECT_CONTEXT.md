@@ -85,6 +85,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `18d6e0e` | Power cuts: cover fits (no cut text), split-day check without freshness.cut_day |
+| 2026-12-13 | `7307a58` | stories shared / Instagram pause |
+| 2026-12-13 | `904d519` | stories shared / Instagram pause |
 | 2026-12-13 | `6b5de49` | Power cuts (owner 13 Dec 21:58): opening '<district> <main area> பகுதியில் நாளை மின்தடை' in headline, voice and cover; area count in the caption; real page layout read (day in the title, headers without colon); lead area rule; no officer names |
 | 2026-12-13 | `b4917e9` | stories shared / Instagram pause |
 | 2026-12-13 | `c954f05` | Power cuts (owner 13 Dec 21:51-21:53): a notice laid out by day / substation is read substation by substation - each page posts only its own district's substations, one story per cut day, built from the notice (no AI text); never an officer's name or contact line; RN-1181 notice as a test fixture |
@@ -112,7 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `05ade53` | stories shared / Instagram pause |
 | 2026-12-13 | `a82f8c4` | stories shared / Instagram pause |
 | 2026-12-13 | `76927ce` | pick: written and posted |
-| 2026-12-13 | `b334cf8` | pick: picked news saved |
-| 2026-12-13 | `fa3cdf2` | pick: picked news saved |
-| 2026-12-13 | `013b0c9` | pick: list sent |
 <!-- recent-changes:end -->
