@@ -126,7 +126,7 @@ def same_day_story(row, art, fr_):
 #   'நாளைய மின்தடை (14ம் தேதி): காலை 10:00 முதல் மாலை 3:00 மணி வரை  1) <X> துணை மின்நிலையம்: a, b, c. தகவல்: <name>, செயற்பொறியாளர், <office>.'
 # is read substation by substation; each substation goes to the page of its district (by its office town, else its areas) and each page
 # writes one story per cut day with its own substations only. Where the district is unclear the substation stays out of this page.
-SUBST = re.compile(r"(?:\d{1,2}\s*[).]\s*)?((?:[஀-௿.]+\s*){1,4}?)\s*துணை\s*மின்\s*நிலைய(?:ம்|த்தில்)\s*[:：]\s*")
+SUBST = re.compile(r"(?:^|\n)[ \t]*(?:\d{1,2}\s*[).]\s*)?((?:[\u0B80-\u0BFF.]+[ \t]*){1,4}?)[ \t]*துணை\s*மின்\s*நிலைய(?:ம்|த்தில்)[ \t]*[:：]?\s*")
 DAY_HDR = re.compile(r"(?:மின்\s*தடை|மின்தடை)\s*\(?\s*(\d{1,2})\s*(?:ம்|-?ஆம்|ந்)?\s*தேதி\s*\)?|\((\d{1,2})\s*(?:ம்|-?ஆம்)\s*தேதி\)")
 TIME_RX = re.compile(r"(காலை|முற்பகல்|மதியம்|பிற்பகல்|மாலை|இரவு)?\s*(\d{1,2})(?:[.:](\d{2}))?\s*(?:மணி)?\s*முதல்\s*"
                      r"(காலை|முற்பகல்|மதியம்|பிற்பகல்|மாலை|இரவு)?\s*(\d{1,2})(?:[.:](\d{2}))?\s*(?:மணி)?\s*வரை")
@@ -151,7 +151,7 @@ def _time_of(t):
 def parse_notice(text, today=None):
     """[{day, time: (long, short), subs: [{name, areas, office}]}] of a notice laid out by day and substation; [] when it is not"""
     today = today or datetime.datetime.now(IST).date()
-    t = _fix(text)
+    t = "\n".join(l for l in _fix(text).split("\n") if not l.strip().startswith("{"))      # a page's 'read also' card ({'title': ...}) is not the notice
     heads = []
     for m in DAY_HDR.finditer(t):
         d = int(m.group(1) or m.group(2))
@@ -198,16 +198,20 @@ def own_sub(sub, allnews):
 
 
 def story_text(block, subs, district, follow, today=None, lead_town=""):
-    """the story of ONE cut day of this page (its own substations only), every fact from the notice; never an officer's name"""
+    """the story of ONE cut day of this page (its own substations only), every fact from the notice; never an officer's name.
+    owner 13 Dec 21:58: headline and voice open "<district> <main area> பகுதியில் நாளை மின்தடை" (cutshare.opening); the date and the
+    time follow in sentence 2; then substation by substation with every area"""
+    import cutshare
     day, (t_long, t_short) = block["day"], block["time"]
     n = sum(len(s["areas"]) for s in subs)
     when = dated(day, today)
-    lead = f" {lead_town} உட்பட" if lead_town else ""
-    head = f"{district} மாவட்டத்தில் {when}{lead} {n} பகுதிகளில் மின்தடை: {t_short}"
+    w = when_word(day, today) or f"{MONTHS[day.month - 1]} {day.day}"
+    op = cutshare.opening(district, lead_town) if lead_town else f"{district} மாவட்டத்தில்"
+    head = f"{op} {when} மின்தடை: {t_short}"
+    if len(head) > 110:
+        head = head.split(": ")[0]
     say = f"{MONTHS[day.month - 1]} {day.day}ஆம் தேதி"
-    w = when_word(day, today)
-    script = [f"{district} மாவட்டத்தில் {w + ' ' if w else ''}{say} மின்தடை.",
-              f"{t_long} மின் விநியோகம் இருக்காது."]
+    script = [f"{op} {w} மின்தடை.", f"{say} {t_long} மின் விநியோகம் இருக்காது.", f"மொத்தம் {n} பகுதிகளில் மின்தடை."]
     words = lambda xs: sum(len(x.split()) for x in xs)
     for s in subs:
         script.append(f"{s['name']} துணை மின் நிலையம்: {', '.join(s['areas'])}.")
@@ -215,13 +219,13 @@ def story_text(block, subs, district, follow, today=None, lead_town=""):
         k = max(range(len(subs)), key=lambda i: len(subs[i]["areas"]))
         cut = subs[k]["areas"][:max(3, len(subs[k]["areas"]) - 2)]
         subs = [dict(x, areas=cut) if i == k else x for i, x in enumerate(subs)]
-        script = script[:2] + [f"{s['name']} துணை மின் நிலையம்: {', '.join(s['areas'])} உள்ளிட்ட பகுதிகள்."
+        script = script[:3] + [f"{s['name']} துணை மின் நிலையம்: {', '.join(s['areas'])} உள்ளிட்ட பகுதிகள்."
                                if s["areas"] != next(o for o in block["subs"] if o["name"] == s["name"])["areas"]
                                else f"{s['name']} துணை மின் நிலையம்: {', '.join(s['areas'])}." for s in subs]
     if follow:
         script.append(follow)
     full = [o for o in block["subs"] if o["name"] in {s["name"] for s in subs}]
-    caption = "\n".join([f"⚡ {head}", "", f"🗓️ நாள்: {day.day} {MONTHS[day.month - 1]} {day.year}", f"⏰ நேரம்: {t_long}", ""]
+    caption = "\n".join([f"⚡ {head}", cutshare.count_line(n), "", f"🗓️ நாள்: {day.day} {MONTHS[day.month - 1]} {day.year}", f"⏰ நேரம்: {t_long}", ""]
                         + [f"🏘️ {o['name']} துணை மின் நிலையம்: {', '.join(o['areas'])}." for o in full]
                         + ["", "உள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏"])
     return head, " ".join(script), caption, n
@@ -264,11 +268,43 @@ def _lead_town(areas):
     return ""
 
 
+def lead_of(subs, override=""):
+    """owner 13 Dec 22:00: the area a cut day's story opens with - a big TOWN of ours an area starts with (உடுமலை), else the area the
+    substation is named after (கோமங்கலம்புதூர் -> கோமங்கலம்), else the two best-known areas by the page's place lists"""
+    areas = [a for s in subs for a in s["areas"]]
+    if override and all(x.strip() in areas for x in override.split(",")):      # only areas of THIS story
+        return override
+    t = _lead_town(areas)
+    if t:
+        return t
+    for s in subs:
+        own = [a for a in s["areas"] if s["name"].startswith(a) and a != s["name"]] or [a for a in s["areas"] if a == s["name"]]
+        if own:
+            return own[0]
+    try:
+        import validate as V
+        import cut_template as T
+        best = V.fame_order(areas, counts=T._area_counts())
+    except Exception:
+        best = areas
+    return best[0] if best else ""
+
+
+def _override(day):
+    """CUT_LEAD="2026-12-14=a, b;2026-12-15=c" - the owner's chosen lead area for a one-time run"""
+    for part in os.environ.get("CUT_LEAD", "").split(";"):
+        k, _, v = part.partition("=")
+        if k.strip() == day.isoformat() and v.strip():
+            return v.strip()
+    return ""
+
+
 def build_drafts(art, allnews, district, today=None):
     """the notice's stories for THIS page, built from the notice itself: [(cut day, draft dict)] - one per cut day that has a substation
     of this district. None when the notice is not laid out by day / substation (the AI writer writes it as before); [] when none of its
     substations is this district's."""
-    blocks = parse_notice(art.get("text") or "", today)
+    import cutshare
+    blocks = parse_notice(f"{art.get('title') or ''}\n{art.get('text') or ''}", today)      # the first day is often only in the title
     if not blocks:
         return None
     own_any, other_any = False, False
@@ -282,18 +318,25 @@ def build_drafts(art, allnews, district, today=None):
         own_any = True
         areas = [a for s in mine for a in s["areas"]]
         town = _lead_town(areas)
-        head, script, caption, n = story_text(b, mine, district, follow, today, town)
+        lead = lead_of(mine, _override(b["day"]))
+        head, script, caption, n = story_text(b, mine, district, follow, today, lead)
         day, (t_long, t_short) = b["day"], b["time"]
         short = f"{dated(day, today)}".replace("டிசம்பர் ", "டிச.")
         slides = [{"title": "எப்போது?", "lines": [f"<b>{day.day} {MONTHS[day.month - 1]}</b>", t_long]}]
         for s in mine[:3]:
             slides.append({"title": f"{s['name']} துணை மின் நிலையம்", "lines": [", ".join(s["areas"][i:i + 3]) for i in range(0, len(s["areas"]), 3)][:4]})
         d = {"tamil_headline": head, "english_headline": f"{district} power cut on {day:%d %b}: {n} areas ({t_short})",
-             "category": "மின் தடை", "location": f"{town + ', ' if town else ''}{district} மாவட்டம்", "importance": "High", "scope": "district",
-             "slides_spec": {"v": 3, "cat": "மின் தடை", "loc": f"{district} மாவட்டம்",
-                             "hl1": next((t for t in (f"{district} மாவட்டத்தில் {short} மின்தடை", f"{district}: {short} மின்தடை",
-                                                      f"{district} மாவட்டத்தில் மின்தடை") if len(t) <= 40), f"{short} மின்தடை"),
-                             "hl2": next((t for t in ([town] if town else []) + [", ".join(areas[:2]), areas[0]] if len(t) <= 28), ""),
+             "category": "மின் தடை", "location": f"{lead + ', ' if lead else ''}{district} மாவட்டம்", "importance": "High", "scope": "district",
+             "_from_notice": True,
+             "slides_spec": {"v": 3, "cat": "மின் தடை", "loc": f"{lead}, {district}" if lead else f"{district} மாவட்டம்",
+                             "hl1": next((t for t, mx in ((f"{cutshare.opening(district, lead)} {short} மின்தடை", 44),
+                                                          (f"{cutshare.opening(district, lead)} {when_word(b['day'], today)} மின்தடை", 48),
+                                                          (f"{lead} பகுதியில் {short} மின்தடை", 44), (f"{district}: {short} மின்தடை", 44))
+                                          if len(t.replace("  ", " ")) <= mx), f"{short} மின்தடை").replace("  ", " "),
+                             "hl2": next((t for t in [" + ".join(f"{s_['name']} துணை மின் நிலையம்" for s_ in mine),
+                                                      ", ".join(s_["name"] for s_ in mine) + " துணை மின் நிலையம்",
+                                                      ", ".join(a for a in areas if a != lead)[:0] or ", ".join([a for a in areas if a != lead][:2]),
+                                                      ] if t and len(t) <= 34), ""),
                              "slides": slides},
              "reel_script": script, "caption": caption,
              "scenes": ["A TNEB lineman working on an electric pole during a scheduled maintenance shutdown, shops with lights off."]}

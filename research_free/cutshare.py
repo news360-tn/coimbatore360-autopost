@@ -329,28 +329,54 @@ def lead_town(head):
         return ""
 
 
-def headline(district, word, day, n, city, tm, extra=False, ongoing_end="", town="", days=None):
-    """the share headline (or '' when the facts are not enough)"""
+def headline(district, word, day, n, city, tm, extra=False, ongoing_end="", town="", days=None, main=""):
+    """the share headline (or '' when the facts are not enough).
+    owner 13 Dec 21:58 - the OPENING of every power cut: "<district> <main area> பகுதியில் நாளை (டிசம்பர் 14) மின்தடை: <time>" (the
+    short district name and the best-known area of the notice); the area count goes in the caption's second line"""
     if not district:
+        return ""
+    main = main or town or (f"{district} மாநகர" if city else "")
+    if not main:
         return ""
     when = _dated(word, day, days=days)
     if ongoing_end:
-        tail = f": {n} பகுதிகள்" if n >= 3 else ""
-        return f"{district} மாவட்டத்தில் இன்று {ongoing_end} வரை மின்தடை நீடிக்கும்{tail}"
-    if extra:
-        cnt = f"கூடுதல் {n} பகுதிகளில்" if n >= 2 else "கூடுதல் பகுதிகளில்"
-        base = f"{district} மாவட்டத்தில் {when} {cnt} மின்தடை".replace("  ", " ")
-    elif town and n >= 3:
-        base = f"{town} உட்பட {n} பகுதிகளில் {when} மின்தடை".replace("  ", " ")
-    elif city and n >= 3:
-        base = f"{district} மாநகரம் உட்பட {n} பகுதிகளில் {when} மின்தடை".replace("  ", " ")
-    elif n >= 3:
-        base = f"{district} மாவட்டத்தில் {when} {n} பகுதிகளில் மின்தடை".replace("  ", " ")
-    else:
-        return ""
+        return f"{opening(district, main)} இன்று {ongoing_end} வரை மின்தடை நீடிக்கும்"
+    base = f"{opening(district, main)} {when} மின்தடை".replace("  ", " ")
     if tm and tm[1] and len(base) + len(tm[3]) + 2 <= 110:
         return f"{base}: {tm[3]}"
     return base
+
+
+def opening(district, main):
+    """'கோவை செஞ்சேரிபுதூர் பகுதியில்' - never the district twice ('கோவை கோவை மாநகர' -> 'கோவை மாநகரப் பகுதியில்')"""
+    if main.startswith(district):
+        rest = main[len(district):].strip()
+        return f"{district} மாநகரப் பகுதியில்" if rest.startswith("மாநகர") or not rest else f"{district} {rest} பகுதியில்"
+    return f"{district} {main} பகுதியில்"
+
+
+def count_line(n, extra=False):
+    return f"📌 {'கூடுதல் ' if extra else ''}{n} பகுதிகளில் மின்தடை" if n >= 3 else ""
+
+
+def voice_open(script, district, main, word):
+    """owner 13 Dec 21:58: voice sentence 1 is exactly '<district> <main area> பகுதியில் நாளை மின்தடை.' - the writer's own first sentence
+    stays after it when it carries the date / time (digits), else it is replaced"""
+    s = str(script or "").strip()
+    if not (district and main and word):
+        return s
+    first = f"{opening(district, main)} {word} மின்தடை."
+    if s.startswith(first):
+        return s
+    parts = re.split(r"(?<=[.!?])\s+", s, maxsplit=1)
+    if parts and re.search(r"மின்\s*தடை|மின்தடை|மின்\s*நிறுத்த", parts[0]) and not re.search(r"மணி|\d[.:]\d", parts[0]):      # a time stays
+        rest = parts[1] if len(parts) > 1 else ""
+        m = re.search("(?:" + "|".join(MONTHS) + r")\s*\d{1,2}(?:\s*(?:-?ஆம்|ம்)\s*தேதி(?:யும்|களில்)?)?", parts[0])
+        if m and not re.search("|".join(MONTHS), rest[:80]):      # the writer's date moves into sentence 2
+            rest = f"{m.group(0).strip()} {rest}".strip()
+        if m or not re.search(r"\d", parts[0]):
+            s = rest
+    return f"{first} {s}".strip()
 
 
 def _late(day, tm, now):
@@ -473,36 +499,49 @@ def apply(d, recent=None, now=None, source=""):
         extra = bool(earlier_posted(day, recent, source)) if recent else False
         done = []
         town = "" if city or extra else lead_town(d.get("tamil_headline"))      # owner 13 Dec: 'கூடுதல்' keeps the district first (headline = cover)
-        head = headline(district, word, day, len(areas), city, tm, extra=extra, ongoing_end=ongoing, town=town, days=days)
+        keep = bool(d.get("_from_notice"))      # owner 13 Dec 22:00: a story built from the notice keeps its own headline and cover
+        tn_ = towns_named(d, areas)
+        main = d.get("_main") or town or (tn_[0] if tn_ and not city else "") or (areas[0] if areas else "")
+        head = "" if keep else headline(district, word, day, len(areas), city, tm, extra=extra, ongoing_end=ongoing, town=town, days=days, main=main)
         old = str(d.get("tamil_headline") or "")
-        new = head or DMY.sub(lambda m: f"{MONTHS[int(m.group(2)) - 1]} {int(m.group(1))}" if 1 <= int(m.group(2)) <= 12 else m.group(0), old)
+        new = old if keep else head or DMY.sub(lambda m: f"{MONTHS[int(m.group(2)) - 1]} {int(m.group(1))}" if 1 <= int(m.group(2)) <= 12 else m.group(0), old)
         if new and new != old:
             d["tamil_headline"] = new
             done.append("headline")
+        if not keep and main and word:
+            v_ = voice_open(d.get("reel_script"), district, main, "இன்று" if ongoing else word)
+            if v_ != str(d.get("reel_script") or "").strip():
+                d["reel_script"] = v_
+                done.append("voice opening")
         s = _script_share(d.get("reel_script"))
         if s != str(d.get("reel_script") or "").strip():
             d["reel_script"] = s
             done.append("voice share line")
         tn = towns_named(d, areas)
         cap = _caption(d.get("caption"), d["tamil_headline"] if head or new != old else "", (tn or areas or [""])[0])
+        cl_ = count_line(len(areas), extra)
+        if cl_ and not keep and "பகுதிகளில் மின்தடை" not in "\n".join(cap.split("\n")[1:4]):
+            ls_ = cap.split("\n")
+            k_ = next((i for i, l in enumerate(ls_) if l.strip()), 0)
+            cap = "\n".join(ls_[:k_ + 1] + [cl_] + ls_[k_ + 1:])
         if cap != str(d.get("caption") or ""):
             d["caption"] = cap
             done.append("caption")
         sp, as_text = _spec(d)
-        if sp is not None and district:
+        if sp is not None and district and not keep:
             w = "இன்று" if ongoing else word
             dd = lambda: _dated(w, day, True, days)
-            hl1 = ((_fit(f"{town} உட்பட பல பகுதிகளில் {dd()}".replace("  ", " "), 40)
-                    or _fit(f"{town}: {dd()} மின்தடை".replace("  ", " "), 40) if town and not ongoing else "")
-                   or _fit(f"{district} மாவட்டத்தில் {dd()} மின்தடை".replace("  ", " "), 40)
-                   or _fit(f"{district}: {dd()} மின்தடை".replace("  ", " "), 40)
-                   or _fit(f"{district} மாவட்டத்தில் {w or _dated('', day, True, days)} மின்தடை".replace("  ", " "), 40))
+            op_ = opening(district, main) if main else f"{district} மாவட்டத்தில்"
+            hl1 = (_fit(f"{op_} {dd()} மின்தடை".replace("  ", " "), 44)
+                   or _fit(f"{op_} {w} மின்தடை".replace("  ", " "), 48)
+                   or _fit(f"{main} பகுதியில் {dd()} மின்தடை".replace("  ", " "), 40)
+                   or _fit(f"{district}: {dd()} மின்தடை", 40))
             if ongoing:
                 hl2 = _fit(f"{ongoing} வரை நீடிக்கும்", 28)
             else:
                 towns = towns_named(d, areas)
                 best = towns if towns and not any(a in towns for a in areas[:2]) else list(areas)      # owner 13 Dec: a town, not a village
-                best = [a for a in best if not (town and (a.startswith(town[:5]) or town.startswith(a[:5])))] or list(areas)      # hl1's town is not repeated
+                best = [a for a in best if not (main and (a.startswith(main[:5]) or main.startswith(a[:5])))] or list(areas)      # hl1's area is not repeated
                 lead = "கூடுதல்: " if extra else ("மாநகரம், " if city else "")
                 hl2 = ""
                 for k in ((1,) if city and not extra else (2, 1)):
@@ -518,7 +557,7 @@ def apply(d, recent=None, now=None, source=""):
                 ch["hl2"] = hl2
             if sp.get("cat") != "மின் தடை":
                 ch["cat"] = "மின் தடை"
-            loc = f"{district} மாநகரம்" if city else (f"{town}, {district}" if town else f"{district} மாவட்டம்")
+            loc = f"{district} மாநகரம்" if city else (f"{main}, {district}" if main else f"{district} மாவட்டம்")
             if sp.get("loc") != loc:
                 ch["loc"] = loc
             if ch:

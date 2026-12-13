@@ -99,7 +99,7 @@ def test_second_day_headline_kept_as_naalai_marunaal():
           "slides_spec": {"v": 3, "hl1": "x", "hl2": "y", "slides": []}}
     C.apply(st, recent=[], now=now)
     assert "நாளை மறுநாள் (டிசம்பர் 15)" in st["tamil_headline"], st["tamil_headline"]
-    assert "3 பகுதிகளில்" in st["tamil_headline"]
+    assert "📌 3 பகுதிகளில்" in st["caption"]
     assert "அருணா நகர், காவேரி நகர், முத்து நகர்" in st["caption"]      # the caption keeps the full list
     sp = st["slides_spec"] if isinstance(st["slides_spec"], dict) else json.loads(st["slides_spec"])
-    assert "15" in sp["hl1"] and len(sp["hl1"]) <= 40
+    assert "மின்தடை" in sp["hl1"] and len(sp["hl1"]) <= 48

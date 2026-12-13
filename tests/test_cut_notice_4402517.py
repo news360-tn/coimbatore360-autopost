@@ -53,7 +53,7 @@ def test_each_page_gets_only_its_own_substations():
 def test_counts_days_and_no_officer_names():
     for day, d in _drafts() or []:
         n = 19 if day.day == 15 else 14
-        assert f"{n} பகுதிகளில்" in d["tamil_headline"], d["tamil_headline"]
+        assert f"{n} பகுதிகளில்" in d["caption"] and " பகுதியில் " in d["tamil_headline"], d["tamil_headline"]
         assert ("நாளை மறுநாள் (டிசம்பர் 15)" if day.day == 15 else "நாளை (டிசம்பர் 14)") in d["tamil_headline"]
         for k in ("tamil_headline", "reel_script", "caption"):
             assert not any(o in d[k] for o in OFFICERS), (k, d[k])
@@ -78,3 +78,16 @@ def test_cutshare_removes_officers_from_writer_text():
     cutshare.apply(d, recent=[], now=datetime.datetime(2026, 12, 13, 20, 0, tzinfo=cutshare.IST))
     blob = d["reel_script"] + d["caption"] + str(d["slides_spec"])
     assert "ராஜா" not in blob and "செயற்பொறியாளர்" not in blob and "தொடர்பு எண்" not in blob
+
+
+def test_real_page_layout_with_title_day():
+    """the page as our reader opens it: the 14th is only in the TITLE, substation headers have no colon, a 'read also' card sits inside"""
+    page = (ROOT / "tests" / "data" / "cut_4402517_page.txt").read_text(encoding="utf-8")
+    b = S.parse_notice("நாளைய மின்தடை (14ம் தேதி)\n" + page, TODAY)
+    assert [x["day"].day for x in b] == [14, 15]
+    assert [(s["name"], len(s["areas"]), s["office"]) for s in b[0]["subs"]] == [("சாலைப்புதூர்", 14, "நெகமம்"), ("இந்திரா நகர்", 14, "உடுமலை")]
+    assert [(s["name"], len(s["areas"]), s["office"]) for s in b[1]["subs"]] == [("கோமங்கலம்புதூர்", 19, "பொள்ளாச்சி")]
+    import cutshare
+    d1 = S.build_drafts({"title": "நாளைய மின்தடை (14ம் தேதி)", "text": page}, allnews, cutshare._district(), TODAY)
+    d2 = S.build_drafts({"title": "நாளைய மின்தடை (14ம் தேதி)", "text": TEXT}, allnews, cutshare._district(), TODAY)
+    assert [(a, b_["tamil_headline"]) for a, b_ in (d1 or [])] == [(a, b_["tamil_headline"]) for a, b_ in (d2 or [])]

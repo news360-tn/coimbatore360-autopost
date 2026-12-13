@@ -45,8 +45,8 @@ def test_headline_counts_areas_not_substations():
     d = story()
     C.apply(d, recent=[], now=NOW)
     n = len(SUB_A) + len(SUB_B) + len(SUB_C)
-    assert f"{n} பகுதிகளில்" in d["tamil_headline"], d["tamil_headline"]
-    assert "3 பகுதிகளில்" not in d["tamil_headline"]
+    assert f"📌 {n} பகுதிகளில்" in d["caption"], d["caption"][:200]
+    assert "📌 3 பகுதிகளில்" not in d["caption"]
 
 
 def test_two_day_cut_names_both_days():
@@ -54,8 +54,7 @@ def test_two_day_cut_names_both_days():
     C.apply(d, recent=[], now=NOW)
     assert "டிசம்பர் 14, 15" in d["tamil_headline"], d["tamil_headline"]
     sp = d["slides_spec"] if isinstance(d["slides_spec"], dict) else json.loads(d["slides_spec"])
-    assert "14, 15" in sp["hl1"], sp
-    assert len(sp["hl1"]) <= 40
+    assert len(sp["hl1"]) <= 48 and "மின்தடை" in sp["hl1"], sp
 
 
 def test_one_day_cut_unchanged():
@@ -90,11 +89,11 @@ def test_extra_cut_cover_district_first_no_repeat():
     recent = [{"headline_ta": f"{D} மாவட்டத்தில் நாளை (டிசம்பர் 14) மின்தடை: காலை 10 முதல் மதியம் 3 மணி வரை", "post_status": "posted",
                "story_id": "RN-1", "published": "2026-12-13", "source": "https://x/1"}]
     C.apply(d, recent=recent, now=NOW, source="https://x/2")
-    assert "கூடுதல்" in d["tamil_headline"] and d["tamil_headline"].startswith(D)
+    assert "📌 கூடுதல்" in d["caption"] and d["tamil_headline"].startswith(D)
     sp = d["slides_spec"] if isinstance(d["slides_spec"], dict) else json.loads(d["slides_spec"])
     assert sp["hl1"].startswith(D), sp
-    first = sp["hl1"].split(":")[0].split()[0]
-    assert first not in sp["hl2"], sp
+    main = sp["hl1"].split()[1]
+    assert main not in sp["hl2"], sp
 
 
 def test_power_cut_caption_has_five_tags():
