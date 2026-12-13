@@ -85,6 +85,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `4e1a911` | Remove the one-time power-cut workflows (done: RN-1182, RN-1183) |
+| 2026-12-13 | `826cc31` | facebook RN-1182 |
+| 2026-12-13 | `7a19eaf` | posted RN-1182 |
 | 2026-12-13 | `fa3c119` | Power cuts (owner 13 Dec 22:21): an article laid out by DISTRICT (Samayam 136694710: Salem, Coimbatore, Tiruppur, Pudukkottai) - each page writes only its own district's section; main area from the page's own place lists |
 | 2026-12-13 | `1c6d0d3` | One-time: read the Samayam power-cut article (owner 13 Dec) |
 | 2026-12-13 | `9b4a8f4` | stories shared / Instagram pause |
@@ -112,7 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `caabdd6` | autofix: corrected held news |
 | 2026-12-13 | `33cb7a1` | stories shared / Instagram pause |
 | 2026-12-13 | `7e95151` | stories shared / Instagram pause |
-| 2026-12-13 | `dc27ad9` | powercut: notices written |
-| 2026-12-13 | `3101e42` | stories shared / Instagram pause |
-| 2026-12-13 | `0203ace` | powercut: notices written |
 <!-- recent-changes:end -->
