@@ -85,6 +85,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `d707c28` | அருகே rule: bigger place first (rules.md + validator), owner 13 Dec viewer comment |
+| 2026-12-13 | `22c1cf1` | powercut: notices written |
+| 2026-12-13 | `2947671` | stories shared / Instagram pause |
+| 2026-12-13 | `4e31130` | stories shared / Instagram pause |
 | 2026-12-13 | `4c154f9` | Source link on every post: Facebook link in the post text (first comments off), Instagram link never dropped |
 | 2026-12-13 | `b48d3e4` | stories shared / Instagram pause |
 | 2026-12-13 | `dd2b116` | Party names (owner 13 Dec 10:05): said as ONE word in the voice (திமுக, அதிமுக, தவெக, பாஜக ... - was 'தி மு க'); English-letter ones stay letter by letter (இ பி எஸ், சி பி எம்); one undotted form on screen, headline and caption (தி.மு.க. / அ.இ.அ.தி.மு.க. -> திமுக / அதிமுக, cut பா.ஜ. -> பாஜக); மா.கம்யூ. / இ.கம்யூ. -> மார்க்சிஸ்ட் / இந்திய கம்யூனிஸ்ட் (screen: சிபிஎம் / சிபிஐ); rules.md, writer autofix and stories written earlier |
@@ -111,8 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `9796c78` | stories shared / Instagram pause |
 | 2026-12-13 | `8dff526` | stories shared / Instagram pause |
 | 2026-12-13 | `1178c0c` | stories shared / Instagram pause |
-| 2026-12-13 | `3ed586e` | powercut: notices written |
-| 2026-12-13 | `67f3cf2` | stories shared / Instagram pause |
-| 2026-12-13 | `1ca8c40` | facebook RN-1166 |
-| 2026-12-13 | `8e5fdec` | posted RN-1166 |
 <!-- recent-changes:end -->
