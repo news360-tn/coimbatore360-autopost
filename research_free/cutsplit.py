@@ -114,10 +114,17 @@ def same_day_story(row, art, fr_):
     day = art.get("cut_day")
     if not day:
         return True
+    h = str(row.get("headline_ta") or "")
     try:
-        rd, _ = fr_.cut_day(str(row.get("headline_ta") or ""), row.get("published") or row.get("researched") or "")
-    except Exception:
-        return True
+        rd, _ = fr_.cut_day(h, row.get("published") or row.get("researched") or "")
+    except Exception:      # Namakkal's freshness.py has no cut_day: the date printed in the headline
+        m = MON_DAY.search(h)
+        if not m or not _mon(m.group(1)):
+            return True
+        try:
+            rd = datetime.date(day.year, _mon(m.group(1)), int(m.group(2)))
+        except ValueError:
+            return True
     return rd == day
 
 

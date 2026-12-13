@@ -534,8 +534,9 @@ def apply(d, recent=None, now=None, source=""):
             op_ = opening(district, main) if main else f"{district} மாவட்டத்தில்"
             hl1 = (_fit(f"{op_} {dd()} மின்தடை".replace("  ", " "), 44)
                    or _fit(f"{op_} {w} மின்தடை".replace("  ", " "), 48)
-                   or _fit(f"{main} பகுதியில் {dd()} மின்தடை".replace("  ", " "), 40)
-                   or _fit(f"{district}: {dd()} மின்தடை", 40))
+                   or _fit(f"{main} பகுதியில் {dd()} மின்தடை".replace("  ", " "), 44)
+                   or _fit(f"{district}: {dd()} மின்தடை", 44)
+                   or _fit(f"{district}: {w} மின்தடை", 44))
             if ongoing:
                 hl2 = _fit(f"{ongoing} வரை நீடிக்கும்", 28)
             else:
