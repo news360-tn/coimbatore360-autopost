@@ -85,6 +85,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `5e9e1f6` | Voice numbers (owner 13 Dec, Tirupur RN-717 'same words heard again and again'): phone / landline / toll-free / 6+ digit codes read digit by digit; clock minutes 'இரண்டு மணி இரண்டு நிமிடம்' (was 'இரண்டு இரண்டு'); two-digit decimals as a number (7.44 -> ஏழு புள்ளி நாற்பத்து நான்கு); a failed voice try never leaves an old line; contact numbers stay in the caption (rules.md + validator) |
+| 2026-12-13 | `ae970cd` | stories shared / Instagram pause |
+| 2026-12-13 | `9917e93` | stories shared / Instagram pause |
+| 2026-12-13 | `d9bd4e9` | powercut: notices written |
+| 2026-12-13 | `5e8988e` | stories shared / Instagram pause |
+| 2026-12-13 | `11b75bb` | stories shared / Instagram pause |
+| 2026-12-13 | `6eddb7f` | stories shared / Instagram pause |
 | 2026-12-13 | `050db6a` | Captions like Kovai Minnal (owner 13 Dec): news body, English search line, the page's 5 tags from reach.hashtag_profiles (page tag last), then the 📰 Source line; no 🔎 keyword line (hashtag_rule null, keywords false) |
 | 2026-12-13 | `c639cba` | goldrate posted |
 | 2026-12-13 | `fa2366c` | stories shared / Instagram pause |
@@ -108,11 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `219ed59` | pick: written and posted |
 | 2026-12-13 | `85b5541` | pick: picked news saved |
 | 2026-12-13 | `0a093f1` | stories shared / Instagram pause |
-| 2026-12-13 | `72d6889` | pick: picked news saved |
-| 2026-12-13 | `e1dc16b` | pick: list sent |
-| 2026-12-13 | `ae14b30` | stories shared / Instagram pause |
-| 2026-12-13 | `4e11c54` | stories shared / Instagram pause |
-| 2026-12-13 | `0734e13` | stories shared / Instagram pause |
-| 2026-12-13 | `fd5a872` | stories shared / Instagram pause |
-| 2026-12-13 | `25caad2` | powercut: notices written |
 <!-- recent-changes:end -->
