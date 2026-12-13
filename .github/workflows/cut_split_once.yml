@@ -7,6 +7,10 @@ name: cut-split-once
 # 40 minutes fails this job (GitHub e-mails the owner).
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: read = print the article only; write = write and post the split stories
+        default: read
 permissions:
   contents: write
   actions: write
@@ -53,7 +57,16 @@ jobs:
         run: |
           pip install -q requests googlenewsdecoder==0.2.2 pillow
           pip install -q opencv-contrib-python-headless==4.10.0.84 pillow-avif-plugin==1.4.6 || echo 'photo tools not installed'
+      - name: Read the article (owner 21:48 - checked before anything is written)
+        run: |
+          cd research_free && python - <<'PY'
+          import collect, json
+          a = collect.open_article({"url": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/today-s-power-outage-14th/4402517", "title": "", "published": "", "alts": []})
+          print("TITLE:", a.get("title")); print("PUBLISHED:", a.get("published")); print("URL:", a.get("url"))
+          print("=====TEXT START====="); print(a.get("text")); print("=====TEXT END=====")
+          PY
       - name: Write the 14 Dec and 15 Dec cuts as separate stories (owner 13 Dec, one time)
+        if: inputs.mode == 'write'
         env:
           PICK_ONLY: "1"
           COLLECT_MODE: both
