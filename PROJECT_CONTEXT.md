@@ -85,6 +85,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `44cc9c9` | Source links without their #fragment in captions, the Facebook text and the source comment (owner 13 Dec: '#district-section' showed as a hashtag) |
+| 2026-12-13 | `2c1d9fa` | stories shared / Instagram pause |
 | 2026-12-13 | `b719f12` | One-time: Dinamalar 4402517 day by day for this district (owner 13 Dec) |
 | 2026-12-13 | `18d6e0e` | Power cuts: cover fits (no cut text), split-day check without freshness.cut_day |
 | 2026-12-13 | `7307a58` | stories shared / Instagram pause |
@@ -113,6 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `cdcd042` | stories shared / Instagram pause |
 | 2026-12-13 | `0d906db` | stories shared / Instagram pause |
 | 2026-12-13 | `f2cd9ff` | autofix: corrected held news |
-| 2026-12-13 | `05ade53` | stories shared / Instagram pause |
-| 2026-12-13 | `a82f8c4` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
