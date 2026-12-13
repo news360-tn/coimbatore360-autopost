@@ -85,6 +85,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `5b3534a` | Power cuts written for shares: area count, மாநகரம், district cover, share line, one story per cut day, late today-cut fix (owner 13 Dec) |
+| 2026-12-13 | `f6d894f` | stories shared / Instagram pause |
+| 2026-12-13 | `4601a95` | stories shared / Instagram pause |
+| 2026-12-13 | `43f0dfc` | facebook RN-1177 |
+| 2026-12-13 | `5d0a958` | posted RN-1177 |
+| 2026-12-13 | `e685426` | powercut: notices written |
+| 2026-12-13 | `fe0f67b` | stories shared / Instagram pause |
+| 2026-12-13 | `bea1f21` | stories shared / Instagram pause |
+| 2026-12-13 | `9a05450` | stories shared / Instagram pause |
 | 2026-12-13 | `022922a` | Power cuts use the owner's pictures: 5 per reel, cover turning with the story (owner 13 Dec) |
 | 2026-12-13 | `e13a9f6` | stories shared / Instagram pause |
 | 2026-12-13 | `da4672b` | facebook RN-1176 |
@@ -106,13 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `bc0e6e1` | Review 13 Dec: watchdog starts autofix every 40 min (GitHub ran it 1-2x a day); every due Facebook views check judged together; a news carousel no longer counts toward the 25-reel cap |
 | 2026-12-13 | `29c90b3` | stories shared / Instagram pause |
 | 2026-12-13 | `bede969` | Carousels: up to 2 a day (5-7 news each, 2nd 2-3 h later only with 5+), fresh leftovers roll over; sources in caption with first comment off; a clean duplicate draft replaces its held earlier version (one posts) |
-| 2026-12-13 | `9daea81` | stories shared / Instagram pause |
-| 2026-12-13 | `1f8d64b` | powercut: notices written |
-| 2026-12-13 | `b08a9ce` | stories shared / Instagram pause |
-| 2026-12-13 | `d9b73dd` | stories shared / Instagram pause |
-| 2026-12-13 | `0c68385` | stories shared / Instagram pause |
-| 2026-12-13 | `b566fcd` | stories shared / Instagram pause |
-| 2026-12-13 | `cef4f52` | stories shared / Instagram pause |
-| 2026-12-13 | `8ec9918` | stories shared / Instagram pause |
-| 2026-12-13 | `5dc479c` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
