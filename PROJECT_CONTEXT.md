@@ -85,6 +85,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `c954f05` | Power cuts (owner 13 Dec 21:51-21:53): a notice laid out by day / substation is read substation by substation - each page posts only its own district's substations, one story per cut day, built from the notice (no AI text); never an officer's name or contact line; RN-1181 notice as a test fixture |
+| 2026-12-13 | `87e584d` | stories shared / Instagram pause |
+| 2026-12-13 | `ea6d339` | powercut: notices written |
 | 2026-12-13 | `7ae4f69` | One-time split: read the article first (owner 21:48) |
 | 2026-12-13 | `2d8fe6d` | One-time: RN-1181's notice as one story per cut day (owner 13 Dec) |
 | 2026-12-13 | `d40f293` | stories shared / Instagram pause |
@@ -112,7 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `013b0c9` | pick: list sent |
 | 2026-12-13 | `55f5416` | stories shared / Instagram pause |
 | 2026-12-13 | `2dfd8a1` | powercut: daily report |
-| 2026-12-13 | `6015b47` | powercut: notices written |
-| 2026-12-13 | `246a2a9` | stories shared / Instagram pause |
-| 2026-12-13 | `c621583` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
