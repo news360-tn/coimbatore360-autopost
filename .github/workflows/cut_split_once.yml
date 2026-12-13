@@ -1,4 +1,4 @@
-# owner 13 Dec 21:43: ONE-TIME - RN-1181's notice written again as one story per cut day. Deleted after the run.
+# owner 13 Dec: ONE-TIME - Dinamalar 4402517 written day by day for this page's district. Deleted after the run.
 name: cut-split-once
 # Coimbatore 360 - owner 1 Nov: POWER-SHUTDOWN news is posted at once, WITHOUT the owner's tick (all other news waits for the 6 AM /
 # 4 PM pick e-mail). Every hour 5:50 AM - 9:50 PM IST: Dinamani + Dinamalar Coimbatore (main) and Covai Mail (backup) are checked for
@@ -7,10 +7,6 @@ name: cut-split-once
 # 40 minutes fails this job (GitHub e-mails the owner).
 on:
   workflow_dispatch:
-    inputs:
-      mode:
-        description: read = print the article only; write = write and post the split stories
-        default: read
 permissions:
   contents: write
   actions: write
@@ -57,16 +53,7 @@ jobs:
         run: |
           pip install -q requests googlenewsdecoder==0.2.2 pillow
           pip install -q opencv-contrib-python-headless==4.10.0.84 pillow-avif-plugin==1.4.6 || echo 'photo tools not installed'
-      - name: Read the article (owner 21:48 - checked before anything is written)
-        run: |
-          cd research_free && python - <<'PY'
-          import collect, json
-          a = collect.open_article({"url": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/today-s-power-outage-14th/4402517", "title": "", "published": "", "alts": []})
-          print("TITLE:", a.get("title")); print("PUBLISHED:", a.get("published")); print("URL:", a.get("url"))
-          print("=====TEXT START====="); print(a.get("text")); print("=====TEXT END=====")
-          PY
-      - name: Write the 14 Dec and 15 Dec cuts as separate stories (owner 13 Dec, one time)
-        if: inputs.mode == 'write'
+      - name: Write this page's cuts of Dinamalar 4402517, one story per cut day (owner 13 Dec, one time)
         env:
           PICK_ONLY: "1"
           COLLECT_MODE: both
@@ -80,5 +67,5 @@ jobs:
           MANUAL_URL: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/today-s-power-outage-14th/4402517
         run: |
           mkdir -p research_free/results
-          MAX_STORIES=2 python -u research_free/collect.py 2>&1 | tee research_free/results/cut_split_once.log | grep -vE "^\s*$" | tail -120
+          MAX_STORIES=3 python -u research_free/collect.py 2>&1 | tee research_free/results/cut_split_once.log | tail -80
           gh api -X POST "repos/$GH_REPO/actions/workflows/post.yml/dispatches" -f ref=main -f "inputs[dry_run]=false" -f "inputs[prebuild]=false" >/dev/null 2>&1 || true
