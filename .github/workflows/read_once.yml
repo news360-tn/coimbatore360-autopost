@@ -1,0 +1,24 @@
+# owner 13 Dec 22:21: ONE-TIME - print the Samayam state-wide power-cut article (read only). Deleted after the run.
+name: read-once
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q requests googlenewsdecoder==0.2.2 pillow
+      - name: Read
+        run: |
+          cd research_free && python - <<'PY'
+          import collect
+          a = collect.open_article({"url": "https://tamil.samayam.com/tamil-nadu/news/power-outage-across-tamilnadu-on-december-14-2026-due-to-maintenance-work/articleshow/136694710.cms", "title": "", "published": "", "alts": []})
+          print("TITLE:", a.get("title")); print("PUBLISHED:", a.get("published"))
+          print("=====TEXT START====="); print(a.get("text")); print("=====TEXT END=====")
+          PY
