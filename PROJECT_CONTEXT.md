@@ -85,6 +85,21 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `bc1218b` | Remove the one-time 14 Dec power-cut repost (done: RN-1177) |
+| 2026-12-13 | `b4db324` | stories shared / Instagram pause |
+| 2026-12-13 | `19e519b` | stories shared / Instagram pause |
+| 2026-12-13 | `e212536` | stories shared / Instagram pause |
+| 2026-12-13 | `4c6a528` | facebook RN-1178 |
+| 2026-12-13 | `0c5fc3d` | posted RN-1178 |
+| 2026-12-13 | `e1c3c80` | goldrate posted |
+| 2026-12-13 | `d61ddfb` | powercut: notices written |
+| 2026-12-13 | `8581aaa` | pick: written and posted |
+| 2026-12-13 | `f70f76f` | stories shared / Instagram pause |
+| 2026-12-13 | `0fad74c` | pick: picked news saved |
+| 2026-12-13 | `a59b0e1` | stories shared / Instagram pause |
+| 2026-12-13 | `2b486dc` | pick: picked news saved |
+| 2026-12-13 | `5d6bb95` | pick: list sent |
+| 2026-12-13 | `db519fe` | stories shared / Instagram pause |
 | 2026-12-13 | `e713443` | Power-cut share headline keeps a big-town lead (most-shared cuts of 14 days opened with a big town) |
 | 2026-12-13 | `16f1ca3` | autofix: corrected held news |
 | 2026-12-13 | `3eeece3` | stories shared / Instagram pause |
@@ -100,19 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `022922a` | Power cuts use the owner's pictures: 5 per reel, cover turning with the story (owner 13 Dec) |
 | 2026-12-13 | `e13a9f6` | stories shared / Instagram pause |
 | 2026-12-13 | `da4672b` | facebook RN-1176 |
-| 2026-12-13 | `57ddbb4` | posted RN-1176 |
-| 2026-12-13 | `e7b83c4` | stories shared / Instagram pause |
-| 2026-12-13 | `7ba4262` | stories shared / Instagram pause |
-| 2026-12-13 | `5fba9df` | autofix: corrected held news |
-| 2026-12-13 | `0f6307c` | stories shared / Instagram pause |
-| 2026-12-13 | `7d4b641` | One-time repost of the 14 Dec power cut, district first (owner 13 Dec) |
-| 2026-12-13 | `12a21ba` | stories shared / Instagram pause |
-| 2026-12-13 | `6d9f1b3` | Popular place first (headline, voice sentence 1, cover hl1) + power cuts open with the district; role abbreviations inside names not expanded |
-| 2026-12-13 | `c61bd4d` | powercut: notices written |
-| 2026-12-13 | `9895114` | Sources fix 13 Dec: Dinakaran district links changed to name-ddmmyy-n (listing gave 0 links), pick logs a 0-link listing, panchangam/horoscope pages are not news |
-| 2026-12-13 | `d233d5b` | stories shared / Instagram pause |
-| 2026-12-13 | `8c7fc74` | stories shared / Instagram pause |
-| 2026-12-13 | `11bfd59` | autofix: corrected held news |
-| 2026-12-13 | `86f324a` | stories shared / Instagram pause |
-| 2026-12-13 | `40eb0b6` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
