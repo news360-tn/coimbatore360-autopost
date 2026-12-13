@@ -396,10 +396,22 @@ def _cut_split_days(art):
         return []
 
 
+def _cut_drafts(art):
+    """owner 13 Dec 21:51: the notice's stories for this page from its day / substation layout (research_free/cutsplit.build_drafts);
+    None = not such a notice (the usual writer)"""
+    try:
+        if not _fr()._cutdate().is_cut(f"{art.get('title') or ''} {(art.get('text') or '')[:400]}"):
+            return None
+        return _cutsplit().build_drafts(art, allnews, _cut_district(), datetime.datetime.now(IST).date())
+    except Exception as e:
+        print("power-cut notice not read by day / substation (the writer writes it):", str(e)[:120], flush=True)
+        return None
+
+
 def _split_forced(art):
     """the owner's one-time run (CUT_SPLIT_FORCE=1): a several-day power cut is written again day by day though its link was filed"""
     try:
-        return _cutsplit().forced() and len(_cut_split_days(art)) > 1
+        return _cutsplit().forced() and (len(_cut_split_days(art)) > 1 or bool(_cut_drafts(art)))
     except Exception:
         return False
 
@@ -1493,6 +1505,14 @@ def main():
         area = allnews.area_of_story(art["title"], art["text"])      # always AREA ("N"): the one Coimbatore 360 page
         art["interest"] = interest(art)
         print(f"writing [{area}]: {art['title'][:60]}", flush=True)
+        drafts = _cut_drafts(art)
+        if drafts is not None:      # owner 13 Dec 21:51: a notice laid out by day / substation -> this district's substations only, one
+            if not drafts:          # story per cut day, built from the notice itself (no AI text, no officer's name)
+                return {"skip": "not this district's power cut (its substations are another district's)", "s": "notdistrict",
+                        "log": f"skip ({area}) power cut of another district's substations: {art['title'][:50]}"}
+            multi = [{"art": dict(art, cut_day=day_, cut_days=[x for x, _ in drafts]), "res": (d_, "notice (copied, no AI text)", [], 1),
+                      "scenes": None, "area": area} for day_, d_ in drafts]
+            return {"art": art, "res": multi[0]["res"], "scenes": None, "area": area, "multi": multi}
         days = _cut_split_days(art)
         if len(days) > 1:      # owner 13 Dec 21:43: one story per cut day of a several-day power-cut notice (research_free/cutsplit.py)
             multi = []

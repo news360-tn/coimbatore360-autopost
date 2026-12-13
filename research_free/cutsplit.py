@@ -119,3 +119,187 @@ def same_day_story(row, art, fr_):
     except Exception:
         return True
     return rd == day
+
+
+# ---------------------------------------------------------------- owner 13 Dec 21:51 / 21:53: split by DISTRICT too, built from the notice
+# itself (no AI text), and never an officer's name. A notice laid out as
+#   'நாளைய மின்தடை (14ம் தேதி): காலை 10:00 முதல் மாலை 3:00 மணி வரை  1) <X> துணை மின்நிலையம்: a, b, c. தகவல்: <name>, செயற்பொறியாளர், <office>.'
+# is read substation by substation; each substation goes to the page of its district (by its office town, else its areas) and each page
+# writes one story per cut day with its own substations only. Where the district is unclear the substation stays out of this page.
+SUBST = re.compile(r"(?:\d{1,2}\s*[).]\s*)?((?:[஀-௿.]+\s*){1,4}?)\s*துணை\s*மின்\s*நிலைய(?:ம்|த்தில்)\s*[:：]\s*")
+DAY_HDR = re.compile(r"(?:மின்\s*தடை|மின்தடை)\s*\(?\s*(\d{1,2})\s*(?:ம்|-?ஆம்|ந்)?\s*தேதி\s*\)?|\((\d{1,2})\s*(?:ம்|-?ஆம்)\s*தேதி\)")
+TIME_RX = re.compile(r"(காலை|முற்பகல்|மதியம்|பிற்பகல்|மாலை|இரவு)?\s*(\d{1,2})(?:[.:](\d{2}))?\s*(?:மணி)?\s*முதல்\s*"
+                     r"(காலை|முற்பகல்|மதியம்|பிற்பகல்|மாலை|இரவு)?\s*(\d{1,2})(?:[.:](\d{2}))?\s*(?:மணி)?\s*வரை")
+CONTACT = re.compile(r"(?:தகவல்|தொடர்புக்கு|தொடர்பு)\s*[:：]\s*([^\n]*?)(?:\.\s|\.?\n|\.?\s*$)")
+OFFICER = re.compile(r"செயற்\s*பொறியாளர்|உதவி\s*பொறியாளர்|மேற்பார்வை\s*பொறியாளர்|செயற்பொறியாளர்")
+
+
+def _fix(s):
+    s = str(s or "").replace("ுா", "ூ")      # புதுார் -> புதூர்
+    return re.sub(r"(?<=[஀-௿])\.\s*,\s*(?=[஀-௿])", ".", s)      # 'கே.கே.,புதூர்' -> 'கே.கே.புதூர்'
+
+
+def _time_of(t):
+    m = TIME_RX.search(t or "")
+    if not m:
+        return None
+    p1, h1, m1, p2, h2, m2 = m.groups()
+    lab = lambda p, h, mi: f"{p + ' ' if p else ''}{int(h)}{'.' + mi if mi and mi != '00' else ''}"
+    return f"{lab(p1, h1, m1)} மணி முதல் {lab(p2, h2, m2)} மணி வரை", f"{lab(p1, h1, m1)} – {lab(p2, h2, m2)}"
+
+
+def parse_notice(text, today=None):
+    """[{day, time: (long, short), subs: [{name, areas, office}]}] of a notice laid out by day and substation; [] when it is not"""
+    today = today or datetime.datetime.now(IST).date()
+    t = _fix(text)
+    heads = []
+    for m in DAY_HDR.finditer(t):
+        d = int(m.group(1) or m.group(2))
+        day = next((today + datetime.timedelta(days=k) for k in range(0, 8) if (today + datetime.timedelta(days=k)).day == d), None)
+        if day and (not heads or heads[-1][1] != day):
+            heads.append((m.start(), day))
+    if not heads:
+        return []
+    out = []
+    for i, (pos, day) in enumerate(heads):
+        sec = t[pos:heads[i + 1][0] if i + 1 < len(heads) else len(t)]
+        subs = []
+        ms = list(SUBST.finditer(sec))
+        for j, m in enumerate(ms):
+            body = sec[m.end():ms[j + 1].start() if j + 1 < len(ms) else len(sec)]
+            office = ""
+            c = CONTACT.search(body)
+            if c:
+                parts = [x.strip(" .") for x in c.group(1).split(",") if x.strip(" .")]
+                office = parts[-1] if parts and not OFFICER.search(parts[-1]) else ""
+                body = body[:c.start()]
+            body = re.split(r"நாளைய\s*மின்\s*தடை|மின்தடை\s*\(", body)[0]
+            areas = [a.strip(" .;:") for a in re.split(r"\s*,\s*", body.strip()) if a.strip(" .;:")]
+            areas = [a for a in areas if len(a) <= 40 and re.search(r"[஀-௿]", a) and not OFFICER.search(a)]
+            name = re.sub(r"^\W+", "", m.group(1)).strip()
+            if name and areas:
+                subs.append({"name": name, "areas": list(dict.fromkeys(areas)), "office": office})
+        tm = _time_of(sec)
+        if subs and tm:
+            out.append({"day": day, "time": tm, "subs": subs})
+    return out
+
+
+def own_sub(sub, allnews):
+    """True when the substation is this page's district: its office town is ours, else (no office) one of its areas is ours and none
+    is another district's. Unclear -> False (left out; the page of its district posts it)."""
+    office = sub.get("office") or ""
+    if office:
+        return bool(allnews.has_place(office)) and not allnews.other_district(f"{office} பகுதியில் மின்தடை")
+    names = [sub.get("name", "")] + list(sub.get("areas") or [])
+    if any(allnews.other_district(f"{a} பகுதியில் மின்தடை") for a in names):
+        return False
+    return any(allnews.has_place(a) for a in names)
+
+
+def story_text(block, subs, district, follow, today=None, lead_town=""):
+    """the story of ONE cut day of this page (its own substations only), every fact from the notice; never an officer's name"""
+    day, (t_long, t_short) = block["day"], block["time"]
+    n = sum(len(s["areas"]) for s in subs)
+    when = dated(day, today)
+    lead = f" {lead_town} உட்பட" if lead_town else ""
+    head = f"{district} மாவட்டத்தில் {when}{lead} {n} பகுதிகளில் மின்தடை: {t_short}"
+    say = f"{MONTHS[day.month - 1]} {day.day}ஆம் தேதி"
+    w = when_word(day, today)
+    script = [f"{district} மாவட்டத்தில் {w + ' ' if w else ''}{say} மின்தடை.",
+              f"{t_long} மின் விநியோகம் இருக்காது."]
+    words = lambda xs: sum(len(x.split()) for x in xs)
+    for s in subs:
+        script.append(f"{s['name']} துணை மின் நிலையம்: {', '.join(s['areas'])}.")
+    while words(script) > 150 and any(len(s["areas"]) > 3 for s in subs):      # too long to read: every substation stays, fewer areas
+        k = max(range(len(subs)), key=lambda i: len(subs[i]["areas"]))
+        cut = subs[k]["areas"][:max(3, len(subs[k]["areas"]) - 2)]
+        subs = [dict(x, areas=cut) if i == k else x for i, x in enumerate(subs)]
+        script = script[:2] + [f"{s['name']} துணை மின் நிலையம்: {', '.join(s['areas'])} உள்ளிட்ட பகுதிகள்."
+                               if s["areas"] != next(o for o in block["subs"] if o["name"] == s["name"])["areas"]
+                               else f"{s['name']} துணை மின் நிலையம்: {', '.join(s['areas'])}." for s in subs]
+    if follow:
+        script.append(follow)
+    full = [o for o in block["subs"] if o["name"] in {s["name"] for s in subs}]
+    caption = "\n".join([f"⚡ {head}", "", f"🗓️ நாள்: {day.day} {MONTHS[day.month - 1]} {day.year}", f"⏰ நேரம்: {t_long}", ""]
+                        + [f"🏘️ {o['name']} துணை மின் நிலையம்: {', '.join(o['areas'])}." for o in full]
+                        + ["", "உள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏"])
+    return head, " ".join(script), caption, n
+
+
+STRIP_LINE = re.compile(r"^\s*(?:📞|👮|☎️?)|^\s*(?:தகவல்|தொடர்புக்கு|தொடர்பு)\s*[:：]|செயற்\s*பொறியாளர்|உதவி\s*பொறியாளர்|செயற்பொறியாளர்|தொடர்பு\s*எண்")
+
+
+def strip_officers(text, sentences=False):
+    """owner 13 Dec 21:53 ("athigari name do not mention"): a power cut never names an officer / engineer, never has a contact line, and
+    never points to contact numbers - lines (caption) or sentences (voice) that do are left out"""
+    t = str(text or "")
+    if sentences:
+        parts = re.split(r"(?<=[.!?])\s+", t)
+        return " ".join(p for p in parts if not STRIP_LINE.search(p) and not re.search(r"தொடர்பு\s*(?:எண்|கொள்ள)", p)).strip()
+    return "\n".join(l for l in t.split("\n") if not STRIP_LINE.search(l))
+
+
+def _follow_line():
+    try:
+        from pathlib import Path
+        t = (Path(__file__).resolve().parent / "rules.md").read_text(encoding="utf-8")
+        m = re.search(r"The LAST sentence is exactly:\s*(.+?\.)\s*$", t, re.M)
+        return m.group(1).strip() if m else ""
+    except Exception:
+        return ""
+
+
+def _lead_town(areas):
+    """an own big TOWN that one of the areas starts with ('உடுமலை மின் நகர்' -> 'உடுமலை'), else ''"""
+    try:
+        import validate as V
+        rank = V._place_rank() or {}
+        for a in areas:
+            r = V._lead_rank(a.split()[0], rank)
+            if r and r[1] == 2:
+                return r[0]
+    except Exception:
+        pass
+    return ""
+
+
+def build_drafts(art, allnews, district, today=None):
+    """the notice's stories for THIS page, built from the notice itself: [(cut day, draft dict)] - one per cut day that has a substation
+    of this district. None when the notice is not laid out by day / substation (the AI writer writes it as before); [] when none of its
+    substations is this district's."""
+    blocks = parse_notice(art.get("text") or "", today)
+    if not blocks:
+        return None
+    own_any, other_any = False, False
+    out = []
+    follow = _follow_line()
+    for b in blocks:
+        mine = [s for s in b["subs"] if own_sub(s, allnews)]
+        other_any = other_any or len(mine) < len(b["subs"])
+        if not mine:
+            continue
+        own_any = True
+        areas = [a for s in mine for a in s["areas"]]
+        town = _lead_town(areas)
+        head, script, caption, n = story_text(b, mine, district, follow, today, town)
+        day, (t_long, t_short) = b["day"], b["time"]
+        short = f"{dated(day, today)}".replace("டிசம்பர் ", "டிச.")
+        slides = [{"title": "எப்போது?", "lines": [f"<b>{day.day} {MONTHS[day.month - 1]}</b>", t_long]}]
+        for s in mine[:3]:
+            slides.append({"title": f"{s['name']} துணை மின் நிலையம்", "lines": [", ".join(s["areas"][i:i + 3]) for i in range(0, len(s["areas"]), 3)][:4]})
+        d = {"tamil_headline": head, "english_headline": f"{district} power cut on {day:%d %b}: {n} areas ({t_short})",
+             "category": "மின் தடை", "location": f"{town + ', ' if town else ''}{district} மாவட்டம்", "importance": "High", "scope": "district",
+             "slides_spec": {"v": 3, "cat": "மின் தடை", "loc": f"{district} மாவட்டம்",
+                             "hl1": next((t for t in (f"{district} மாவட்டத்தில் {short} மின்தடை", f"{district}: {short} மின்தடை",
+                                                      f"{district} மாவட்டத்தில் மின்தடை") if len(t) <= 40), f"{short} மின்தடை"),
+                             "hl2": next((t for t in ([town] if town else []) + [", ".join(areas[:2]), areas[0]] if len(t) <= 28), ""),
+                             "slides": slides},
+             "reel_script": script, "caption": caption,
+             "scenes": ["A TNEB lineman working on an electric pole during a scheduled maintenance shutdown, shops with lights off."]}
+        out.append((day, d))
+    if not own_any:
+        return []
+    if len(blocks) == 1 and not other_any:
+        return None      # one day, all ours: the usual writer
+    return out

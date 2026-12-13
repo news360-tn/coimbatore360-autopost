@@ -1210,6 +1210,12 @@ def final_caption(row):
     cap = to_digits((row.get("caption") or "").strip())
     if is_power_cut(row):      # owner 11 Dec (power cut day words): posted on the cut day = இன்று, never நாளை after midnight
         cap = fix_relative_days(cap, (filed_at(row) or datetime.now(IST)).date(), cut=True)
+        try:      # owner 13 Dec 21:53: never an officer's name / contact line in a power cut (research_free/cutsplit.py)
+            sys.path.insert(0, str(ROOT / "research_free"))
+            import cutsplit
+            cap = cutsplit.strip_officers(cap)
+        except Exception as e:
+            log("officer lines not removed:", str(e)[:100])
     cap = "\n".join(l for l in cap.split("\n") if "கமெண்டி" not in l)      # owner: never ask people to comment
     # Instagram allows at most 5 hashtags: keep #Coimbatore360 + the first 4 others, as ONE line at the end
     tags, seen = [], set()

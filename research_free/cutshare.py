@@ -443,6 +443,19 @@ def apply(d, recent=None, now=None, source=""):
     try:
         if not isinstance(d, dict) or not is_cut(d):
             return []
+        try:      # owner 13 Dec 21:53: never an officer's name, a contact line or a pointer to contact numbers in a power cut
+            import cutsplit
+            for k_, sent_ in (("caption", False), ("reel_script", True)):
+                if d.get(k_):
+                    d[k_] = cutsplit.strip_officers(d[k_], sentences=sent_)
+            sp_, as_t_ = _spec(d)
+            if sp_:
+                for sl_ in sp_.get("slides") or []:
+                    if isinstance(sl_, dict) and sl_.get("lines"):
+                        sl_["lines"] = [x for x in sl_["lines"] if not cutsplit.STRIP_LINE.search(str(x))] or sl_["lines"][:1]
+                d["slides_spec"] = json.dumps(sp_, ensure_ascii=False) if as_t_ else sp_
+        except Exception as e:
+            log("officer lines not removed:", str(e)[:100])
         now = now or datetime.datetime.now(IST)
         district = _district()
         areas = areas_of(d)
