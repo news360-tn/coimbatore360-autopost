@@ -85,6 +85,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `022922a` | Power cuts use the owner's pictures: 5 per reel, cover turning with the story (owner 13 Dec) |
+| 2026-12-13 | `e13a9f6` | stories shared / Instagram pause |
+| 2026-12-13 | `da4672b` | facebook RN-1176 |
+| 2026-12-13 | `57ddbb4` | posted RN-1176 |
+| 2026-12-13 | `e7b83c4` | stories shared / Instagram pause |
+| 2026-12-13 | `7ba4262` | stories shared / Instagram pause |
+| 2026-12-13 | `5fba9df` | autofix: corrected held news |
+| 2026-12-13 | `0f6307c` | stories shared / Instagram pause |
 | 2026-12-13 | `7d4b641` | One-time repost of the 14 Dec power cut, district first (owner 13 Dec) |
 | 2026-12-13 | `12a21ba` | stories shared / Instagram pause |
 | 2026-12-13 | `6d9f1b3` | Popular place first (headline, voice sentence 1, cover hl1) + power cuts open with the district; role abbreviations inside names not expanded |
@@ -107,12 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `cef4f52` | stories shared / Instagram pause |
 | 2026-12-13 | `8ec9918` | stories shared / Instagram pause |
 | 2026-12-13 | `5dc479c` | stories shared / Instagram pause |
-| 2026-12-13 | `890f80b` | powercut: notices written |
-| 2026-12-13 | `a6b2cf9` | stories shared / Instagram pause |
-| 2026-12-13 | `bf2ab8e` | stories shared / Instagram pause |
-| 2026-12-13 | `a39532c` | stories shared / Instagram pause |
-| 2026-12-13 | `ca947db` | stories shared / Instagram pause |
-| 2026-12-13 | `b49232e` | stories shared / Instagram pause |
-| 2026-12-13 | `b1e10a0` | stories shared / Instagram pause |
-| 2026-12-13 | `4de98f8` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
