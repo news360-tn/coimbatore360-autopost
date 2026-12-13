@@ -85,34 +85,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-13 | `5c2ee7d` | Viral news pattern (owner 13 Dec): specific headline (soft check), targeted send line in voice + caption, caption key lines first, save / follow-up lines, 5 tags page-city-topic-area-Tamil, sends per reach in the learning engine |
-| 2026-12-13 | `4dbf27a` | stories shared / Instagram pause |
-| 2026-12-13 | `5d7c7c8` | Evening reserve (before 17:00 at most 20 - reserve normal reels; the rest posts 17:00-23:30, reserve from this page's views) + power-cut check at :15 / :45 IST (owner 13 Dec) |
-| 2026-12-13 | `59174fd` | stories shared / Instagram pause |
-| 2026-12-13 | `4b5d18f` | Deep check 13 Dec: one news once per posting run (two outlets' copies went out together: Erode RN-695/696, Coimbatore 11 Dec power cut x2); numbers in words / ranges no longer hold correct news (RN-1162 100, RN-456 10000, RN-767 7-9) |
-| 2026-12-13 | `01fe76e` | stories shared / Instagram pause |
-| 2026-12-13 | `b1d93d4` | powercut: notices written |
-| 2026-12-13 | `015094a` | autofix: corrected held news |
-| 2026-12-13 | `939ebf5` | facebook RN-1180 |
-| 2026-12-13 | `c05fa69` | posted RN-1180 |
-| 2026-12-13 | `bc1218b` | Remove the one-time 14 Dec power-cut repost (done: RN-1177) |
-| 2026-12-13 | `b4db324` | stories shared / Instagram pause |
-| 2026-12-13 | `19e519b` | stories shared / Instagram pause |
-| 2026-12-13 | `e212536` | stories shared / Instagram pause |
-| 2026-12-13 | `4c6a528` | facebook RN-1178 |
-| 2026-12-13 | `0c5fc3d` | posted RN-1178 |
-| 2026-12-13 | `e1c3c80` | goldrate posted |
-| 2026-12-13 | `d61ddfb` | powercut: notices written |
-| 2026-12-13 | `8581aaa` | pick: written and posted |
-| 2026-12-13 | `f70f76f` | stories shared / Instagram pause |
-| 2026-12-13 | `0fad74c` | pick: picked news saved |
-| 2026-12-13 | `a59b0e1` | stories shared / Instagram pause |
-| 2026-12-13 | `2b486dc` | pick: picked news saved |
-| 2026-12-13 | `5d6bb95` | pick: list sent |
-| 2026-12-13 | `db519fe` | stories shared / Instagram pause |
-| 2026-12-13 | `e713443` | Power-cut share headline keeps a big-town lead (most-shared cuts of 14 days opened with a big town) |
-| 2026-12-13 | `16f1ca3` | autofix: corrected held news |
-| 2026-12-13 | `3eeece3` | stories shared / Instagram pause |
-| 2026-12-13 | `5b3534a` | Power cuts written for shares: area count, மாநகரம், district cover, share line, one story per cut day, late today-cut fix (owner 13 Dec) |
-| 2026-12-13 | `f6d894f` | stories shared / Instagram pause |
+| 2026-12-13 | `1ed0158` | Power cuts (owner 13 Dec, RN-1181): one story per cut day of a several-day notice; owner pictures always on the reel; areas counted, not substations; both days named; cut-day date chip; district-first cover without a repeated town; 5 tags |
+| 2026-12-13 | `f0ea9d0` | stories shared / Instagram pause |
+| 2026-12-13 | `e79cab9` | stories shared / Instagram pause |
+| 2026-12-13 | `e80d9a7` | stories shared / Instagram pause |
+| 2026-12-13 | `caabdd6` | autofix: corrected held news |
+| 2026-12-13 | `33cb7a1` | stories shared / Instagram pause |
+| 2026-12-13 | `7e95151` | stories shared / Instagram pause |
+| 2026-12-13 | `dc27ad9` | powercut: notices written |
+| 2026-12-13 | `3101e42` | stories shared / Instagram pause |
+| 2026-12-13 | `0203ace` | powercut: notices written |
+| 2026-12-13 | `df54915` | stories shared / Instagram pause |
+| 2026-12-13 | `2921a0a` | stories shared / Instagram pause |
+| 2026-12-13 | `aa2aa20` | stories shared / Instagram pause |
+| 2026-12-13 | `cdcd042` | stories shared / Instagram pause |
+| 2026-12-13 | `0d906db` | stories shared / Instagram pause |
+| 2026-12-13 | `f2cd9ff` | autofix: corrected held news |
+| 2026-12-13 | `05ade53` | stories shared / Instagram pause |
+| 2026-12-13 | `a82f8c4` | stories shared / Instagram pause |
+| 2026-12-13 | `76927ce` | pick: written and posted |
+| 2026-12-13 | `b334cf8` | pick: picked news saved |
+| 2026-12-13 | `fa3cdf2` | pick: picked news saved |
+| 2026-12-13 | `013b0c9` | pick: list sent |
+| 2026-12-13 | `55f5416` | stories shared / Instagram pause |
+| 2026-12-13 | `2dfd8a1` | powercut: daily report |
+| 2026-12-13 | `6015b47` | powercut: notices written |
+| 2026-12-13 | `246a2a9` | stories shared / Instagram pause |
+| 2026-12-13 | `c621583` | stories shared / Instagram pause |
+| 2026-12-13 | `8b2b1f8` | stories shared / Instagram pause |
+| 2026-12-13 | `3c0c418` | stories shared / Instagram pause |
+| 2026-12-13 | `9d2c0fa` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
