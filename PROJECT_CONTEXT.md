@@ -85,6 +85,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `2d8fe6d` | One-time: RN-1181's notice as one story per cut day (owner 13 Dec) |
+| 2026-12-13 | `d40f293` | stories shared / Instagram pause |
 | 2026-12-13 | `1ed0158` | Power cuts (owner 13 Dec, RN-1181): one story per cut day of a several-day notice; owner pictures always on the reel; areas counted, not substations; both days named; cut-day date chip; district-first cover without a repeated town; 5 tags |
 | 2026-12-13 | `f0ea9d0` | stories shared / Instagram pause |
 | 2026-12-13 | `e79cab9` | stories shared / Instagram pause |
@@ -113,6 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `246a2a9` | stories shared / Instagram pause |
 | 2026-12-13 | `c621583` | stories shared / Instagram pause |
 | 2026-12-13 | `8b2b1f8` | stories shared / Instagram pause |
-| 2026-12-13 | `3c0c418` | stories shared / Instagram pause |
-| 2026-12-13 | `9d2c0fa` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
