@@ -85,6 +85,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `e713443` | Power-cut share headline keeps a big-town lead (most-shared cuts of 14 days opened with a big town) |
+| 2026-12-13 | `16f1ca3` | autofix: corrected held news |
+| 2026-12-13 | `3eeece3` | stories shared / Instagram pause |
 | 2026-12-13 | `5b3534a` | Power cuts written for shares: area count, மாநகரம், district cover, share line, one story per cut day, late today-cut fix (owner 13 Dec) |
 | 2026-12-13 | `f6d894f` | stories shared / Instagram pause |
 | 2026-12-13 | `4601a95` | stories shared / Instagram pause |
@@ -112,7 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `11bfd59` | autofix: corrected held news |
 | 2026-12-13 | `86f324a` | stories shared / Instagram pause |
 | 2026-12-13 | `40eb0b6` | stories shared / Instagram pause |
-| 2026-12-13 | `bc0e6e1` | Review 13 Dec: watchdog starts autofix every 40 min (GitHub ran it 1-2x a day); every due Facebook views check judged together; a news carousel no longer counts toward the 25-reel cap |
-| 2026-12-13 | `29c90b3` | stories shared / Instagram pause |
-| 2026-12-13 | `bede969` | Carousels: up to 2 a day (5-7 news each, 2nd 2-3 h later only with 5+), fresh leftovers roll over; sources in caption with first comment off; a clean duplicate draft replaces its held earlier version (one posts) |
 <!-- recent-changes:end -->
