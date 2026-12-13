@@ -85,6 +85,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `ca77dbc` | Reels 40-60 s enforced (owner 13 Dec: Erode RN-723/724, Karur RN-542, Trichy RN-465 posted at 58-64 words): a voice script short of the 40-60 s rule is held and autofix rewrites it; the 66-word minimum asks only what the article has (a short notice is never padded) |
+| 2026-12-13 | `ce81e0f` | stories shared / Instagram pause |
 | 2026-12-13 | `4706b60` | Power cuts: a month / weekday / date word is never a place - two cuts on the same day in different areas are two news (owner 13 Dec: Tirupur கரடிவாவி 14 Dec was refused 3 times as a duplicate of உடுமலை 14 Dec; the only shared word was டிசம்பர்) |
 | 2026-12-13 | `4ea4ad0` | stories shared / Instagram pause |
 | 2026-12-13 | `554cf09` | powercut: notices written |
@@ -113,6 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `3cf1464` | stories shared / Instagram pause |
 | 2026-12-13 | `3400442` | stories shared / Instagram pause |
 | 2026-12-13 | `9fe43ef` | stories shared / Instagram pause |
-| 2026-12-13 | `9b70b4b` | stories shared / Instagram pause |
-| 2026-12-13 | `e61afab` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
