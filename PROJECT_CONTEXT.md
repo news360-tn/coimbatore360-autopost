@@ -85,6 +85,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `5c2ee7d` | Viral news pattern (owner 13 Dec): specific headline (soft check), targeted send line in voice + caption, caption key lines first, save / follow-up lines, 5 tags page-city-topic-area-Tamil, sends per reach in the learning engine |
+| 2026-12-13 | `4dbf27a` | stories shared / Instagram pause |
 | 2026-12-13 | `5d7c7c8` | Evening reserve (before 17:00 at most 20 - reserve normal reels; the rest posts 17:00-23:30, reserve from this page's views) + power-cut check at :15 / :45 IST (owner 13 Dec) |
 | 2026-12-13 | `59174fd` | stories shared / Instagram pause |
 | 2026-12-13 | `4b5d18f` | Deep check 13 Dec: one news once per posting run (two outlets' copies went out together: Erode RN-695/696, Coimbatore 11 Dec power cut x2); numbers in words / ranges no longer hold correct news (RN-1162 100, RN-456 10000, RN-767 7-9) |
@@ -113,6 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `3eeece3` | stories shared / Instagram pause |
 | 2026-12-13 | `5b3534a` | Power cuts written for shares: area count, மாநகரம், district cover, share line, one story per cut day, late today-cut fix (owner 13 Dec) |
 | 2026-12-13 | `f6d894f` | stories shared / Instagram pause |
-| 2026-12-13 | `4601a95` | stories shared / Instagram pause |
-| 2026-12-13 | `43f0dfc` | facebook RN-1177 |
 <!-- recent-changes:end -->
