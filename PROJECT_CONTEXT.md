@@ -85,34 +85,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-13 | `79c3a58` | News reels (owner 13 Dec): our own news music (reel/newsmusic.py - mood from the news, 4 tracks a mood, 17 dB under the voice, end-card sting, -14 LUFS, config music.enabled); voice Valluvar +5% (reel_voice.ab A/B list, off); AI Illustration label kept but very small; no paper's name on the video; end card at most 1.8 s |
-| 2026-12-13 | `aea2a19` | One news carousel a day (owner 12 Dec): only with 5-7 news (low-interest news and the news over the day's reel limit), at the page's best evening time from its own views (16:00 / 18:00 / 20:00, default 18:00); the watchdog follows that time |
-| 2026-12-13 | `1271ed5` | News reel voice 40-60 s (owner 13 Dec): 66-103 words (Anbu +5% 14.6 letters/s, our scripts 7.96 letters/word, ~4 s cards), about 40 s by default, longer only for key points; never incomplete - a script that never says the place or leaves out a headline number is rewritten (follow line + ending already required); power cuts keep up to 160 words |
-| 2026-12-12 | `3dd9e31` | stories shared / Instagram pause |
-| 2026-12-12 | `bf6f0cc` | stories shared / Instagram pause |
-| 2026-12-12 | `f8edb0d` | Top 5 removed (owner 12 Dec: not needed): top5.yml, poster/top5.py, top5 state, Top 5 mail (news360), the watchdog's Top 5 start and the Top 5 tests |
-| 2026-12-12 | `d7933b6` | Reel length (owner 12 Dec, ~5,200 reels: 35-45 s best, 55 s+ worst): news voice script 55-75 words (about 35-45 s with Anbu +5%), power cuts keep up to 160 words; sentence 1 of 6-9 words (1-5 words had the fewest views) |
-| 2026-12-12 | `a605dd8` | stories shared / Instagram pause |
-| 2026-12-12 | `44e65c0` | Topic ranking (owner 12 Dec): no topic weight below 0 when news is picked or scored - Coimbatore's education -0.50 kept school news at rank 20-55 (13k-23k views on Kovai Minnal) |
-| 2026-12-12 | `e65727c` | stories shared / Instagram pause |
-| 2026-12-12 | `a6e6a5c` | Writing (from Kovai Minnal, 12 Dec): a draft that keeps the paper's நாளை when that day is already today is sent back (freshness.tomorrow_is_late + run.day_problems in the free and Claude loops); OWN WORDS rule in rules.md |
-| 2026-12-12 | `fe560f2` | Like Kovai Minnal but first (owner 12 Dec): 20 news a day + 5 only for a power cut or a news our insights rate viral (max 25; a power cut is never stopped); 6 rounds 00:15/04:15/08:15/12:15/16:15/20:15 IST (45 min before Kovai Minnal's), 19 news a day, no extra; a written news posts as soon as it is ready 05:45-24:00 (night news at 05:45, power cut at any hour); power-cut check every 30 min 05:15-22:15 |
-| 2026-12-12 | `151fbeb` | stories shared / Instagram pause |
-| 2026-12-12 | `45b9476` | Audit 12 Dec: held news are rewritten by Claude Haiku when the free models fail (every page, not only power cuts); a picked news that is ready and waiting its turn in the posting queue no longer turns the pick run red |
-| 2026-12-12 | `4e99011` | stories shared / Instagram pause |
-| 2026-12-12 | `b385579` | First comment off (owner 12 Dec): no source comment on Instagram or Facebook; the 📰 Source line stays in the caption |
-| 2026-12-12 | `2a20a77` | stories shared / Instagram pause |
-| 2026-12-12 | `cace0bc` | stories shared / Instagram pause |
-| 2026-12-12 | `987a698` | stories shared / Instagram pause |
-| 2026-12-12 | `2d9dfa6` | Missed news (Kovai Minnal comparison, 12 Dec): Claude Haiku always writes when the free models fail (one more try after a transient error / bad JSON; no credit / wrong key stops Claude for the run, logged as an error, news kept for the next round); Groq 413 skips that model 30 min, one more Groq model; writer-busy news offered 4 times (was 2); Dinamalar own-story block read by newsid; a draft that shares no word with its article's headline is not filed; a story the paper filed on our district page is not refused for another place in its first lines |
-| 2026-12-12 | `10362b6` | stories shared / Instagram pause |
-| 2026-12-12 | `03159fd` | stories shared / Instagram pause |
-| 2026-12-12 | `ef64743` | stories shared / Instagram pause |
-| 2026-12-12 | `576fffa` | stories shared / Instagram pause |
-| 2026-12-12 | `794420f` | Facebook only for news that did well on Instagram: 2 h after the post, the page's top 30% of views (last 3 days) go to Facebook, the rest stays Instagram only; a power cut never waits (config facebook_views, all pages) |
-| 2026-12-12 | `0228682` | stories shared / Instagram pause |
-| 2026-12-12 | `e5d72ab` | stories shared / Instagram pause |
-| 2026-12-12 | `82f2c5a` | Facebook on Meta-limited pages (Erode, Karur, Tirupur, Trichy - 368 since 7-8 Dec): only important news (power cut / urgent, best topics, owner news), 5 a day, only today's news, no rasipalan / gold / carousel / top 5; a repeated limit waits up to 48 h (config facebook_limited) |
-| 2026-12-12 | `f73de25` | stories shared / Instagram pause |
-| 2026-12-12 | `c089ab9` | stories shared / Instagram pause |
+| 2026-12-13 | `4706b60` | Power cuts: a month / weekday / date word is never a place - two cuts on the same day in different areas are two news (owner 13 Dec: Tirupur கரடிவாவி 14 Dec was refused 3 times as a duplicate of உடுமலை 14 Dec; the only shared word was டிசம்பர்) |
+| 2026-12-13 | `4ea4ad0` | stories shared / Instagram pause |
+| 2026-12-13 | `554cf09` | powercut: notices written |
+| 2026-12-13 | `93c08cb` | stories shared / Instagram pause |
+| 2026-12-13 | `a4e1073` | stories shared / Instagram pause |
+| 2026-12-13 | `9796c78` | stories shared / Instagram pause |
+| 2026-12-13 | `8dff526` | stories shared / Instagram pause |
+| 2026-12-13 | `1178c0c` | stories shared / Instagram pause |
+| 2026-12-13 | `3ed586e` | powercut: notices written |
+| 2026-12-13 | `67f3cf2` | stories shared / Instagram pause |
+| 2026-12-13 | `1ca8c40` | facebook RN-1166 |
+| 2026-12-13 | `8e5fdec` | posted RN-1166 |
+| 2026-12-13 | `ad2463e` | stories shared / Instagram pause |
+| 2026-12-13 | `219ed59` | pick: written and posted |
+| 2026-12-13 | `85b5541` | pick: picked news saved |
+| 2026-12-13 | `0a093f1` | stories shared / Instagram pause |
+| 2026-12-13 | `72d6889` | pick: picked news saved |
+| 2026-12-13 | `e1dc16b` | pick: list sent |
+| 2026-12-13 | `ae14b30` | stories shared / Instagram pause |
+| 2026-12-13 | `4e11c54` | stories shared / Instagram pause |
+| 2026-12-13 | `0734e13` | stories shared / Instagram pause |
+| 2026-12-13 | `fd5a872` | stories shared / Instagram pause |
+| 2026-12-13 | `25caad2` | powercut: notices written |
+| 2026-12-13 | `83791b8` | stories shared / Instagram pause |
+| 2026-12-13 | `e8fab1b` | stories shared / Instagram pause |
+| 2026-12-13 | `3cf1464` | stories shared / Instagram pause |
+| 2026-12-13 | `3400442` | stories shared / Instagram pause |
+| 2026-12-13 | `9fe43ef` | stories shared / Instagram pause |
+| 2026-12-13 | `9b70b4b` | stories shared / Instagram pause |
+| 2026-12-13 | `e61afab` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
