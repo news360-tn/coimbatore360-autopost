@@ -85,6 +85,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `cfe4326` | Power-cut standard locked (owner 22:32): voice lists in one piece, long days split by substation, duplicates per area + day, neighbour listings / multi-district articles routed to their own page |
+| 2026-12-13 | `b5404a4` | stories shared / Instagram pause |
+| 2026-12-13 | `ccd0da2` | stories shared / Instagram pause |
+| 2026-12-13 | `b6a1420` | stories shared / Instagram pause |
+| 2026-12-13 | `1513c96` | stories shared / Instagram pause |
 | 2026-12-13 | `4e1a911` | Remove the one-time power-cut workflows (done: RN-1182, RN-1183) |
 | 2026-12-13 | `826cc31` | facebook RN-1182 |
 | 2026-12-13 | `7a19eaf` | posted RN-1182 |
@@ -110,9 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `d40f293` | stories shared / Instagram pause |
 | 2026-12-13 | `1ed0158` | Power cuts (owner 13 Dec, RN-1181): one story per cut day of a several-day notice; owner pictures always on the reel; areas counted, not substations; both days named; cut-day date chip; district-first cover without a repeated town; 5 tags |
 | 2026-12-13 | `f0ea9d0` | stories shared / Instagram pause |
-| 2026-12-13 | `e79cab9` | stories shared / Instagram pause |
-| 2026-12-13 | `e80d9a7` | stories shared / Instagram pause |
-| 2026-12-13 | `caabdd6` | autofix: corrected held news |
-| 2026-12-13 | `33cb7a1` | stories shared / Instagram pause |
-| 2026-12-13 | `7e95151` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
