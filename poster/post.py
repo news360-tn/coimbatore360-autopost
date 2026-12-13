@@ -918,6 +918,26 @@ def tamil_date_today():
     return f"{d.day} {TAMIL_MONTHS[d.month - 1]} {d.year}"
 
 
+def chip_date(row):
+    """owner 13 Dec (RN-1181's chip read '13 டிசம்பர் 2026' on a cut of 14 and 15 Dec): a POWER CUT's date chip shows the CUT day(s) -
+    '14, 15 டிசம்பர் 2026'; any other news (or a cut whose day is not found) shows the posting date"""
+    try:
+        if is_power_cut(row):
+            sys.path.insert(0, str(ROOT / "research_free"))
+            import cutshare
+            d = {"tamil_headline": row.get("headline_ta"), "reel_script": row.get("reel_script"), "caption": row.get("caption")}
+            day, _ = cutshare.cut_date(d, datetime.now(IST).date())
+            if day and day >= datetime.now(IST).date():
+                days = cutshare.cut_days(d, day)
+                same = all(x.month == day.month and x.year == day.year for x in days)
+                if same:
+                    return f"{', '.join(str(x.day) for x in days)} {TAMIL_MONTHS[day.month - 1]} {day.year}"
+                return f"{day.day} {TAMIL_MONTHS[day.month - 1]} {day.year}"
+    except Exception as e:
+        log("power-cut date chip skipped (posting date shown):", str(e)[:100])
+    return tamil_date_today()
+
+
 def all_text(row, spec):
     parts = [row.get("caption") or "", row.get("reel_script") or "", spec.get("hl1", ""), spec.get("hl2", ""), spec.get("cat", ""), spec.get("loc", "")]
     for s in spec.get("slides", []):
@@ -1005,6 +1025,10 @@ def hashtags_for(row, cap, reach, prof):
         if i >= 0 and t.lower() not in (prof["page"].lower(), prof["area"].lower()):
             hits.append((i, -len(k), t))
     place = min(hits)[2] if hits else ""
+    if not place and cap:      # owner 13 Dec (RN-1181 got #Kovai): a district-first headline names no town - the town tag the writer /
+        known = {t.lower(): t for t in (reach.get("place_tags") or {}).values()}      # the power-cut step already put in the caption
+        place = next((known[t.lower()] for t in re.findall(r"#[^\s#]+", cap) if t.lower() in known
+                      and t.lower() not in (prof["page"].lower(), prof["area"].lower())), "")
     tp = learned.topic(head)
     topic = (prof.get("topic") or {}).get(tp, "")
     if not topic and tp in TOPIC_SUFFIX and re.fullmatch(r"#[A-Za-z]+", prof["area"] or ""):      # owner 13 Dec: #<City><Topic>
@@ -1310,6 +1334,8 @@ def bare_link(url):
 def ai_pictures(row, images):
     """owner 11 Dec: True when the reel really shows a picture the AI made - a downloaded img<i>.jpg whose row link carries "#ai";
     never for real photos, the owner's pictures or the designed plain background (then the reel has no "AI Illustration" label)"""
+    if any(re.fullmatch(r"own\d+\.jpg", Path(str(p)).name) for p in images or []):
+        return True      # owner 13 Dec: the "AI Illustration" label stays on the owner's power-cut pictures
     try:
         urls = json.loads(row.get("images") or "[]")
     except Exception:
@@ -1321,11 +1347,44 @@ def ai_pictures(row, images):
     return False
 
 
+def owner_cut_files(row, work):
+    """owner 13 Dec 21:36 (Coimbatore RN-1181 showed AI pictures: the power-cut job had already made an AI picture when it filed the
+    notice, so the owner's pictures were never set): a POWER CUT reel always takes 5 of the owner's pictures straight from this
+    repository (reel/assets/powercut/), whatever pictures the row has - no upload, no AI picture. [] when the folder is empty."""
+    try:
+        import powercut_pics
+        pics = powercut_pics.choose(row.get("story_id"))
+    except Exception as e:
+        log("owner's power-cut pictures not read:", str(e)[:120])
+        return []
+    if not pics:
+        return []
+    work.mkdir(parents=True, exist_ok=True)
+    out = []
+    for i, src in enumerate(pics, 1):
+        try:
+            im = Image.open(src).convert("RGB")
+            if im.width < 2160:
+                f = 2160 / im.width
+                im = im.resize((round(im.width * f), round(im.height * f)), Image.LANCZOS)
+            dst = work / f"own{i}.jpg"
+            im.save(dst, "JPEG", quality=95)
+            out.append(dst)
+        except Exception as e:
+            log("owner's picture left out:", src.name, str(e)[:100])
+    if out:
+        log("power cut: the owner's pictures:", row.get("story_id"), ", ".join(p.stem for p in pics[:len(out)]))
+    return out
+
+
 def fetch_images(row, work):
     """Coimbatore 360: ONE picture per reel (the reel makes its scenes from different moves / crops of it)"""
     per = int((CONFIG.get("free_images") or {}).get("pictures_per_reel", 1))
     if is_power_cut(row):      # owner 13 Dec: a power cut shows all of the owner's 5 pictures (poster/powercut_pics.py)
         per = max(per, 5)
+        own = owner_cut_files(row, work)
+        if own:
+            return own
     urls = json.loads(row["images"])[:per]      # owner 30 Oct: 2 per reel
     work.mkdir(parents=True, exist_ok=True)
     if urls and urls[0] == "NOIMAGE":
@@ -3024,7 +3083,7 @@ def run_story_page(row, page):
     if spec.get("ready_reel"):
         return run_ready_reel(row, page)
     _digits_in_spec(spec)
-    spec["date"] = tamil_date_today()  # date shown on poster/reel = actual posting date (IST)
+    spec["date"] = chip_date(row)  # date shown on poster/reel = actual posting date (IST); a power cut shows its CUT day
     global LOC_ID
     LOC_ID = pick_location(row, spec) if CONFIG.get("location_tags", False) else ""
     if LOC_ID:
@@ -3042,7 +3101,7 @@ def run_story_page(row, page):
         row.update({k: saved[k] for k in ("headline_ta", "reel_script", "caption", "slides_spec") if saved.get(k)})
         spec = json.loads(row["slides_spec"])
         _digits_in_spec(spec)
-        spec["date"] = tamil_date_today()
+        spec["date"] = chip_date(row)
         text_done = True
         log("checked text of an earlier run reused")
     except Exception:
@@ -3063,7 +3122,7 @@ def run_story_page(row, page):
                     row["slides_spec"] = names.full_places(row["slides_spec"])
                     spec = json.loads(row["slides_spec"])
                     _digits_in_spec(spec)
-                    spec["date"] = tamil_date_today()
+                    spec["date"] = chip_date(row)
                     clean_caption(row)
                     check_text(row, spec)
                     log("fact-check problems corrected automatically")
@@ -3080,7 +3139,7 @@ def run_story_page(row, page):
             if tamilcheck.proofread(row, log):
                 spec = json.loads(row["slides_spec"])
                 _digits_in_spec(spec)
-                spec["date"] = tamil_date_today()
+                spec["date"] = chip_date(row)
         except Exception as e:
             log("Tamil proofread failed (posting goes on):", str(e)[:120])
         try:
@@ -3650,7 +3709,11 @@ def owner_powercut_pictures(r):
         pics = powercut_pics.choose(r.get("story_id"))
         if not pics:
             return False
-        urls = [ai_link(upload(p, "image")) for p in pics]      # the label stays (owner 13 Dec: "AI Illustration" kept on these)
+        try:
+            urls = [ai_link(upload(p, "image")) for p in pics]      # the label stays (owner 13 Dec: "AI Illustration" kept on these)
+        except Exception as e:      # owner 13 Dec (R2's daily limit): no upload -> the reel still takes the pictures from the repository
+            log("owner's power-cut pictures not uploaded - the reel reads them from the repository:", str(e)[:120])
+            urls = ["NOIMAGE"]
         bridge_post("setImages", {"row": r["row"], "story_id": r["story_id"], "images": urls})
         log("power cut: owner's pictures queued:", r["story_id"], ", ".join(p.stem for p in pics))
         return True

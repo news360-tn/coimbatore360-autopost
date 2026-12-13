@@ -126,13 +126,37 @@ def times(text):
     return start, end, f"{lab(p1, h1, m1)} மணி முதல் {lab(p2, h2, m2)} மணி வரை", f"{lab(p1, h1, m1)} – {lab(p2, h2, m2)}"
 
 
+LIST_LINE = re.compile(r"^\s*(?:📍\s*(?:பகுதிகள்|மின்தடை பகுதிகள்|இடங்கள்)\s*:|🏘️?\s*[^:\n|]{0,60}:|[^:\n|]{0,60}துணை\s*மின்\s*நிலைய[^:\n|]{0,20}:)\s*(.+)$")
+
+
+def list_lines(cap):
+    """owner 13 Dec (Coimbatore RN-1181: 47 areas under 3 substation lines '🏘️ <substation> துணை மின் நிலையம்: a, b, c' were counted
+    as '3 பகுதிகளில்'): every area-list line of the caption - '📍 பகுதிகள்: ...', '🏘️ <substation>: ...', '<x> துணை மின் நிலையம்: ...'.
+    The footer '📍 <place> | <date>' is not a list."""
+    out = []
+    for ln in str(cap or "").split("\n"):
+        if "|" in ln or ln.strip().startswith("#"):
+            continue
+        m = LIST_LINE.match(ln)
+        if m and "," in m.group(1):
+            out.append(m.group(1))
+    return out
+
+
+def split_areas(text):
+    """the areas of one list line ('a, b மற்றும் c பகுதிகள்.' -> [a, b, c])"""
+    t = re.sub(r"\s*(?:ஆகிய|உள்ளிட்ட)?\s*(?:பகுதிகள்|பகுதிகளில்|இடங்கள்)\s*[.]?\s*$", "", str(text or "").strip())
+    parts = re.split(r"\s*(?:,|،|\bமற்றும்\b)\s*", t)
+    return [a.strip(" .;") for a in parts if a.strip(" .;") and len(a.strip(" .;")) <= 40]
+
+
 def areas_of(d):
     """the story's areas, best-known first (the caption's 📍 list when there is one, else every known place the text names)"""
     cap = str(d.get("caption") or "")
     district = _district()
-    m = re.search(r"📍\s*(?:பகுதிகள்|மின்தடை பகுதிகள்|இடங்கள்)\s*:\s*(.+)", cap)
-    if m:
-        areas = [a.strip(" .") for a in re.split(r"[,،]", m.group(1)) if a.strip(" .")]
+    lists = list_lines(cap)
+    if lists:
+        areas = [a for ln in lists for a in split_areas(ln)]
     else:
         try:
             import allnews
@@ -156,6 +180,31 @@ def areas_of(d):
     return areas
 
 
+def towns_named(d, areas=()):
+    """owner 13 Dec (RN-1181: the cover read 'கூடுதல்: செட்டிபாளையம்' - a village - while the notice is for the Pollachi / Negamam /
+    Udumalai side): the big TOWNS the headline / voice name (rank 2 in the page's place lists), in the order they come - the cover and
+    the area hashtag use these when the area list itself is only villages. [] when none."""
+    try:
+        import validate as V
+        rank = V._place_rank() or {}
+        if not rank:
+            return []
+        district = _district()
+        text = " ".join(str(d.get(k) or "") for k in ("tamil_headline", "reel_script"))[:600]
+        out = []
+        for w in re.findall(r"[\u0B80-\u0BFF.]+", text):
+            r = V._lead_rank(w.strip("."), rank)
+            if r and r[1] == 2 and r[0] not in out and not (district and r[0].startswith(district)):
+                out.append(r[0])
+        for a in areas:
+            r = V._lead_rank(a, rank)
+            if r and r[1] == 2 and r[0] not in out:
+                out.append(r[0])
+        return out
+    except Exception:
+        return []
+
+
 def city_in(areas, text=""):
     stems = _city_stems()
     if any(a.startswith(stems) for a in areas if stems):
@@ -167,7 +216,9 @@ def cut_date(d, today=None):
     """(date or None, 'நாளை' / 'இன்று' / '') of the cut, from the story's own words"""
     today = today or datetime.datetime.now(IST).date()
     text = " ".join(str(d.get(k) or "") for k in ("tamil_headline", "reel_script"))[:1500]
-    word = "நாளை" if "நாளை" in str(d.get("tamil_headline") or "") else "இன்று" if "இன்று" in str(d.get("tamil_headline") or "") else ""
+    h_ = str(d.get("tamil_headline") or "")
+    word = ("நாளை மறுநாள்" if re.search(r"நாளை\s*மறு\s*நாள்|நாளை\s*மறுதினம்", h_) else "நாளை" if "நாளை" in h_
+            else "இன்று" if "இன்று" in h_ else "")      # owner 13 Dec: the second day of a split notice is 'நாளை மறுநாள்'
     for rx in (MD, DMY):
         m = rx.search(str(d.get("tamil_headline") or "")) or rx.search(text)
         if not m:
@@ -179,11 +230,14 @@ def cut_date(d, today=None):
             else:
                 dy, mo, yr = int(m.group(1)), int(m.group(2)), int(m.group(3))
             day = datetime.date(yr, mo, dy)
-            if not word:
-                word = "நாளை" if day == today + datetime.timedelta(days=1) else "இன்று" if day == today else ""
+            want = {0: "இன்று", 1: "நாளை", 2: "நாளை மறுநாள்"}.get((day - today).days, "")
+            if not word or (word != want and want):      # the printed date decides the day word (a 15 Dec cut written on 13 Dec is நாளை மறுநாள்)
+                word = want
             return day, word
         except Exception:
             continue
+    if word == "நாளை மறுநாள்":
+        return today + datetime.timedelta(days=2), word
     if word == "நாளை":
         return today + datetime.timedelta(days=1), word
     if word == "இன்று":
@@ -191,11 +245,53 @@ def cut_date(d, today=None):
     return None, ""
 
 
-def _dated(word, day, short=False):
+def _dated(word, day, short=False, days=None):
     if not day:
         return word
     when = f"{SHORT[day.month - 1]}{day.day}".replace("  ", " ") if short else f"{MONTHS[day.month - 1]} {day.day}"
+    more = [x for x in (days or []) if x > day]
+    if more and all(x.month == day.month for x in more):      # owner 13 Dec (RN-1181, a 14 AND 15 Dec cut): every day is named
+        when += ", " + ", ".join(str(x.day) for x in more)
+    elif more:
+        when += ", " + ", ".join(_dated("", x, short) for x in more)
     return f"{word} ({when})" if word else when
+
+
+MORE_DAY = re.compile(r"^(?:ஆம்|ம்|-?ஆம்)?\s*(?:தேதி(?:களில்|யில்|யும்)?)?\s*(?:,|மற்றும்|&|–|-|முதல்)\s*(?:(" + "|".join(MONTHS) +
+                      r")\s*)?(\d{1,2})(?!\d)(?!\s*(?:பகுதி|இடங்|ஊர்|கிராம|மணி|நாள்))")
+
+
+def cut_days(d, day):
+    """owner 13 Dec: every day of a cut that runs on more than one day ('டிசம்பர் 14ஆம் தேதி மற்றும் டிசம்பர் 15ஆம் தேதிகளில்',
+    'டிசம்பர் 14, 15') - [day] when the notice names one day. Only the days right after the first one (at most 6) are taken."""
+    if not day:
+        return []
+    out = [day]
+    text = " ".join(str(d.get(k) or "") for k in ("tamil_headline", "reel_script", "caption"))[:3000]
+    for m in MD.finditer(text):
+        try:
+            mo, dy = MONTHS.index(m.group(1)) + 1, int(m.group(2))
+        except Exception:
+            continue
+        if (mo, dy) != (day.month, day.day):
+            continue
+        rest, cur = text[m.end():], day
+        while True:
+            n = MORE_DAY.match(rest)
+            if not n:
+                break
+            mo2 = MONTHS.index(n.group(1)) + 1 if n.group(1) else cur.month
+            try:
+                nxt = datetime.date(cur.year + (1 if mo2 < cur.month else 0), mo2, int(n.group(2)))
+            except ValueError:
+                break
+            if not (cur < nxt <= day + datetime.timedelta(days=6)):
+                break
+            out.append(nxt)
+            cur, rest = nxt, rest[n.end():]
+        if len(out) > 1:
+            break
+    return sorted(set(out))
 
 
 def _fit(text, n):
@@ -233,11 +329,11 @@ def lead_town(head):
         return ""
 
 
-def headline(district, word, day, n, city, tm, extra=False, ongoing_end="", town=""):
+def headline(district, word, day, n, city, tm, extra=False, ongoing_end="", town="", days=None):
     """the share headline (or '' when the facts are not enough)"""
     if not district:
         return ""
-    when = _dated(word, day)
+    when = _dated(word, day, days=days)
     if ongoing_end:
         tail = f": {n} பகுதிகள்" if n >= 3 else ""
         return f"{district} மாவட்டத்தில் இன்று {ongoing_end} வரை மின்தடை நீடிக்கும்{tail}"
@@ -283,6 +379,29 @@ def _script_share(script):
     return f"{s} {SHARE_VOICE}"
 
 
+def tags5(lead_area=""):
+    """the page's 5 power-cut tags from poster/config.json (reach.hashtag_profiles): page, city, city power cut, the lead town's own
+    tag (reach.place_tags) else the page's fallback, the Tamil city tag. [] when the page has no profile."""
+    try:
+        cfg = json.loads((HERE.parent / "poster" / "config.json").read_text(encoding="utf-8")).get("reach") or {}
+        profs = cfg.get("hashtag_profiles") or {}
+        prof = next(iter(profs.values()), None) if profs else None
+        if not prof:
+            return []
+        place = ""
+        if lead_area:
+            hits = [(len(k), t) for k, t in (cfg.get("place_tags") or {}).items() if lead_area.startswith(k) or k.startswith(lead_area)]
+            place = max(hits)[1] if hits else ""
+        topic = (prof.get("topic") or {}).get("power_cut") or (prof.get("area", "") + "PowerCut")
+        out, seen = [], set()
+        for t in (prof.get("page"), prof.get("area"), topic, place or prof.get("fallback"), prof.get("tamil"), prof.get("news")):
+            if t and t.lower() not in seen and len(out) < 5:
+                seen.add(t.lower()); out.append(t)
+        return out
+    except Exception:
+        return []
+
+
 def _caption(cap, head, lead_area):
     lines = str(cap or "").split("\n")
     if head:
@@ -298,6 +417,13 @@ def _caption(cap, head, lead_area):
             at = next((i for i, ln in enumerate(lines) if ln.strip().startswith("#")), len(lines))
         lines = lines[:at] + add + ([""] if at < len(lines) and lines[at].strip() else []) + lines[at:]
     body = "\n".join(lines).rstrip()
+    five = tags5(lead_area)
+    if five:      # owner 13 Dec: exactly the 5 tags posting uses - #Page360 #City #CityPowerCut #<lead town> #<Tamil city>
+        ls = [ln for ln in body.split("\n") if not re.fullmatch(r"\s*(?:#[^\s#]+\s*)+", ln)]
+        while ls and not ls[-1].strip():
+            ls.pop()
+        body = "\n".join(ls + ["", " ".join(five)])
+        return DMY.sub(lambda m: f"{MONTHS[int(m.group(2)) - 1]} {int(m.group(1))}" if 1 <= int(m.group(2)) <= 12 else m.group(0), body)
     city = CITY_EN.get(_page(), "")
     want = [t for t in ([f"#{city}PowerCut"] if city else []) +
             ([f"#{re.sub(r'[^0-9A-Za-z஀-௿]', '', lead_area)}"] if lead_area else []) if len(t) > 2 and t.lower() not in body.lower()]
@@ -324,14 +450,17 @@ def apply(d, recent=None, now=None, source=""):
         text = " ".join(str(d.get(k) or "") for k in ("tamil_headline", "reel_script"))
         tm = times(text)
         city = city_in(areas, text)
+        days = cut_days(d, day)
         late, ongoing = _late(day, tm, now)
+        if late and len(days) > 1:      # owner 13 Dec: a cut of several days is never late on its first day - the next days still come
+            late, ongoing = "", ""
         if late:
             d["_late"] = late
             return ["late: " + late]
         extra = bool(earlier_posted(day, recent, source)) if recent else False
         done = []
-        town = "" if city else lead_town(d.get("tamil_headline"))
-        head = headline(district, word, day, len(areas), city, tm, extra=extra, ongoing_end=ongoing, town=town)
+        town = "" if city or extra else lead_town(d.get("tamil_headline"))      # owner 13 Dec: 'கூடுதல்' keeps the district first (headline = cover)
+        head = headline(district, word, day, len(areas), city, tm, extra=extra, ongoing_end=ongoing, town=town, days=days)
         old = str(d.get("tamil_headline") or "")
         new = head or DMY.sub(lambda m: f"{MONTHS[int(m.group(2)) - 1]} {int(m.group(1))}" if 1 <= int(m.group(2)) <= 12 else m.group(0), old)
         if new and new != old:
@@ -341,22 +470,26 @@ def apply(d, recent=None, now=None, source=""):
         if s != str(d.get("reel_script") or "").strip():
             d["reel_script"] = s
             done.append("voice share line")
-        cap = _caption(d.get("caption"), d["tamil_headline"] if head or new != old else "", areas[0] if areas else "")
+        tn = towns_named(d, areas)
+        cap = _caption(d.get("caption"), d["tamil_headline"] if head or new != old else "", (tn or areas or [""])[0])
         if cap != str(d.get("caption") or ""):
             d["caption"] = cap
             done.append("caption")
         sp, as_text = _spec(d)
         if sp is not None and district:
             w = "இன்று" if ongoing else word
-            hl1 = ((_fit(f"{town} உட்பட பல பகுதிகளில் {_dated(w, day, True)}".replace("  ", " "), 40)
-                    or _fit(f"{town}: {_dated(w, day, True)} மின்தடை".replace("  ", " "), 40) if town and not ongoing else "")
-                   or _fit(f"{district} மாவட்டத்தில் {_dated(w, day, True)} மின்தடை".replace("  ", " "), 40)
-                   or _fit(f"{district} மாவட்டத்தில் {w or _dated('', day, True)} மின்தடை".replace("  ", " "), 40)
-                   or _fit(f"{district}: {_dated(w, day, True)} மின்தடை", 40))
+            dd = lambda: _dated(w, day, True, days)
+            hl1 = ((_fit(f"{town} உட்பட பல பகுதிகளில் {dd()}".replace("  ", " "), 40)
+                    or _fit(f"{town}: {dd()} மின்தடை".replace("  ", " "), 40) if town and not ongoing else "")
+                   or _fit(f"{district} மாவட்டத்தில் {dd()} மின்தடை".replace("  ", " "), 40)
+                   or _fit(f"{district}: {dd()} மின்தடை".replace("  ", " "), 40)
+                   or _fit(f"{district} மாவட்டத்தில் {w or _dated('', day, True, days)} மின்தடை".replace("  ", " "), 40))
             if ongoing:
                 hl2 = _fit(f"{ongoing} வரை நீடிக்கும்", 28)
             else:
-                best = list(areas)
+                towns = towns_named(d, areas)
+                best = towns if towns and not any(a in towns for a in areas[:2]) else list(areas)      # owner 13 Dec: a town, not a village
+                best = [a for a in best if not (town and (a.startswith(town[:5]) or town.startswith(a[:5])))] or list(areas)      # hl1's town is not repeated
                 lead = "கூடுதல்: " if extra else ("மாநகரம், " if city else "")
                 hl2 = ""
                 for k in ((1,) if city and not extra else (2, 1)):
