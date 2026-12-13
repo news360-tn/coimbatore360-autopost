@@ -85,6 +85,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `1c6d0d3` | One-time: read the Samayam power-cut article (owner 13 Dec) |
+| 2026-12-13 | `9b4a8f4` | stories shared / Instagram pause |
+| 2026-12-13 | `f498d66` | autofix: corrected held news |
+| 2026-12-13 | `19abb3c` | facebook RN-1183 |
+| 2026-12-13 | `b1a54e0` | posted RN-1183 |
 | 2026-12-13 | `44cc9c9` | Source links without their #fragment in captions, the Facebook text and the source comment (owner 13 Dec: '#district-section' showed as a hashtag) |
 | 2026-12-13 | `2c1d9fa` | stories shared / Instagram pause |
 | 2026-12-13 | `b719f12` | One-time: Dinamalar 4402517 day by day for this district (owner 13 Dec) |
@@ -110,9 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `3101e42` | stories shared / Instagram pause |
 | 2026-12-13 | `0203ace` | powercut: notices written |
 | 2026-12-13 | `df54915` | stories shared / Instagram pause |
-| 2026-12-13 | `2921a0a` | stories shared / Instagram pause |
-| 2026-12-13 | `aa2aa20` | stories shared / Instagram pause |
-| 2026-12-13 | `cdcd042` | stories shared / Instagram pause |
-| 2026-12-13 | `0d906db` | stories shared / Instagram pause |
-| 2026-12-13 | `f2cd9ff` | autofix: corrected held news |
 <!-- recent-changes:end -->
