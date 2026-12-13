@@ -85,6 +85,18 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `6d0ed17` | owner 13 Dec: MUST topics from this page's insights are never missed |
+| 2026-12-13 | `b9e7311` | stories shared / Instagram pause |
+| 2026-12-13 | `8707769` | stories shared / Instagram pause |
+| 2026-12-13 | `d52c27a` | stories shared / Instagram pause |
+| 2026-12-13 | `a605819` | stories shared / Instagram pause |
+| 2026-12-13 | `a7b833f` | stories shared / Instagram pause |
+| 2026-12-13 | `4cb9795` | powercut: notices written |
+| 2026-12-13 | `3cb6ca8` | stories shared / Instagram pause |
+| 2026-12-13 | `1f580c7` | stories shared / Instagram pause |
+| 2026-12-13 | `bcf45cb` | stories shared / Instagram pause |
+| 2026-12-13 | `2ece125` | stories shared / Instagram pause |
+| 2026-12-13 | `8d835cf` | stories shared / Instagram pause |
 | 2026-12-13 | `5c0623a` | Power cut refused as duplicate only by the same article or same day + areas (Tirupur கரடிவாவி 13 Dec) |
 | 2026-12-13 | `6708a7e` | stories shared / Instagram pause |
 | 2026-12-13 | `2c3edb3` | stories shared / Instagram pause |
@@ -103,16 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `d9bd4e9` | powercut: notices written |
 | 2026-12-13 | `5e8988e` | stories shared / Instagram pause |
 | 2026-12-13 | `11b75bb` | stories shared / Instagram pause |
-| 2026-12-13 | `6eddb7f` | stories shared / Instagram pause |
-| 2026-12-13 | `050db6a` | Captions like Kovai Minnal (owner 13 Dec): news body, English search line, the page's 5 tags from reach.hashtag_profiles (page tag last), then the 📰 Source line; no 🔎 keyword line (hashtag_rule null, keywords false) |
-| 2026-12-13 | `c639cba` | goldrate posted |
-| 2026-12-13 | `fa2366c` | stories shared / Instagram pause |
-| 2026-12-13 | `16b3ec3` | AI Illustration label (owner 13 Dec 09:34/09:36): back to its original size and look on every reel with an AI picture (the night's small style undone, same place); the carousel's slides and cover now carry it too when their picture is AI-made |
-| 2026-12-13 | `edf0303` | stories shared / Instagram pause |
-| 2026-12-13 | `ca77dbc` | Reels 40-60 s enforced (owner 13 Dec: Erode RN-723/724, Karur RN-542, Trichy RN-465 posted at 58-64 words): a voice script short of the 40-60 s rule is held and autofix rewrites it; the 66-word minimum asks only what the article has (a short notice is never padded) |
-| 2026-12-13 | `ce81e0f` | stories shared / Instagram pause |
-| 2026-12-13 | `4706b60` | Power cuts: a month / weekday / date word is never a place - two cuts on the same day in different areas are two news (owner 13 Dec: Tirupur கரடிவாவி 14 Dec was refused 3 times as a duplicate of உடுமலை 14 Dec; the only shared word was டிசம்பர்) |
-| 2026-12-13 | `4ea4ad0` | stories shared / Instagram pause |
-| 2026-12-13 | `554cf09` | powercut: notices written |
-| 2026-12-13 | `93c08cb` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
