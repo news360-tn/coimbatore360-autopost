@@ -363,3 +363,62 @@ proofread rejected (2 problems)
 15:27:43 0 held news to fix: []
 17:10:04 location re-check failed (stays held): RN-483 429 Client Error: Too Many Requests for url: https://covaimail.com/power-shutdow
 17:10:05 0 held news to fix: []
+17:17:50 location re-check failed (stays held): RN-483 429 Client Error: Too Many Requests for url: https://covaimail.com/power-shutdow
+17:17:50 0 held news to fix: []
+17:23:27 location re-check failed (stays held): RN-483 429 Client Error: Too Many Requests for url: https://covaimail.com/power-shutdow
+17:23:28 1 held news to fix: ['RN-1205 (power cut)']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 9 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  stray Tamil sign 'ா' after 'ு' in « புகலுார் »
+  stray Tamil sign 'ா' after 'ு' in «புத்துார்,»
+  stray Tamil sign 'ா' after 'ு' in «ளிபுதுார்,»
+  stray Tamil sign 'ா' after 'ு' in «ன்புதுார்,»
+  stray Tamil sign 'ா' after 'ு' in « புகலுார் »
+  stray Tamil sign 'ா' after 'ு' in «புத்துார்,»
+  stray Tamil sign 'ா' after 'ு' in «ளிபுதுார்,»
+  stray Tamil sign 'ா' after 'ு' in «ன்புதுார்,»
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 9 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோயம்புத்தூர்' and the news itself, e.g. 'கோயம்புத்தூர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  stray Tamil sign 'ா' after 'ு' in « புகலுார் »
+  stray Tamil sign 'ா' after 'ு' in «புத்துார்,»
+  stray Tamil sign 'ா' after 'ு' in «ளிபுதுார்,»
+  stray Tamil sign 'ா' after 'ு' in «ன்புதுார்,»
+  stray Tamil sign 'ா' after 'ு' in « புகலுார் »
+  stray Tamil sign 'ா' after 'ு' in «புத்துார்,»
+  stray Tamil sign 'ா' after 'ு' in «ளிபுதுார்,»
+  stray Tamil sign 'ா' after 'ு' in «ன்புதுார்,»
+hl1 shortened at a natural break: 'கோவை குப்பேபாளையம் பகுதியில் நாளை மின்தடை' -> 'கோவை குப்பேபாளையம் நாளை மின்தடை'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+cut share: voice list is interrupted and could not be moved: கோவை ஒன்னிபாளையம் பகுதியில் நாளை (டிசம்பர் 15) மின்தடை: காலை
+cut share: headline, voice opening, voice share line, caption, cover hl1/hl2/loc - கோவை ஒன்னிபாளையம் பகுதியில் நாளை (டிசம்பர் 15) மின்தடை: காலை 10 – மாலை 3
+cut share: voice list is interrupted and could not be moved: கோவை ஒன்னிபாளையம் பகுதியில் நாளை (டிசம்பர் 15) மின்தடை: காலை
+17:24:54 RN-1205 FIXED - posts with the corrected text: கோவை ஒன்னிபாளையம் பகுதியில் நாளை (டிசம்பர் 15) மின்தடை: காலை 10 – மாலை 3
