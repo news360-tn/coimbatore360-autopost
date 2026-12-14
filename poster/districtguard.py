@@ -55,37 +55,47 @@ def other_place(t, A=None):
 
 
 def wrong_district(row, ours):
-    """'' or why this story is another district's news"""
+    """'' or why this story is another district's news.
+
+    The article's actual dateline/location outranks a newspaper section and a road name
+    in the headline. A city road named after another town is not the event location.
+    """
     try:
         A = _allnews()
         src = str(row.get("source") or "").strip()
         head, loc = str(row.get("headline_ta") or ""), str(row.get("location") or "")
-        cap0 = next((l for l in str(row.get("caption") or "").split("\n") if l.strip()), "")
+        cap0 = next((l for l in str(row.get("caption") or "").split("\\n") if l.strip()), "")
         d = (A.url_district(src) or "").lower() if src.startswith("http") else ""
+
+        spec_loc = ""
+        try:
+            import json
+            spec_loc = str((json.loads(row.get("slides_spec") or "{}") or {}).get("loc") or "")
+        except Exception:
+            pass
+
+        # First check the actual event location, even if the headline mentions our
+        # district or a road named after a neighbouring district.
+        for t in (loc, spec_loc):
+            if t and other_place(t, A) and not own_place(t, A):
+                return f"not this district's news (its place is in another district: {t.strip()[:50]})"
+
         if d and d not in ours and not own_place(head, A) and not own_place(loc, A):
             return f"not this district's news (the source is filed under {d})"
-        if d in ours or own_place(head, A):
-            # owner 14 Dec (Coimbatore RN-1188: Meemisal / Pudukkottai heroin news filed under our district by the paper): the paper's filing is
-            # trusted only while the story's own place is not clearly another district's - headline and place name none of ours, place is theirs
-            if d in ours and not own_place(head, A):
-                spec_loc = ""
-                try:
-                    import json
-                    spec_loc = str((json.loads(row.get("slides_spec") or "{}") or {}).get("loc") or "")
-                except Exception:
-                    pass
-                for t in (loc, spec_loc):
-                    if t and not own_place(t, A) and other_place(t, A):
-                        return f"not this district's news (its place is in another district: {t.strip()[:50]})"
+
+        if d in ours or own_place(head, A) or own_place(loc, A):
             return ""
-        cap0 = re.sub(r"^\W*[\u0B80-\u0BFF]+\s*:\s*", "", cap0)      # a dateline ('சென்னை:') is where the paper wrote it, not the place
-        for t in (cap0, loc):
+
+        cap0 = re.sub(r"^\\W*[\\u0B80-\\u0BFF]+\\s*:\\s*", "", cap0)
+        for t in (cap0, loc, spec_loc):
             if not t:
                 continue
             if own_place(t, A):
                 return ""
             if other_place(t, A):
                 return f"not this district's news (its place is in another district: {t.strip()[:50]})"
-    except Exception:
-        return ""
+    except Exception as e:
+        # Fail closed: a validation failure must not silently allow a potentially
+        # wrong-district story through to Instagram.
+        return f"held: district validation could not complete ({type(e).__name__})"
     return ""
