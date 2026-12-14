@@ -51,7 +51,11 @@ def other_place(t, A=None):
     if not t:
         return False
     t = A._no_city_roads(t) if hasattr(A, "_no_city_roads") else t
-    return any(f in t for w in getattr(A, "OTHER_PLACES", ()) for f in A._forms(w))
+    if any(f in t for w in getattr(A, "OTHER_PLACES", ()) for f in A._forms(w)):
+        return True
+    low = t.lower()
+    return any(re.search(r"(?<![a-z])" + re.escape(w.lower()) + r"(?![a-z])", low)
+               for w in getattr(A, "OTHER_EN", ()))
 
 
 def wrong_district(row, ours):
