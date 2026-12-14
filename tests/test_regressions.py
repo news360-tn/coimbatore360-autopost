@@ -530,8 +530,8 @@ class ReelOpening(unittest.TestCase):
         self.assertEqual("90,703 குழந்தைகளுக்கு வைட்டமின் ஏ முகாம்!", ns["punch_line"]({"hook": ["குழந்தைகளுக்கு வைட்டமின் ஏ முகாம்", "<b>90,703</b>"]}))
         self.assertEqual("நாளை மின் தடை!", ns["punch_line"]({"hook": ["நாளை மின் தடை", "9 பகுதிகளில் மின் தடை - முழுப் பட்டியல் கீழே பாருங்கள்"]}))
         self.assertEqual("எழுத்தாளர் வரி", ns["punch_line"]({"punch": "<b>எழுத்தாளர்</b> வரி", "hook": ["x", "1"]}))
-        # owner 28 Oct: the reel opens with the one-line story itself (first 2-3 s), not a separate punch line
-        self.assertFalse(json.loads((ROOT / "poster" / "config.json").read_text()).get("reel_punch"))
+        # 14 Dec: the existing spoken opening punch is enabled for the first ~2 seconds.
+        self.assertTrue(json.loads((ROOT / "poster" / "config.json").read_text()).get("reel_punch"))
 
 
 class ReelWords(unittest.TestCase):
