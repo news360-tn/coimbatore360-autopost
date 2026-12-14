@@ -82,8 +82,8 @@ def wrong_district(row, ours):
         # also names our district. The generic row.location can be a source/default
         # location (for example "Chennai") and is not enough by itself.
         cap_lines = [x.strip() for x in str(row.get("caption") or "").splitlines() if x.strip()]
-        caption_loc = next((re.sub(r"^\\W*(?:📍\\s*)?(?:இடம்|location)\\s*:\\s*", "", x, flags=re.I)
-                            for x in cap_lines if re.match(r"^\\W*(?:📍\\s*)?(?:இடம்|location)\\s*:", x, re.I)), "")
+        caption_loc = next((re.sub(r"^\W*(?:📍\s*)?(?:இடம்|location)\s*:\s*", "", x, flags=re.I)
+                            for x in cap_lines if re.match(r"^\W*(?:📍\s*)?(?:இடம்|location)\s*:", x, re.I)), "")
 
         # The reel's own location (slides_spec.loc) and an explicit caption location
         # outrank a district label or a road name in the headline.
