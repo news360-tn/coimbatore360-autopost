@@ -85,34 +85,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-14 | `8ef8c7d` | rasipalan: one outlet is enough from 05:30 + our own Swiss Ephemeris moon-transit source as second source; own data alone from 08:30 (owner 14 Dec) |
-| 2026-12-14 | `ad0b8a0` | stories shared / Instagram pause |
-| 2026-12-14 | `bdb5e50` | autofix: corrected held news |
-| 2026-12-14 | `d750223` | stories shared / Instagram pause |
-| 2026-12-14 | `de014c1` | powercut: notices written |
-| 2026-12-14 | `bd3c7af` | facebook RN-1191 |
-| 2026-12-14 | `82a5a4c` | posted RN-1191 |
-| 2026-12-14 | `592b8c0` | stories shared / Instagram pause |
-| 2026-12-14 | `731c630` | facebook RN-1192 |
-| 2026-12-14 | `286e1b3` | posted RN-1192 |
-| 2026-12-14 | `a5f8015` | stories shared / Instagram pause |
-| 2026-12-14 | `fb54b71` | stories shared / Instagram pause |
-| 2026-12-14 | `a350e41` | facebook RN-1185 |
-| 2026-12-14 | `7633fed` | posted RN-1185 |
-| 2026-12-14 | `55ae871` | stories shared / Instagram pause |
-| 2026-12-14 | `73a4e43` | powercut: notices written |
-| 2026-12-14 | `27bf768` | stories shared / Instagram pause |
-| 2026-12-14 | `9f91ca9` | autofix: corrected held news |
-| 2026-12-14 | `0bd1c7f` | facebook RN-1189 |
-| 2026-12-14 | `4a66077` | posted RN-1189 |
-| 2026-12-14 | `f99790d` | facebook RN-1188 |
-| 2026-12-14 | `3770ed7` | posted RN-1188 |
-| 2026-12-14 | `87382eb` | facebook RN-1186 |
-| 2026-12-14 | `f757b51` | posted RN-1186 |
-| 2026-12-14 | `80d42a0` | facebook RN-1193 |
-| 2026-12-14 | `5bd056d` | posted RN-1193 |
-| 2026-12-14 | `edced66` | facebook RN-1184 |
-| 2026-12-14 | `b0342a4` | posted RN-1184 |
-| 2026-12-14 | `ba8625c` | stories shared / Instagram pause |
-| 2026-12-14 | `d955021` | stories shared / Instagram pause |
+| 2026-12-14 | `c2a080e` | rasipalan: sources online before 5 AM (Daily Thanthi 00:59, Maalaimalar one-rasi pages ~02:10); own-calculation content removed; second early timers (owner 14 Dec) |
+| 2026-12-14 | `514f3b9` | stories shared / Instagram pause |
+| 2026-12-14 | `97c7058` | stories shared / Instagram pause |
+| 2026-12-14 | `3efcc94` | powercut: notices written |
+| 2026-12-14 | `fda1b11` | stories shared / Instagram pause |
+| 2026-12-14 | `4f4f1eb` | autofix: corrected held news |
+| 2026-12-14 | `0ff3a03` | facebook RN-1195 |
+| 2026-12-14 | `4067a23` | posted RN-1195 |
+| 2026-12-14 | `81ebcb6` | stories shared / Instagram pause |
+| 2026-12-14 | `a65e01d` | stories shared / Instagram pause |
+| 2026-12-14 | `ac49f42` | stories shared / Instagram pause |
+| 2026-12-14 | `34b0fcb` | facebook RN-1196 |
+| 2026-12-14 | `9180684` | posted RN-1196 |
+| 2026-12-14 | `5ed3698` | powercut: notices written |
+| 2026-12-14 | `3a625a2` | stories shared / Instagram pause |
+| 2026-12-14 | `427900c` | facebook RN-1194 |
+| 2026-12-14 | `f583f05` | posted RN-1194 |
+| 2026-12-14 | `45debc5` | pick: written and posted |
+| 2026-12-14 | `67bd90d` | pick: picked news saved |
+| 2026-12-14 | `6196460` | stories shared / Instagram pause |
+| 2026-12-14 | `d144731` | pick: picked news saved |
+| 2026-12-14 | `eeffeab` | pick: list sent |
+| 2026-12-14 | `459f229` | stories shared / Instagram pause |
+| 2026-12-14 | `d9b6570` | autofix: corrected held news |
+| 2026-12-14 | `d522941` | stories shared / Instagram pause |
+| 2026-12-14 | `cf84a4f` | stories shared / Instagram pause |
+| 2026-12-14 | `09eba56` | powercut: notices written |
+| 2026-12-14 | `b2f3b1e` | facebook RN-1179 |
+| 2026-12-14 | `e3bdeba` | posted RN-1179 |
+| 2026-12-14 | `302776d` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
