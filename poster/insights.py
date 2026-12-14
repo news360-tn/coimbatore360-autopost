@@ -200,8 +200,34 @@ def fb_followers(page):
     import facebook
     r = facebook._call("GET", pid, tok, fields="followers_count,fan_count") or {}
     if r.get("followers_count") is None and r.get("fan_count") is None:
-        return None
+        raise RuntimeError("Facebook gave no follower count (page token refused or not allowed yet)")      # owner 14 Dec: not 'secrets missing'
     return {"followers": r.get("followers_count"), "fans": r.get("fan_count")}
+
+
+_REAL_HERE = os.path.abspath(HERE)
+
+
+def once_a_day(key, page, now=None):
+    """owner 14 Dec: True the first time today for this note (poster/insights/notes.json, saved with the insights) - a known, harmless
+    note (e.g. this job has no Facebook secrets; insights.yml reads the Facebook numbers) is printed once a day, not every pick round"""
+    day = (now or datetime.datetime.now(IST)).date().isoformat()
+    if os.environ.get("PYTEST_CURRENT_TEST") and os.path.abspath(HERE) == _REAL_HERE:
+        return True      # a test never writes the real notes file
+    fpath = os.path.join(HERE, "insights", "notes.json")
+    try:
+        notes = json.load(open(fpath, encoding="utf-8"))
+    except Exception:
+        notes = {}
+    k = f"{key}:{page}"
+    if notes.get(k) == day:
+        return False
+    notes[k] = day
+    try:
+        os.makedirs(os.path.dirname(fpath), exist_ok=True)
+        json.dump(notes, open(fpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    except Exception:
+        pass
+    return True
 
 
 def main():
@@ -238,8 +264,8 @@ def main():
                     fol.setdefault(datetime.datetime.now(IST).date().isoformat(), {})[page] = fbf
                     json.dump(fol, open(fpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
                     print(page, "Facebook followers:", fbf.get("followers"), "likes:", fbf.get("fans"))
-                else:
-                    print(page, "Facebook followers not read (page secrets missing or not allowed yet)")
+                elif once_a_day("fb_followers_no_secrets", page):      # owner 14 Dec: pick.yml has no Facebook secrets - once a day, not every round
+                    print(page, "Facebook followers: not read in this job (no Facebook page secrets here; the daily insights run reads them)")
             except Exception as e:
                 print(page, "Facebook followers not read:", str(e)[:150])
             account_insights(uid, tok, page)      # 19 Nov: follower / non-follower reach + follower cities, once a day
