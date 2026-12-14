@@ -164,7 +164,7 @@ def other_district(title):
     """headline names another district / town / the whole state and no Coimbatore-district place"""
     t = re.sub(r"பழனி\s*ச?சாமி", " ", _no_city_roads(title))      # owner 23 Nov: Palaniswami is a person (EPS, K.C. Palaniswami), not the town Palani
     low = t.lower()
-    return not has_place(t) and (any(f in t for w in OTHER_PLACES for f in _forms(w)) or any(w in t for w in STATE_WIDE)
+    return not has_place(t) and (any(_word_start(f, t) for w in OTHER_PLACES for f in _forms(w)) or any(w in t for w in STATE_WIDE)
                                  or any(re.search(r"\b" + w + r"\b", low) for w in OTHER_EN))
 
 
@@ -197,7 +197,8 @@ def _stem_forms(w):
 
 # Tamil joins a place name to its ending (பொள்ளாச்சியில், சூலூரில், ஆர்.எஸ்.புரத்தில்), so match the stems too
 PLACE_STEMS = list(dict.fromkeys(f for w in COIMBATORE_WORDS if not w.isascii() for f in _stem_forms(w))) + [
-    "ஆர்.எஸ். புர", "ஆர் எஸ் புர", "சாய்பாபா காலனி", "சாய்பாபாகாலனி", "டாப் சிலிப்", "டாப்சிலிப்", "ஆழியார்"]
+    "ஆர்.எஸ். புர", "ஆர் எஸ் புர", "சாய்பாபா காலனி", "சாய்பாபாகாலனி", "டாப் சிலிப்", "டாப்சிலிப்", "ஆழியார்",
+    "சின்னதடாக", "சின்னவேடம்பட்டி", "சின்னியம்பாளைய", "சின்னமேட்டுப்பாளைய"]      # owner 14 Dec: own places that start with சின்ன (a prefix alone is not a match)
 # words that contain a place stem but are not the place: பேரூராட்சி = town panchayat (every district), கோவைக்காய் = a vegetable,
 # கோபிசெட்டிபாளையம் = Gobi in Erode district (contains செட்டிபாளையம்)
 NOT_PLACE = ["பேரூராட்சி", "பேரூர் கழக", "பேரூர் செயலாளர்", "கோவைக்காய்", "கோபிசெட்டிபாளைய", "கோபிச்செட்டிபாளைய"]
@@ -255,12 +256,57 @@ QUERIES += [q for q in [f"{t} மின்தடை" for t in ("பொள்ள�
             if q not in QUERIES]
 
 
+def _word_start(f, t):
+    """owner 14 Dec (Karur: சின்னதாராபுரம் is not Dharapuram): the place name starts a word (or follows கீழ் / மேல் / புது ...), never the middle of a longer name"""
+    i = t.find(f)
+    while i >= 0:
+        if i == 0 or not re.match(r"[\u0B80-\u0BFF]", t[i - 1]) or t[:i].endswith(_PRE_OK):
+            return True
+        i = t.find(f, i + 1)
+    return False
+
+
+_PRE_OK = ("கீழ்", "மேல்", "கீழ", "மேல", "புது", "பழைய", "தென்", "வட", "மில்")      # சின்ன / பெரிய are NOT here: சின்னதாராபுரம் is not தாராபுரம்
+_SFX = ("்", "ு", "ார்", "ார", "ம்", "த்", "ில்", "ின்", "ிலிருந்து", "ிற்கு", "ிலுள்ள", "ை", "ுக்கு", "ுடன்", "ால்", "ாவ", "ோடு", "ொடு", "ே", "ோ", "ும்", "உம்",
+        "யில்", "யின்", "யை", "யிலிருந்து", "யிலுள்ள", "க்கு", "ப்", "ச்", "ட்", "ற்", "ய்", "ந்", "ன்", "ுள்ள", "ர்")
+
+
+def _stem_in(stem, t):
+    """owner 14 Dec (Karur RN-558, a trough 'தொட்டியின்' matched the stem of Thottiyam): a place stem counts only at the start of a word and
+    followed by a proper ending of the place name (a name ending in ம் takes ம் / த்த..., never ின்)"""
+    if not stem:
+        return False
+    mt = None
+    i = t.find(stem)
+    while i >= 0:
+        if stem.startswith("பரமத்") and re.search(r"(?<![\u0B80-\u0BFF])க\.\s*$", t[:i]):      # owner 14 Dec: க.பரமத்தி is Karur's, not Paramathi Velur
+            i = t.find(stem, i + 1)
+            continue
+        if i == 0 or not re.match(r"[\u0B80-\u0BFF]", t[i - 1]) or t[:i].endswith(_PRE_OK):
+            j = k = i + len(stem)
+            while k < len(t) and re.match(r"[\u0B80-\u0BFF]", t[k]):
+                k += 1
+            rest = t[j:k]
+            if not rest:
+                return True
+            if mt is None:
+                ws = {_place_norm(x) for n, v in globals().items() if n.endswith(("_WORDS", "TOWNS", "RASIPURAM")) and isinstance(v, list) for x in v if isinstance(x, str)}
+                mt = (_place_norm(stem) + "ம்") in ws
+            if mt:
+                if rest.startswith(("ம்", "த்")):
+                    return True
+            elif rest.startswith(_SFX) or (stem.endswith("்") and len(stem) > 2 and rest.startswith(stem[-2])):      # திருச்செங்கோட் + டில்
+                return True
+        i = t.find(stem, i + 1)
+    return False
+
+
 def has_place(text):
     t = text or ""
     for w in NOT_PLACE:
         t = t.replace(w, " ")
     low = t.lower()
-    return any(w in t for w in PLACE_STEMS) or any(w.lower() in low for w in COIMBATORE_WORDS if w.isascii())
+    return any(_stem_in(w, t) for w in PLACE_STEMS) or any(w.lower() in low for w in COIMBATORE_WORDS if w.isascii())
 
 
 def outside_district(text, via=""):
@@ -297,7 +343,7 @@ def statewide(title, rain=False):
         return not has_place(t) or any(w in t for w in ALWAYS_OUTSIDE + ["NDRF", "தேசிய பேரிடர் மீட்பு", "மாவட்டங்க", "தமிழகம் முழுவதும்"])
     if re.search(r"\d+\s*இடங்களில்", t):      # RN-38: raids at 25 places across the state
         return True
-    return (any(w in t for w in STATE_NEWS + STATE_WIDE + ALWAYS_OUTSIDE) or any(f in t for w in OTHER_PLACES if w not in ("கோபி", "பவானி") for f in _forms(w))      # also people's names
+    return (any(w in t for w in STATE_NEWS + STATE_WIDE + ALWAYS_OUTSIDE) or any(_word_start(f, t) for w in OTHER_PLACES if w not in ("கோபி", "பவானி") for f in _forms(w))      # also people's names
             or any(re.search(r"\b" + w + r"\b", low) for w in OTHER_EN))
 
 
@@ -851,7 +897,7 @@ def places_in(text):
     for r_ in globals().get("TOWN_ROADS", []):
         t = t.replace(r_, " ")
     t = _place_norm(t)
-    return {w for w in CANON_PLACES if any(_place_norm(f) in t for f in _stem_forms(w) if len(f) >= 4)}
+    return {w for w in CANON_PLACES if any(_stem_in(_place_norm(f), t) for f in _stem_forms(w) if len(f) >= 4)}
 
 
 def different_places(a, b):
