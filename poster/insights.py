@@ -77,8 +77,9 @@ def _results(d):
 
 
 def account_insights(uid, tok, page, now=None):
-    """19 Nov: once a day - people reached who follow the page vs who do not (the answer to "why do my followers not see my reels")
-    and the followers' cities. A metric Instagram refuses (new page, permission) is noted and skipped; posting is never touched."""
+    """Daily account-level conversion context: follows/unfollows, profile views,
+    follower/non-follower reach, and follower cities. Meta does not expose reliable
+    follows attribution for an individual Reel; do not invent per-Reel attribution."""
     try:
         try:
             acc = json.load(open(ACCOUNT, encoding="utf-8"))
@@ -95,6 +96,41 @@ def account_insights(uid, tok, page, now=None):
             out["reach_by_follow_type"] = {str((r.get("dimension_values") or ["?"])[0]): r.get("value") for r in res}
         except Exception as e:
             out["reach_error"] = str(e)[:160]
+
+        # Account-level actions are the closest supported conversion signals.
+        # They are daily totals, not attributable to one Reel when several are posted.
+        for metric in ("follows_and_unfollows", "profile_views"):
+            try:
+                res, total = _results(post.ig("GET", f"{uid}/insights", tok, metric=metric, period="day",
+                                              metric_type="total_value"))
+                out[metric] = total
+                if res:
+                    out[metric + "_breakdown"] = {
+                        str((r.get("dimension_values") or ["?"])[0]): r.get("value") for r in res
+                    }
+            except Exception as e:
+                out[metric + "_error"] = str(e)[:160]
+
+        # Compare today's follower snapshot with the latest earlier daily snapshot.
+        try:
+            fpath = os.path.join(HERE, "insights", "followers.json")
+            fol = json.load(open(fpath, encoding="utf-8"))
+            current = ((fol.get(day) or {}).get(page) or {}).get("followers")
+            prior_days = sorted(d for d, pages in fol.items() if d < day and page in pages)
+            out["follower_count"] = current
+            if current is not None and prior_days:
+                previous = fol[prior_days[-1]][page].get("followers")
+                if previous is not None:
+                    out["follower_net_change_since_previous_snapshot"] = current - previous
+                    out["previous_follower_snapshot_date"] = prior_days[-1]
+        except Exception as e:
+            out["follower_snapshot_error"] = str(e)[:160]
+
+        out["reel_attribution_note"] = (
+            "Account-level daily follows/profile views are not per-Reel attribution. "
+            "When multiple Reels are published on one day, use them as context only; "
+            "do not assign the day's follower gain to a single Reel."
+        )
         try:
             res, _ = _results(post.ig("GET", f"{uid}/insights", tok, metric="follower_demographics", period="lifetime",
                                       metric_type="total_value", breakdown="city"))
@@ -105,12 +141,11 @@ def account_insights(uid, tok, page, now=None):
         acc.setdefault(day, {})[page] = out
         os.makedirs(os.path.dirname(ACCOUNT), exist_ok=True)
         json.dump(acc, open(ACCOUNT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        print(page, "account insights:", json.dumps(out, ensure_ascii=False)[:300])
+        print(page, "account insights:", json.dumps(out, ensure_ascii=False)[:500])
         return out
     except Exception as e:      # never stop the insights run for this
         print(page, "account insights skipped:", str(e)[:150])
         return {}
-
 
 def read_row(i, page, tok, old, now):
     """the history row of one post, or None when it need not be read this run (final, or 3-7 days old and read in the last 20 h)"""
