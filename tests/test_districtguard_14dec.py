@@ -73,3 +73,15 @@ def test_picked_story_guard_failure_is_held(monkeypatch):
     monkeypatch.setattr(allnews, "other_district", broken)
     row = {"headline_ta": "கோவை செய்தி"}
     assert post.picked_wrong_district(row).startswith("held: district validation")
+
+
+def test_english_other_district_location_is_held(monkeypatch):
+    A = districtguard._allnews()
+    monkeypatch.setattr(A, "url_district", lambda u: "coimbatore")
+    row = {
+        "source": "https://www.dinamani.com/tamilnadu/2026/Dec/14/x",
+        "headline_ta": "கோவை-ஈரோடு சாலையில் ரவுண்டானா கோரிக்கை",
+        "location": "Karur, Tamil Nadu",
+        "caption": "Public request",
+    }
+    assert "another district" in districtguard.wrong_district(row, ("coimbatore",))
