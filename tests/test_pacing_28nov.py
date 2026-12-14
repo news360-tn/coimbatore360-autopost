@@ -38,8 +38,8 @@ class CommonPostingDay(unittest.TestCase):
         self.assertEqual(p["best"][0][0], "06:00")      # owner 10 Dec: 06:00-08:00 is a best block on every page
         for a, b in p["best"]:      # every best block lies inside the posting hours
             self.assertTrue(any(w[0] <= a < b <= w[1] for w in pt["windows"]), (a, b))
-        self.assertEqual((p["gap_min"], p["best_gap_min"], p["min_gap_min"], p["lead_min"], p["max_wait_hours"]), (26, 15, 5, 120, 12))
-        self.assertEqual(CFG["posting"]["spacing_min"], 5)
+        self.assertEqual((p["gap_min"], p["best_gap_min"], p["min_gap_min"], p["lead_min"], p["max_wait_hours"]), (26, 15, 15, 120, 12))
+        self.assertEqual(CFG["posting"]["spacing_min"], 15)
         best = sum(pacing._m(b) - pacing._m(a) for a, b in p["best"])
         normal = pacing.minutes_left(at("00:00"), pt["windows"]) - best
         self.assertGreaterEqual(best // p["best_gap_min"] + normal // p["gap_min"], 30)      # 30 news a day still fit
@@ -71,19 +71,19 @@ class CommonPostingDay(unittest.TestCase):
         self.assertEqual(pacing.minutes_left(at("21:00"), LOGIC["prime_time"]["windows"]), 60)
         self.assertEqual(pacing.minutes_left(at("22:30"), LOGIC["prime_time"]["windows"]), 0)
         self.assertEqual(pacing.gap(at("21:00"), 2, LOGIC), 26)      # 2 news, an hour left: no hurry
-        self.assertEqual(pacing.gap(at("21:00"), 6, LOGIC), 10)      # 6 news in the last hour: every 10 minutes
-        self.assertEqual(pacing.gap(at("21:00"), 30, LOGIC), 5)      # never closer than 5 minutes (Instagram blocked bursts)
-        self.assertEqual(pacing.gap(at("19:00"), 20, LOGIC), 9)      # the evening empties the queue: 180 minutes / 20 news
+        self.assertEqual(pacing.gap(at("21:00"), 6, LOGIC), 15)      # 6 news in the last hour: every 10 minutes
+        self.assertEqual(pacing.gap(at("21:00"), 30, LOGIC), 15)      # ordinary reels never burst closer than the 15-minute floor
+        self.assertEqual(pacing.gap(at("19:00"), 20, LOGIC), 15)      # the evening empties the queue: 180 minutes / 20 news
         for hm, n in (("06:00", 30), ("10:00", 22), ("16:00", 14), ("20:30", 8)):      # whatever waits, it fits into the rest of the day
             g = pacing.gap(at(hm), n, LOGIC)
-            self.assertTrue(g * n <= pacing.minutes_left(at(hm), LOGIC["prime_time"]["windows"]) or g == 5, (hm, n, g))
+            self.assertTrue(g * n <= pacing.minutes_left(at(hm), LOGIC["prime_time"]["windows"]) or g == 15, (hm, n, g))
 
     def test_switched_off_is_the_old_gap(self):
         off = json.loads(json.dumps(CFG))
         off["prime_time"]["pace"]["enabled"] = False
-        self.assertEqual(pacing.gap(at("09:00"), 9, off), 5)
+        self.assertEqual(pacing.gap(at("09:00"), 9, off), 15)
         self.assertEqual(pacing.order([1, 2, 3], at("07:00"), off), [1, 2, 3])
-        self.assertEqual(pacing.gap(at("09:00"), 9, {"posting": {"spacing_min": 5}}), 5)
+        self.assertEqual(pacing.gap(at("09:00"), 9, {"posting": {"spacing_min": 15}}), 15)
         none = json.loads(json.dumps(CFG))
         none["posting"]["spacing_min"] = 0      # owner 19 Nov: 0 = no gap at all - that still switches everything off
         self.assertEqual(pacing.gap(at("09:00"), 9, none), 0)
