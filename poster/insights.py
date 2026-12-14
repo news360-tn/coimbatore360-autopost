@@ -86,9 +86,13 @@ def account_insights(uid, tok, page, now=None):
         except Exception:
             acc = {}
         day = (now or datetime.datetime.now(IST)).date().isoformat()
-        if (acc.get(day) or {}).get(page):
-            return acc[day][page]
-        out = {}
+        existing = (acc.get(day) or {}).get(page) or {}
+        required = ("follows_and_unfollows", "profile_views", "follower_count", "follower_net_change_since_previous_snapshot")
+        if all(k in existing for k in required):
+            return existing
+        # Backfill newly added conversion fields even if this day's older insight
+        # snapshot was already saved before the deployment.
+        out = dict(existing)
         try:
             res, total = _results(post.ig("GET", f"{uid}/insights", tok, metric="reach", period="day", metric_type="total_value",
                                           breakdown="follow_type"))
@@ -118,6 +122,7 @@ def account_insights(uid, tok, page, now=None):
             current = ((fol.get(day) or {}).get(page) or {}).get("followers")
             prior_days = sorted(d for d, pages in fol.items() if d < day and page in pages)
             out["follower_count"] = current
+            out["follower_net_change_since_previous_snapshot"] = None
             if current is not None and prior_days:
                 previous = fol[prior_days[-1]][page].get("followers")
                 if previous is not None:
