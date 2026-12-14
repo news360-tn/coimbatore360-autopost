@@ -96,7 +96,7 @@ def test_explicit_caption_location_overrides_coimbatore_road_headline(monkeypatc
         "source": "https://www.dinamani.com/tamilnadu/2026/Dec/14/x",
         "headline_ta": "கோவை-ஈரோடு சாலையில் ரவுண்டானா கோரிக்கை",
         "location": "Chennai",
-        "caption": "🚧 செய்தி விவரம்\\n📍 இடம்: திருக்காம்புலியூர், கரூர் மாவட்டம்",
+        "caption": "🚧 செய்தி விவரம்\n📍 இடம்: திருக்காம்புலியூர், கரூர் மாவட்டம்",
         "slides_spec": "{}",
     }
     assert "another district" in districtguard.wrong_district(row, ("coimbatore",))
