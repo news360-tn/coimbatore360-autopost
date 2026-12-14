@@ -78,9 +78,16 @@ def wrong_district(row, ours):
         except Exception:
             pass
 
-        # First check the actual event location, even if the headline mentions our
-        # district or a road named after a neighbouring district.
-        for t in (loc, spec_loc):
+        # Only treat explicit event-location fields as authoritative when a headline
+        # also names our district. The generic row.location can be a source/default
+        # location (for example "Chennai") and is not enough by itself.
+        cap_lines = [x.strip() for x in str(row.get("caption") or "").splitlines() if x.strip()]
+        caption_loc = next((re.sub(r"^\\W*(?:📍\\s*)?(?:இடம்|location)\\s*:\\s*", "", x, flags=re.I)
+                            for x in cap_lines if re.match(r"^\\W*(?:📍\\s*)?(?:இடம்|location)\\s*:", x, re.I)), "")
+
+        # The reel's own location (slides_spec.loc) and an explicit caption location
+        # outrank a district label or a road name in the headline.
+        for t in (spec_loc, caption_loc):
             if t and other_place(t, A) and not own_place(t, A):
                 return f"not this district's news (its place is in another district: {t.strip()[:50]})"
 
@@ -88,6 +95,12 @@ def wrong_district(row, ours):
             return f"not this district's news (the source is filed under {d})"
 
         if d in ours or own_place(head, A) or own_place(loc, A):
+            # If the headline itself does not name our district, the generic location
+            # field remains a useful fallback; otherwise rely on explicit event fields.
+            if d in ours and not own_place(head, A):
+                for t in (loc, spec_loc, caption_loc):
+                    if t and not own_place(t, A) and other_place(t, A):
+                        return f"not this district's news (its place is in another district: {t.strip()[:50]})"
             return ""
 
         cap0 = re.sub(r"^\W*[\u0B80-\u0BFF]+\s*:\s*", "", cap0)
