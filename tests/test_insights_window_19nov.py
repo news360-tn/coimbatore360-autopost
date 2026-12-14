@@ -1,5 +1,5 @@
 """19 Nov: insights read every post of the last 8 days (was the latest 50 = about 2 days, so almost no reel got final numbers), keep
-carousels apart from learned.json, keep same-age numbers (about 24 h / 48 h) and once a day the follower / non-follower reach."""
+carousels apart from learned.json, keep same-age numbers (about 24 h / 48 h) and once a day the follower / non-follower reach plus account-level conversion signals."""
 import datetime
 import importlib.util
 import json
