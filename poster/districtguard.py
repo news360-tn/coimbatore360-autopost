@@ -64,7 +64,7 @@ def wrong_district(row, ours):
         A = _allnews()
         src = str(row.get("source") or "").strip()
         head, loc = str(row.get("headline_ta") or ""), str(row.get("location") or "")
-        cap0 = next((l for l in str(row.get("caption") or "").split("\\n") if l.strip()), "")
+        cap0 = next((l for l in str(row.get("caption") or "").split("\n") if l.strip()), "")
         d = (A.url_district(src) or "").lower() if src.startswith("http") else ""
 
         spec_loc = ""
@@ -86,7 +86,7 @@ def wrong_district(row, ours):
         if d in ours or own_place(head, A) or own_place(loc, A):
             return ""
 
-        cap0 = re.sub(r"^\\W*[\\u0B80-\\u0BFF]+\\s*:\\s*", "", cap0)
+        cap0 = re.sub(r"^\W*[\u0B80-\u0BFF]+\s*:\s*", "", cap0)
         for t in (cap0, loc, spec_loc):
             if not t:
                 continue
