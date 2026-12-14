@@ -85,6 +85,25 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-15 | `d666aff` | First comment back on, short: source + link, news date, one short line for sensitive news, DM line |
+| 2026-12-14 | `090e7dc` | Workflows: state merge driver, always-saved posting records, red runs on lost saves, env-passed inputs, verify job, Actions for Node 24 |
+| 2026-12-14 | `498b922` | stories shared / Instagram pause |
+| 2026-12-14 | `3482bf1` | stories shared / Instagram pause |
+| 2026-12-14 | `47dc7dd` | stories shared / Instagram pause |
+| 2026-12-14 | `2ccbef1` | stories shared / Instagram pause |
+| 2026-12-14 | `9787d89` | stories shared / Instagram pause |
+| 2026-12-14 | `c738177` | stories shared / Instagram pause |
+| 2026-12-14 | `76d746e` | stories shared / Instagram pause |
+| 2026-12-14 | `3dd421c` | stories shared / Instagram pause |
+| 2026-12-14 | `7be0cbe` | pick: written and posted |
+| 2026-12-14 | `85d22a3` | pick: picked news saved |
+| 2026-12-14 | `4a6bb10` | pick: picked news saved |
+| 2026-12-14 | `163f0c3` | pick: list sent |
+| 2026-12-14 | `1878462` | stories shared / Instagram pause |
+| 2026-12-14 | `29e44ec` | stories shared / Instagram pause |
+| 2026-12-14 | `56883ef` | stories shared / Instagram pause |
+| 2026-12-14 | `219fdf0` | facebook RN-1208 |
+| 2026-12-14 | `5363f03` | posted RN-1208 |
 | 2026-12-14 | `e691fd3` | Rasipalan: built from 02:20, published every morning at 5:00 AM IST |
 | 2026-12-14 | `67de5f8` | stories shared / Instagram pause |
 | 2026-12-14 | `95eb8ae` | Power-cut e-mails: true skip reasons, MyEB short town names, clean Dinamalar text, whole brackets in headlines |
@@ -96,23 +115,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-14 | `3970f42` | autofix: corrected held news |
 | 2026-12-14 | `d5b04a5` | stories shared / Instagram pause |
 | 2026-12-14 | `44e7417` | stories shared / Instagram pause |
-| 2026-12-14 | `9600aa1` | stories shared / Instagram pause |
-| 2026-12-14 | `7de14d7` | stories shared / Instagram pause |
-| 2026-12-14 | `eea0514` | stories shared / Instagram pause |
-| 2026-12-14 | `73c6ca5` | powercut: notices written |
-| 2026-12-14 | `9deb8c9` | stories shared / Instagram pause |
-| 2026-12-14 | `4f0d1dc` | stories shared / Instagram pause |
-| 2026-12-14 | `af61608` | stories shared / Instagram pause |
-| 2026-12-14 | `52a1b18` | stories shared / Instagram pause |
-| 2026-12-14 | `4428688` | autofix: corrected held news |
-| 2026-12-14 | `28fa98e` | stories shared / Instagram pause |
-| 2026-12-14 | `d8c7cd3` | powercut: notices written |
-| 2026-12-14 | `db01572` | stories shared / Instagram pause |
-| 2026-12-14 | `2207914` | stories shared / Instagram pause |
-| 2026-12-14 | `3b6343a` | stories shared / Instagram pause |
-| 2026-12-14 | `dfff63e` | stories shared / Instagram pause |
-| 2026-12-14 | `ad57172` | stories shared / Instagram pause |
-| 2026-12-14 | `f2d3644` | stories shared / Instagram pause |
-| 2026-12-14 | `6b4e51d` | powercut: notices written |
-| 2026-12-14 | `8d84b71` | autofix: corrected held news |
 <!-- recent-changes:end -->
