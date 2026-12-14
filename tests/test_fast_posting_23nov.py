@@ -34,7 +34,7 @@ class FastPosting(unittest.TestCase):
         wf = (ROOT / ".github" / "workflows" / "post.yml").read_text(encoding="utf-8")
         self.assertIn('then sleep 120; else sleep 420; fi', wf)
         import json
-        self.assertEqual(json.loads((ROOT / "poster" / "config.json").read_text(encoding="utf-8"))["posting"]["spacing_min"], 5)
+        self.assertEqual(json.loads((ROOT / "poster" / "config.json").read_text(encoding="utf-8"))["posting"]["spacing_min"], 15)
 
 
 if __name__ == "__main__":

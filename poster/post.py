@@ -383,8 +383,10 @@ def picked_wrong_district(row):
             return "not this district's news (the headline names another district / town)"
         import districtguard      # owner 11 Dec: a picked / manual-link news is checked by its link and its place too
         return districtguard.wrong_district(row, DISTRICTS)
-    except Exception:
-        return ""
+    except Exception as e:
+        # Picked / manual-link stories bypass some normal queue checks; a failed
+        # district check must therefore hold them, not silently let them through.
+        return f"held: district validation could not complete ({type(e).__name__})"
 
 
 def power_cut_day_passed(row, nd=None):

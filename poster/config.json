@@ -26,8 +26,8 @@
     "outro_voice": "en-IN-PrabhatNeural",
     "note": "Coimbatore 360: Valluvar (free edge-tts) reads every reel; Google voices are never used"
   },
-  "prime_time": {"enabled": true, "high_signal_min": 0.3, "starts": [], "grace_min": 60, "max_wait_hours": 18, "immediate": "power_cut", "note": "owner 10 Dec (per-page time study, 25 Oct-8 Dec): normal news posts 06:00-12:00 and 14:00-22:00 IST. 12:00-14:00 is the weakest block on almost every page - only urgent news posts then (power cut, high-view topics, breaking), the others are made ready and post at 14:00. 22:00-06:00 only urgent news posts. Urgent / breaking news never waits for a best time.", "windows": [["05:45", "24:00"]], "pace": {"enabled": false, "gap_min": 26, "best_gap_min": 15, "min_gap_min": 5, "lead_min": 120, "max_wait_hours": 12, "best": [["06:00", "12:00"]], "note": "owner 10 Dec: best hours for THIS page from its own views (25 Oct-8 Dec): 06:00-12:00 IST - 15 minutes between two news there (26 in the ordinary hours), the best news kept for them (in the 2 hours before, the weaker news goes first). The gap is never wider than what still lets every waiting news post today (down to 5 minutes), so every written news is posted. A news that has waited 12 hours (max_wait_hours) goes before the others. Urgent news always goes first, at any hour. enabled false = as before (posting.spacing_min)."}, "quiet_ist": [], "note_12dec": "owner 12 Dec (like Kovai Minnal, but first): a written news posts as soon as it is ready 05:45-24:00 IST; at night (00:00-05:45) it waits and posts at 05:45; a power cut posts at once at any hour. No pacing gap (posting.spacing_min only). high_signal_min 0.3 = news 21-25 of the day only for a power cut or a news our insights rate viral."},
-  "reel_punch": false,
+  "prime_time": {"enabled": true, "high_signal_min": 0.3, "starts": [], "grace_min": 60, "max_wait_hours": 18, "immediate": "power_cut", "note": "owner 10 Dec (per-page time study, 25 Oct-8 Dec): normal news posts 06:00-12:00 and 14:00-22:00 IST. 12:00-14:00 is the weakest block on almost every page - only urgent news posts then (power cut, high-view topics, breaking), the others are made ready and post at 14:00. 22:00-06:00 only urgent news posts. Urgent / breaking news never waits for a best time.", "windows": [["05:45", "24:00"]], "pace": {"enabled": true, "gap_min": 26, "best_gap_min": 15, "min_gap_min": 15, "lead_min": 120, "max_wait_hours": 12, "best": [["06:00", "12:00"]], "note": "14 Dec experiment: enable measured pacing for Coimbatore 360. Minimum 15 minutes between ordinary reels; target 15 minutes in the page\u0027s best 06:00-12:00 block and 26 minutes in ordinary hours. Urgent / breaking news retains the existing priority path. Review after 14 days against reach, shares/reach and average watch time; do not drop the minimum to clear a backlog."}, "quiet_ist": [], "note_12dec": "14 Dec experiment: written news is prepared as usual; ordinary posting follows prime_time.pace (15-minute best-block target / 26-minute ordinary target, 15-minute floor). Power cuts and urgent/breaking news retain the existing immediate-priority path."},
+  "reel_punch": true,
   "reel_max_seconds": 88,
   "power_cut": {
     "note": "owner 30 Oct: a power-cut reel reads EVERY area, so it may run to max_seconds (88 = 2 s under verify.py's 90 s check) with up to script_max_words; all other reels keep reel_max_seconds / reach.script_max_words. {} = normal limits",
@@ -38,7 +38,7 @@
     "note": "owner 31 Oct: only news Instagram users watch is written - recipes / health and building tips / editorials, awareness days, awards, trophies, tenders, walkouts, tributes are not (research_free/collect.py low_interest). Power cuts and urgent news always. false = off",
     "skip_low_interest": true
   },
-  "reel_punch_note": "owner 27 Oct (change 1): every reel opens with a spoken punch line (yellow number + headline) while the big headline is on screen",
+  "reel_punch_note": "14 Dec experiment: enable the existing spoken opening punch so the first ~2 seconds lead with the strongest verified fact; duplicate punches are suppressed by reel4.py.",
   "reach": {
     "note": "owner 29 Oct (views plan): each switch can be turned off here without code changes",
     "script_max_words": 103, "script_min_words": 66,
@@ -152,7 +152,7 @@
   "stories_urgent_only": true,
   "stories_urgent_only_note": "owner 21 Nov (Instagram-safe): the story share only for power cuts / urgent news again, as Kovai and Chennai Minnal do - a story for every news took pages to 48/50 of Instagram's daily posts (blocks come near the limit) and doubled the Cloudinary downloads. false = every news gets its story",
   "posting": {
-    "spacing_min": 5,
+    "spacing_min": 15,
     "note": "owner 21 Nov: 5 minutes between news posts on a page (19 Nov's 0 = every ready news at once: Trichy posted 5 reels in 3 minutes and Instagram blocked it). Urgent news still goes first."
   },
   "reel_look": "classic",

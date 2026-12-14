@@ -166,7 +166,7 @@ jobs:
           fi
 
   continue:      # 12 Nov: GitHub starts the 5-minute schedule only about once an hour - a backlog then posted 1 story per hour.
-                 # While stories wait ONLY for the 12-minute gap, start the next posting run once the gap has passed.
+                 # While stories wait ONLY for the configured posting gap, start the next posting run once the gap has passed.
                  # Stops by itself: no waiting story, or nothing posted (no new gap), means no new run.
     needs: check
     if: needs.check.outputs.waiting != '' && needs.check.outputs.waiting != '0' && (github.event_name == 'schedule' || (inputs.dry_run == false && inputs.prebuild == false))
@@ -175,7 +175,7 @@ jobs:
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
-      - name: Wait for the gap (config posting.spacing_min, 5 min), then start the next posting run
+      - name: Wait for the configured posting gap, then start the next posting run
         run: |
           TIMER_ON=0      # owner 11 Dec (GitHub safety): the Apps Script timer starts a posting run every 5 minutes - then no run waits on a GitHub machine
           if [ "${{ inputs.timer }}" = "1" ]; then TIMER_ON=1; else since=$(date -u -d "-20 min" +%Y-%m-%dT%H:%M:%SZ); n=$(gh api "repos/${{ github.repository }}/actions/workflows/post.yml/runs?event=workflow_dispatch&per_page=30" --jq "[.workflow_runs[] | select(.display_title == \"Post (timer)\" and .created_at >= \"$since\")] | length" 2>/dev/null || echo 0); [ "${n:-0}" -gt 0 ] && TIMER_ON=1; fi      # no live timer run in 20 minutes (timer off / broken) = the old chain below, as before (it restarts with the next run GitHub itself starts)
