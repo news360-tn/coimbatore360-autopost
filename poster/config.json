@@ -19,15 +19,47 @@
   "reel_ai_tag": true,
   "reel_ai_tag_note": "owner 11 Dec: a small 'AI Illustration' label under the logo on news reels whose picture the AI made (the picture's link carries #ai); real photos, the owner's pictures and the plain background never get it. false switches it off.",
   "reel_voice": {
-    "engine": "edge", "ab": [],
+    "engine": "edge",
+    "ab": [],
     "voice": "ta-IN-ValluvarNeural",
     "rate": "+5%",
     "pitch": "+4Hz",
     "outro_voice": "en-IN-PrabhatNeural",
     "note": "Coimbatore 360: Valluvar (free edge-tts) reads every reel; Google voices are never used"
   },
-  "prime_time": {"enabled": true, "high_signal_min": 0.3, "starts": [], "grace_min": 60, "max_wait_hours": 18, "immediate": "power_cut", "note": "owner 10 Dec (per-page time study, 25 Oct-8 Dec): normal news posts 06:00-12:00 and 14:00-22:00 IST. 12:00-14:00 is the weakest block on almost every page - only urgent news posts then (power cut, high-view topics, breaking), the others are made ready and post at 14:00. 22:00-06:00 only urgent news posts. Urgent / breaking news never waits for a best time.", "windows": [["05:45", "24:00"]], "pace": {"enabled": false, "gap_min": 26, "best_gap_min": 15, "min_gap_min": 5, "lead_min": 120, "max_wait_hours": 12, "best": [["06:00", "12:00"]], "note": "owner 10 Dec: best hours for THIS page from its own views (25 Oct-8 Dec): 06:00-12:00 IST - 15 minutes between two news there (26 in the ordinary hours), the best news kept for them (in the 2 hours before, the weaker news goes first). The gap is never wider than what still lets every waiting news post today (down to 5 minutes), so every written news is posted. A news that has waited 12 hours (max_wait_hours) goes before the others. Urgent news always goes first, at any hour. enabled false = as before (posting.spacing_min)."}, "quiet_ist": [], "note_12dec": "owner 12 Dec (like Kovai Minnal, but first): a written news posts as soon as it is ready 05:45-24:00 IST; at night (00:00-05:45) it waits and posts at 05:45; a power cut posts at once at any hour. No pacing gap (posting.spacing_min only). high_signal_min 0.3 = news 21-25 of the day only for a power cut or a news our insights rate viral."},
-  "reel_punch": false,
+  "prime_time": {
+    "enabled": true,
+    "high_signal_min": 0.3,
+    "starts": [],
+    "grace_min": 60,
+    "max_wait_hours": 18,
+    "immediate": "power_cut",
+    "note": "owner 10 Dec (per-page time study, 25 Oct-8 Dec): normal news posts 06:00-12:00 and 14:00-22:00 IST. 12:00-14:00 is the weakest block on almost every page - only urgent news posts then (power cut, high-view topics, breaking), the others are made ready and post at 14:00. 22:00-06:00 only urgent news posts. Urgent / breaking news never waits for a best time.",
+    "windows": [
+      [
+        "05:45",
+        "24:00"
+      ]
+    ],
+    "pace": {
+      "enabled": true,
+      "gap_min": 26,
+      "best_gap_min": 15,
+      "min_gap_min": 15,
+      "lead_min": 120,
+      "max_wait_hours": 12,
+      "best": [
+        [
+          "06:00",
+          "12:00"
+        ]
+      ],
+      "note": "14 Dec experiment: enable measured pacing for Coimbatore 360. Minimum 15 minutes between ordinary reels; target 15 minutes in the page's best 06:00-12:00 block and 26 minutes in ordinary hours. Urgent / breaking news retains the existing priority path. Review after 14 days against reach, shares/reach and average watch time; do not drop the minimum to clear a backlog."
+    },
+    "quiet_ist": [],
+    "note_12dec": "14 Dec experiment: written news is prepared as usual; ordinary posting follows prime_time.pace (15-minute best-block target / 26-minute ordinary target, 15-minute floor). Power cuts and urgent/breaking news retain the existing immediate-priority path."
+  },
+  "reel_punch": true,
   "reel_max_seconds": 88,
   "power_cut": {
     "note": "owner 30 Oct: a power-cut reel reads EVERY area, so it may run to max_seconds (88 = 2 s under verify.py's 90 s check) with up to script_max_words; all other reels keep reel_max_seconds / reach.script_max_words. {} = normal limits",
@@ -38,16 +70,22 @@
     "note": "owner 31 Oct: only news Instagram users watch is written - recipes / health and building tips / editorials, awareness days, awards, trophies, tenders, walkouts, tributes are not (research_free/collect.py low_interest). Power cuts and urgent news always. false = off",
     "skip_low_interest": true
   },
-  "reel_punch_note": "owner 27 Oct (change 1): every reel opens with a spoken punch line (yellow number + headline) while the big headline is on screen",
+  "reel_punch_note": "14 Dec experiment: enable the existing spoken opening punch so the first ~2 seconds lead with the strongest verified fact; duplicate punches are suppressed by reel4.py.",
   "reach": {
     "note": "owner 29 Oct (views plan): each switch can be turned off here without code changes",
-    "script_max_words": 103, "script_min_words": 66,
+    "script_max_words": 103,
+    "script_min_words": 66,
     "caption_full_details": true,
     "english_search_line": true,
     "hashtag_pattern": true,
     "district_tag": "#Coimbatore",
     "hashtag_rule": null,
-    "hashtag_set": {"en": "#Coimbatore", "ta": "#கோவை", "news": "#CoimbatoreNews", "extra": "#TamilNadu"},
+    "hashtag_set": {
+      "en": "#Coimbatore",
+      "ta": "#கோவை",
+      "news": "#CoimbatoreNews",
+      "extra": "#TamilNadu"
+    },
     "broad_tag": "#CoimbatoreNews",
     "topic_tags": {
       "power_cut": "#PowerCut",
@@ -152,32 +190,101 @@
   "stories_urgent_only": true,
   "stories_urgent_only_note": "owner 21 Nov (Instagram-safe): the story share only for power cuts / urgent news again, as Kovai and Chennai Minnal do - a story for every news took pages to 48/50 of Instagram's daily posts (blocks come near the limit) and doubled the Cloudinary downloads. false = every news gets its story",
   "posting": {
-    "spacing_min": 5,
-    "note": "owner 21 Nov: 5 minutes between news posts on a page (19 Nov's 0 = every ready news at once: Trichy posted 5 reels in 3 minutes and Instagram blocked it). Urgent news still goes first."
+    "spacing_min": 15,
+    "note": "14 Dec experiment: baseline minimum 15 minutes between ordinary news reels; prime_time.pace controls 15-minute best block / 26-minute ordinary target. Urgent news retains priority. Review after 14 days."
   },
   "reel_look": "classic",
   "reel_look_note": "owner 20 Nov (final decision): ONE look on every page - the earlier, proven reel4 look (big hook, big captions, fact cards, FOLLOW end card) with '📅 date  📰 Source: paper' in the header and the 360 clock branding. \"handoff\" switches on the design team's look (reel/design360.py), kept in the code. (reel_design must stay \"v4\": it picks reel4.py.)",
-  "facebook_views": {"on": true, "after_min": 120, "top_share": 0.3, "days": 3, "min_samples": 8,
-    "note": "owner 12 Dec: Facebook gets only the news in the page's top 30% of Instagram views 2 h after posting; a power cut always goes at once. Rasipalan / gold / carousel / top 5 keep their own rules."},
+  "facebook_views": {
+    "on": true,
+    "after_min": 120,
+    "top_share": 0.3,
+    "days": 3,
+    "min_samples": 8,
+    "note": "owner 12 Dec: Facebook gets only the news in the page's top 30% of Instagram views 2 h after posting; a power cut always goes at once. Rasipalan / gold / carousel / top 5 keep their own rules."
+  },
   "reel_source_label": false,
   "end_card_s": 1.8,
-  "music": {"enabled": true, "duck_db": -17, "pause_db": -8, "lufs": -14, "true_peak": -1.5, "variants": 4, "note": "owner 13 Dec: our own news music (reel/newsmusic.py) under every news reel - mood from the news (power cut alert, crime / accident serious, death gentle, camp / jobs info, else calm), 4 tracks a mood by the news id, 17 dB under the voice (8 in pauses), sting on the end card, -14 LUFS. enabled false = no music on this page."},
+  "music": {
+    "enabled": true,
+    "duck_db": -17,
+    "pause_db": -8,
+    "lufs": -14,
+    "true_peak": -1.5,
+    "variants": 4,
+    "note": "owner 13 Dec: our own news music (reel/newsmusic.py) under every news reel - mood from the news (power cut alert, crime / accident serious, death gentle, camp / jobs info, else calm), 4 tracks a mood by the news id, 17 dB under the voice (8 in pauses), sting on the end card, -14 LUFS. enabled false = no music on this page."
+  },
   "posted_email": "off",
   "posted_email_note": "owner 24 Nov: an e-mail for EVERY posted news again (each). owner 20 Nov: once the Promo Hub is set up (PROMO_URL), no e-mail per posted reel - the twice-a-day YouTube details e-mail per page lists them (Gmail's daily limit). \"each\" brings the per-reel e-mail back.",
   "ig_block_pause_hours": 2,
   "ig_create_pause_hours": 2,
-  "youtube_upload": {"enabled": true, "per_day": 5, "gap_min": 120, "hours": [6, 22], "privacy": "public", "daily_videos": true, "power_cut_always": true},
+  "youtube_upload": {
+    "enabled": true,
+    "per_day": 5,
+    "gap_min": 120,
+    "hours": [
+      6,
+      22
+    ],
+    "privacy": "public",
+    "daily_videos": true,
+    "power_cut_always": true
+  },
   "youtube_upload_note": "owner 21 Nov: the day's best news reels go to the page's YouTube channel as Shorts - only when its YT_CLIENT_ID_/YT_CLIENT_SECRET_/YT_REFRESH_TOKEN_<PAGE> secrets exist. One Google Cloud project per page (about 6 uploads a day each). privacy stays private until Google approves the YouTube API audit, then set public.",
   "ig_rate_pause_min": 120,
   "story_catchup_tries": 2,
   "ig_limits_note": "owner 21 Nov (Trichy 20-21 Nov: the story catch-up tried the same stories every run - 400+ tries - and Instagram then refused every new post from 10:30 IST, Media Creation Limit 2207069): 'too many posts made' pauses the page ig_create_pause_hours, 'too many requests' ig_rate_pause_min, and a story that fails story_catchup_tries times is given up. Nothing is lost - the news posts after the pause.",
   "ig_block_pause_note": "owner 21 Nov: when Instagram says 'action is blocked' (2207051), the page's posting waits this many hours instead of trying every few minutes (that makes the block longer); its news is posted afterwards",
   "story_reserve_note": "owner 21 Nov: stories stop when 30 of Instagram's 50 posts a day are used - the last 20 are kept for NEWS (with a story for every news, stories filled the limit and Coimbatore's news waited at 48/50). A story that has to wait is posted later by the story catch-up.",
-  "lowcar": {"on": true, "at": ["18:00"], "best_slot": true, "slot_choices": ["16:00", "18:00", "20:00"], "max_per_day": 2, "second_gap_min": 150, "late_choices": ["21:00"], "fresh_hours": 24, "min": 5, "release_min": 90, "max": 7, "note_13dec": "owner 13 Dec (no news lost): news reels stay at most 25 a day (only a power cut beyond); every other news goes in a carousel - ONE post of 5-7 news. The first carousel at the page's best time; a 2nd the same day only when 5+ more news wait, at the next slot_choices time at least 150 minutes later (else 21:00); at most 2 a day. Fewer than 5 left over wait for the next carousel (next day's first) only while fresh (24 hours), never stale. Must-topic news never goes in unless the reel cap holds it back.", "note_12dec": "owner 12 Dec: ONE carousel a day at the page's best time from its own views, only with 5-7 news (low-interest news and the news over the day's reel limit)", "music": true, "groups": {"coimbatore": ["function", "sports", "market", "consult", "awareness", "temple", "petition"]}},
+  "lowcar": {
+    "on": true,
+    "at": [
+      "18:00"
+    ],
+    "best_slot": true,
+    "slot_choices": [
+      "16:00",
+      "18:00",
+      "20:00"
+    ],
+    "max_per_day": 2,
+    "second_gap_min": 150,
+    "late_choices": [
+      "21:00"
+    ],
+    "fresh_hours": 24,
+    "min": 5,
+    "release_min": 90,
+    "max": 7,
+    "note_13dec": "owner 13 Dec (no news lost): news reels stay at most 25 a day (only a power cut beyond); every other news goes in a carousel - ONE post of 5-7 news. The first carousel at the page's best time; a 2nd the same day only when 5+ more news wait, at the next slot_choices time at least 150 minutes later (else 21:00); at most 2 a day. Fewer than 5 left over wait for the next carousel (next day's first) only while fresh (24 hours), never stale. Must-topic news never goes in unless the reel cap holds it back.",
+    "note_12dec": "owner 12 Dec: ONE carousel a day at the page's best time from its own views, only with 5-7 news (low-interest news and the news over the day's reel limit)",
+    "music": true,
+    "groups": {
+      "coimbatore": [
+        "function",
+        "sports",
+        "market",
+        "consult",
+        "awareness",
+        "temple",
+        "petition"
+      ]
+    }
+  },
   "lowcar_note": "owner 10 Dec: low-view kinds of news go out together as ONE news carousel at 09:00 and 18:00 IST (owner 11 Dec; poster/lowcar.py), not as reels. groups = this page's weakest kinds of news (30-day study); sports, awareness and welfare aid are always added. A carousel that does not go out within release_min lets its news go as reels. on false = every news is a reel again.",
-  "powercut_ad": {"on": true, "pages": ["coimbatore"]},
+  "powercut_ad": {
+    "on": true,
+    "pages": [
+      "coimbatore"
+    ]
+  },
   "powercut_ad_note": "owner 11 Dec: the page's own animated 'advertise with us' banner (reel/adbanner360.py) on power-cut reels - Coimbatore first, other pages after a day's check (add the page to pages). Bottom of the reel, from the 5th second to the end of the news; never with an approved sponsor ad. on false = no banner.",
   "must_topics_add": [],
   "must_topics_remove": [],
-  "evening_reserve": {"on": true, "until": "17:00", "reserve": 6, "note": "owner 13 Dec (deep analysis): news after 17:00 gets more views on this page (median 1403 vs 1367 for 06:00-17:00, insights 20 Nov-13 Dec). Before 17:00 at most DAILY_CAP - reserve (14) news post; the other normal news stays queued and the best of it posts 17:00-23:30. Never held: power cut, must-go / must-topic / insights-viral, urgent topic, hand-started / backend / owner-ticked news, and a news about TODAY (இன்று). reserve from this page's own views: 5 (evening weaker) / 6 / 7 (>= 15% better) / 8 (>= 30% better)."}
+  "evening_reserve": {
+    "on": true,
+    "until": "17:00",
+    "reserve": 6,
+    "note": "owner 13 Dec (deep analysis): news after 17:00 gets more views on this page (median 1403 vs 1367 for 06:00-17:00, insights 20 Nov-13 Dec). Before 17:00 at most DAILY_CAP - reserve (14) news post; the other normal news stays queued and the best of it posts 17:00-23:30. Never held: power cut, must-go / must-topic / insights-viral, urgent topic, hand-started / backend / owner-ticked news, and a news about TODAY (இன்று). reserve from this page's own views: 5 (evening weaker) / 6 / 7 (>= 15% better) / 8 (>= 30% better)."
+  }
 }
