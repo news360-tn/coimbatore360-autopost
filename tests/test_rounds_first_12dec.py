@@ -48,7 +48,7 @@ class RoundsFirst12Dec(unittest.TestCase):
             for h, m in ((0, 30), (3, 0), (5, 44)):
                 self.assertIn("05:45", post.prime_wait(news, at(h, m)), (h, m))
                 self.assertEqual(post.prime_wait(cut, at(h, m)), "", (h, m))
-        self.assertFalse(CFG["prime_time"]["pace"]["enabled"])
+        self.assertTrue(CFG["prime_time"]["pace"]["enabled"])
 
     def test_round_restarted_15_min_late(self):
         old = [("completed", at(20, 20) - d.timedelta(days=1))]
