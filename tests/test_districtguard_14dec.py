@@ -4,6 +4,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "poster"))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "research_free"))
 import districtguard
+import allnews
+import post
 
 
 def test_filed_under_us_but_place_is_other_district(monkeypatch):
@@ -55,3 +57,19 @@ def test_coimbatore_location_is_not_rejected_for_neighbouring_road_name(monkeypa
         "caption": "சிங்காநல்லூர் பகுதியில் போக்குவரத்து மாற்றம்",
     }
     assert districtguard.wrong_district(row, ("coimbatore",)) == ""
+
+
+def test_district_guard_failure_is_held(monkeypatch):
+    def broken():
+        raise RuntimeError("place database unavailable")
+    monkeypatch.setattr(districtguard, "_allnews", broken)
+    row = {"source": "https://example.com/story", "headline_ta": "கோவை செய்தி", "location": "கோவை"}
+    assert districtguard.wrong_district(row, ("coimbatore",)).startswith("held: district validation")
+
+
+def test_picked_story_guard_failure_is_held(monkeypatch):
+    def broken(_):
+        raise RuntimeError("place database unavailable")
+    monkeypatch.setattr(allnews, "other_district", broken)
+    row = {"headline_ta": "கோவை செய்தி"}
+    assert post.picked_wrong_district(row).startswith("held: district validation")
