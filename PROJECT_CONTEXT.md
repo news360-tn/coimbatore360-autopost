@@ -85,34 +85,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-13 | `cf1a873` | stories shared / Instagram pause |
-| 2026-12-13 | `5892a19` | rasipalan / கிளி ஜோசியம்: starts 5:00 AM IST (owner 14 Dec) - same content, format and sources |
-| 2026-12-13 | `1690306` | stories shared / Instagram pause |
-| 2026-12-13 | `8ae6bc0` | stories shared / Instagram pause |
-| 2026-12-13 | `1d9a8d2` | stories shared / Instagram pause |
-| 2026-12-13 | `862a145` | stories shared / Instagram pause |
-| 2026-12-13 | `c3e0bf9` | stories shared / Instagram pause |
-| 2026-12-13 | `26a7e26` | stories shared / Instagram pause |
-| 2026-12-13 | `ae7ebd3` | stories shared / Instagram pause |
-| 2026-12-13 | `2814c30` | stories shared / Instagram pause |
-| 2026-12-13 | `4407d29` | stories shared / Instagram pause |
-| 2026-12-13 | `8d5a584` | stories shared / Instagram pause |
-| 2026-12-13 | `4611441` | stories shared / Instagram pause |
-| 2026-12-13 | `9132807` | stories shared / Instagram pause |
-| 2026-12-13 | `6614568` | stories shared / Instagram pause |
-| 2026-12-13 | `cfe4326` | Power-cut standard locked (owner 22:32): voice lists in one piece, long days split by substation, duplicates per area + day, neighbour listings / multi-district articles routed to their own page |
-| 2026-12-13 | `b5404a4` | stories shared / Instagram pause |
-| 2026-12-13 | `ccd0da2` | stories shared / Instagram pause |
-| 2026-12-13 | `b6a1420` | stories shared / Instagram pause |
-| 2026-12-13 | `1513c96` | stories shared / Instagram pause |
-| 2026-12-13 | `4e1a911` | Remove the one-time power-cut workflows (done: RN-1182, RN-1183) |
-| 2026-12-13 | `826cc31` | facebook RN-1182 |
-| 2026-12-13 | `7a19eaf` | posted RN-1182 |
-| 2026-12-13 | `fa3c119` | Power cuts (owner 13 Dec 22:21): an article laid out by DISTRICT (Samayam 136694710: Salem, Coimbatore, Tiruppur, Pudukkottai) - each page writes only its own district's section; main area from the page's own place lists |
-| 2026-12-13 | `1c6d0d3` | One-time: read the Samayam power-cut article (owner 13 Dec) |
-| 2026-12-13 | `9b4a8f4` | stories shared / Instagram pause |
-| 2026-12-13 | `f498d66` | autofix: corrected held news |
-| 2026-12-13 | `19abb3c` | facebook RN-1183 |
-| 2026-12-13 | `b1a54e0` | posted RN-1183 |
-| 2026-12-13 | `44cc9c9` | Source links without their #fragment in captions, the Facebook text and the source comment (owner 13 Dec: '#district-section' showed as a hashtag) |
+| 2026-12-14 | `8ef8c7d` | rasipalan: one outlet is enough from 05:30 + our own Swiss Ephemeris moon-transit source as second source; own data alone from 08:30 (owner 14 Dec) |
+| 2026-12-14 | `ad0b8a0` | stories shared / Instagram pause |
+| 2026-12-14 | `bdb5e50` | autofix: corrected held news |
+| 2026-12-14 | `d750223` | stories shared / Instagram pause |
+| 2026-12-14 | `de014c1` | powercut: notices written |
+| 2026-12-14 | `bd3c7af` | facebook RN-1191 |
+| 2026-12-14 | `82a5a4c` | posted RN-1191 |
+| 2026-12-14 | `592b8c0` | stories shared / Instagram pause |
+| 2026-12-14 | `731c630` | facebook RN-1192 |
+| 2026-12-14 | `286e1b3` | posted RN-1192 |
+| 2026-12-14 | `a5f8015` | stories shared / Instagram pause |
+| 2026-12-14 | `fb54b71` | stories shared / Instagram pause |
+| 2026-12-14 | `a350e41` | facebook RN-1185 |
+| 2026-12-14 | `7633fed` | posted RN-1185 |
+| 2026-12-14 | `55ae871` | stories shared / Instagram pause |
+| 2026-12-14 | `73a4e43` | powercut: notices written |
+| 2026-12-14 | `27bf768` | stories shared / Instagram pause |
+| 2026-12-14 | `9f91ca9` | autofix: corrected held news |
+| 2026-12-14 | `0bd1c7f` | facebook RN-1189 |
+| 2026-12-14 | `4a66077` | posted RN-1189 |
+| 2026-12-14 | `f99790d` | facebook RN-1188 |
+| 2026-12-14 | `3770ed7` | posted RN-1188 |
+| 2026-12-14 | `87382eb` | facebook RN-1186 |
+| 2026-12-14 | `f757b51` | posted RN-1186 |
+| 2026-12-14 | `80d42a0` | facebook RN-1193 |
+| 2026-12-14 | `5bd056d` | posted RN-1193 |
+| 2026-12-14 | `edced66` | facebook RN-1184 |
+| 2026-12-14 | `b0342a4` | posted RN-1184 |
+| 2026-12-14 | `ba8625c` | stories shared / Instagram pause |
+| 2026-12-14 | `d955021` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
