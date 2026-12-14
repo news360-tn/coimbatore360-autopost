@@ -43,6 +43,7 @@ def test_city_road_in_headline_does_not_override_other_district_event_location(m
         "headline_ta": "திருக்காம்புலியூர்: கோவை-ஈரோடு சாலையில் ரவுண்டானா கோரிக்கை",
         "location": "திருக்காம்புலியூர், முனியப்பன் கோவில் அருகே, கரூர்",
         "caption": "திருக்காம்புலியூர் பகுதியில் கோரிக்கை",
+        "slides_spec": '{"loc":"திருக்காம்புலியூர், கரூர்"}',
     }
     assert "another district" in districtguard.wrong_district(row, ("coimbatore",))
 
@@ -82,6 +83,20 @@ def test_english_other_district_location_is_held(monkeypatch):
         "source": "https://www.dinamani.com/tamilnadu/2026/Dec/14/x",
         "headline_ta": "கோவை-ஈரோடு சாலையில் ரவுண்டானா கோரிக்கை",
         "location": "Karur, Tamil Nadu",
+        "slides_spec": '{"loc":"Karur, Tamil Nadu"}',
         "caption": "Public request",
+    }
+    assert "another district" in districtguard.wrong_district(row, ("coimbatore",))
+
+ 
+def test_explicit_caption_location_overrides_coimbatore_road_headline(monkeypatch):
+    A = districtguard._allnews()
+    monkeypatch.setattr(A, "url_district", lambda u: "coimbatore")
+    row = {
+        "source": "https://www.dinamani.com/tamilnadu/2026/Dec/14/x",
+        "headline_ta": "கோவை-ஈரோடு சாலையில் ரவுண்டானா கோரிக்கை",
+        "location": "Chennai",
+        "caption": "🚧 செய்தி விவரம்\\n📍 இடம்: திருக்காம்புலியூர், கரூர் மாவட்டம்",
+        "slides_spec": "{}",
     }
     assert "another district" in districtguard.wrong_district(row, ("coimbatore",))
