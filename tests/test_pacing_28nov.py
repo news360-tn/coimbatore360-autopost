@@ -1,5 +1,5 @@
 """owner 28 Nov / 10 Dec: the posting day - normal news 06:00-12:00 and 14:00-22:00 IST, the weakest hours 12:00-14:00
-left out (urgent news only), the best news in the best hours, and every news that is written is posted (the gap shrinks so the queue empties)."""
+left out (urgent news only), the best news in the best hours, with a 15-minute minimum gap; urgent news retains priority."""
 import json
 import sys
 import unittest
@@ -14,7 +14,7 @@ import post  # noqa: E402
 
 IST = timezone(timedelta(hours=5, minutes=30))
 CFG = json.loads((ROOT / "poster" / "config.json").read_text(encoding="utf-8"))
-CFG["prime_time"] = json.loads((ROOT / "tests" / "data" / "prime_time_10dec.json").read_text(encoding="utf-8"))      # owner 12 Dec: pacing is off live; its mechanics stay tested on the 10 Dec settings
+CFG["prime_time"] = json.loads((ROOT / "tests" / "data" / "prime_time_10dec.json").read_text(encoding="utf-8"))      # deterministic pacing fixture; live settings are asserted separately
 SRC = (ROOT / "poster" / "post.py").read_text(encoding="utf-8")
 # the pacing mechanics are tested on a fixed day (06:00-22:00, best 08:00-10:00 and 18:00-20:00); the live hours of this page
 # (owner 10 Dec: per-page best blocks, 12:00-14:00 urgent only) are checked in test_settings and the prime_wait tests
@@ -30,6 +30,12 @@ def at(hm, day=28):
 
 class CommonPostingDay(unittest.TestCase):
     def test_settings(self):
+        live = json.loads((ROOT / "poster" / "config.json").read_text(encoding="utf-8"))
+        self.assertTrue(live["reel_punch"])
+        self.assertTrue(live["prime_time"]["pace"]["enabled"])
+        self.assertEqual(live["prime_time"]["pace"]["min_gap_min"], 15)
+        self.assertEqual(live["posting"]["spacing_min"], 15)
+        self.assertEqual(live["reel_max_seconds"], 88)      # news duration is unchanged
         pt = CFG["prime_time"]
         self.assertEqual(pt["windows"], [["06:00", "12:00"], ["14:00", "22:00"]])      # owner 10 Dec: 12:00-14:00 urgent news only
         self.assertEqual(pt["immediate"], "priority")
@@ -64,17 +70,17 @@ class CommonPostingDay(unittest.TestCase):
         self.assertEqual(pacing.gap(at("19:59"), 1, LOGIC), 15)
         self.assertEqual(pacing.gap(at("20:00"), 1, LOGIC), 26)
 
-    def test_gap_shrinks_so_that_every_waiting_news_posts_today(self):
+    def test_gap_never_drops_below_the_configured_floor_when_queue_is_large(self):
         self.assertEqual(pacing.minutes_left(at("06:00"), LOGIC["prime_time"]["windows"]), 16 * 60)
         self.assertEqual(pacing.minutes_left(at("12:00"), LOGIC["prime_time"]["windows"]), 600)      # owner 3 Dec: no pause window
         self.assertEqual(pacing.minutes_left(at("14:00"), LOGIC["prime_time"]["windows"]), 480)
         self.assertEqual(pacing.minutes_left(at("21:00"), LOGIC["prime_time"]["windows"]), 60)
         self.assertEqual(pacing.minutes_left(at("22:30"), LOGIC["prime_time"]["windows"]), 0)
         self.assertEqual(pacing.gap(at("21:00"), 2, LOGIC), 26)      # 2 news, an hour left: no hurry
-        self.assertEqual(pacing.gap(at("21:00"), 6, LOGIC), 15)      # 6 news in the last hour: every 10 minutes
+        self.assertEqual(pacing.gap(at("21:00"), 6, LOGIC), 15)      # queue pressure never overrides the 15-minute floor
         self.assertEqual(pacing.gap(at("21:00"), 30, LOGIC), 15)      # ordinary reels never burst closer than the 15-minute floor
-        self.assertEqual(pacing.gap(at("19:00"), 20, LOGIC), 15)      # the evening empties the queue: 180 minutes / 20 news
-        for hm, n in (("06:00", 30), ("10:00", 22), ("16:00", 14), ("20:30", 8)):      # whatever waits, it fits into the rest of the day
+        self.assertEqual(pacing.gap(at("19:00"), 20, LOGIC), 15)      # queue pressure never creates a posting burst
+        for hm, n in (("06:00", 30), ("10:00", 22), ("16:00", 14), ("20:30", 8)):      # the gap either fits or stays at the floor
             g = pacing.gap(at(hm), n, LOGIC)
             self.assertTrue(g * n <= pacing.minutes_left(at(hm), LOGIC["prime_time"]["windows"]) or g == 15, (hm, n, g))
 
