@@ -85,34 +85,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-14 | `0623b40` | Hold a reel when the Instagram feed cannot be read; re-check after a short lag (14 Dec duplicate race) |
-| 2026-12-14 | `ddc52fd` | stories shared / Instagram pause |
-| 2026-12-14 | `9c80fa0` | powercut: notices written |
-| 2026-12-14 | `9b3817e` | district guard: a story the paper filed under our district but whose own place is another district's (Coimbatore RN-1188 Meemisal / Pudukkottai) is held |
-| 2026-12-14 | `397159a` | Google News RSS circuit breaker: after 3 failures (5xx/429/timeout) in a row it is skipped for 10 min (power-cut run lasted 33 min when Google answered 503 to all 48 searches, owner check 14 Dec) |
-| 2026-12-14 | `ad182f6` | stories shared / Instagram pause |
-| 2026-12-14 | `b2d1103` | powercut: notices written |
-| 2026-12-14 | `82ffdb1` | stories shared / Instagram pause |
-| 2026-12-14 | `71070ac` | stories shared / Instagram pause |
-| 2026-12-14 | `50ad37f` | goldrate posted |
-| 2026-12-14 | `271c906` | stories shared / Instagram pause |
-| 2026-12-14 | `d62abf8` | autofix: corrected held news |
-| 2026-12-14 | `c4a2726` | stories shared / Instagram pause |
-| 2026-12-14 | `9501b42` | stories shared / Instagram pause |
-| 2026-12-14 | `cfd6e50` | stories shared / Instagram pause |
-| 2026-12-14 | `62ec90e` | stories shared / Instagram pause |
-| 2026-12-14 | `49b85c3` | stories shared / Instagram pause |
-| 2026-12-14 | `148ee30` | stories shared / Instagram pause |
-| 2026-12-14 | `dfd0af1` | stories shared / Instagram pause |
-| 2026-12-14 | `5c0491c` | stories shared / Instagram pause |
-| 2026-12-14 | `39ac918` | powercut: notices written |
-| 2026-12-14 | `5522124` | autofix: corrected held news |
-| 2026-12-14 | `f29eda4` | stories shared / Instagram pause |
-| 2026-12-14 | `04ed0c5` | stories shared / Instagram pause |
-| 2026-12-14 | `2bdb186` | stories shared / Instagram pause |
-| 2026-12-14 | `ed9528b` | stories shared / Instagram pause |
-| 2026-12-14 | `a8d50de` | stories shared / Instagram pause |
-| 2026-12-14 | `d6d6f3c` | stories shared / Instagram pause |
-| 2026-12-14 | `74a86ca` | stories shared / Instagram pause |
-| 2026-12-14 | `c95913f` | powercut: notices written |
+| 2026-12-14 | `650015a` | Fix Coimbatore Reel quality and insights |
+| 2026-12-14 | `9081749` | stories shared / Instagram pause |
+| 2026-12-14 | `682b898` | stories shared / Instagram pause |
+| 2026-12-14 | `ec4946a` | stories shared / Instagram pause |
+| 2026-12-14 | `01d2fa4` | stories shared / Instagram pause |
+| 2026-12-14 | `a088725` | stories shared / Instagram pause |
+| 2026-12-14 | `d1b29d3` | stories shared / Instagram pause |
+| 2026-12-14 | `8097a14` | autofix: corrected held news |
+| 2026-12-14 | `f8db230` | stories shared / Instagram pause |
+| 2026-12-14 | `6c7c1fc` | stories shared / Instagram pause |
+| 2026-12-14 | `79614a6` | stories shared / Instagram pause |
+| 2026-12-14 | `98c906e` | stories shared / Instagram pause |
+| 2026-12-14 | `4e08e12` | stories shared / Instagram pause |
+| 2026-12-14 | `f9df66f` | stories shared / Instagram pause |
+| 2026-12-14 | `f346547` | powercut: notices written |
+| 2026-12-14 | `13d4527` | stories shared / Instagram pause |
+| 2026-12-14 | `9a1f266` | stories shared / Instagram pause |
+| 2026-12-14 | `ab8d972` | stories shared / Instagram pause |
+| 2026-12-14 | `196ab47` | stories shared / Instagram pause |
+| 2026-12-14 | `dcce1ea` | stories shared / Instagram pause |
+| 2026-12-14 | `ed0d468` | autofix: corrected held news |
+| 2026-12-14 | `14bf0dc` | stories shared / Instagram pause |
+| 2026-12-14 | `5deeb69` | powercut: notices written |
+| 2026-12-14 | `c6d109a` | stories shared / Instagram pause |
+| 2026-12-14 | `f7010fb` | stories shared / Instagram pause |
+| 2026-12-14 | `48f6bda` | stories shared / Instagram pause |
+| 2026-12-14 | `e52accd` | stories shared / Instagram pause |
+| 2026-12-14 | `3470eaa` | stories shared / Instagram pause |
+| 2026-12-14 | `b6ff4eb` | stories shared / Instagram pause |
+| 2026-12-14 | `f489ab3` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
