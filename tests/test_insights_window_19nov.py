@@ -155,6 +155,25 @@ class AccountInsights(unittest.TestCase):
         self.ins.account_insights("U", "t", "salem", now=NOW)
         self.assertEqual(len(n), 4)      # daily metrics + cities; second run asks nothing
 
+    def test_existing_daily_record_is_backfilled_with_conversion_metrics(self):
+        day = NOW.date().isoformat()
+        json.dump({day: {"salem": {"reach": 900}}}, open(self.ins.ACCOUNT, "w", encoding="utf-8"))
+
+        def ig(method, path, tok, **p):
+            if p["metric"] == "reach":
+                return {"data": [{"total_value": {"value": 900, "breakdowns": [{"results": []}]}}]}
+            if p["metric"] == "follows_and_unfollows":
+                return {"data": [{"total_value": {"value": 8}}]}
+            if p["metric"] == "profile_views":
+                return {"data": [{"total_value": {"value": 40}}]}
+            return {"data": [{"total_value": {"breakdowns": [{"results": []}]}}]}
+
+        self.ins.post.ig = ig
+        out = self.ins.account_insights("U", "t", "salem", now=NOW)
+        self.assertEqual(out["follows_and_unfollows"], 8)
+        self.assertEqual(out["profile_views"], 40)
+        self.assertEqual(out["follower_net_change_since_previous_snapshot"], 10)
+
     def test_a_refused_metric_never_stops_the_run(self):
         def ig(method, path, tok, **p):
             raise RuntimeError("(#10) not enough followers")
