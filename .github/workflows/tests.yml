@@ -2,6 +2,8 @@ name: tests
 # regression tests from real cases the pipeline got wrong (tests/test_regressions.py). Runs when code or settings change - not for
 # the bot's log / queue saves. A failure means an old problem has come back; GitHub then e-mails the repo owner.
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main]
     paths: ["**.py", "poster/config.json", "tests/**", ".github/workflows/tests.yml"]
