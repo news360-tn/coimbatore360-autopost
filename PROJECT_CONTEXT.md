@@ -85,34 +85,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-15 | `a946487` | Gold rate: a 22K move over 3.5% from the last day is posted only when unchanged on a later read (15 Dec pages showed 11,225 for a few minutes, real 11,725) |
-| 2026-12-15 | `b754ae5` | stories shared / Instagram pause |
-| 2026-12-15 | `94ba160` | stories shared / Instagram pause |
-| 2026-12-15 | `76cd196` | stories shared / Instagram pause |
-| 2026-12-15 | `3c2801a` | stories shared / Instagram pause |
-| 2026-12-15 | `7f598e7` | powercut: notices written |
-| 2026-12-15 | `4532bb1` | stories shared / Instagram pause |
-| 2026-12-15 | `86bb7db` | autofix: corrected held news |
-| 2026-12-15 | `d4b777e` | stories shared / Instagram pause |
-| 2026-12-15 | `1e02a60` | stories shared / Instagram pause |
-| 2026-12-15 | `ad8fa1e` | stories shared / Instagram pause |
-| 2026-12-15 | `918e4dd` | stories shared / Instagram pause |
-| 2026-12-15 | `4eab18b` | stories shared / Instagram pause |
-| 2026-12-15 | `3f3598d` | powercut: notices written |
-| 2026-12-15 | `79f49fa` | stories shared / Instagram pause |
-| 2026-12-15 | `3ea410c` | stories shared / Instagram pause |
-| 2026-12-15 | `fc590df` | stories shared / Instagram pause |
-| 2026-12-15 | `df90da7` | stories shared / Instagram pause |
-| 2026-12-15 | `c74cf4e` | autofix: corrected held news |
-| 2026-12-15 | `7c8733e` | facebook RN-1217 |
-| 2026-12-15 | `25856ff` | posted RN-1217 |
-| 2026-12-15 | `b89176d` | stories shared / Instagram pause |
-| 2026-12-15 | `0bb453c` | powercut: notices written |
-| 2026-12-15 | `b322ae6` | stories shared / Instagram pause |
-| 2026-12-15 | `5fdec5b` | stories shared / Instagram pause |
-| 2026-12-15 | `af67f10` | stories shared / Instagram pause |
-| 2026-12-15 | `5a31992` | facebook RN-1218 |
-| 2026-12-15 | `6c30999` | posted RN-1218 |
-| 2026-12-15 | `89fc272` | stories shared / Instagram pause |
-| 2026-12-15 | `c495158` | stories shared / Instagram pause |
+| 2026-12-15 | `cac646b` | tests: power-cut split test no longer depends on today's date; CI installs pyyaml (both tests failed every run since 14 Dec) |
+| 2026-12-15 | `e535d2f` | stories shared / Instagram pause |
+| 2026-12-15 | `5b81bab` | autofix: corrected held news |
+| 2026-12-15 | `1badca2` | stories shared / Instagram pause |
+| 2026-12-15 | `7ad282c` | stories shared / Instagram pause |
+| 2026-12-15 | `8d042e4` | stories shared / Instagram pause |
+| 2026-12-15 | `977948f` | powercut: notices written |
+| 2026-12-15 | `e7e3216` | stories shared / Instagram pause |
+| 2026-12-15 | `5f39716` | stories shared / Instagram pause |
+| 2026-12-15 | `ed6a379` | stories shared / Instagram pause |
+| 2026-12-15 | `05fcd60` | stories shared / Instagram pause |
+| 2026-12-15 | `951223d` | stories shared / Instagram pause |
+| 2026-12-15 | `2e40b26` | stories shared / Instagram pause |
+| 2026-12-15 | `655111c` | powercut: notices written |
+| 2026-12-15 | `4ed0c15` | autofix: corrected held news |
+| 2026-12-15 | `c022d7e` | stories shared / Instagram pause |
+| 2026-12-15 | `d51d49e` | stories shared / Instagram pause |
+| 2026-12-15 | `519d664` | stories shared / Instagram pause |
+| 2026-12-15 | `c259409` | stories shared / Instagram pause |
+| 2026-12-15 | `3a79ad3` | stories shared / Instagram pause |
+| 2026-12-15 | `18a78dc` | stories shared / Instagram pause |
+| 2026-12-15 | `21a3b2c` | powercut: notices written |
+| 2026-12-15 | `9a49188` | stories shared / Instagram pause |
+| 2026-12-15 | `37630cc` | stories shared / Instagram pause |
+| 2026-12-15 | `1b4afc0` | stories shared / Instagram pause |
+| 2026-12-15 | `84e2218` | autofix: corrected held news |
+| 2026-12-15 | `f369c91` | stories shared / Instagram pause |
+| 2026-12-15 | `ebcb93c` | stories shared / Instagram pause |
+| 2026-12-15 | `47d6c08` | stories shared / Instagram pause |
+| 2026-12-15 | `fe20ea7` | powercut: notices written |
 <!-- recent-changes:end -->
