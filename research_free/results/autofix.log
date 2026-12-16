@@ -1,1 +1,78 @@
-22:28:34 0 held news to fix: []
+04:44:29 2 held news to fix: ['RN-1261', 'RN-1262']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2943 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2943 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The article says the light rain in Coimbatore and Nilgiris is expected on 17 Dec (நாளை), but the draft's headline, reel_script and slides say 16 Dec (டிசம்பர் 16) and then say 17 Dec separately as a different day, which contradicts the article's date.
+  The caption says 'டிசம்பர் 17ஆம் தேதி (இன்று)' (17 Dec, today), which wrongly places the rain on the posting date and conflicts with the article's 17 Dec (நாளை, tomorrow) and the headline's 16 Dec.
+  The reel_script says 'இது டிசம்பர் 17ஆம் தேதி வியாழக்கிழமை', adding a weekday claim (Thursday) that does not appear in the article.
+  The slides_spec 'சென்னையில்?' slide and the reel_script state the sky in Chennai will be partly cloudy and some places may get light rain, which is accurate, but the 'வெளியே செல்வோர் கவனமாக இருங்கள்' advice in the reel_script and slide is an added claim not in the article.
+  The article says Coimbatore and Nilgiris light rain is expected (today for those districts in one sentence and tomorrow in another); the draft merges these into a single 16/17 Dec claim, mixing two different timings into one sentence.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The article says the light rain in Coimbatore and Nilgiris is expected on 17 Dec (நாளை), but the draft's headline, reel_script and slides say 16 Dec (டிசம்பர் 16) and then say 17 Dec separately as a different day, which contradicts the article's date.
+  fact-check: The caption says 'டிசம்பர் 17ஆம் தேதி (இன்று)' (17 Dec, today), which wrongly places the rain on the posting date and conflicts with the article's 17 Dec (நாளை, tomorrow) and the headline's 16 Dec.
+  fact-check: The reel_script says 'இது டிசம்பர் 17ஆம் தேதி வியாழக்கிழமை', adding a weekday claim (Thursday) that does not appear in the article.
+  fact-check: The slides_spec 'சென்னையில்?' slide and the reel_script state the sky in Chennai will be partly cloudy and some places may get light rain, which is accurate, but the 'வெளியே செல்வோர் கவனமாக இருங்கள்' advice in the reel_script and slide is an added claim not in the article.
+  fact-check: The article says Coimbatore and Nilgiris light rain is expected (today for those districts in one sentence and tomorrow in another); the draft merges these into a single 16/17 Dec claim, mixing two different timings into one sentence.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  day word wrong: the draft says நாளை but its day (17 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: voice send line, caption - கோவை, நீலகிரியில் டிசம்பர் 16 லேசான மழைக்கு வாய்ப்பு: டிசம்பர் 17
+04:44:56 RN-1261 FIXED - posts with the corrected text: கோவை, நீலகிரியில் டிசம்பர் 16 லேசான மழைக்கு வாய்ப்பு: டிசம்பர் 17
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21860 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21860 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 56 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl2 longer than 28 characters
+  reel_script has numbers without their meaning (93); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has numbers without their meaning (93); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 49 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script has numbers without their meaning (93); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3162 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3162 tokens, model takes 4096 - not sent
+viral: voice send line, caption - கோவையில் குடிநீர் உறிஞ்சிய 7 மோட்டார்கள் பறிமுதல்
+04:45:22 RN-1262 FIXED - posts with the corrected text: கோவையில் குடிநீர் உறிஞ்சிய 7 மோட்டார்கள் பறிமுதல்
