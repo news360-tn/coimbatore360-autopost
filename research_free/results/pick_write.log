@@ -1,6 +1,6 @@
-writing [N]: கல்வி வளா்ச்சிக்காக 5 அம்ச ஒத்துழைப்பு செயல் திட்டம்: அரசுக்
+writing [N]: உயா்கல்வி பயிலும், சேரும் மாணவா்களுக்கு 18, 22-ஆம் தேதிகளில்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -16,126 +16,135 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-writing [N]: வரையாடு நடமாட்டம்: வனத்துறை எச்சரிக்கை
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22334 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22334 tokens, model takes 4096 - not sent
+writing [N]: பள்ளியில் விளையாட்டாக எடுத்த வீடியோ வைரல் ஆனது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-writing [N]: தர்மாம்பாளுக்கு கண்ணில் கேட்ராக்ட்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: மேட்டுப்பாளையம் - பர்லியார் சாலையில் போக்குவரத்து கட்டுப்பாட
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21944 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21944 tokens, model takes 4096 - not sent
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21635 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21635 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22461 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22461 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'பள்ளியில்' is where the people in the news live / were going ('பள்ளி மாணவர்கள் ஒன்றாக சேர்ந்த'); the article says it happened at பொள்ளாச்சி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பள்ளியில்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in hl1: 'பள்ளி' is where the people in the news live / were going ('பள்ளி மாணவர்கள் ஒன்றாக சேர்ந்த'); the article says it happened at பொள்ளாச்சி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பள்ளி' only as 'X-ஐச் சேர்ந்த' in the story
   sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The caption's English line 'Valparai hill road Nilgiri tahr warning | Coimbatore news' is an extra English addition not in the article (not a footer item), though it adds no new facts.
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The caption's English line 'Valparai hill road Nilgiri tahr warning | Coimbatore news' is an extra English addition not in the article (not a footer item), though it adds no new facts.
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl2 longer than 28 characters
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'தமிழ்நாடு', e.g. 'தமிழ்நாடு: ...' or 'தமிழ்நாடு-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'மேட்டுப்பாளையம்' and the news itself, e.g. 'மேட்டுப்பாளையம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  slide 3 title longer than 18 characters
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 109 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2840 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2840 tokens, model takes 4096 - not sent
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The article says the restrictions are eased 'from today' (இன்று, the 16th), but the draft's tamil_headline and reel_script say December 15 (டிசம்பர் 15), which contradicts the article's date.
+  The caption says 'இன்று (டிசம்பர் 16)' while the headline and reel_script say December 15, so the dates are internally inconsistent and the date for the easing is wrong in at least the headline, reel_script and slides.
+  The reel_script and slides say the landslide happened on October 23, but the article says it was on 'அக்., 23' (October 23), which matches; however the article's month is 'அக்.' and the draft's date for the easing (December 15) is not supported by the article, which only gives the 16th as the start date.
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The article says the restrictions are eased 'from today' (இன்று, the 16th), but the draft's tamil_headline and reel_script say December 15 (டிசம்பர் 15), which contradicts the article's date.
+  fact-check: The caption says 'இன்று (டிசம்பர் 16)' while the headline and reel_script say December 15, so the dates are internally inconsistent and the date for the easing is wrong in at least the headline, reel_script and slides.
+  fact-check: The reel_script and slides say the landslide happened on October 23, but the article says it was on 'அக்., 23' (October 23), which matches; however the article's month is 'அக்.' and the draft's date for the easing (December 15) is not supported by the article, which only gives the 16th as the start date.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'மாணவர்' is where the people in the news live / were going ('பள்ளி மாணவர்கள் ஒன்றாக சேர்ந்த'); the article says it happened at பொள்ளாச்சி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மாணவர்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in hl1: 'மாணவர்' is where the people in the news live / were going ('பள்ளி மாணவர்கள் ஒன்றாக சேர்ந்த'); the article says it happened at பொள்ளாச்சி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மாணவர்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in voice sentence 1: 'மாணவர்' is where the people in the news live / were going ('பள்ளி மாணவர்கள் ஒன்றாக சேர்ந்த'); the article says it happened at பொள்ளாச்சி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மாணவர்' only as 'X-ஐச் சேர்ந்த' in the story
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script must tell how the story ENDED, as the article's last lines say ('பள்ளியில் விளையாட்டாக எடுத்த வீடியோ வைரல் ஆனது') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl2 longer than 28 characters
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'பள்ளியில்' is where the people in the news live / were going ('பள்ளி மாணவர்கள் ஒன்றாக சேர்ந்த'); the article says it happened at பொள்ளாச்சி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பள்ளியில்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in hl1: 'பள்ளியில்' is where the people in the news live / were going ('பள்ளி மாணவர்கள் ஒன்றாக சேர்ந்த'); the article says it happened at பொள்ளாச்சி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பள்ளியில்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in voice sentence 1: 'மாணவர்' is where the people in the news live / were going ('பள்ளி மாணவர்கள் ஒன்றாக சேர்ந்த'); the article says it happened at பொள்ளாச்சி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மாணவர்' only as 'X-ஐச் சேர்ந்த' in the story
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-viral: caption - மேட்டுப்பாளையத்தில் யானைகள் புத்துணர்வு முகாம்: தர்மாம்பாளுக்கு கண்ணில் கேட்ராக்
+viral: voice send line, caption - பொள்ளாச்சி அருகே பள்ளியில் விளையாட்டாக எடுத்த வீடியோ வைரல்: போலீசார் விசாரணை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The slide 'எங்கே?' says the animals are on the 'நெடுஞ்சாலைத்துறை சாலை' (highway department road), which matches the article, but the caption's English footer line 'Valparai Nilgiri tahr on hill road, drive slow' is not part of the allowed footer and adds an English sentence not in the article.
-  The slide line 'விடுமுறை நாட்களில் கூடுதல் கவனம் தேவை' (extra caution needed on holidays) is an added claim not stated as such in the article, which only says tourists visiting on holidays should drive slowly.
-  The reel_script's 'வரையாடுகளைப் போட்டோ எடுக்கவோ' adds the object 'வரையாடுகளை' to photographing, which is consistent with the article, but the article's exact prohibition is on photographing/selfies generally; this is an acceptable paraphrase and is not a problem on its own.
-  The article does not mention the 'வனஉயிரின பாதுகாப்புச் சட்டம்' as a specific named law beyond 'வனஉயிரின பாதுகாப்பு சட்டப்படி', so the naming is consistent; no problem there.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The slide 'எங்கே?' says the animals are on the 'நெடுஞ்சாலைத்துறை சாலை' (highway department road), which matches the article, but the caption's English footer line 'Valparai Nilgiri tahr on hill road, drive slow' is not part of the allowed footer and adds an English sentence not in the article.
-  fact-check: The slide line 'விடுமுறை நாட்களில் கூடுதல் கவனம் தேவை' (extra caution needed on holidays) is an added claim not stated as such in the article, which only says tourists visiting on holidays should drive slowly.
-  fact-check: The reel_script's 'வரையாடுகளைப் போட்டோ எடுக்கவோ' adds the object 'வரையாடுகளை' to photographing, which is consistent with the article, but the article's exact prohibition is on photographing/selfies generally; this is an acceptable paraphrase and is not a problem on its own.
-  fact-check: The article does not mention the 'வனஉயிரின பாதுகாப்புச் சட்டம்' as a specific named law beyond 'வனஉயிரின பாதுகாப்பு சட்டப்படி', so the naming is consistent; no problem there.
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl2 longer than 28 characters
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3788 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3788 tokens, model takes 4096 - not sent
+viral: caption - கோவையில் உயர்கல்வி மாணவர்களுக்கு கல்விக் கடன் முகாம்: டிசம்பர் 18, 22 தேதிகளில்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The article says the restrictions are eased from today, the 16th (இன்று (16ம் தேதி) முதல்), but the reel_script says 15 December, and slides_spec and caption use 15 December/16 December inconsistently ("டிசம்பர் 15" in the headline and "16 டிசம்பர்" in slide 1), which is a date that differs from the article.
+  The article gives the accident date as அக்., 23 (October 23) with no year-specific claim, and the draft's date for the landslide is stated consistently, but the caption's headline-level claim "டிசம்பர் 15 முதல்" contradicts the article's 16th.
+  The reel_script and caption describe the one-way period as lasting 60 days, which matches the article, but the reel_script omits the article's key fact that buses other than government express buses are allowed on the Mettupalayam-Coonoor route (only the list of permitted vehicles is partly covered in the slides), and the reel_script drops the explicit list of allowed vehicles including government express buses being excluded.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The article says the restrictions are eased from today, the 16th (இன்று (16ம் தேதி) முதல்), but the reel_script says 15 December, and slides_spec and caption use 15 December/16 December inconsistently ("டிசம்பர் 15" in the headline and "16 டிசம்பர்" in slide 1), which is a date that differs from the article.
+  fact-check: The article gives the accident date as அக்., 23 (October 23) with no year-specific claim, and the draft's date for the landslide is stated consistently, but the caption's headline-level claim "டிசம்பர் 15 முதல்" contradicts the article's 16th.
+  fact-check: The reel_script and caption describe the one-way period as lasting 60 days, which matches the article, but the reel_script omits the article's key fact that buses other than government express buses are allowed on the Mettupalayam-Coonoor route (only the list of permitted vehicles is partly covered in the slides), and the reel_script drops the explicit list of allowed vehicles including government express buses being excluded.
+hl1 shortened at a natural break: 'மேட்டுப்பாளையம் - பர்லியார் சாலையில் தளர்வு' -> 'மேட்டுப்பாளையம் சாலையில் தளர்வு'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-viral: caption - வால்பாறை மலைப்பாதையில் வரையாடுகள் நடமாட்டம்: வாகனங்களை கவனமாக இயக்க வனத்துறை எச்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'தமிழ்நாடு', e.g. 'தமிழ்நாடு: ...' or 'தமிழ்நாடு-இல் ...' - viewers share news of their own area
+viral: caption - மேட்டுப்பாளையம் - பர்லியார் சாலையில் போக்குவரத்து கட்டுப்பாடுகள் தளர்வு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3764 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3764 tokens, model takes 4096 - not sent
-viral: caption - தமிழ்நாடு கல்வி வளர்ச்சிக்கு 5 அம்ச ஒத்துழைப்பு திட்டம்: கல்வியாளர் பரிந்துரை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3000 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3012 tokens, model takes 4096 - not sent
+images made: 2 for 'School video of students hitting a class'
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Elephant rejuvenation camp at Mettupalay'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-1238","first":"RN-1250"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-1244","first":"RN-1253"}
 posting job started at once
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Educationist E. Balakurusamy urges Tamil'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-1238","first":"RN-1251"}
+images made: 2 for 'Education loan camps for higher-study st'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-1244","first":"RN-1254"}
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Nilgiri tahr roam Valparai hill road hai'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-1238","first":"RN-1252"}
+images made: 2 for 'Traffic restrictions eased on Mettupalay'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-1244","first":"RN-1255"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/cataract-in-dharmambal-s-eye/4404554
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/forest-department-issues-alert/4404071
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/15/a-5-point-collaborative-action-plan-for-educational-development-educationist-e-balagurusamy-submits-proposal-to-the-government
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/video-taken-as-a-game-at-school-goes-viral/4404409
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/15/education-loan-camps-for-students-pursuing-or-enrolling-in-higher-education-to-be-held-on-the-18th-and-22nd
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/traffic-restrictions-relaxed-on-mettupalayam-parliyar-road/4404693
 candidate filter: collected=3
 to write: 3 Coimbatore district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Coimbatore; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/traffic-restr
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
@@ -144,5 +153,5 @@ auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
 candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
 filed: 3 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":0} 
+All News sheet: <!DOCTYPE html><html><head><script nonce="UtFW7ndO-qNMJaRtJxTZwA">window['ppConfig'] = {productName: 
 stories: 3
