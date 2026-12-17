@@ -86,6 +86,18 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-17 | `8f0c12b` | Power cut never lost: no Hold before its day is over; English in brackets out of the voice |
+| 2026-12-17 | `e9f372a` | stories shared / Instagram pause |
+| 2026-12-17 | `0e86d24` | stories shared / Instagram pause |
+| 2026-12-17 | `89c7ede` | powercut: daily report |
+| 2026-12-17 | `e3c1840` | powercut: notices written |
+| 2026-12-17 | `bc00b1a` | stories shared / Instagram pause |
+| 2026-12-17 | `b8dfd93` | stories shared / Instagram pause |
+| 2026-12-17 | `09d42ea` | pick: written and posted |
+| 2026-12-17 | `1326be9` | pick: picked news saved |
+| 2026-12-17 | `2b561b1` | pick: picked news saved |
+| 2026-12-17 | `32b109c` | pick: list sent |
+| 2026-12-17 | `e1a54ac` | stories shared / Instagram pause |
 | 2026-12-17 | `a897c5c` | Power cut: a fast-lane notice whose cut day is over is never posted |
 | 2026-12-17 | `0a9655e` | facebook RN-1283 |
 | 2026-12-17 | `7c7ff46` | posted RN-1283 |
@@ -104,16 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-17 | `dff0f06` | stories shared / Instagram pause |
 | 2026-12-17 | `4037405` | stories shared / Instagram pause |
 | 2026-12-17 | `f11331b` | pick: written and posted |
-| 2026-12-17 | `9f12ec9` | pick: picked news saved |
-| 2026-12-17 | `2911fc2` | powercut: notices written |
-| 2026-12-17 | `694cb4f` | stories shared / Instagram pause |
-| 2026-12-17 | `8b4b18c` | pick: picked news saved |
-| 2026-12-17 | `2f3d98d` | pick: list sent |
-| 2026-12-17 | `e63eb38` | stories shared / Instagram pause |
-| 2026-12-17 | `cf1fdb8` | stories shared / Instagram pause |
-| 2026-12-17 | `14c2161` | stories shared / Instagram pause |
-| 2026-12-17 | `9815ecf` | stories shared / Instagram pause |
-| 2026-12-17 | `308f6d0` | autofix: corrected held news |
-| 2026-12-17 | `e0d2b31` | stories shared / Instagram pause |
-| 2026-12-17 | `3bb5637` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
