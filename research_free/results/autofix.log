@@ -1,1 +1,66 @@
-19:45:43 0 held news to fix: []
+20:28:38 1 held news to fix: ['RN-1284']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3281 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3281 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 1 problems
+  The draft gives the date as 15 December (டிசம்பர் 15), but the article only says 'நேற்று முன்தினம்' (two days before the article was written) and gives no calendar date, so the date is an invented detail not supported by the article.
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: The draft gives the date as 15 December (டிசம்பர் 15), but the article only says 'நேற்று முன்தினம்' (two days before the article was written) and gives no calendar date, so the date is an invented detail not supported by the article.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script and caption state the leopard was seen on 'டிசம்பர் 15ஆம் தேதி' (December 15), but the article gives no date for the sighting; it only says 'நேற்று முன்தினம்' (the day before yesterday), so the date is an invented detail.
+  The caption also repeats the invented date 'டிசம்பர் 15' for the midnight sighting.
+  The reel_script and slides_spec say the leopard 'முகாமிட்டது' at 1:00 AM in a residential area and the slide says 'சிறுத்தை காணப்பட்டது' (was seen); the caption and reel state 1:00 AM correctly, but the slide wording 'நள்ளிரவு 1:00 மணிக்கு சிறுத்தை காணப்பட்டது' is acceptable; no further issue there.
+  The reel_script says the leopard is 'மீண்டும்' (again) roaming, while the article says 'மீண்டும்' as well, so this is consistent; however the reel_script attributes the fear to 'மக்கள்' generally, which matches the article.
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script and caption state the leopard was seen on 'டிசம்பர் 15ஆம் தேதி' (December 15), but the article gives no date for the sighting; it only says 'நேற்று முன்தினம்' (the day before yesterday), so the date is an invented detail.
+  fact-check: The caption also repeats the invented date 'டிசம்பர் 15' for the midnight sighting.
+  fact-check: The reel_script and slides_spec say the leopard 'முகாமிட்டது' at 1:00 AM in a residential area and the slide says 'சிறுத்தை காணப்பட்டது' (was seen); the caption and reel state 1:00 AM correctly, but the slide wording 'நள்ளிரவு 1:00 மணிக்கு சிறுத்தை காணப்பட்டது' is acceptable; no further issue there.
+  fact-check: The reel_script says the leopard is 'மீண்டும்' (again) roaming, while the article says 'மீண்டும்' as well, so this is consistent; however the reel_script attributes the fear to 'மக்கள்' generally, which matches the article.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3228 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3228 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script and caption state the leopard was spotted on 'டிசம்பர் 15' (December 15), but the article gives no date for the midnight sighting; it only says 'நேற்று முன்தினம்' (the day before yesterday) relative to the article's publication, so the specific date is invented.
+  The slides_spec 'இரவில் வெளியே செல்லும்போது கவனமாக இருங்கள்' and the caption's safety advice (keeping children indoors, being careful when going out at night) are advice not stated in the article.
+  The reel_script omits the article's key fact that the leopard entered the residential area at night, while the article describes both the 1:00 AM sighting and that it has repeatedly moved through the Annanagar and town areas; the reel_script's 'மீண்டும் சிறுத்தை நடமாட்டம்' and the caption's 'மக்களை அச்சுறுத்துவதாக' are consistent, but the statement that human-wildlife conflict causes 'உயிரிழப்பும்' is only attributed to the estate areas in the article, and the caption applies it to the town without that distinction.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script and caption state the leopard was spotted on 'டிசம்பர் 15' (December 15), but the article gives no date for the midnight sighting; it only says 'நேற்று முன்தினம்' (the day before yesterday) relative to the article's publication, so the specific date is invented.
+  fact-check: The slides_spec 'இரவில் வெளியே செல்லும்போது கவனமாக இருங்கள்' and the caption's safety advice (keeping children indoors, being careful when going out at night) are advice not stated in the article.
+  fact-check: The reel_script omits the article's key fact that the leopard entered the residential area at night, while the article describes both the 1:00 AM sighting and that it has repeatedly moved through the Annanagar and town areas; the reel_script's 'மீண்டும் சிறுத்தை நடமாட்டம்' and the caption's 'மக்களை அச்சுறுத்துவதாக' are consistent, but the statement that human-wildlife conflict causes 'உயிரிழப்பும்' is only attributed to the estate areas in the article, and the caption applies it to the town without that distinction.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - வால்பாறை அண்ணாநகரில் சிறுத்தை: கூண்டு வைத்து பிடிக்க மக்கள் கோரிக்கை
+20:30:10 RN-1284 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - fact-check: The draft gives the date as 15 December (டிசம்பர் 15), but the article only says 'நேற்று முன்தினம்' (two days before the article was written) and gi
