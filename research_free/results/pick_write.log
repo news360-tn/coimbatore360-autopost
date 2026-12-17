@@ -1,6 +1,6 @@
-writing [N]: கோவை மாநகரில் 24 மணி நேர குடிநீா் திட்டம்: உத்தரப்பிரதேசம், 
+writing [N]: கோவை-பாலக்காடு இடையே 3-வது ரெயில்வே வழித்தடம் அமைக்க திட்டம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -20,135 +20,138 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message"
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~23767 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~23767 tokens, model takes 4096 - not sent
+writing [N]: குடிநீர் குழாயில் உடைப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-writing [N]: தி.மு.க.,வே ஆளும் கட்சி சொல்கிறார் பாரதி
+writing [N]: சிறுமுகையில் டெங்கு கொசு ஒழிப்பு நடவடிக்கை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21835 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21835 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): பொள்ளாச்சி ('குறிப்பாக எர்ணாகுளம், திருவனந்தபுரம், திருச்சூர், பாலக்காடு '); 2 ('இந்த சம்பவத்தை தொடர்ந்து காட்டு யானைகளை பாதுகாக்க பல்வேறு நட'); 50 ('இதற்கான திட்ட முன்மொழிவு ரெயில்வே வாரியத்திடம் சமர்ப்பிக்கப்'); 33 ('இதில் பாலக்காடு முதல் மதுக்கரை வரையிலான 33 கிலோமீட்டர் தூரம்'); மதுக்கரை ('இதில் பாலக்காடு முதல் மதுக்கரை வரையிலான 33 கிலோமீட்டர் தூரம்'); பொள்ளாச்சி ('இதனை கருத்தில் கொண்டு பாலக்காட்டில் இருந்து பொள்ளாச்சி செல்ல')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
-writing [N]: வாரம் ஒருநாள் மாஸ் க்ளீனிங்
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The article says the leak happened 'நேற்று முன் தினம்' (the day before yesterday) at 8 PM, but the draft states the date as 'டிசம்பர் 15ஆம் தேதி'; the article gives no calendar date, so this date is invented.
+  The reel_script and caption repeat the invented date 'டிசம்பர் 15ஆம் தேதி', which is not supported by the article.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The article says the leak happened 'நேற்று முன் தினம்' (the day before yesterday) at 8 PM, but the draft states the date as 'டிசம்பர் 15ஆம் தேதி'; the article gives no calendar date, so this date is invented.
+  fact-check: The reel_script and caption repeat the invented date 'டிசம்பர் 15ஆம் தேதி', which is not supported by the article.
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  reel_script writes ages as newspaper shorthand (வீடுகளும், 1,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  numbers not found in the article: 1000, 7000
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+too large for groq/allam-2-7b - skipped for 30 min
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The draft gives the date as டிசம்பர் 15 (December 15), but the article gives no date, only 'நேற்று முன் தினம்' (day before yesterday) relative to the article's publication, so the date is an invented detail not supported by the article.
+  The phrase 'டிசம்பர் 15ஆம் தேதி முன் தினம்' in reel_script and 'டிசம்பர் 15 முன் தினம்' in slides_spec and caption is ungrammatical/unclear: it combines a specific calendar date with a relative day reference, which is contradictory and has no clear meaning in Tamil.
+  The reel_script states the pipeline runs from the Bhavani river at Karamadai Kuthariplayam, which is in the article, but the phrase 'தண்ணீர் கொண்டு செல்லும் குழாய்' is fine; however the reel_script omits the time-of-day context consistently, which is acceptable. No further issues beyond the date problems.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The draft gives the date as டிசம்பர் 15 (December 15), but the article gives no date, only 'நேற்று முன் தினம்' (day before yesterday) relative to the article's publication, so the date is an invented detail not supported by the article.
+  fact-check: The phrase 'டிசம்பர் 15ஆம் தேதி முன் தினம்' in reel_script and 'டிசம்பர் 15 முன் தினம்' in slides_spec and caption is ungrammatical/unclear: it combines a specific calendar date with a relative day reference, which is contradictory and has no clear meaning in Tamil.
+  fact-check: The reel_script states the pipeline runs from the Bhavani river at Karamadai Kuthariplayam, which is in the article, but the phrase 'தண்ணீர் கொண்டு செல்லும் குழாய்' is fine; however the reel_script omits the time-of-day context consistently, which is acceptable. No further issues beyond the date problems.
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  hl2 longer than 28 characters
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('இந்த சம்பவத்தை தொடர்ந்து காட்டு யானைகளை பாதுகாக்க பல்வேறு நட'); 25 ('காட்டு யானைகளின் பாதுகாப்பிற்காக இந்த இரு தண்டவாளம் வழியாக ர')
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 17 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  slides_spec.hl2 reads 'ஒவ்வொரு மண்டலத்திலும் 5' ('In every zone, 5') which is an incomplete/meaningless sentence, and it omits the unit (கி.மீ) - the sentence has no clear meaning in Tamil
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: slides_spec.hl2 reads 'ஒவ்வொரு மண்டலத்திலும் 5' ('In every zone, 5') which is an incomplete/meaningless sentence, and it omits the unit (கி.மீ) - the sentence has no clear meaning in Tamil
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The draft states the meeting was held on December 16 (டிசம்பர் 16), but the article only says 'நேற்று இரவு' (last night) with no date given; the date is an invented detail.
-  The caption's 'நாள்: டிசம்பர் 16, 2026' line gives a specific date not supported by the article.
-  The reel_script states the DMK meeting was held on 'டிசம்பர் 16ஆம் தேதி இரவு', a date not in the article.
-  The article is a report of Bharathi's speech, but the draft presents the 'முதல்வர் விஜய் சொத்து' fraud claims as Bharathi's assertions; the draft's reel_script says he 'குற்றம் சாட்டினார', which is consistent, but the phrase 'தப்பித்து ஓடிய புலி கதையே பெரும் கதையாக உள்ளது' (the 'escaped tiger' remark) is omitted, which is an important point of the speech.
-  The slides_spec title 'பாரதியின்' is an ungrammatical, incomplete heading with no clear meaning in Tamil.
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The draft states the meeting was held on December 16 (டிசம்பர் 16), but the article only says 'நேற்று இரவு' (last night) with no date given; the date is an invented detail.
-  fact-check: The caption's 'நாள்: டிசம்பர் 16, 2026' line gives a specific date not supported by the article.
-  fact-check: The reel_script states the DMK meeting was held on 'டிசம்பர் 16ஆம் தேதி இரவு', a date not in the article.
-  fact-check: The article is a report of Bharathi's speech, but the draft presents the 'முதல்வர் விஜய் சொத்து' fraud claims as Bharathi's assertions; the draft's reel_script says he 'குற்றம் சாட்டினார', which is consistent, but the phrase 'தப்பித்து ஓடிய புலி கதையே பெரும் கதையாக உள்ளது' (the 'escaped tiger' remark) is omitted, which is an important point of the speech.
-  fact-check: The slides_spec title 'பாரதியின்' is an ungrammatical, incomplete heading with no clear meaning in Tamil.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: voice send line, caption - கோவை மாநகரில் 24 மணி நேர குடிநீர் திட்டம்: உத்தரப்பிரதேசம், மகாராஷ்டிர குழு ஆய்வ
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2655 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3040 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3040 tokens, model takes 4096 - not sent
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The slides_spec headline line 'சிறுமுகையில் டெங்கு கொசு ஒழிப்பு' and category 'டெங்கு எச்சரிக்கை' (dengue warning) are framing not in the article; the article only describes a mosquito control drive, not a warning.
+  The slide 'என்ன' line 'தண்ணீர் தொட்டிகளில் புழுக்கள் உள்ளதா என பார்க்கின்றனர்' is fine, but the slide 'யார் பணியில்?' says 'பணி நடைபெறுகிறது' under Maala's leadership, which is acceptable; however the caption line 'வீட்டைச் சுற்றி தண்ணீர் தேங்காமல் பார்த்துக்கொள்ளுங்கள்' is an added instruction to the public not stated in the article.
+  The caption's 'Dengue mosquito control drive in Sirumugai, Coimbatore | Coimbatore news' English line is an extra English sentence beyond the caption footer, and the caption also adds 'அதிகாரிகள் அறிவுறுத்தியுள்ளனர்' attributing the advice to officials, which the article attributes to the officials generally (acceptable).
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The slides_spec headline line 'சிறுமுகையில் டெங்கு கொசு ஒழிப்பு' and category 'டெங்கு எச்சரிக்கை' (dengue warning) are framing not in the article; the article only describes a mosquito control drive, not a warning.
+  fact-check: The slide 'என்ன' line 'தண்ணீர் தொட்டிகளில் புழுக்கள் உள்ளதா என பார்க்கின்றனர்' is fine, but the slide 'யார் பணியில்?' says 'பணி நடைபெறுகிறது' under Maala's leadership, which is acceptable; however the caption line 'வீட்டைச் சுற்றி தண்ணீர் தேங்காமல் பார்த்துக்கொள்ளுங்கள்' is an added instruction to the public not stated in the article.
+  fact-check: The caption's 'Dengue mosquito control drive in Sirumugai, Coimbatore | Coimbatore news' English line is an extra English sentence beyond the caption footer, and the caption also adds 'அதிகாரிகள் அறிவுறுத்தியுள்ளனர்' attributing the advice to officials, which the article attributes to the officials generally (acceptable).
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'திருப்பூரில் திமுக கூட்டத்தில் பாரதி பேச்சு' -> 'திருப்பூரில் திமுக பாரதி பேச்சு'
+  numbers not found in the article: 14
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-viral: caption - திருப்பூரில் திமுக பொதுக்கூட்டம்: "என்றைக்கும் நாம் தான் ஆளும் கட்சி" என பாரதி ப
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+viral: voice send line, caption - காரமடையில் குடிநீர் குழாயில் உடைப்பு: சாலையில் தண்ணீர் பெருக்கெடுத்து ஓடியது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - கோவையில் வாரம் ஒருநாள் இரவு மாஸ் க்ளீனிங் தொடக்கம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
 ok anthropic/claude-haiku-5-5
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - கோவை-பாலக்காடு இடையே 3-வது ரெயில் வழித்தடம் அமைக்க திட்டம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script must tell how the story ENDED, as the article's last lines say ('சிறுமுகையில் டெங்கு கொசு ஒழிப்பு நடவடிக்கை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+hl1 shortened at a natural break: 'சிறுமுகையில் டெங்கு கொசு ஒழிப்புப் பணி தீவிரம்' -> 'சிறுமுகையில் டெங்கு கொசு பணி தீவிரம்'
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+viral: voice send line, caption - சிறுமுகையில் டெங்கு கொசு ஒழிப்புப் பணி தீவிரம்
 imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: fal fal-ai/flux/schnell 403: {"detail":"User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
 imagegen: fal fal-ai/flux/dev 403: {"detail":"User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
-image NOT made for 'Coimbatore city's 24-hour drinking water': all image models failed: fal fal-ai/flux/dev 403: {"detail":"User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
-bridge: 200 <!DOCTYPE html><html><head><script nonce="isBIZ4DGQymJX68JJx8tVw">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261217-0824","first":"RN-1273"}
+image NOT made for 'Drinking water pipeline bursts in Karama': all image models failed: fal fal-ai/flux/dev 403: {"detail":"User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261217-1237","first":"RN-1276"}
 posting job started at once
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261217-0824","first":"RN-1274"}
-bridge: 200 <!DOCTYPE html><html><head><script nonce="gsiO1kzwJebdi01FQe3QKw">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
-bridge: 200 <!DOCTYPE html><html><head><script nonce="u_OORKzjFk92N5AntMPqIA">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261217-0826","first":"RN-1275"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261217-1237","first":"RN-1277"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261217-1237","first":"RN-1278"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/mass-cleaning-once-a-week/4405624
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/bharti-says-dmk-is-the-ruling-party/4405770
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/16/24-hour-drinking-water-project-in-coimbatore-city-uttar-pradesh-maharashtra-teams-to-study
+manual link added: https://www.dailythanthi.com/news/tamilnadu/plan-to-construct-a-3rd-railway-line-between-coimbatore-and-palakkad
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/dengue-mosquito-eradication-in-the-wild/4405722
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/breach-in-drinking-water-pipe/4405720
 candidate filter: collected=3
 to write: 3 Coimbatore district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Coimbatore; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-auto image failed for 'Coimbatore city's 24-hour drinking water': all image models failed: fal fal-ai/flux/dev 403: {"detail":"User is locked. Reason: Exhausted balance. Top up your bala -> posting job retries
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/plan-to-construc
+auto image failed for 'Drinking water pipeline bursts in Karama': all image models failed: fal fal-ai/flux/dev 403: {"detail":"User is locked. Reason: Exhausted balance. Top up your bala -> posting job retries
 auto images: 0 of 1 stories ({})
 posting job started at once
 auto images: 0 of 1 stories ({})
 auto images: 0 of 1 stories ({})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 76 min
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
 filed: 3 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
