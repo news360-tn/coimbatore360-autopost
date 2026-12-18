@@ -86,6 +86,26 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-18 | `54fd65d` | Reels: 3 live designs take turns - A, FULL (red/yellow/black/white) and FULLG (green/orange) over the full picture; power cut stays A |
+| 2026-12-18 | `6fd8f85` | stories shared / Instagram pause |
+| 2026-12-18 | `80ea59c` | pick: written and posted |
+| 2026-12-18 | `facda5b` | pick: picked news saved |
+| 2026-12-18 | `2113cff` | stories shared / Instagram pause |
+| 2026-12-18 | `1677c8d` | pick: picked news saved |
+| 2026-12-18 | `1c8dba6` | pick: list sent |
+| 2026-12-18 | `1d7fff7` | stories shared / Instagram pause |
+| 2026-12-18 | `40222f7` | stories shared / Instagram pause |
+| 2026-12-18 | `e898358` | stories shared / Instagram pause |
+| 2026-12-18 | `fc861a7` | stories shared / Instagram pause |
+| 2026-12-18 | `30fd3d1` | stories shared / Instagram pause |
+| 2026-12-18 | `7d3c9dd` | stories shared / Instagram pause |
+| 2026-12-18 | `c25e6c7` | powercut: notices written |
+| 2026-12-18 | `67a0ef6` | stories shared / Instagram pause |
+| 2026-12-18 | `6a3dfca` | facebook RN-1315 |
+| 2026-12-18 | `09b4958` | posted RN-1315 |
+| 2026-12-18 | `24b0348` | stories shared / Instagram pause |
+| 2026-12-18 | `8816d19` | stories shared / Instagram pause |
+| 2026-12-18 | `4799eaf` | stories shared / Instagram pause |
 | 2026-12-18 | `ad02d48` | Reels: keep only the live design A, remove the unused designs |
 | 2026-12-18 | `ad4d677` | stories shared / Instagram pause |
 | 2026-12-18 | `9e9b4a6` | stories shared / Instagram pause |
@@ -96,24 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-18 | `8d38b38` | Manual link: one-time repost input (only the given link skips the duplicate check) |
 | 2026-12-18 | `98e206a` | stories shared / Instagram pause |
 | 2026-12-18 | `7e4b53d` | Power cut: Kovai Minnal pattern headline '<district> மாவட்டத்தில் <day> மின்தடை: <area> உள்ளிட்ட பகுதிகளில் <time>' (cover = part before ':'), no area-count line; advertise-with-us banner off (owner will enable later) |
-| 2026-12-18 | `13c6e69` | stories shared / Instagram pause |
-| 2026-12-18 | `98b7bc3` | stories shared / Instagram pause |
-| 2026-12-18 | `7e23d79` | stories shared / Instagram pause |
-| 2026-12-18 | `ae78f53` | stories shared / Instagram pause |
-| 2026-12-18 | `0e5ccbb` | Power cut headline: notice stories name the most popular area ('<district> <area> பகுதியில் <day> மின்தடை'), not the district-only text |
-| 2026-12-18 | `a5ef7b6` | stories shared / Instagram pause |
-| 2026-12-18 | `7f5ac2d` | stories shared / Instagram pause |
-| 2026-12-18 | `5915d43` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-18 | `871cdbd` | stories shared / Instagram pause |
-| 2026-12-18 | `8fb5152` | autofix: corrected held news |
-| 2026-12-18 | `6a07b36` | stories shared / Instagram pause |
-| 2026-12-18 | `f425d38` | stories shared / Instagram pause |
-| 2026-12-18 | `b21768c` | stories shared / Instagram pause |
-| 2026-12-18 | `2c1f0d4` | stories shared / Instagram pause |
-| 2026-12-18 | `30f85df` | powercut: notices written |
-| 2026-12-18 | `91f9f7e` | stories shared / Instagram pause |
-| 2026-12-18 | `8a77972` | pick: written and posted |
-| 2026-12-18 | `75e5c86` | pick: picked news saved |
-| 2026-12-18 | `44503d7` | pick: picked news saved |
-| 2026-12-18 | `624dba0` | pick: list sent |
 <!-- recent-changes:end -->
