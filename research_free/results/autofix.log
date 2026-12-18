@@ -1,6 +1,6 @@
-05:43:41 1 held news to fix: ['RN-1289 (power cut)']
+06:28:54 1 held news to fix: ['RN-1289 (power cut)']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -20,12 +20,11 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message"
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21709 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21709 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 9 problems
-  stray Tamil sign 'ா' after 'ு' in «கடத்துார் »
+  stray Tamil sign 'ா' after 'ு' in «கடத்துார்,»
   stray Tamil sign 'ா' after 'ு' in «கடத்துார்,»
   stray Tamil sign 'ா' after 'ு' in «டிபுதுார்,»
   stray Tamil sign 'ா' after 'ு' in «ி புதுார்,»
@@ -35,8 +34,14 @@ claude rewrite 1 anthropic/claude-haiku-5-5: 9 problems
   stray Tamil sign 'ா' after 'ு' in « நல்லுார்,»
   stray Tamil sign 'ா' after 'ு' in «் புதுார்,»
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 9 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  numbers not found in the article: 6
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 12 problems
   stray Tamil sign 'ா' after 'ு' in «கடத்துார் »
+  stray Tamil sign 'ா' after 'ு' in «யக்கனுார்,»
+  stray Tamil sign 'ா' after 'ு' in «மடத்துார்,»
+  stray Tamil sign 'ா' after 'ு' in « நல்லுார் »
   stray Tamil sign 'ா' after 'ு' in «கடத்துார்,»
   stray Tamil sign 'ா' after 'ு' in «டிபுதுார்,»
   stray Tamil sign 'ா' after 'ு' in «ி புதுார்,»
@@ -45,23 +50,10 @@ claude rewrite 2 anthropic/claude-haiku-5-5: 9 problems
   stray Tamil sign 'ா' after 'ு' in «மடத்துார்,»
   stray Tamil sign 'ா' after 'ு' in « நல்லுார்,»
   stray Tamil sign 'ா' after 'ு' in «் புதுார்,»
-ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The article gives the outage date as the 19th (no month named), but the draft states 'டிசம்பர் 19ஆம் தேதி' (December 19) in reel_script and '19 டிசம்பர்' in slides_spec, and '(டிசம்பர் 19)' in the caption; the month is not in the article.
-  The article says 'நாளை' is not stated; the article only gives the date '19ம் தேதி' with no 'tomorrow' wording, so 'நாளை' (tomorrow) in tamil_headline, reel_script, slides_spec and caption is an unsupported timing claim.
-  The reel_script says 'மின்விநியோகம் இருக்காது' (no power supply) for the whole area, which goes beyond the article's 'மின் தடை' notice for the listed areas.
-  The reel_script and caption list areas including 'உள்ளிட்ட பல ஊர்களில்' and the slides list 'கடத்தூர்' while the article lists 'கடத்துார்'; the place name 'கடத்தூர்' is a spelling variant, not a material difference, so this is not flagged.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The article gives the outage date as the 19th (no month named), but the draft states 'டிசம்பர் 19ஆம் தேதி' (December 19) in reel_script and '19 டிசம்பர்' in slides_spec, and '(டிசம்பர் 19)' in the caption; the month is not in the article.
-  fact-check: The article says 'நாளை' is not stated; the article only gives the date '19ம் தேதி' with no 'tomorrow' wording, so 'நாளை' (tomorrow) in tamil_headline, reel_script, slides_spec and caption is an unsupported timing claim.
-  fact-check: The reel_script says 'மின்விநியோகம் இருக்காது' (no power supply) for the whole area, which goes beyond the article's 'மின் தடை' notice for the listed areas.
-  fact-check: The reel_script and caption list areas including 'உள்ளிட்ட பல ஊர்களில்' and the slides list 'கடத்தூர்' while the article lists 'கடத்துார்'; the place name 'கடத்தூர்' is a spelling variant, not a material difference, so this is not flagged.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2965 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2965 tokens, model takes 4096 - not sent
 cut share: headline, voice (owner form), caption, cover hl1/hl2/loc - கோவை மடத்துக்குளம் பகுதியில் நாளை (டிசம்பர் 19) மின்தடை
-05:44:09 RN-1289 NOT fixed (try 2 of 3 ): still held: held: fact-check problems - fact-check: The article gives the outage date as the 19th (no month named), but the draft states 'டிசம்பர் 19ஆம் தேதி' (December 19) in reel_script and '19 டிசம
+06:29:21 RN-1289 HELD - no template reel either: the notice has no single clear time (none or several)
+06:29:21 RN-1289 NOT fixed (try 3 of 3 ): still held: held: fact-check problems - numbers not found in the article: 6
