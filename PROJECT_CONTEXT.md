@@ -86,34 +86,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-19 | `05323d7` | Reels: design rotation finds the power-cut test when the renderer runs alone (every reel had stayed A) |
-| 2026-12-19 | `9b77a93` | stories shared / Instagram pause |
-| 2026-12-19 | `bdbeee0` | goldrate posted |
-| 2026-12-19 | `d5da6c2` | stories shared / Instagram pause |
-| 2026-12-19 | `452be78` | stories shared / Instagram pause |
-| 2026-12-19 | `dc0d51a` | stories shared / Instagram pause |
-| 2026-12-19 | `9e07493` | autofix: corrected held news |
-| 2026-12-19 | `42f51ac` | facebook RN-1327 |
-| 2026-12-19 | `5c3d672` | posted RN-1327 |
-| 2026-12-19 | `d45a52c` | powercut: notices written |
-| 2026-12-19 | `b26db61` | stories shared / Instagram pause |
-| 2026-12-19 | `0b9ee38` | stories shared / Instagram pause |
-| 2026-12-19 | `2d80295` | stories shared / Instagram pause |
-| 2026-12-19 | `f100e47` | stories shared / Instagram pause |
-| 2026-12-19 | `50a890d` | Posting: watchdog file fetched with retries (GitHub SSL timeouts made runs red); direct upload waits 6/24/72 h after refusals in a row (Trichy ProcessingFailedError every 6 h); tests follow the banner switch and the new request form |
-| 2026-12-19 | `8e54765` | facebook RN-1328 |
-| 2026-12-19 | `430b8dd` | posted RN-1328 |
-| 2026-12-19 | `71f3123` | stories shared / Instagram pause |
-| 2026-12-19 | `949e775` | stories shared / Instagram pause |
-| 2026-12-19 | `9ae3fac` | powercut: notices written |
-| 2026-12-19 | `cf819d0` | autofix: corrected held news |
-| 2026-12-19 | `2aea521` | stories shared / Instagram pause |
-| 2026-12-19 | `c13d4cf` | stories shared / Instagram pause |
-| 2026-12-19 | `de16f1a` | stories shared / Instagram pause |
-| 2026-12-19 | `46ea005` | pick: written and posted |
-| 2026-12-19 | `a6bd0ff` | pick: picked news saved |
-| 2026-12-19 | `2bc7610` | stories shared / Instagram pause |
-| 2026-12-19 | `1be8658` | pick: picked news saved |
-| 2026-12-19 | `38f317b` | pick: list sent |
-| 2026-12-19 | `93885bb` | facebook RN-1326 |
+| 2026-12-19 | `822c600` | Reels: designs D (white header/footer bands) and E (red bands) join the loop - A, FULL, FULLG, D, E take turns; picture fits the window; captions wait for the headline; power cut stays A |
+| 2026-12-19 | `5a7d559` | stories shared / Instagram pause |
+| 2026-12-19 | `efd611a` | stories shared / Instagram pause |
+| 2026-12-19 | `7622dd4` | autofix: corrected held news |
+| 2026-12-19 | `8d56d36` | facebook RN-1334 |
+| 2026-12-19 | `1f8325b` | posted RN-1334 |
+| 2026-12-19 | `a1e78c4` | stories shared / Instagram pause |
+| 2026-12-19 | `9c3c6f4` | pick: written and posted |
+| 2026-12-19 | `098023b` | pick: picked news saved |
+| 2026-12-19 | `a3777da` | pick: picked news saved |
+| 2026-12-19 | `18249aa` | pick: list sent |
+| 2026-12-19 | `cc6f03f` | stories shared / Instagram pause |
+| 2026-12-19 | `d3ee6db` | stories shared / Instagram pause |
+| 2026-12-19 | `e1645c6` | stories shared / Instagram pause |
+| 2026-12-19 | `84ce833` | powercut: notices written |
+| 2026-12-19 | `2437e30` | stories shared / Instagram pause |
+| 2026-12-19 | `c7011f6` | stories shared / Instagram pause |
+| 2026-12-19 | `6cd55f1` | stories shared / Instagram pause |
+| 2026-12-19 | `8ff5076` | stories shared / Instagram pause |
+| 2026-12-19 | `46d2c8d` | stories shared / Instagram pause |
+| 2026-12-19 | `8e95e2a` | autofix: corrected held news |
+| 2026-12-19 | `a041d71` | stories shared / Instagram pause |
+| 2026-12-19 | `f8bec8b` | powercut: notices written |
+| 2026-12-19 | `486df13` | stories shared / Instagram pause |
+| 2026-12-19 | `a4f0cc4` | stories shared / Instagram pause |
+| 2026-12-19 | `3f0f6c8` | stories shared / Instagram pause |
+| 2026-12-19 | `4090486` | stories shared / Instagram pause |
+| 2026-12-19 | `3350475` | stories shared / Instagram pause |
+| 2026-12-19 | `d614a9b` | stories shared / Instagram pause |
+| 2026-12-19 | `350e3d9` | powercut: notices written |
 <!-- recent-changes:end -->
