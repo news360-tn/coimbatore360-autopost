@@ -1,28 +1,36 @@
-writing [N]: பேரூா் தமிழ்க் கல்லூரி சாா்பில் 
-மின்சிக்கன விழிப்புணா்வு பே
+writing [N]: முதியோா் 38 லட்சம் பேருக்கு 
+வருமான உச்ச வரம்பின்றி மருத்துவ
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: கோவை மாநகரில் ரூ. 8.77 கோடியில் வளா்ச்சிப் பணிகள்: அடிக்கல் 
+writing [N]: மாற்றுத்திறனாளி வீரர்களுக்காக கோவையில் பிரம்மாண்ட விளையாட்டு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+writing [N]: அதிகரிக்கும் விளம்பர போர்டுகள்: ஆட்சி மாறிய பிறகும் அட்டூழிய
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-writing [N]: ரூ.2.13 கோடி முதலீடு மோசடி
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 5 problems
+  caption talks about the article instead of the news (விவரம் இல்லை) - if the article has no real news, return an empty reel_script
+  caption needs 5 hashtags (Instagram max), has 6
+  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 25 ('மீறினால், 25 ஆயிரம் ரூபாய் அபராதம், 3 ஆண்டு சிறை தண்டனை அளிக')
+  known issue meta_article: caption talks about the article instead of the news ('விவரம் இல்லை') - rewrite so it does not happen again
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -35,130 +43,295 @@ too large for groq/qwen/qwen3.8-27b - skipped for 30 min
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+free models unavailable: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read t
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~25124 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~25124 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோவை' and the news itself, e.g. 'கோவை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'கோயம்புத்தூர்' opens it but the article never names it - open with the place the event HAPPENED, from the article body
+  event place wrong (இடம் தவறு) in reel_script: 'கோயம்புத்தூரில்' opens it but the article never names it - open with the place the event HAPPENED, from the article body
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  not grounded: place word 'கோயம்புத்தூர்' is not in the article
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 50 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3060 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3060 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~5333 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~5333 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 53 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 33 ('கோவை மாநகராட்சியின் மேற்கு மண்டலத்திற்கு உட்பட்ட 33-வது வார்')
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script and caption say the permitted advertisements were 350 and that the 3 companies got licences for 3 years; the article says the officials said 3 companies bought licences for 3 years and permission for 350 advertisements, so this is consistent, but the reel_script says the officials 'gave' licences which matches the article only loosely — not a clear error.
+  The reel_script states that the new government has the same situation continuing; the article attributes this as an allegation of interference by TVK figures and officials, but the draft's 'புதிய ஆட்சியிலும் இதே நிலை தொடர்வதாக' omits that the allegation concerns the new government's ministers and TVK figures bringing in people for permission, which is an important fact missing from the reel_script.
+  The reel_script omits the article's allegation that permission is given through TVK figures to people 'close to ministers' and that such advertisements are not removed even when placed without permission, an important detail of who did what.
+  The reel_script says the officials responded that the boards are removed on the day after the news, but the article states that banners are hastily torn down the day after the report and reappear at the same place after some days; this specific fact is missing from the reel_script.
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script and caption say the permitted advertisements were 350 and that the 3 companies got licences for 3 years; the article says the officials said 3 companies bought licences for 3 years and permission for 350 advertisements, so this is consistent, but the reel_script says the officials 'gave' licences which matches the article only loosely — not a clear error.
+  fact-check: The reel_script states that the new government has the same situation continuing; the article attributes this as an allegation of interference by TVK figures and officials, but the draft's 'புதிய ஆட்சியிலும் இதே நிலை தொடர்வதாக' omits that the allegation concerns the new government's ministers and TVK figures bringing in people for permission, which is an important fact missing from the reel_script.
+  fact-check: The reel_script omits the article's allegation that permission is given through TVK figures to people 'close to ministers' and that such advertisements are not removed even when placed without permission, an important detail of who did what.
+  fact-check: The reel_script says the officials responded that the boards are removed on the day after the news, but the article states that banners are hastily torn down the day after the report and reappear at the same place after some days; this specific fact is missing from the reel_script.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோவை' and the news itself, e.g. 'கோவை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+hl1 shortened at a natural break: 'கோவையில் முதியோருக்கு மருத்துவக் காப்பீடு' -> 'கோவையில் மருத்துவக் காப்பீடு'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3199 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3199 tokens, model takes 4096 - not sent
-viral: voice send line, caption - கோவையில் பங்கு வர்த்தக மோசடி: 60 வயது நபர் ரூ.2.13 கோடி இழப்பு
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3302 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3302 tokens, model takes 4096 - not sent
+viral: caption - கோவையில் 70 வயதுக்கு மேற்பட்ட 38 லட்சம் முதியோருக்கு மருத்துவக் காப்பீடு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'ஜீவா நகர்' and the news itself, e.g. 'ஜீவா நகர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (12s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  caption needs 5 hashtags (Instagram max), has 6
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3682 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3682 tokens, model takes 4096 - not sent
+viral: caption - கோவை ஜீவா நகரில் மாற்றுத்திறனாளி வீரர்களுக்கு விளையாட்டு வளாகம்: கூடுதல் ரூ.2 கோ
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21935 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21935 tokens, model takes 4096 - not sent
-ok gemini/gemini-3-flash-preview (13s)
-attempt 1 gemini/gemini-3-flash-preview: 5 problems
-  event place wrong (இடம் தவறு) in reel_script: 'கோயம்புத்தூர்' opens it but the article never names it - open with the place the event HAPPENED, from the article body
-  reel_script has 116 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script has numbers without their meaning (24, 55); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  caption needs 5 hashtags (Instagram max), has 6
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~4403 tokens, model takes 4096 - not sent
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~5252 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~5252 tokens, model takes 4096 - not sent
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says 'அதிகாரிகள் 3 நிறுவனங்கள் 3 ஆண்டுகளுக்கு உரிமம் பெற்றுள்ளதாக' which is fine, but the reel_script omits that the government/minister-linked complaint is about TVK persons, and the key claim 'அனுமதி இல்லாமல் வைத்த பலகைகளும் அகற்றப்படுவதில்லை' is stated; however, the slides_spec's last slide is truncated mid-sentence ('அதிகாரிகள் க்யூ ஆர் கோடு அல்லது'), which is ungrammatical and has no clear meaning
+  caption states 'முந்தைய ஆட்சியில் லஞ்சம் காரணமாக முறைகேடு நடந்ததாக' and the article's central accusation that the new TVK government officials are acting the same way is presented only vaguely, while the article's direct claim that the government in power (TVK) has begun the same interference is missing from the reel_script
+  caption says the 350 advertisements were given permission and 'எந்த 350 இடங்கள், என்ன அளவில்' which is a garbled mix of two facts (the list of 350 locations vs. the sizes) in one sentence
+  caption states that officials say the 'அனுமதி இல்லாத இடங்களைக் குறிப்பிட்டால் எடுப்பதாக' is attributed correctly, but the caption's note that the post 'Follow' line and hashtag footer are excluded is fine; no other issue
+  caption's English line 'Coimbatore advertisement boards increase, irregularities alleged | Coimbatore news' is an extra English line not supported as a claim but acceptable as a title translation
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script says 'அதிகாரிகள் 3 நிறுவனங்கள் 3 ஆண்டுகளுக்கு உரிமம் பெற்றுள்ளதாக' which is fine, but the reel_script omits that the government/minister-linked complaint is about TVK persons, and the key claim 'அனுமதி இல்லாமல் வைத்த பலகைகளும் அகற்றப்படுவதில்லை' is stated; however, the slides_spec's last slide is truncated mid-sentence ('அதிகாரிகள் க்யூ ஆர் கோடு அல்லது'), which is ungrammatical and has no clear meaning
+  fact-check: caption states 'முந்தைய ஆட்சியில் லஞ்சம் காரணமாக முறைகேடு நடந்ததாக' and the article's central accusation that the new TVK government officials are acting the same way is presented only vaguely, while the article's direct claim that the government in power (TVK) has begun the same interference is missing from the reel_script
+  fact-check: caption says the 350 advertisements were given permission and 'எந்த 350 இடங்கள், என்ன அளவில்' which is a garbled mix of two facts (the list of 350 locations vs. the sizes) in one sentence
+  fact-check: caption states that officials say the 'அனுமதி இல்லாத இடங்களைக் குறிப்பிட்டால் எடுப்பதாக' is attributed correctly, but the caption's note that the post 'Follow' line and hashtag footer are excluded is fine; no other issue
+  fact-check: caption's English line 'Coimbatore advertisement boards increase, irregularities alleged | Coimbatore news' is an extra English line not supported as a claim but acceptable as a title translation
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3877 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3877 tokens, model takes 4096 - not sent
+viral: caption - கோவையில் விளம்பர பலகைகள் அதிகரிப்பு: ஆட்சி மாறியும் விதிமீறல் தொடர்வதாக குற்றச்ச
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image is an AI-generated stock illustration featuring gibberish text on documents, not a real photograph of a news c
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Coimbatore: health insurance without inc' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 59 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Coimbatore: health insurance without inc'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261220-0436","first":"RN-1347"}
+posting job started at once
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+writing [N]: தொழில் வளர்ச்சி ஏற்பட மானியம் உடனடி விடுவிப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3684 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3684 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The reel_script and headline say the subsidy is for 'தொழில் தொடங்குவோர்' (those starting businesses) in Coimbatore, but the article says the subsidy is for growth of existing micro-entrepreneurs and does not restrict it to new businesses; the Coimbatore location is also a framing not stated as the subsidy's scope.
+  The reel_script states the 40% capital fund is given to women entrepreneurs, which the article supports, but the caption and slides attribute the 'உணவு பதப்படுத்தும் குறு நிறுவனங்களுக்கும் திட்டம்' link to the women-entrepreneur slide, mixing the food-processing scheme with the women's capital fund into one fact.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The reel_script and headline say the subsidy is for 'தொழில் தொடங்குவோர்' (those starting businesses) in Coimbatore, but the article says the subsidy is for growth of existing micro-entrepreneurs and does not restrict it to new businesses; the Coimbatore location is also a framing not stated as the subsidy's scope.
+  fact-check: The reel_script states the 40% capital fund is given to women entrepreneurs, which the article supports, but the caption and slides attribute the 'உணவு பதப்படுத்தும் குறு நிறுவனங்களுக்கும் திட்டம்' link to the women-entrepreneur slide, mixing the food-processing scheme with the women's capital fund into one fact.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3777 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3777 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script and slides say the 70,000 beneficiaries and ₹90 crore subsidy are under the PM's employment generation scheme, but the article attributes the subsidy figure to that scheme only in a general sense while the food processing scheme is the one the exhibition covered; the draft mixes these two schemes into one sentence.
+  The reel_script omits the coastal-area entrepreneurs' tourist-handling training, an important programme mentioned in the article (the caption includes it, but the reel does not).
+  The reel_script says the subsidy is released 'உடனடியாக' for development in Coimbatore, and the headline frames the subsidy as applying to Coimbatore's industrial growth, whereas the article's quick-release statement concerns food processing machinery subsidies specifically; the broader framing is not supported.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script and slides say the 70,000 beneficiaries and ₹90 crore subsidy are under the PM's employment generation scheme, but the article attributes the subsidy figure to that scheme only in a general sense while the food processing scheme is the one the exhibition covered; the draft mixes these two schemes into one sentence.
+  fact-check: The reel_script omits the coastal-area entrepreneurs' tourist-handling training, an important programme mentioned in the article (the caption includes it, but the reel does not).
+  fact-check: The reel_script says the subsidy is released 'உடனடியாக' for development in Coimbatore, and the headline frames the subsidy as applying to Coimbatore's industrial growth, whereas the article's quick-release statement concerns food processing machinery subsidies specifically; the broader framing is not supported.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
   hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~23112 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~23112 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  slide 3 line 1 longer than 60 characters
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('8.77 கோடி மதிப்பிலான வளா்ச்சிப் பணிகளை அமைச்சா்கள் வே.சம்பத்'); 24, ('8.77 கோடி மதிப்பிலான வளா்ச்சிப் பணிகளை அமைச்சா்கள் வே.சம்பத்'); 55 ('8.77 கோடி மதிப்பிலான வளா்ச்சிப் பணிகளை அமைச்சா்கள் வே.சம்பத்'); 56 ('8.77 கோடி மதிப்பிலான வளா்ச்சிப் பணிகளை அமைச்சா்கள் வே.சம்பத்'); 51 ('லே-அவுட் ஆகிய இடங்களில் ரூ.1.94 கோடி மதிப்பில் தாா் சாலை மேற')
-images made: 2 for 'Coimbatore: 60-year-old man loses Rs 2.1'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261220-0316","first":"RN-1344"}
-posting job started at once
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  slide 3 line 1 longer than 60 characters
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  Reel script says the works are being carried out in all four zones (நான்கு மண்டலங்களில்) and the slide lists 'கிழக்கு, மத்திய, வடக்கு, தெற்கு மண்டலங்கள்' as the areas; the article says the ward-level works are in east, central, north and south zones, which is acceptable, but the reel script's claim that road works happen in 'Coimbatore municipal area' is fine — however the reel script states 'மழைநீர் வடிகால் பணியும் நடைபெறுகிறது' as part of the total without clarifying it is a Ward 51 item, mixing it with the Rs 8.77 crore road total framing.
-  Reel script mixes two facts: it says Rs 1.94 crore resurfacing covers 'தண்ணீர்பந்தல், திருச்சி சாலை பகுதிகள்' but the article lists these as wards 24, 55 and 56 with a separate road from Thiruchi Road to NJNJ colony and other roads; the reel omits the area of Nanjappa Chettiar street and Arumuga Gounder street, which is incomplete rather than wrong.
-  Reel script omits the important fact that the Rs 1.98 crore road works cover Balkers Colony and Ammanagar (named areas in the article) and that the 14.80 lakh drain work is part of the 8.77 crore total, which the reel script implies but does not state clearly.
-  Slide 'யார் தொடங்கினர்?' says the Thiruchi road / southern zone works were started by minister க.விக்னேஷ் as part of the same event, while the article says the Rs 2.40 crore southern zone works were started by him separately on the same Saturday; the slide and reel present the 8.77 crore total and the 2.40 crore works as one launch, mixing two separate amounts.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: Reel script says the works are being carried out in all four zones (நான்கு மண்டலங்களில்) and the slide lists 'கிழக்கு, மத்திய, வடக்கு, தெற்கு மண்டலங்கள்' as the areas; the article says the ward-level works are in east, central, north and south zones, which is acceptable, but the reel script's claim that road works happen in 'Coimbatore municipal area' is fine — however the reel script states 'மழைநீர் வடிகால் பணியும் நடைபெறுகிறது' as part of the total without clarifying it is a Ward 51 item, mixing it with the Rs 8.77 crore road total framing.
-  fact-check: Reel script mixes two facts: it says Rs 1.94 crore resurfacing covers 'தண்ணீர்பந்தல், திருச்சி சாலை பகுதிகள்' but the article lists these as wards 24, 55 and 56 with a separate road from Thiruchi Road to NJNJ colony and other roads; the reel omits the area of Nanjappa Chettiar street and Arumuga Gounder street, which is incomplete rather than wrong.
-  fact-check: Reel script omits the important fact that the Rs 1.98 crore road works cover Balkers Colony and Ammanagar (named areas in the article) and that the 14.80 lakh drain work is part of the 8.77 crore total, which the reel script implies but does not state clearly.
-  fact-check: Slide 'யார் தொடங்கினர்?' says the Thiruchi road / southern zone works were started by minister க.விக்னேஷ் as part of the same event, while the article says the Rs 2.40 crore southern zone works were started by him separately on the same Saturday; the slide and reel present the 8.77 crore total and the 2.40 crore works as one launch, mixing two separate amounts.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3175 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3175 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The draft gives the date as டிசம்பர் 19ஆம் தேதி (December 19), but the article only says the rally was held on வெள்ளிக்கிழமை (Friday) and gives no calendar date.
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The draft gives the date as டிசம்பர் 19ஆம் தேதி (December 19), but the article only says the rally was held on வெள்ளிக்கிழமை (Friday) and gives no calendar date.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - பேரூரில் மின் சிக்கன விழிப்புணர்வுப் பேரணி
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3439 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3439 tokens, model takes 4096 - not sent
+viral: voice send line, caption - கோவையில் உணவு பதப்படுத்தும் தொழில்களுக்கு மானியம் உடனடி விடுவிப்பு: அமைச்சர் மதன
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m5enxj94ehaa5
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m5enxj94ehaa5
+switching away from groq/allam-2-7b for 10 min
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  slide 2 line 1 longer than 60 characters
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Advertisement boards multiply in Coimbat'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261220-0438","first":"RN-1348"}
+imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+carousel news: one wide picture made for 'Coimbatore Jeeva Nagar disabled sports c'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261220-0438","first":"RN-1349"}
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+writing [N]: பாசனத்துக்கு நீர் கேட்டு 10 மணி நேர போராட்டம்: சமரசம் செய்த 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3614 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3614 tokens, model takes 4096 - not sent
-viral: caption - கோவை மாநகரில் ரூ.8.77 கோடியில் வளர்ச்சிப் பணிகள் தொடக்கம்
+free models unavailable: no free model answered: None
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 110 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 8 ('நேற்று முன்தினம் மதியம், 2:30 மணிக்கு போராட்டம் துவங்கிய நில')
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Subsidies for food processing units rele'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261220-0438","first":"RN-1350"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'பொள்ளாச்சியில் 10 மணி நேரம் விவசாயிகள் போராட்டம்' -> 'பொள்ளாச்சியில் 10 மணி நேரம் போராட்டம்'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+viral: caption - பொள்ளாச்சியில் பாசன நீர் கேட்டு 10 மணி நேரம் விவசாயிகள் போராட்டம்: அதிகாரிகள் சம
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' fo
-Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 58 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Development works worth Rs 8.77 crore be'
-ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261220-0317","first":"RN-1345"}
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-carousel news: one wide picture made for 'Perur awareness rally on power saving he'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261220-0317","first":"RN-1346"}
+images made: 2 for 'Pollachi farmers end 10-hour protest for'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261220-0439","first":"RN-1351"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/rs-213-crore-investment-fraud/4408082
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/19/development-works-worth-rs-877-crore-in-coimbatore-city-ministers-lay-foundation-stone-and-inaugurate-projects
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/19/பேரூா்-தமிழ்க்-கல்லூரி-சாா்பில்-மின்சிக்கன-விழிப்புணா்வு-பேரணி
-candidate filter: collected=3
-to write: 3 Coimbatore district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Coimbatore; time left 79 min
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/10-hour-protest-demanding-water-for-irrigation-officials-compromise/4408313
+manual link added: https://www.dinamalar.com/news/business-general-news/immediate-release-of-subsidy-for-industrial-development/4408378
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/19/health-insurance-for-38-million-elderly-individuals-with-no-income-ceiling-minister-kg-arunraj
+manual link added: https://tamil.abplive.com/news/coimbatore/coimbatore-paralympic-sports-complex-gets-proposed-additional-2-crore-tnn-282290
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/rising-billboards-atrocity-even-after-regime-change/4408270
+candidate filter: collected=5
+to write: 5 Coimbatore district candidates (max 5 stories)
+round: top 5 of 5 candidates
+candidates waiting: 5 Coimbatore; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/rising-billbo
+try (N) manual=True: https://tamil.abplive.com/news/coimbatore/coimbatore-paralym
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-carousel news (low-interest): wide picture for 'Perur awareness rally on power saving he'
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Coimbatore district stories (target 3), reels only
+try (N) manual=True: https://www.dinamalar.com/news/business-general-news/immedia
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
+carousel news (low-interest): wide picture for 'Coimbatore Jeeva Nagar disabled sports c'
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 5})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/10-hour-prote
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 7})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 9})
+candidate loop ended: left 0, tried={'N': 5}, done={'N': 5}, time left 74 min
+filed: 5 Coimbatore district stories (target 5), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+All News sheet: {"ok":true,"added":5,"updated":0} 
+stories: 5
