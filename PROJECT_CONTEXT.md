@@ -86,6 +86,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `390c96d` | Reels D/E: thick frame flush with the edge, red page name, gap under the band, long hooks fit; designs take turns within a run |
+| 2026-12-19 | `889b2dc` | stories shared / Instagram pause |
+| 2026-12-19 | `08ac835` | stories shared / Instagram pause |
+| 2026-12-19 | `d22569f` | powercut: notices written |
+| 2026-12-19 | `c36c8c0` | stories shared / Instagram pause |
+| 2026-12-19 | `62366af` | facebook RN-1322 |
+| 2026-12-19 | `82a980c` | posted RN-1322 |
 | 2026-12-19 | `5910aa6` | Reels: remove the round news reader from every reel (owner 19 Dec: leave reels as before) |
 | 2026-12-19 | `9201956` | stories shared / Instagram pause |
 | 2026-12-19 | `5f8f6b4` | autofix: corrected held news |
@@ -109,11 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `57b05e8` | pick: picked news saved |
 | 2026-12-19 | `f003928` | stories shared / Instagram pause |
 | 2026-12-19 | `e532d0e` | stories shared / Instagram pause |
-| 2026-12-19 | `fd59d5b` | pick: picked news saved |
-| 2026-12-19 | `a6f1020` | pick: list sent |
-| 2026-12-19 | `fd7bb53` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-19 | `0afc019` | stories shared / Instagram pause |
-| 2026-12-19 | `dfcf3f4` | stories shared / Instagram pause |
-| 2026-12-19 | `5507fec` | powercut: notices written |
-| 2026-12-19 | `3ebe4a9` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
