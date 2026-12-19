@@ -86,6 +86,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `21a5bff` | Reels: 6th design Photo Card (PC) - picture in a tilted white card on red, no text over the picture, yellow headline, text shadow |
+| 2026-12-19 | `e6c82c7` | stories shared / Instagram pause |
+| 2026-12-19 | `827c954` | facebook RN-1339 |
+| 2026-12-19 | `bbf3222` | posted RN-1339 |
+| 2026-12-19 | `ae2df4e` | stories shared / Instagram pause |
+| 2026-12-19 | `b3a25b2` | powercut: notices written |
 | 2026-12-19 | `075ec1e` | Reels: put the page name back on the top left (owner: only the 360 in the name was the question) |
 | 2026-12-19 | `c28caf0` | stories shared / Instagram pause |
 | 2026-12-19 | `f7e6cc0` | stories shared / Instagram pause |
@@ -110,10 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `4fac225` | Reels: remove the page footer picture strip - the top-right logo is the only page mark |
 | 2026-12-19 | `0111b98` | stories shared / Instagram pause |
 | 2026-12-19 | `dee5f00` | stories shared / Instagram pause |
-| 2026-12-19 | `f194f3c` | Reels FULL/FULLG: a long headline stays in its box, captions wait for it, kept in the safe area |
-| 2026-12-19 | `ef15102` | stories shared / Instagram pause |
-| 2026-12-19 | `390c96d` | Reels D/E: thick frame flush with the edge, red page name, gap under the band, long hooks fit; designs take turns within a run |
-| 2026-12-19 | `889b2dc` | stories shared / Instagram pause |
-| 2026-12-19 | `08ac835` | stories shared / Instagram pause |
-| 2026-12-19 | `d22569f` | powercut: notices written |
 <!-- recent-changes:end -->
