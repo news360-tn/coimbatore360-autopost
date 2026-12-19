@@ -86,6 +86,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `4fac225` | Reels: remove the page footer picture strip - the top-right logo is the only page mark |
+| 2026-12-19 | `0111b98` | stories shared / Instagram pause |
+| 2026-12-19 | `dee5f00` | stories shared / Instagram pause |
 | 2026-12-19 | `f194f3c` | Reels FULL/FULLG: a long headline stays in its box, captions wait for it, kept in the safe area |
 | 2026-12-19 | `ef15102` | stories shared / Instagram pause |
 | 2026-12-19 | `390c96d` | Reels D/E: thick frame flush with the edge, red page name, gap under the band, long hooks fit; designs take turns within a run |
@@ -113,7 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `6283733` | stories shared / Instagram pause |
 | 2026-12-19 | `90d265a` | stories shared / Instagram pause |
 | 2026-12-19 | `5c36f4c` | stories shared / Instagram pause |
-| 2026-12-19 | `81706b9` | stories shared / Instagram pause |
-| 2026-12-19 | `36c6ae7` | pick: written and posted |
-| 2026-12-19 | `57b05e8` | pick: picked news saved |
 <!-- recent-changes:end -->
