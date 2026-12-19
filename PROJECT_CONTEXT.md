@@ -86,6 +86,24 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `075ec1e` | Reels: put the page name back on the top left (owner: only the 360 in the name was the question) |
+| 2026-12-19 | `c28caf0` | stories shared / Instagram pause |
+| 2026-12-19 | `f7e6cc0` | stories shared / Instagram pause |
+| 2026-12-19 | `301fbb2` | autofix: corrected held news |
+| 2026-12-19 | `3e56a06` | stories shared / Instagram pause |
+| 2026-12-19 | `9f8dbf4` | stories shared / Instagram pause |
+| 2026-12-19 | `401befb` | facebook RN-1338 |
+| 2026-12-19 | `93420c8` | posted RN-1338 |
+| 2026-12-19 | `1e7aa85` | powercut: notices written |
+| 2026-12-19 | `b101bdb` | stories shared / Instagram pause |
+| 2026-12-19 | `0a49556` | stories shared / Instagram pause |
+| 2026-12-19 | `f0cf5f4` | stories shared / Instagram pause |
+| 2026-12-19 | `2375526` | stories shared / Instagram pause |
+| 2026-12-19 | `c5659db` | stories shared / Instagram pause |
+| 2026-12-19 | `5533791` | powercut: notices written |
+| 2026-12-19 | `57c7d6f` | stories shared / Instagram pause |
+| 2026-12-19 | `36dcb30` | stories shared / Instagram pause |
+| 2026-12-19 | `c3ff1a1` | autofix: corrected held news |
 | 2026-12-19 | `258980f` | facebook RN-1336 |
 | 2026-12-19 | `e5932e9` | posted RN-1336 |
 | 2026-12-19 | `a4ac365` | Reels: the place of the news leads the top left; the page name stays in the top-right logo only |
@@ -98,22 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `889b2dc` | stories shared / Instagram pause |
 | 2026-12-19 | `08ac835` | stories shared / Instagram pause |
 | 2026-12-19 | `d22569f` | powercut: notices written |
-| 2026-12-19 | `c36c8c0` | stories shared / Instagram pause |
-| 2026-12-19 | `62366af` | facebook RN-1322 |
-| 2026-12-19 | `82a980c` | posted RN-1322 |
-| 2026-12-19 | `5910aa6` | Reels: remove the round news reader from every reel (owner 19 Dec: leave reels as before) |
-| 2026-12-19 | `9201956` | stories shared / Instagram pause |
-| 2026-12-19 | `5f8f6b4` | autofix: corrected held news |
-| 2026-12-19 | `ba91118` | stories shared / Instagram pause |
-| 2026-12-19 | `dd31fd7` | stories shared / Instagram pause |
-| 2026-12-19 | `87ec3b1` | stories shared / Instagram pause |
-| 2026-12-19 | `96f942d` | powercut: notices written |
-| 2026-12-19 | `7a7a22b` | stories shared / Instagram pause |
-| 2026-12-19 | `845e1bf` | stories shared / Instagram pause |
-| 2026-12-19 | `88ccd45` | facebook RN-1337 |
-| 2026-12-19 | `3162221` | posted RN-1337 |
-| 2026-12-19 | `1bc4366` | stories shared / Instagram pause |
-| 2026-12-19 | `12ff101` | stories shared / Instagram pause |
-| 2026-12-19 | `9b8fba5` | powercut: notices written |
-| 2026-12-19 | `4b64c4f` | autofix: corrected held news |
 <!-- recent-changes:end -->
