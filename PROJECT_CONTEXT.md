@@ -86,6 +86,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `4ec9449` | Photo Card review: a long headline stays under the card (no !important top), takes 2 lines instead of a tiny zoom |
+| 2026-12-19 | `b03844b` | stories shared / Instagram pause |
+| 2026-12-19 | `d8d87a9` | stories shared / Instagram pause |
 | 2026-12-19 | `9c16315` | Photo Card: taller card with a wider white strip and a bigger photo, headline/captions lower; style lookup safe on pages without reel_style() |
 | 2026-12-19 | `7f05ed5` | stories shared / Instagram pause |
 | 2026-12-19 | `7d09dd3` | powercut: notices written |
@@ -113,7 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `2375526` | stories shared / Instagram pause |
 | 2026-12-19 | `c5659db` | stories shared / Instagram pause |
 | 2026-12-19 | `5533791` | powercut: notices written |
-| 2026-12-19 | `57c7d6f` | stories shared / Instagram pause |
-| 2026-12-19 | `36dcb30` | stories shared / Instagram pause |
-| 2026-12-19 | `c3ff1a1` | autofix: corrected held news |
 <!-- recent-changes:end -->
