@@ -1,16 +1,207 @@
+writing [N]: “பாசிசத்தின் முகமாக திமுக தலைமை மாறிவிட்டது” - துரை வைகோ எம்
+writing [N]: கோவை | சிக்கிய ரூ.20 லட்சம் மதிப்பிலான உயர் ரக போதைப்பொருள்.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~23637 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~23637 tokens, model takes 4096 - not sent
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+writing [N]: பியானோ இசையில் பாரதியின் பாடல்கள்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 19,80,000 ('ராமநாதபுரத்தைச் சேர்ந்த 21 வயது நபர் கைது செய்யப்பட்டு நீதிம'); 20 ('கோவை | சிக்கிய ரூ.20 லட்சம் மதிப்பிலான உயர் ரக போதைப்பொருள்.')
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 63 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  day word wrong: the draft says நாளை, written from the paper of 19 Dec - that tomorrow is today or over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('கோவை | சிக்கிய ரூ.20 லட்சம் மதிப்பிலான உயர் ரக போதைப்பொருள்.')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 56 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  day word wrong: the draft says நாளை, written from the paper of 19 Dec - that tomorrow is today or over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'கோயம்புத்தூர்' opens it but the article never names it - open with the place the event HAPPENED, from the article body
+  event place wrong (இடம் தவறு) in reel_script: 'கோயம்புத்தூரில்' opens it but the article never names it - open with the place the event HAPPENED, from the article body
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 1 line 2 longer than 60 characters
+  not grounded: place word 'கோயம்புத்தூர்' is not in the article
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 56 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2702 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2702 tokens, model takes 4096 - not sent
+viral: caption - கோவையில் பாரதி பிறந்தநாள் விழா: பியானோ இசையில் பாரதியின் பாடல்கள்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 52 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script leaves out the headline's key number(s) 8 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('கோவை | சிக்கிய ரூ.20 லட்சம் மதிப்பிலான உயர் ரக போதைப்பொருள்.')
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2677 tokens, model takes 4096 - not sent
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - கோவை கீரணத்தம் அருகே ரூ.19.8 லட்சம் போதைப்பொருள் பறிமுதல்: இளைஞர் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~4953 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~4953 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+imagegen (wide): cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+ok anthropic/claude-haiku-5-5
+imagegen (wide): pollinations 402
+imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The reel_script says the dispute began with Thurai Vaiko's statements about the Tamilaga Vettri Kazhagam government's law and order, but the article says the 'narrative set' is about law and order, which is consistent; however the reel_script states 'தங்கள் கட்சி பதவிக்காக செயல்படவில்லை' is only in slides_spec, not the article's actual wording, and it is a paraphrase that adds 'தங்கள் கட்சி' (their party) which the article does not say; the article says he is not interested in ministerial posts personally
+  The reel_script omits the key claim that the 'narrative set' accusation concerns the TVK government while the article attributes it to the DMK leadership being the face of fascism, and the reel_script's sentence 'திமுக ஆட்சியில் ஒரு லட்சம் கோடி ரூபாய் அளவுக்கு தவறுகள் நடந்ததாகவும்' is the article's claim, but the article also says corruption from 'பிளீச்சிங் பவுடர் முதல் சுடுகாடு வரை' and that the DMK made a deal with BJP to escape corruption cases, which is an important accusation missing from the reel_script
+  The reel_script's line 'ஒரு எம்.எல்.ஏ.க்கு ரூ.40 கோடி வரை பேரம் பேசுவதாக தான் கேள்விப்பட்டதாகவும்' merges the claim with an incomplete sentence; the article says 'ஒரு எம்.எல்.ஏ.க்கு ரூ.40 கோடி வரை பேரம் பேசுவதாக கேள்விப்பட்டுள்ளேன்' which is accurate, but the slides_spec line 'ஊழல் குறித்தும் குற்றம் சாட்டினார்' is vague and the 'ஸ்டாலின்' reference in slides_spec omits that Stalin is the former chief minister, which is fine
+  The reel_script states the MP 'மனு அளித்தார்' about road development on 19 December, but the article date is 'இன்று (டிச.19)' so this matches; however the reel_script says 'தவெக ஆட்சியில் சட்டம் ஒழுங்கு சீர்கெட்டதாக பிரச்சாரம் நடப்பதாகக் கூறினார்' while the article says the TVK government's law and order is being said to be deteriorated through a 'narrative set' by others, which is consistent in meaning but the reel_script wording 'பிரச்சாரம் நடப்பதாக' is a loose paraphrase
+  The caption's line 'தவெக ஆட்சியில் சட்டம் ஒழுங்கு சீர்கெட்டதாக பிரச்சாரம் செய்யப்படுவதாகக் கூறினார்' is a passive paraphrase that changes who is spreading the narrative (the article blames unnamed people doing the narrative set), and the caption also omits the key point that the DMK made a deal with BJP to escape corruption cases
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The reel_script says the dispute began with Thurai Vaiko's statements about the Tamilaga Vettri Kazhagam government's law and order, but the article says the 'narrative set' is about law and order, which is consistent; however the reel_script states 'தங்கள் கட்சி பதவிக்காக செயல்படவில்லை' is only in slides_spec, not the article's actual wording, and it is a paraphrase that adds 'தங்கள் கட்சி' (their party) which the article does not say; the article says he is not interested in ministerial posts personally
+  fact-check: The reel_script omits the key claim that the 'narrative set' accusation concerns the TVK government while the article attributes it to the DMK leadership being the face of fascism, and the reel_script's sentence 'திமுக ஆட்சியில் ஒரு லட்சம் கோடி ரூபாய் அளவுக்கு தவறுகள் நடந்ததாகவும்' is the article's claim, but the article also says corruption from 'பிளீச்சிங் பவுடர் முதல் சுடுகாடு வரை' and that the DMK made a deal with BJP to escape corruption cases, which is an important accusation missing from the reel_script
+  fact-check: The reel_script's line 'ஒரு எம்.எல்.ஏ.க்கு ரூ.40 கோடி வரை பேரம் பேசுவதாக தான் கேள்விப்பட்டதாகவும்' merges the claim with an incomplete sentence; the article says 'ஒரு எம்.எல்.ஏ.க்கு ரூ.40 கோடி வரை பேரம் பேசுவதாக கேள்விப்பட்டுள்ளேன்' which is accurate, but the slides_spec line 'ஊழல் குறித்தும் குற்றம் சாட்டினார்' is vague and the 'ஸ்டாலின்' reference in slides_spec omits that Stalin is the former chief minister, which is fine
+  fact-check: The reel_script states the MP 'மனு அளித்தார்' about road development on 19 December, but the article date is 'இன்று (டிச.19)' so this matches; however the reel_script says 'தவெக ஆட்சியில் சட்டம் ஒழுங்கு சீர்கெட்டதாக பிரச்சாரம் நடப்பதாகக் கூறினார்' while the article says the TVK government's law and order is being said to be deteriorated through a 'narrative set' by others, which is consistent in meaning but the reel_script wording 'பிரச்சாரம் நடப்பதாக' is a loose paraphrase
+  fact-check: The caption's line 'தவெக ஆட்சியில் சட்டம் ஒழுங்கு சீர்கெட்டதாக பிரச்சாரம் செய்யப்படுவதாகக் கூறினார்' is a passive paraphrase that changes who is spreading the narrative (the article blames unnamed people doing the narrative set), and the caption also omits the key point that the DMK made a deal with BJP to escape corruption cases
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - கோவையில் துரை வைகோ: தவெக ஆட்சியில் சட்டம் ஒழுங்கு குறித்த குற்றச்சாட்டு பொய்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~4185 tokens, model takes 4096 - not sent
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+carousel news: one wide picture made for 'Bharathi birthday event in Coimbatore: B'
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261220-0037","first":"RN-1341"}
+posting job started at once
+ok anthropic/claude-haiku-5-5
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Methamphetamine worth Rs 19.8 lakh seize'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261220-0037","first":"RN-1342"}
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Coimbatore: Durai Vaiko MP says the clai'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261220-0038","first":"RN-1343"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.puthiyathalaimurai.com/tamilnadu/21-year-old-man-arrested-in-coimbatore-for-drug-trafficking
+manual link added: https://www.hindutamil.in/news/tamilnadu/durai-vaiko-mp-says-dmk-leadership-become-face-of-fascism
 manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/bharathi-s-songs-on-piano/4407859
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/new-scheme-to-improve-education-quality-of-students-aiims-rae-bareli-chairman-dr-ramani/4407623
-candidate filter: collected=2
-to write: 2 Coimbatore district candidates (max 2 stories)
-round: top 2 of 2 candidates
-daily cap: 25 stories already written today (cap 25) - only main / important news is written now
-archive round: priority scan only (urgent local news, if any)
-candidates waiting: 0 Coimbatore; time left 79 min
-candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min
-filed: 0 Coimbatore district stories (target 2), reels only
+candidate filter: collected=3
+to write: 3 Coimbatore district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Coimbatore; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/durai-vaiko-mp-says
+try (N) manual=True: https://www.puthiyathalaimurai.com/tamilnadu/21-year-old-man
+carousel news (low-interest): wide picture for 'Bharathi birthday event in Coimbatore: B'
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 1})
+posting job started at once
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 5})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
+filed: 3 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":1} 
-stories: 0
+All News sheet: {"ok":true,"added":1,"updated":2} 
+stories: 3
