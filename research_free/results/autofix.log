@@ -1,1 +1,86 @@
-06:42:21 0 held news to fix: []
+07:28:41 2 held news to fix: ['RN-1327', 'RN-1328']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3041 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3041 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says the pole is in the Akkamalai worker colony area and that the 50-year figure applies to the pole; article says the 50 years refers to the electricity pole installed by the power board, which matches, but reel_script also says 'நகராட்சி சார்பில் தெருவிளக்குகள் அமைக்கப்பட்டுள்ளன' mixed into the same sentence as the power-board pole demand, mixing two different facts (municipal street lights vs. the power board's pole) in one sentence
+  reel_script states 'மின்வாரியத்தின் கம்பம்' right after the municipal street light sentence, conflating the municipal street-light pole (which is the damaged one per the article) with the power-board pole, creating an inaccurate attribution
+  slides_spec line 'மின்வாரியம் கம்பத்தை மாற்ற வேண்டும் என தொழிலாளர்கள்' is an incomplete, ungrammatical sentence with no clear meaning
+  slides_spec title 'தொழிலாளர்களின்' is an incomplete heading with no clear meaning
+  caption states the municipal-installed street-light pole's base is damaged and then attributes the 50-year-old pole to the power board, which is consistent with the article, but the reel_script and slides_spec do not clearly separate the municipal street lights from the damaged power-board pole, so the cause/subject of the damage is blurred
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script says the pole is in the Akkamalai worker colony area and that the 50-year figure applies to the pole; article says the 50 years refers to the electricity pole installed by the power board, which matches, but reel_script also says 'நகராட்சி சார்பில் தெருவிளக்குகள் அமைக்கப்பட்டுள்ளன' mixed into the same sentence as the power-board pole demand, mixing two different facts (municipal street lights vs. the power board's pole) in one sentence
+  fact-check: reel_script states 'மின்வாரியத்தின் கம்பம்' right after the municipal street light sentence, conflating the municipal street-light pole (which is the damaged one per the article) with the power-board pole, creating an inaccurate attribution
+  fact-check: slides_spec line 'மின்வாரியம் கம்பத்தை மாற்ற வேண்டும் என தொழிலாளர்கள்' is an incomplete, ungrammatical sentence with no clear meaning
+  fact-check: slides_spec title 'தொழிலாளர்களின்' is an incomplete heading with no clear meaning
+  fact-check: caption states the municipal-installed street-light pole's base is damaged and then attributes the 50-year-old pole to the power board, which is consistent with the article, but the reel_script and slides_spec do not clearly separate the municipal street lights from the damaged power-board pole, so the cause/subject of the damage is blurred
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+hl1 shortened at a natural break: 'வால்பாறை அக்காமலையில் ஆபத்தான மின் கம்பம்' -> 'வால்பாறை அக்காமலையில் மின் கம்பம்'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2795 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2795 tokens, model takes 4096 - not sent
+07:29:12 RN-1327 FIXED - posts with the corrected text: வால்பாறை அக்காமலையில் ஆபத்தான மின் கம்பம்: உடனடியாக மாற்ற தொழிலாளர்கள் கோரிக்கை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3156 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3156 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The caption's 'Anur dengue awareness mass cleaning | Coimbatore news' is an English line not present in the article and not part of the allowed footer (hashtags/Follow/📍 line); it is an extra element, though it is a generic keyword line rather than a factual claim.
+  The caption states the event was held on 'டிசம்பர் 18' and the reel says 'இன்று டிசம்பர் 18ஆம் தேதி' - the article says 'இன்று (டிச.,18)', consistent, so no issue here.
+  The caption line '🗓️ நாள்: டிசம்பர் 18' is consistent with the article; however the caption's 'மக்கள் கவனத்திற்கு' line adds advice ('நீண்ட நாட்கள் தண்ணீர் தேங்காமல் பார்த்துக்கொள்ளுங்கள்') phrased as an added instruction, which is a paraphrase of the speaker's quote and acceptable.
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The caption's 'Anur dengue awareness mass cleaning | Coimbatore news' is an English line not present in the article and not part of the allowed footer (hashtags/Follow/📍 line); it is an extra element, though it is a generic keyword line rather than a factual claim.
+  fact-check: The caption states the event was held on 'டிசம்பர் 18' and the reel says 'இன்று டிசம்பர் 18ஆம் தேதி' - the article says 'இன்று (டிச.,18)', consistent, so no issue here.
+  fact-check: The caption line '🗓️ நாள்: டிசம்பர் 18' is consistent with the article; however the caption's 'மக்கள் கவனத்திற்கு' line adds advice ('நீண்ட நாட்கள் தண்ணீர் தேங்காமல் பார்த்துக்கொள்ளுங்கள்') phrased as an added instruction, which is a paraphrase of the speaker's quote and acceptable.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  slide 1 line 1 longer than 60 characters
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3086 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3086 tokens, model takes 4096 - not sent
+viral: voice send line, caption - அன்னூரில் தண்ணீர் தேங்கினால் டெங்கு உருவாகும்: மாஸ் கிளீனிங் நிகழ்ச்சி
+07:29:44 RN-1328 FIXED - posts with the corrected text: அன்னூரில் தண்ணீர் தேங்கினால் டெங்கு உருவாகும்: மாஸ் கிளீனிங் நிகழ்ச்சி
