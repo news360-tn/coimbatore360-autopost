@@ -86,6 +86,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `8dbf821` | Reels: one thing on screen at a time, design by news type, TV-news sounds and music on every reel |
+| 2026-12-19 | `c600173` | stories shared / Instagram pause |
+| 2026-12-19 | `b318cb2` | stories shared / Instagram pause |
+| 2026-12-19 | `8ebea0b` | stories shared / Instagram pause |
+| 2026-12-19 | `ebb04a8` | stories shared / Instagram pause |
+| 2026-12-19 | `60ac678` | stories shared / Instagram pause |
+| 2026-12-19 | `b4c9469` | stories shared / Instagram pause |
+| 2026-12-19 | `0421542` | stories shared / Instagram pause |
+| 2026-12-19 | `fe0f26a` | stories shared / Instagram pause |
 | 2026-12-19 | `3667b98` | Very long text: a long category keeps its first whole words, A's long headline zooms before the captions, a long Photo Card fact gets a smaller font |
 | 2026-12-19 | `35c0052` | powercut: notices written |
 | 2026-12-19 | `cd30556` | stories shared / Instagram pause |
@@ -107,13 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `d1d8dcd` | stories shared / Instagram pause |
 | 2026-12-19 | `89e9b83` | stories shared / Instagram pause |
 | 2026-12-19 | `ac2d273` | Design audit: Tamil vowel signs no longer count as a cut line (strip text kept its size); a zoomed long headline keeps its margins |
-| 2026-12-19 | `b478556` | stories shared / Instagram pause |
-| 2026-12-19 | `ee8739c` | Design audit: Instagram safe margins, no cut lines, label by kind of news, short place line, headline effects, Studio design live, designs A-G with on/off |
-| 2026-12-19 | `9899ea9` | stories shared / Instagram pause |
-| 2026-12-19 | `1143c02` | autofix: corrected held news |
-| 2026-12-19 | `5689184` | stories shared / Instagram pause |
-| 2026-12-19 | `307c4a5` | stories shared / Instagram pause |
-| 2026-12-19 | `abe36a6` | powercut: notices written |
-| 2026-12-19 | `ffa51ca` | stories shared / Instagram pause |
-| 2026-12-19 | `8877f7e` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
