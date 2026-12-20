@@ -35,7 +35,7 @@ class CommonPostingDay(unittest.TestCase):
         self.assertTrue(live["prime_time"]["pace"]["enabled"])
         self.assertEqual(live["prime_time"]["pace"]["min_gap_min"], 15)
         self.assertEqual(live["posting"]["spacing_min"], 15)
-        self.assertEqual(live["reel_max_seconds"], 46)      # news duration is unchanged
+        self.assertEqual(live["reel_max_seconds"], 45)      # news duration is unchanged
         pt = CFG["prime_time"]
         self.assertEqual(pt["windows"], [["06:00", "12:00"], ["14:00", "22:00"]])      # owner 10 Dec: 12:00-14:00 urgent news only
         self.assertEqual(pt["immediate"], "priority")

@@ -618,7 +618,7 @@ class FullDetail(unittest.TestCase):
             self.assertGreaterEqual(len(e["output"]["reel_script"].split()), 60)      # owner 20 Dec: 40-45 s (60-66 words)
 
     def test_reel_max_seconds(self):
-        self.assertEqual(json.loads((ROOT / "poster" / "config.json").read_text())["reel_max_seconds"], 46)      # owner 29 Oct
+        self.assertEqual(json.loads((ROOT / "poster" / "config.json").read_text())["reel_max_seconds"], 45)      # owner 29 Oct
         self.assertIn("fit_max(work, len(texts), lead, gap, max_seconds(spec))", (ROOT / "reel" / "reel4.py").read_text(encoding="utf-8"))
 
 class Proofread(unittest.TestCase):
@@ -1786,7 +1786,7 @@ class ReachPlan29Oct(unittest.TestCase):
 
     def test_switches_and_picture_rule(self):
         c = json.loads((ROOT / "poster" / "config.json").read_text(encoding="utf-8"))
-        self.assertEqual(46, c["reel_max_seconds"])      # owner 31 Oct: 90 s (88 = under the 90 s check)
+        self.assertEqual(45, c["reel_max_seconds"])      # owner 31 Oct: 90 s (88 = under the 90 s check)
         self.assertEqual(66, c["reach"]["script_max_words"])
         self.assertIn("no brand names", collect.IMG_TEMPLATE)
 
@@ -2099,13 +2099,13 @@ class PowerCutRules(unittest.TestCase):
 
     def test_power_cut_reel_limits(self):
         c = json.loads((ROOT / "poster" / "config.json").read_text(encoding="utf-8"))
-        self.assertEqual(88, c["power_cut"]["max_seconds"])      # under verify.py's 90 s check
-        self.assertEqual(160, c["power_cut"]["script_max_words"])
+        self.assertEqual(178, c["power_cut"]["max_seconds"])      # owner 20 Dec: every area, the length does not matter
+        self.assertEqual(230, c["power_cut"]["script_max_words"])      # owner 20 Dec: the split size, no writer limit
         ns = from_file(ROOT / "reel" / "reel4.py", {"max_seconds"})
-        self.assertEqual(88, ns["max_seconds"]({"cat": "மின் தடை", "mini": "பொள்ளாச்சியில் நாளை மின் தடை", "hook": ["", ""]}))
-        self.assertEqual(88, ns["max_seconds"]({"cat": "Civic Issues", "mini": "சூலூரில் நாளை மின்தடை", "hook": ["", ""]}))
-        self.assertEqual(46, ns["max_seconds"]({"cat": "Crime & Safety", "mini": "கோவையில் திருட்டு: 2 பேர் கைது", "hook": ["", ""]}))
-        self.assertEqual(46, ns["max_seconds"]())      # owner 31 Oct: every reel up to 90 s
+        self.assertEqual(178, ns["max_seconds"]({"cat": "மின் தடை", "mini": "பொள்ளாச்சியில் நாளை மின் தடை", "hook": ["", ""]}))
+        self.assertEqual(178, ns["max_seconds"]({"cat": "Civic Issues", "mini": "சூலூரில் நாளை மின்தடை", "hook": ["", ""]}))
+        self.assertEqual(45, ns["max_seconds"]({"cat": "Crime & Safety", "mini": "கோவையில் திருட்டு: 2 பேர் கைது", "hook": ["", ""]}))
+        self.assertEqual(45, ns["max_seconds"]())      # owner 31 Oct: every reel up to 90 s
 
     def test_power_cut_script_may_be_longer(self):
         import validate

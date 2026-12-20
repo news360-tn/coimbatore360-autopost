@@ -74,12 +74,12 @@
   },
   "prime_time": {"enabled": true, "high_signal_min": 0.3, "starts": [], "grace_min": 60, "max_wait_hours": 18, "immediate": "power_cut", "note": "owner 10 Dec (per-page time study, 25 Oct-8 Dec): normal news posts 06:00-12:00 and 14:00-22:00 IST. 12:00-14:00 is the weakest block on almost every page - only urgent news posts then (power cut, high-view topics, breaking), the others are made ready and post at 14:00. 22:00-06:00 only urgent news posts. Urgent / breaking news never waits for a best time.", "windows": [["05:45", "24:00"]], "pace": {"enabled": true, "gap_min": 26, "best_gap_min": 15, "min_gap_min": 15, "lead_min": 120, "max_wait_hours": 12, "best": [["06:00", "12:00"]], "note": "14 Dec experiment: enable measured pacing for Coimbatore 360. Minimum 15 minutes between ordinary reels; target 15 minutes in the page\u0027s best 06:00-12:00 block and 26 minutes in ordinary hours. Urgent / breaking news retains the existing priority path. Review after 14 days against reach, shares/reach and average watch time; do not drop the minimum to clear a backlog."}, "quiet_ist": [], "note_12dec": "14 Dec experiment: written news is prepared as usual; ordinary posting follows prime_time.pace (15-minute best-block target / 26-minute ordinary target, 15-minute floor). Power cuts and urgent/breaking news retain the existing immediate-priority path."},
   "reel_punch": true,
-  "reel_max_seconds": 46,
-  "reel_length_note": "owner 20 Dec: news reels are 40-45 s (shorter does not look good, 45 s is right): script 60-66 words; reel_max_seconds 46 = the voice is read a little faster when a reel would run longer; power cuts keep every area (power_cut: 160 words, 88 s)",
+  "reel_max_seconds": 45,
+  "reel_length_note": "owner 20 Dec: news reels are 40-45 s, 45 s at most (shorter does not look good): script 60-66 words; reel_max_seconds 45 = the voice is read a little faster when a reel would run longer. A POWER CUT is not held to any length: every area name must be read (power_cut)",
   "power_cut": {
-    "note": "owner 30 Oct: a power-cut reel reads EVERY area, so it may run to max_seconds (88 = 2 s under verify.py's 90 s check) with up to script_max_words; all other reels keep reel_max_seconds / reach.script_max_words. {} = normal limits",
-    "max_seconds": 88,
-    "script_max_words": 160
+    "note": "owner 20 Dec (Power cut must mention all area name - that only, not the duration): a power-cut reel reads EVERY area name however long it runs - no word limit for the writer, no sentence is ever dropped for length; max_seconds 178 (under the 3 min Instagram reel) = the voice is never sped up below it; script_max_words = where a notice is split into one reel per group of substations (cutsplit.pack_subs). Facebook takes reels up to 90 s only - a longer power cut may be refused there (Instagram and YouTube take it). {} = normal limits",
+    "max_seconds": 178,
+    "script_max_words": 230
   },
   "selection": {
     "note": "owner 31 Oct: only news Instagram users watch is written - recipes / health and building tips / editorials, awareness days, awards, trophies, tenders, walkouts, tributes are not (research_free/collect.py low_interest). Power cuts and urgent news always. false = off",

@@ -1072,7 +1072,7 @@ def validate(d, article, today_digits=("2026",), published=None):
         lo = min(lo, max(45, int(len(_tamil_words(article)) * 0.6)))      # (an article of 110+ Tamil words keeps the full 66)
     import freshness
     if freshness.is_power_cut(d.get("tamil_headline"), d.get("english_headline"), d.get("category")):      # owner 30 Oct: a power cut reads EVERY area (up to 90 s)
-        maxw = int(_power_cut().get("script_max_words") or maxw)      # the upper limit grows
+        maxw = 10 ** 6      # owner 20 Dec: a power cut reads EVERY area name - no upper word limit (the length does not matter)
         lo = min(lo, 20)      # owner 14 Dec: the power-cut voice format (opening + reason + substations + areas) is short for a small cut - never padded
     if not lo <= wc <= maxw + 5:      # owner 13 Dec: 40-60 s for every news (the key-facts check keeps it complete)
         p.append(f"reel_script has {wc} words; need {lo}-{maxw} (the key facts once each, in about 40-{45 if maxw <= 110 else 90} seconds; "
