@@ -2099,11 +2099,11 @@ class PowerCutRules(unittest.TestCase):
 
     def test_power_cut_reel_limits(self):
         c = json.loads((ROOT / "poster" / "config.json").read_text(encoding="utf-8"))
-        self.assertEqual(178, c["power_cut"]["max_seconds"])      # owner 20 Dec: every area, the length does not matter
-        self.assertEqual(230, c["power_cut"]["script_max_words"])      # owner 20 Dec: the split size, no writer limit
+        self.assertEqual(88, c["power_cut"]["max_seconds"])      # owner 20 Dec: every area, the length does not matter
+        self.assertEqual(130, c["power_cut"]["script_max_words"])      # owner 20 Dec: the split size, no writer limit
         ns = from_file(ROOT / "reel" / "reel4.py", {"max_seconds"})
-        self.assertEqual(178, ns["max_seconds"]({"cat": "மின் தடை", "mini": "பொள்ளாச்சியில் நாளை மின் தடை", "hook": ["", ""]}))
-        self.assertEqual(178, ns["max_seconds"]({"cat": "Civic Issues", "mini": "சூலூரில் நாளை மின்தடை", "hook": ["", ""]}))
+        self.assertEqual(88, ns["max_seconds"]({"cat": "மின் தடை", "mini": "பொள்ளாச்சியில் நாளை மின் தடை", "hook": ["", ""]}))
+        self.assertEqual(88, ns["max_seconds"]({"cat": "Civic Issues", "mini": "சூலூரில் நாளை மின்தடை", "hook": ["", ""]}))
         self.assertEqual(45, ns["max_seconds"]({"cat": "Crime & Safety", "mini": "கோவையில் திருட்டு: 2 பேர் கைது", "hook": ["", ""]}))
         self.assertEqual(45, ns["max_seconds"]())      # owner 31 Oct: every reel up to 90 s
 
