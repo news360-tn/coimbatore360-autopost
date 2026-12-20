@@ -86,6 +86,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-20 | `e0a6f1e` | Power cut: every area of the notice, always - a written story that leaves out an area (voice or caption, also in the autofix rewrite) is replaced by the notice's own draft; the 40-45 s cut never touches a power cut |
+| 2026-12-20 | `21fba5a` | stories shared / Instagram pause |
+| 2026-12-20 | `a466401` | powercut: notices written |
+| 2026-12-20 | `f05c1c8` | stories shared / Instagram pause |
+| 2026-12-20 | `ac65494` | autofix: corrected held news |
+| 2026-12-20 | `e5206e5` | stories shared / Instagram pause |
+| 2026-12-20 | `e45779e` | facebook RN-1356 |
+| 2026-12-20 | `4ee4e8a` | posted RN-1356 |
+| 2026-12-20 | `816862e` | stories shared / Instagram pause |
 | 2026-12-20 | `b6a0ad4` | autofix: corrected held news |
 | 2026-12-20 | `1d5b232` | Reels 40-45 s (script 60-66 words, at most 46 s; older long scripts cut, the caption keeps every fact; power cut unchanged), TV-style 3-6 word headline rule, 4 more upbeat info tracks |
 | 2026-12-20 | `1eb6d50` | stories shared / Instagram pause |
@@ -107,13 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-20 | `b9b8979` | Reels: 'build' headline way in on every other news (key word lands in 0.5 s, headline 3-4 s), stamp sound; music heard all through (two gappy calm tracks out, quiet starts trimmed) |
 | 2026-12-20 | `cd6fde3` | stories shared / Instagram pause |
 | 2026-12-20 | `b2dfece` | facebook RN-1351 |
-| 2026-12-20 | `a3aa010` | posted RN-1351 |
-| 2026-12-20 | `57778d4` | stories shared / Instagram pause |
-| 2026-12-20 | `595a1ba` | powercut: notices written |
-| 2026-12-20 | `1742931` | stories shared / Instagram pause |
-| 2026-12-20 | `9fadf6a` | stories shared / Instagram pause |
-| 2026-12-20 | `779bf31` | Reels: never the same design twice in a row |
-| 2026-12-20 | `1d47725` | stories shared / Instagram pause |
-| 2026-12-20 | `eadfe6a` | stories shared / Instagram pause |
-| 2026-12-20 | `4e2820b` | pick: written and posted |
 <!-- recent-changes:end -->
