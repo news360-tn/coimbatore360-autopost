@@ -510,3 +510,44 @@ free models unavailable: no free model answered: groq allam-2-7b: prompt ~21936 
 ::error title=Claude backup cannot write::anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. - the news is kept for the next round; no more Claude calls in this run
 claude rewrite failed: anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
 05:21:02 RN-1368 NOT fixed (try 2 of 3 ): all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t
+05:27:57 1 held news to fix: ['RN-1368 (power cut)']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (23s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  place opening: hl1 starts with the small place 'ஆர்.எஸ்.புரம்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே ஆர்.எஸ்.புரம்', 'CITY ஆர்.எஸ்.புரம்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
+  stray Tamil sign 'ா' after 'ு' in «ம்புதுார்,»
+  stray Tamil sign 'ா' after 'ு' in «ம்புதுார்,»
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+::error title=Claude backup cannot write::anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. - the news is kept for the next round; no more Claude calls in this run
+claude rewrite failed: anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+place opening fixed: []
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3713 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3713 tokens, model takes 4096 - not sent
+place opening fixed after proofread: []
+cut share: voice list is interrupted and could not be moved: கோவை மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: நஞ்சுண்டாபுரம
+cut share: headline, voice (owner form), caption, cover hl1/hl2/loc - கோவை மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: நஞ்சுண்டாபுரம் உள்ளிட்ட பகுதிகளில் காலை 9 ம
+cut share: voice list is interrupted and could not be moved: கோவை மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: நஞ்சுண்டாபுரம
+05:29:28 RN-1368 FIXED - posts with the corrected text: கோவை மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: நஞ்சுண்டாபுரம் உள்ளிட்ட பகுதிகளில
