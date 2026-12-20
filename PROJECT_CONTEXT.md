@@ -86,34 +86,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-19 | `523c8f9` | Reel music: never the same track for every news; power cut keeps its approved sound |
-| 2026-12-19 | `7331774` | stories shared / Instagram pause |
-| 2026-12-19 | `1f9d7f2` | stories shared / Instagram pause |
-| 2026-12-19 | `cd7f161` | pick: written and posted |
-| 2026-12-19 | `3c1c4c8` | pick: picked news saved |
-| 2026-12-19 | `fe7391e` | stories shared / Instagram pause |
-| 2026-12-19 | `2e3b776` | pick: picked news saved |
-| 2026-12-19 | `983e8f3` | pick: list sent |
-| 2026-12-19 | `c0c0238` | stories shared / Instagram pause |
-| 2026-12-19 | `24966a4` | powercut: notices written |
-| 2026-12-19 | `901c118` | stories shared / Instagram pause |
-| 2026-12-19 | `dc415c8` | stories shared / Instagram pause |
-| 2026-12-19 | `8dbf821` | Reels: one thing on screen at a time, design by news type, TV-news sounds and music on every reel |
-| 2026-12-19 | `c600173` | stories shared / Instagram pause |
-| 2026-12-19 | `b318cb2` | stories shared / Instagram pause |
-| 2026-12-19 | `8ebea0b` | stories shared / Instagram pause |
-| 2026-12-19 | `ebb04a8` | stories shared / Instagram pause |
-| 2026-12-19 | `60ac678` | stories shared / Instagram pause |
-| 2026-12-19 | `b4c9469` | stories shared / Instagram pause |
-| 2026-12-19 | `0421542` | stories shared / Instagram pause |
-| 2026-12-19 | `fe0f26a` | stories shared / Instagram pause |
-| 2026-12-19 | `3667b98` | Very long text: a long category keeps its first whole words, A's long headline zooms before the captions, a long Photo Card fact gets a smaller font |
-| 2026-12-19 | `35c0052` | powercut: notices written |
-| 2026-12-19 | `cd30556` | stories shared / Instagram pause |
-| 2026-12-19 | `57c016e` | stories shared / Instagram pause |
-| 2026-12-19 | `e6e6bdc` | stories shared / Instagram pause |
-| 2026-12-19 | `132738a` | stories shared / Instagram pause |
-| 2026-12-19 | `7b58722` | stories shared / Instagram pause |
-| 2026-12-19 | `a6e1e4b` | Power-cut design H: red edges, clear picture in the middle (owner's choice #6) |
-| 2026-12-19 | `5021e02` | Power-cut design H on: natural picture, red badge, yellow headline, white time box, red ticker of the areas |
+| 2026-12-20 | `14f7d45` | autofix: corrected held news |
+| 2026-12-20 | `ceb1d86` | Sound: find ffmpeg on PATH, else imageio-ffmpeg's copy; the GitHub test job installs imageio-ffmpeg |
+| 2026-12-20 | `3cc3103` | facebook RN-1348 |
+| 2026-12-20 | `9eadff2` | posted RN-1348 |
+| 2026-12-20 | `07997c8` | stories shared / Instagram pause |
+| 2026-12-20 | `d4addfe` | powercut: notices written |
+| 2026-12-20 | `42db9c7` | stories shared / Instagram pause |
+| 2026-12-20 | `110b0ba` | stories shared / Instagram pause |
+| 2026-12-20 | `aac9ec0` | stories shared / Instagram pause |
+| 2026-12-20 | `54c5586` | facebook RN-1350 |
+| 2026-12-20 | `6c7b4bb` | posted RN-1350 |
+| 2026-12-20 | `bafcbc2` | stories shared / Instagram pause |
+| 2026-12-20 | `5a83744` | powercut: notices written |
+| 2026-12-20 | `9a68428` | stories shared / Instagram pause |
+| 2026-12-20 | `6b116eb` | powercut: notices written |
+| 2026-12-20 | `0b49386` | stories shared / Instagram pause |
+| 2026-12-20 | `e1c3c5d` | autofix: corrected held news |
+| 2026-12-20 | `2cabcc7` | stories shared / Instagram pause |
+| 2026-12-20 | `f601f52` | stories shared / Instagram pause |
+| 2026-12-20 | `843e128` | facebook RN-1347 |
+| 2026-12-20 | `aff6768` | posted RN-1347 |
+| 2026-12-20 | `2329580` | stories shared / Instagram pause |
+| 2026-12-20 | `493562c` | stories shared / Instagram pause |
+| 2026-12-20 | `c05f418` | powercut: notices written |
+| 2026-12-20 | `004a445` | stories shared / Instagram pause |
+| 2026-12-20 | `ee07045` | stories shared / Instagram pause |
+| 2026-12-20 | `2f74da8` | autofix: corrected held news |
+| 2026-12-20 | `2825cc4` | facebook RN-1345 |
+| 2026-12-20 | `3ba3323` | posted RN-1345 |
+| 2026-12-20 | `8e4243a` | pick: written and posted |
 <!-- recent-changes:end -->
