@@ -86,6 +86,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-20 | `b9b8979` | Reels: 'build' headline way in on every other news (key word lands in 0.5 s, headline 3-4 s), stamp sound; music heard all through (two gappy calm tracks out, quiet starts trimmed) |
+| 2026-12-20 | `cd6fde3` | stories shared / Instagram pause |
+| 2026-12-20 | `b2dfece` | facebook RN-1351 |
+| 2026-12-20 | `a3aa010` | posted RN-1351 |
+| 2026-12-20 | `57778d4` | stories shared / Instagram pause |
+| 2026-12-20 | `595a1ba` | powercut: notices written |
+| 2026-12-20 | `1742931` | stories shared / Instagram pause |
+| 2026-12-20 | `9fadf6a` | stories shared / Instagram pause |
 | 2026-12-20 | `779bf31` | Reels: never the same design twice in a row |
 | 2026-12-20 | `1d47725` | stories shared / Instagram pause |
 | 2026-12-20 | `eadfe6a` | stories shared / Instagram pause |
@@ -108,12 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-20 | `bafcbc2` | stories shared / Instagram pause |
 | 2026-12-20 | `5a83744` | powercut: notices written |
 | 2026-12-20 | `9a68428` | stories shared / Instagram pause |
-| 2026-12-20 | `6b116eb` | powercut: notices written |
-| 2026-12-20 | `0b49386` | stories shared / Instagram pause |
-| 2026-12-20 | `e1c3c5d` | autofix: corrected held news |
-| 2026-12-20 | `2cabcc7` | stories shared / Instagram pause |
-| 2026-12-20 | `f601f52` | stories shared / Instagram pause |
-| 2026-12-20 | `843e128` | facebook RN-1347 |
-| 2026-12-20 | `aff6768` | posted RN-1347 |
-| 2026-12-20 | `2329580` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
