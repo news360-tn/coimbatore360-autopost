@@ -86,6 +86,24 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `b3dbfe0` | Power cut voice (owner 21 Dec 09:00): '<district> <main area> பகுதியில் <day> மின்தடை.', then the time, reason, substations and areas; '🕘 <time>: a, b' lists are read (RN-1374 kept the writer's voice); a main area is always picked |
+| 2026-12-21 | `71340e0` | stories shared / Instagram pause |
+| 2026-12-21 | `5676790` | stories shared / Instagram pause |
+| 2026-12-21 | `3228c6f` | stories shared / Instagram pause |
+| 2026-12-21 | `b5ada9e` | autofix: corrected held news |
+| 2026-12-21 | `4689065` | stories shared / Instagram pause |
+| 2026-12-21 | `e09ffbe` | facebook RN-1374 |
+| 2026-12-21 | `ed6f854` | posted RN-1374 |
+| 2026-12-21 | `76ec808` | stories shared / Instagram pause |
+| 2026-12-21 | `0212c9f` | powercut: held notice corrected |
+| 2026-12-21 | `cb00e6a` | stories shared / Instagram pause |
+| 2026-12-21 | `e5623ee` | stories shared / Instagram pause |
+| 2026-12-21 | `c50c985` | stories shared / Instagram pause |
+| 2026-12-21 | `a3c6909` | facebook RN-1369 |
+| 2026-12-21 | `2619bf8` | posted RN-1369 |
+| 2026-12-21 | `b2b369e` | pick: written and posted |
+| 2026-12-21 | `79f1452` | pick: picked news saved |
+| 2026-12-21 | `9151e8b` | stories shared / Instagram pause |
 | 2026-12-21 | `09e0892` | pick: picked news saved |
 | 2026-12-21 | `78ca15a` | pick: list sent |
 | 2026-12-21 | `f016de4` | Power cut voice (owner 21 Dec): '<main area> பகுதியில் நாளை, டிசம்பர் N அன்று, <time> மின்தடை.', reason, then substation by substation every area; no bracket part spoken; '🔋 <substation>:' lines read; a notice with several times shows none in the headline |
@@ -98,22 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `03a3af1` | stories shared / Instagram pause |
 | 2026-12-21 | `690c90a` | Power cut template: keep the notice's whole 'பகுதிகள்:' list (Erode RN-903 kept 2 of 30) and name the substation in voice and caption |
 | 2026-12-21 | `a1368dc` | stories shared / Instagram pause |
-| 2026-12-21 | `daa2dcb` | stories shared / Instagram pause |
-| 2026-12-21 | `2b45f14` | powercut: notices written |
-| 2026-12-21 | `ae2267c` | stories shared / Instagram pause |
-| 2026-12-21 | `de45c66` | stories shared / Instagram pause |
-| 2026-12-21 | `0bb2df0` | stories shared / Instagram pause |
-| 2026-12-21 | `97cfe3d` | stories shared / Instagram pause |
-| 2026-12-21 | `1b984b0` | autofix: corrected held news |
-| 2026-12-21 | `02168a2` | stories shared / Instagram pause |
-| 2026-12-21 | `ec36e9d` | stories shared / Instagram pause |
-| 2026-12-21 | `436fc1b` | stories shared / Instagram pause |
-| 2026-12-21 | `ddee52e` | autofix: corrected held news |
-| 2026-12-21 | `8d1a75b` | stories shared / Instagram pause |
-| 2026-12-21 | `243596b` | stories shared / Instagram pause |
-| 2026-12-21 | `f517c37` | stories shared / Instagram pause |
-| 2026-12-21 | `acf35ff` | stories shared / Instagram pause |
-| 2026-12-21 | `912c593` | stories shared / Instagram pause |
-| 2026-12-21 | `5c54110` | powercut: notices written |
-| 2026-12-21 | `2c75d71` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
