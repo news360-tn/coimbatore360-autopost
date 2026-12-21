@@ -86,6 +86,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `5713427` | autofix: rewrite() finds the hold itself (main keeps calling rewrite(row, now)) |
+| 2026-12-21 | `6f13c17` | powercut: notices written |
 | 2026-12-21 | `b1685c4` | Lost-news fixes: free writer chain survives a timeout / one bad answer / all-paused (no more 'no free model answered: None'); autofix also rewrites location, english_in_voice and guilt-word holds; pick rounds keep a reserve for picked news refused after writing |
 | 2026-12-21 | `8c4f1b7` | stories shared / Instagram pause |
 | 2026-12-21 | `195e275` | Posting plan: 24 hours a day, 3/4/3/1/3/4/3 normal news per IST block (21 a day), power cuts outside the count |
@@ -114,6 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `d5f99bb` | stories shared / Instagram pause |
 | 2026-12-21 | `74d65d2` | stories shared / Instagram pause |
 | 2026-12-21 | `31a92fd` | stories shared / Instagram pause |
-| 2026-12-21 | `9ba81af` | stories shared / Instagram pause |
-| 2026-12-21 | `224f1de` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
