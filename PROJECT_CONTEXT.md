@@ -86,6 +86,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `eed3620` | Power-cut verify: a duplicate refusal repeated 3+ times no longer turns every run red |
+| 2026-12-21 | `12afe01` | stories shared / Instagram pause |
+| 2026-12-21 | `6f1b2f7` | autofix: corrected held news |
+| 2026-12-21 | `9ad8496` | stories shared / Instagram pause |
 | 2026-12-21 | `96dc124` | Topic mix: drop politics completely, boost crime / accident / civic / weather, keep a minimum for the weak topics |
 | 2026-12-21 | `5713427` | autofix: rewrite() finds the hold itself (main keeps calling rewrite(row, now)) |
 | 2026-12-21 | `6f13c17` | powercut: notices written |
@@ -112,8 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `4fcf0d6` | stories shared / Instagram pause |
 | 2026-12-21 | `93a55d6` | stories shared / Instagram pause |
 | 2026-12-21 | `a4df0df` | powercut: notices written |
-| 2026-12-21 | `54ada56` | Reels: only designs A, B, C, D, E stay; Photo Card (PC) and Studio (ST) removed from code, config, rotation and tests |
-| 2026-12-21 | `5680b14` | stories shared / Instagram pause |
-| 2026-12-21 | `d5f99bb` | stories shared / Instagram pause |
-| 2026-12-21 | `74d65d2` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
