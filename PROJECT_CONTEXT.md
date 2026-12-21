@@ -86,6 +86,18 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `0752e9e` | Power cuts: never depend on an AI writer - code writer fallback (cut_code.py), merged notices opened, failed post retried every 10 min |
+| 2026-12-21 | `3a13879` | stories shared / Instagram pause |
+| 2026-12-21 | `57d8d0b` | stories shared / Instagram pause |
+| 2026-12-21 | `5ec3663` | pick: written and posted |
+| 2026-12-21 | `7e1f6c5` | pick: picked news saved |
+| 2026-12-21 | `097c3bd` | pick: picked news saved |
+| 2026-12-21 | `f8f7515` | pick: list sent |
+| 2026-12-21 | `2913324` | stories shared / Instagram pause |
+| 2026-12-21 | `391474d` | autofix: corrected held news |
+| 2026-12-21 | `4fcf0d6` | stories shared / Instagram pause |
+| 2026-12-21 | `93a55d6` | stories shared / Instagram pause |
+| 2026-12-21 | `a4df0df` | powercut: notices written |
 | 2026-12-21 | `54ada56` | Reels: only designs A, B, C, D, E stay; Photo Card (PC) and Studio (ST) removed from code, config, rotation and tests |
 | 2026-12-21 | `5680b14` | stories shared / Instagram pause |
 | 2026-12-21 | `d5f99bb` | stories shared / Instagram pause |
@@ -104,16 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `20a682a` | stories shared / Instagram pause |
 | 2026-12-21 | `a8c3229` | stories shared / Instagram pause |
 | 2026-12-21 | `9b51b32` | stories shared / Instagram pause |
-| 2026-12-21 | `5875c2b` | stories shared / Instagram pause |
-| 2026-12-21 | `30197d4` | autofix: corrected held news |
-| 2026-12-21 | `2787d65` | stories shared / Instagram pause |
-| 2026-12-21 | `bf9bfc8` | powercut: notices written |
-| 2026-12-21 | `4134529` | facebook RN-1388 |
-| 2026-12-21 | `fe56b54` | posted RN-1388 |
-| 2026-12-21 | `1e3dc81` | stories shared / Instagram pause |
-| 2026-12-21 | `5adf3b4` | stories shared / Instagram pause |
-| 2026-12-21 | `26417e1` | stories shared / Instagram pause |
-| 2026-12-21 | `251d64f` | stories shared / Instagram pause |
-| 2026-12-21 | `4923de2` | stories shared / Instagram pause |
-| 2026-12-21 | `fda718c` | powercut: notices written |
 <!-- recent-changes:end -->
