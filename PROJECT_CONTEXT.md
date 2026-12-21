@@ -86,6 +86,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `195e275` | Posting plan: 24 hours a day, 3/4/3/1/3/4/3 normal news per IST block (21 a day), power cuts outside the count |
+| 2026-12-21 | `5e89918` | stories shared / Instagram pause |
+| 2026-12-21 | `74d6c7e` | powercut: daily report |
+| 2026-12-21 | `5062664` | powercut: notices written |
 | 2026-12-21 | `c25d26e` | tests: the area check may follow the code-writer rescue |
 | 2026-12-21 | `004fb16` | stories shared / Instagram pause |
 | 2026-12-21 | `6e8498b` | Power-cut hook, faster voice, title and share call: sentence 1 carries place, area count, day and time; news reels read at +15%; no count line in the title; spoken, caption and end-card share call; news hook rule |
@@ -112,8 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `224f1de` | stories shared / Instagram pause |
 | 2026-12-21 | `99e4a93` | powercut: notices written |
 | 2026-12-21 | `1cb45f8` | stories shared / Instagram pause |
-| 2026-12-21 | `cab7524` | autofix: corrected held news |
-| 2026-12-21 | `ec48586` | stories shared / Instagram pause |
-| 2026-12-21 | `1987592` | stories shared / Instagram pause |
-| 2026-12-21 | `6f7b03f` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
