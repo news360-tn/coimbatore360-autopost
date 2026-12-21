@@ -86,6 +86,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `3774a4c` | Topic mix: mix weight only orders a round (not the extra-news test), carousel skips political news, tests updated for dropped politics |
 | 2026-12-21 | `eed3620` | Power-cut verify: a duplicate refusal repeated 3+ times no longer turns every run red |
 | 2026-12-21 | `12afe01` | stories shared / Instagram pause |
 | 2026-12-21 | `6f1b2f7` | autofix: corrected held news |
@@ -115,5 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `391474d` | autofix: corrected held news |
 | 2026-12-21 | `4fcf0d6` | stories shared / Instagram pause |
 | 2026-12-21 | `93a55d6` | stories shared / Instagram pause |
-| 2026-12-21 | `a4df0df` | powercut: notices written |
 <!-- recent-changes:end -->
