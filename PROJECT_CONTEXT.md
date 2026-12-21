@@ -86,6 +86,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `09e0892` | pick: picked news saved |
+| 2026-12-21 | `78ca15a` | pick: list sent |
+| 2026-12-21 | `f016de4` | Power cut voice (owner 21 Dec): '<main area> பகுதியில் நாளை, டிசம்பர் N அன்று, <time> மின்தடை.', reason, then substation by substation every area; no bracket part spoken; '🔋 <substation>:' lines read; a notice with several times shows none in the headline |
+| 2026-12-21 | `354af22` | stories shared / Instagram pause |
+| 2026-12-21 | `1dd7621` | stories shared / Instagram pause |
+| 2026-12-21 | `3562fef` | stories shared / Instagram pause |
+| 2026-12-21 | `6c0d563` | stories shared / Instagram pause |
+| 2026-12-21 | `c0c90fb` | stories shared / Instagram pause |
 | 2026-12-21 | `f70aa5f` | Reel place card: never above the place row (power-cut reels have no fact cards, the card sat on the logo/date header) |
 | 2026-12-21 | `03a3af1` | stories shared / Instagram pause |
 | 2026-12-21 | `690c90a` | Power cut template: keep the notice's whole 'பகுதிகள்:' list (Erode RN-903 kept 2 of 30) and name the substation in voice and caption |
@@ -108,12 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `912c593` | stories shared / Instagram pause |
 | 2026-12-21 | `5c54110` | powercut: notices written |
 | 2026-12-21 | `2c75d71` | stories shared / Instagram pause |
-| 2026-12-21 | `09ecd6a` | stories shared / Instagram pause |
-| 2026-12-21 | `97df405` | stories shared / Instagram pause |
-| 2026-12-21 | `adc92b7` | stories shared / Instagram pause |
-| 2026-12-21 | `a4a157f` | stories shared / Instagram pause |
-| 2026-12-21 | `d95788f` | stories shared / Instagram pause |
-| 2026-12-21 | `b8d4846` | stories shared / Instagram pause |
-| 2026-12-21 | `163cbb6` | stories shared / Instagram pause |
-| 2026-12-21 | `af0d9f4` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
