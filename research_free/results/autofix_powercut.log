@@ -555,3 +555,107 @@ cut share: voice list is interrupted and could not be moved: கோவை மா
 06:59:11 0 held news to fix: []
 07:47:03 0 held news to fix: []
 08:15:35 0 held news to fix: []
+08:36:06 0 held news to fix: []
+08:42:09 1 held news to fix: ['RN-1374 (power cut)']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21878 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21878 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  day word wrong: the draft says நாளை but its day (21 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 3 line 3 is cut off mid-phrase ('கொடிசியா பார்க்') - write a complete short phrase
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('கொடிசியா பார்க்') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+too large for groq/allam-2-7b - skipped for 30 min
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The article does not state the date 21 December or the weekday Monday (திங்கள்கிழமை); the draft invents this detail in the reel_script and caption.
+  The article does not say the outage is 'today' (இன்று) or give any day; the draft's 'இன்று' (today) framing is an unsupported claim, and the headline says 'இன்று' though the article says 'நாளைய' (tomorrow's) power cut.
+  The headline's time range 'காலை 10 முதல் மாலை 4 மணி வரை' combines the 10 AM start of the first group with the 4 PM end of the second group; the article's two windows are 10-3 and 9-4, so the headline mixes facts.
+  The reel_script says 'காலை 10 மணி முதல் மாலை 3 மணி' for the first group and 'காலை 9 மணி முதல் மாலை 4 மணி' for the second, which matches the article, but the slides_spec's 'மேலும் பகுதிகள்' slide omits 'சின்ன மோப்பிரிபாளையம், கணபதிபாளையம், ஆலாம்பாளையம், பொத்தியாம்பாளையம' from the list, which is a content gap rather than a fabricated fact.
+  The article does not mention Coimbatore as the city for the 'கொடிசியா பார்க்' etc. beyond the heading 'கோயம்புத்தூர்', which is acceptable; however the reel_script's claim that outages occur in 'பல பகுதிகளில்' is fine, but the caption's 'பல பகுதிகளில் மின் தடை இருக்கும்' is an unsupported generalization only if it adds meaning beyond the list, so it is minor.
+  The reel_script's tip 'மின் தடை நேரத்தில் தேவையான பணிகளை முன்கூட்டியே முடித்துக்கொள்ளுங்கள்' is advice not present in the article, which is an added claim.
+claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The article does not state the date 21 December or the weekday Monday (திங்கள்கிழமை); the draft invents this detail in the reel_script and caption.
+  fact-check: The article does not say the outage is 'today' (இன்று) or give any day; the draft's 'இன்று' (today) framing is an unsupported claim, and the headline says 'இன்று' though the article says 'நாளைய' (tomorrow's) power cut.
+  fact-check: The headline's time range 'காலை 10 முதல் மாலை 4 மணி வரை' combines the 10 AM start of the first group with the 4 PM end of the second group; the article's two windows are 10-3 and 9-4, so the headline mixes facts.
+  fact-check: The reel_script says 'காலை 10 மணி முதல் மாலை 3 மணி' for the first group and 'காலை 9 மணி முதல் மாலை 4 மணி' for the second, which matches the article, but the slides_spec's 'மேலும் பகுதிகள்' slide omits 'சின்ன மோப்பிரிபாளையம், கணபதிபாளையம், ஆலாம்பாளையம், பொத்தியாம்பாளையம' from the list, which is a content gap rather than a fabricated fact.
+  fact-check: The article does not mention Coimbatore as the city for the 'கொடிசியா பார்க்' etc. beyond the heading 'கோயம்புத்தூர்', which is acceptable; however the reel_script's claim that outages occur in 'பல பகுதிகளில்' is fine, but the caption's 'பல பகுதிகளில் மின் தடை இருக்கும்' is an unsupported generalization only if it adds meaning beyond the list, so it is minor.
+  fact-check: The reel_script's tip 'மின் தடை நேரத்தில் தேவையான பணிகளை முன்கூட்டியே முடித்துக்கொள்ளுங்கள்' is advice not present in the article, which is an added claim.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+cut share: headline, voice (owner form), caption, cover hl1/hl2/loc - கோவை மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: கணியூர் உள்ளிட்ட பகுதிகளில் காலை 10 மணி முத
+08:42:39 RN-1374 NOT fixed (try 1 of 3 ): still held: held: fact-check problems - day word wrong: the draft says நாளை but its day (21 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+08:48:34 1 held news to fix: ['RN-1374 (power cut)']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21878 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21878 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 3 line 3 is cut off mid-phrase ('யம், கொடிசியா பார்க்') - write a complete short phrase
+  slides_spec.loc 'கோயம்புத்தூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('பாளையம், கொடிசியா பார்க்') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  slide 3 line 1 is cut off mid-phrase ('யம், கொடிசியா பார்க்') - write a complete short phrase
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('பாளையம், கொடிசியா பார்க்') - rewrite so it does not happen again
+  day word wrong: the draft says நாளை but its day (21 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  slides must have 3 or 4 items
+  reel_script leaves out the headline's key number(s) 2 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2718 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2718 tokens, model takes 4096 - not sent
+cut share: headline, voice opening, caption, cover hl1/hl2/loc - கோவை மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: காலை 10 மணி முதல் மதியம் 3 மணி வரை
+08:48:59 RN-1374 FIXED - posts with the corrected text: கோவை மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: காலை 10 மணி முதல் மதியம் 3 மணி வர
