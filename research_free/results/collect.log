@@ -1,6 +1,6 @@
-writing [N]: coimbatore power cut: கோவையில் நாளை (19-12-2026) எங்கெல்லாம்
+writing [N]: நாளைய மின் தடை: கோயம்புத்தூர்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,10 +11,7 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (12s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('coimbatore power shutdown (19-12-2026): கோவை மாவட்டத்தில் பல')
+writing [N]: நாளைய மின்தடை காலை 10 முதல் மதியம் 3 மணி வரை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
@@ -22,318 +19,443 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~23516 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~23516 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21758 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21758 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('coimbatore power shutdown (19-12-2026): கோவை மாவட்டத்தில் பல')
-writing [N]: கால்வாய் சிலாப் அகற்றம் ரோட்டில் விபத்து அபாயம்
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 5 problems
+  slide 4 line 2 is cut off mid-phrase ('கொடிசியா பார்க்') - write a complete short phrase
+  caption needs 5 hashtags (Instagram max), has 6
+  numbers not found in the article: 17
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('கொடிசியா பார்க்') - rewrite so it does not happen again
+
+  hl1 is 57 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  not grounded: location 'மாநகரம்' is not in the article
+  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர் மாநகரம்', e.g. 'கோயம்புத்தூர் மாநகரம்: ...' or 'கோயம்புத்தூர் மாநகரம்-இல் ...' - viewers share news of their own area
+  day word wrong: the draft says நாளை but its day (21 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 (the first headline on screen) must name the place 'சூலூர்', e.g. 'சூலூர்: ...' or 'சூலூர்-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('coimbatore power shutdown (19-12-2026): கோவை மாவட்டத்தில் பல')
-writing [N]: கோவை: சாலையில் நடந்து சென்ற பெண்ணிடம் 3 பவுன் நகை பறிப்பு
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  slide 4 line 2 is cut off mid-phrase ('யம், கொடிசியா பார்க்') - write a complete short phrase
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('பாளையம், கொடிசியா பார்க்') - rewrite so it does not happen again
+  day word wrong: the draft says நாளை, written from the paper of 20 Dec - that tomorrow is today or over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl2 longer than 28 characters
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  not grounded: place word 'கோயம்புத்தூர்' is not in the article
+  not grounded: location 'மாநகரம்' is not in the article
+  day word wrong: the draft says நாளை but its day (21 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+writing [N]: மாநகரின் பல்வேறு இடங்களில் 
+கஞ்சா விற்பனை: 7 போ் கைது!
+1.78
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  reel_script leaves out the headline's key number(s) 4 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('coimbatore power shutdown (19-12-2026): கோவை மாவட்டத்தில் பல')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~4394 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~4394 tokens, model takes 4096 - not sent
-cut share: voice list is interrupted and could not be moved: கோவை மாவட்டத்தில் நாளை (டிசம்பர் 19) மின்தடை: மேட்டுப்பாளையம
-cut share: headline, voice (owner form), caption, cover box/hl1/hl2/loc - கோவை மாவட்டத்தில் நாளை (டிசம்பர் 19) மின்தடை: மேட்டுப்பாளையம் உள்ளிட்ட பகுதிகளில் காலை 10 
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3925 tokens, model takes 4096 - not sent
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  slide 4 line 1 is cut off mid-phrase ('யம், கொடிசியா பார்க்') - write a complete short phrase
+  reel_script leaves out the headline's key number(s) 2 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('பாளையம், கொடிசியா பார்க்') - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  not grounded: location 'சேலம்' is not in the article
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-cut share: voice list is interrupted and could not be moved: கோவை மாவட்டத்தில் நாளை (டிசம்பர் 19) மின்தடை: மேட்டுப்பாளையம
-cut share: caption - கோவை மாவட்டத்தில் நாளை (டிசம்பர் 19) மின்தடை: மேட்டுப்பாளையம் உள்ளிட்ட பகுதிகளில் காலை 10 
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): கோவை ('கோவை,கோவை மாவட்டம் ஓமலூர் அருகே மொபட்டில் சென்ற மின்வாரிய பெ'); கோவை ('கோவை: சாலையில் நடந்து சென்ற பெண்ணிடம் 3 பவுன் நகை பறிப்பு')
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  month 'நவம்பர்' is not in the article (and is not the article's day +-3) - write only dates the article gives
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'பொள்ளாச்சி சல்டானா ரோட்டில் விபத்து அபாயம்' -> 'பொள்ளாச்சி சல்டானா விபத்து அபாயம்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3203 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3203 tokens, model takes 4096 - not sent
-viral: voice send line, caption - பொள்ளாச்சி சல்டானா ரோட்டில் சிலாப் அகற்றம்: விபத்து அபாயம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~4149 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~4149 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script states the incident happened on December 17 (டிசம்பர் 17ஆம் தேதி), but the article only says 'நேற்று மாலை' (yesterday evening) with no date. This date is not in the article.
-  The slides_spec 'எங்கே? எப்போது?' slide says the incident happened on 'டிசம்பர் 17 மாலை', the same invented date, which is not in the article.
-  The caption repeats the invented date 'டிசம்பர் 17 மாலை' as the time of the incident, which is not in the article.
-  The reel_script says the thief 'கத்தியால் கழுத்தில் இருந்த தங்கச் சங்கிலியை அறுத்துச் சென்றார்', but the article says he tried to cut the chain and the 3 pavun chain was snatched after the victim resisted; this is a minor simplification, not an error of fact, so it is not flagged. However, the reel_script omits the article's detail that the attacker was wearing a mask (முகமூடி அணிந்து), which is an important descriptive fact of the suspect.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script states the incident happened on December 17 (டிசம்பர் 17ஆம் தேதி), but the article only says 'நேற்று மாலை' (yesterday evening) with no date. This date is not in the article.
-  fact-check: The slides_spec 'எங்கே? எப்போது?' slide says the incident happened on 'டிசம்பர் 17 மாலை', the same invented date, which is not in the article.
-  fact-check: The caption repeats the invented date 'டிசம்பர் 17 மாலை' as the time of the incident, which is not in the article.
-  fact-check: The reel_script says the thief 'கத்தியால் கழுத்தில் இருந்த தங்கச் சங்கிலியை அறுத்துச் சென்றார்', but the article says he tried to cut the chain and the 3 pavun chain was snatched after the victim resisted; this is a minor simplification, not an error of fact, so it is not flagged. However, the reel_script omits the article's detail that the attacker was wearing a mask (முகமூடி அணிந்து), which is an important descriptive fact of the suspect.
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'ஆர்.எஸ்.புரம்', e.g. 'ஆர்.எஸ்.புரம்: ...' or 'ஆர்.எஸ்.புரம்-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-viral: voice send line, caption - ஓமலூர் அருகே சாலையில் நடந்து சென்ற பெண்ணிடம் 3 பவுன் நகை பறிப்பு
+cut share: voice list is interrupted and could not be moved: கோவை மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: நஞ்சுண்டாபுரம
+cut share: headline, voice (owner form), caption, cover hl1/hl2/loc - கோவை மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: நஞ்சுண்டாபுரம் உள்ளிட்ட பகுதிகளில் காலை 10 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2982 tokens, model takes 4096 - not sent
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
-bridge: 200 <!DOCTYPE html><html><head><script nonce="TXLfU0ckqEv9hJSKWzA-1A">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
-bridge: 200 <!DOCTYPE html><html><head><script nonce="CFJySZWL7FSlWx6QpDsiSQ">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261218-2311","first":"RN-1312"}
-posting job started at once
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 101 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  reel_script leaves out the headline's key number(s) 2 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோயம்புத்தூர்' and the news itself, e.g. 'கோயம்புத்தூர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  day word wrong: the draft says நாளை but its day (21 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for coimbatore360 (299 MB, 28 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Open drain slab removed on Pollachi Sult'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-2312","first":"RN-1313"}
-writing [N]: Fire Accident | குப்பையில் பற்றிய தீ - விடாமல் எரிந்த இன்டர்
+ok anthropic/claude-haiku-5-5
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3195 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3195 tokens, model takes 4096 - not sent
+cut share: headline, voice opening, caption, cover hl1/hl2/loc - கோவை மாவட்டத்தில் நாளை (டிசம்பர் 22) மின்தடை: காலை 9 மணி முதல் மாலை 4 மணி வரை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21446 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21446 tokens, model takes 4096 - not sent
-writing [N]: பால் வியாபாரிக்கு 5 ஆண்டு சிறை
+cut share: voice list is interrupted and could not be moved: கோவை மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: நஞ்சுண்டாபுரம
+cut share: caption - கோவை மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: நஞ்சுண்டாபுரம் உள்ளிட்ட பகுதிகளில் காலை 10 
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261221-0838","first":"RN-1373"}
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+posting job started at once
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+writing [N]: வணிகவரித் துறை உதவி ஆணையரின் கையெழுத்தை பயன்படுத்தி மோசடி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22213 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22213 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  reel_script says 'பீளமேடு தனியார் பள்ளி அருகே மைதானத்தில் சந்தேகத்துக்கிடமாக நின்ற 4 இளைஞர்களிடம் 1.03 கிலோ கஞ்சா பிடிபட்டது' - article says 4 youths were found storing ganja for sale and seized 1.03 kg; the draft's wording is acceptable but the reel_script omits that the 4 were named and arrested (Suryaprasanth, Sudharsan, Divakar, Mohammed Najbudeen), which is an important fact (arrest) missing from the reel_script
+  reel_script omits that the Peelamedu arrests were made by Peelamedu police and the Ukkadam police made the Gudshed road arrest; minor, but the reel_script lacks the arrest of the Ukkadam area person's origin - not required
+  reel_script says 'சரவணம்பட்டி அருகே இருவரிடம் 200 கிராம் கஞ்சா கைப்பற்றப்பட்டது' - article says 200 grams seized from two people arrested at Subramaniapuram park; the draft's slides_spec says '2 பேர்' arrested but reel_script omits the arrest wording for this location, which is an important fact missing
+  caption English line 'Coimbatore ganja sale 7 arrested, 1.780 kg seized | Coimbatore news' is an extra English line not present in the article; the caption also says 'சனிக்கிழமை' correctly but the 1.780 kg total and 7 arrests are consistent, so only the missing-arrest-detail problems apply
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: reel_script says 'பீளமேடு தனியார் பள்ளி அருகே மைதானத்தில் சந்தேகத்துக்கிடமாக நின்ற 4 இளைஞர்களிடம் 1.03 கிலோ கஞ்சா பிடிபட்டது' - article says 4 youths were found storing ganja for sale and seized 1.03 kg; the draft's wording is acceptable but the reel_script omits that the 4 were named and arrested (Suryaprasanth, Sudharsan, Divakar, Mohammed Najbudeen), which is an important fact (arrest) missing from the reel_script
+  fact-check: reel_script omits that the Peelamedu arrests were made by Peelamedu police and the Ukkadam police made the Gudshed road arrest; minor, but the reel_script lacks the arrest of the Ukkadam area person's origin - not required
+  fact-check: reel_script says 'சரவணம்பட்டி அருகே இருவரிடம் 200 கிராம் கஞ்சா கைப்பற்றப்பட்டது' - article says 200 grams seized from two people arrested at Subramaniapuram park; the draft's slides_spec says '2 பேர்' arrested but reel_script omits the arrest wording for this location, which is an important fact missing
+  fact-check: caption English line 'Coimbatore ganja sale 7 arrested, 1.780 kg seized | Coimbatore news' is an extra English line not present in the article; the caption also says 'சனிக்கிழமை' correctly but the 1.780 kg total and 7 arrests are consistent, so only the missing-arrest-detail problems apply
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 84 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 111 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - கோவை மாநகரில் கஞ்சா விற்பனை: 7 பேர் கைது, 1.780 கிலோ பறிமுதல்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261221-0838","first":"RN-1374"}
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  numbers not found in the article: 415
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('இவ்​வாறு புகாரில் கூறி​யிருந்​தார்.இதையடுத்து, மேகலா, ஜிஎஸ்ட')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Ganja sale in Coimbatore city: 7 arreste'
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has 82 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('இவ்​வாறு புகாரில் கூறி​யிருந்​தார்.இதையடுத்து, மேகலா, ஜிஎஸ்ட')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - கோவையில் வணிகவரி உதவி ஆணையர் கையெழுத்தை பயன்படுத்தி போலி வங்கி உத்தரவு: 3 பேர் ம
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2683 tokens, model takes 4096 - not sent
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261221-0838","first":"RN-1375"}
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Fake bank release orders using Commercia'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261221-0838","first":"RN-1376"}
+writing [N]: தொழிலாளியின் வங்கிக் கணக்கில் ரூ.2 லட்சம் திருட்டு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+writing [N]: மேட்டுப்பாளையம் அருகே பவானி ஆற்றில் மூழ்கி  2 மாணவர்கள் உயிர
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22982 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22982 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script leaves out the headline's key number(s) 05, 205349 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  reel_script has 86 words; need 51-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  numbers not found in the article: 205349
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  slide 1 line 3 is cut off mid-phrase ('ர்கள்: சரண், பிரமோத்') - write a complete short phrase
+  reel_script has 95 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('பரளிக்​காட்​டில் பரிசல் பயணம் முடிந்​ததும், சுற்​றுலாப் பயணி'); 19 ('இது​தொடர்​பாக போலீ​ஸார் வழக்​குப் பதிந்து விசா​ரிக்​கின்​றனர'); 20 ('இதையடுத்து, சூழல் சுற்​றுலா தற்​காலிக​மாக மூடப்​பட்​டுள்​ளது')
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('ந்தவர்கள்: சரண், பிரமோத்') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  numbers not found in the article: 205349
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('கைப்பேசி நெட்வொா்க்கும் துண்டிக்கப்பட்டது..இதைத்தொடா்ந்து, அ'); 349 ('கைப்பேசி நெட்வொா்க்கும் துண்டிக்கப்பட்டது..இதைத்தொடா்ந்து, அ')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 80 words; need 51-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - கோவையில் வெல்டிங் தொழிலாளியின் வங்கிக் கணக்கில் ரூ.2 லட்சம் திருட்டு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: திருமணம் செய்து மோசடி 3 பேர் கும்பல் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  slides must have 3 or 4 items
-  reel_script has 32 words; need 45-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 40 ('கோவை: அன்னூரை சேர்ந்த ராஜேந்திரன்,40; பால் வியாபாரி.')
-  known issue meta_article: cards talks about the article instead of the news ('விவரங்கள் வெளியிடப்படவில்லை') - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  slides must have 3 or 4 items
-  reel_script has 38 words; need 45-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script has 84 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('பரளிக்​காட்​டில் பரிசல் பயணம் முடிந்​ததும், சுற்​றுலாப் பயணி')
+hl1 shortened at a natural break: 'மேட்டுப்பாளையத்தில் 2 மாணவர்கள் உயிரிழப்பு' -> 'மேட்டுப்பாளையத்தில் 2 மாணவர்கள்'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-too large for groq/allam-2-7b - skipped for 30 min
-proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
-
-viral: caption - கணுவாய் தடாகம் சாலையில் குப்பைத் தீ: இன்டர்நெட், டிவி கேபிள்கள் எரிந்தன
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - மேட்டுப்பாளையம் அருகே பவானி ஆற்றில் மூழ்கி 2 மாணவர்கள் உயிரிழப்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 40 ('கோவை: அன்னூரை சேர்ந்த ராஜேந்திரன்,40; பால் வியாபாரி.')
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 51 ('திருப்பூர் மாவட்டம், தாராபுரம் அருகே சங்கராண்டாம்பாளையத்தைச்'); 43 ('இதையடுத்து சகுந்தலா, திருமண தரகர் பாலமுருகன், 43 ஆகியோர், தி'); 39 ('இதையடுத்து சகுந்தலா, திருமண தரகர் பாலமுருகன், 43 ஆகியோர், தி')
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Coimbatore welder loses Rs 2 lakh from b'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261221-0839","first":"RN-1377"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 75 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 51 ('திருப்பூர் மாவட்டம், தாராபுரம் அருகே சங்கராண்டாம்பாளையத்தைச்')
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+writing [N]: திருமணம் செய்து மோசடி 3 பேர் கும்பல் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22203 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22203 tokens, model takes 4096 - not sent
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Two college students drown in Bhavani ri'
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 51 ('திருப்பூர் மாவட்டம், தாராபுரம் அருகே சங்கராண்டாம்பாளையத்தைச்')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - தாராபுரத்தில் திருமண மோசடி: 3 பேர் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261221-0839","first":"RN-1378"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 79 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 51 ('திருப்பூர் மாவட்டம், தாராபுரம் அருகே சங்கராண்டாம்பாளையத்தைச்')
+ok anthropic/claude-haiku-5-5
+writing [N]: சத்துணவு மையத்துக்குள் புகுந்து 
+3 பேரை தாக்கிய இளைஞா் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21816 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21816 tokens, model takes 4096 - not sent
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 51 ('திருப்பூர் மாவட்டம், தாராபுரம் அருகே சங்கராண்டாம்பாளையத்தைச்'); 3 ('திருமணம் செய்து மோசடி 3 பேர் கும்பல் கைது')
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script leaves out the headline's key number(s) 3 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Tarapuram marriage fraud: three arrested'
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 51 ('திருப்பூர் மாவட்டம், தாராபுரம் அருகே சங்கராண்டாம்பாளையத்தைச்')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - தாராபுரத்தில் திருமண மோசடி: 3 பேர் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script leaves out the headline's key number(s) 3 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
 ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 40 ('கோவை: அன்னூரை சேர்ந்த ராஜேந்திரன்,40; பால் வியாபாரி.')
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-viral: caption - அன்னூரில் பெண்ணுக்கு பாலியல் முயற்சி: பால் வியாபாரிக்கு 5 ஆண்டு சிறை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
+viral: caption - வால்பாறையில் சத்துணவு மையத்தில் 3 பேரை தாக்கிய இளைஞர் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
-images made: 1 for 'Garbage fire on Kanuvai-Thadagam road bu'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-2313","first":"RN-1314"}
+bridge: 200 <!DOCTYPE html><html><head><script nonce="ySbZt25GhwLQP1GW8fXxIQ">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261221-0840","first":"RN-1379"}
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Annur milk vendor gets 5 years jail for '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-2313","first":"RN-1315"}
+images made: 2 for 'Youth arrested for attacking 3 people, i'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261221-0841","first":"RN-1380"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 source dinamalar list: 15 items
 source google 'கோவை': 100 items
 source bing 'கோவை': 12 items
-source google 'கோயம்புத்தூர்': 100 items
-source bing 'கோயம்புத்தூர்': 12 items
-source google 'பொள்ளாச்சி': 11 items
+source google 'கோயம்புத்தூர்': 86 items
+source bing 'கோயம்புத்தூர்': 11 items
+source google 'பொள்ளாச்சி': 9 items
 source bing 'பொள்ளாச்சி': 12 items
-source google 'மேட்டுப்பாளையம்': 33 items
-source bing 'மேட்டுப்பாளையம்': 11 items
-source google 'சூலூர்': 4 items
+source google 'மேட்டுப்பாளையம்': 7 items
+source bing 'மேட்டுப்பாளையம்': 12 items
+source google 'சூலூர்': 1 items
 source bing 'சூலூர்': 12 items
-source google 'அன்னூர்': 5 items
+source google 'அன்னூர்': 6 items
 source bing 'அன்னூர்': 12 items
-source google 'கிணத்துக்கடவு': 4 items
+source google 'கிணத்துக்கடவு': 5 items
 source bing 'கிணத்துக்கடவு': 12 items
 source google 'மதுக்கரை': 2 items
 source bing 'மதுக்கரை': 12 items
 source google 'பேரூர்': 3 items
 source bing 'பேரூர்': 12 items
-source google 'தொண்டாமுத்தூர்': 1 items
+source google 'தொண்டாமுத்தூர்': 2 items
 source bing 'தொண்டாமுத்தூர்': 12 items
 source google 'ஆனைமலை': 6 items
 source bing 'ஆனைமலை': 12 items
 source google 'வால்பாறை': 8 items
 source bing 'வால்பாறை': 12 items
-source google 'காரமடை': 2 items
-source bing 'காரமடை': 10 items
+source google 'காரமடை': 7 items
+source bing 'காரமடை': 12 items
 source google 'கருமத்தம்பட்டி': 0 items
-source bing 'கருமத்தம்பட்டி': 3 items
-source google 'கோவை மாவட்டம்': 57 items
+source bing 'கருமத்தம்பட்டி': 2 items
+source google 'கோவை மாவட்டம்': 49 items
 source bing 'கோவை மாவட்டம்': 12 items
-source google 'கோயம்புத்தூர் மாவட்டம்': 64 items
-source bing 'கோயம்புத்தூர் மாவட்டம்': 11 items
-source google 'கோவை மின்தடை': 12 items
+source google 'கோயம்புத்தூர் மாவட்டம்': 67 items
+source bing 'கோயம்புத்தூர் மாவட்டம்': 12 items
+source google 'கோவை மின்தடை': 5 items
 source bing 'கோவை மின்தடை': 12 items
 source google 'பொள்ளாச்சி மின்தடை': 0 items
 source bing 'பொள்ளாச்சி மின்தடை': 4 items
-source google 'மேட்டுப்பாளையம் மின்தடை': 2 items
+source google 'மேட்டுப்பாளையம் மின்தடை': 1 items
 source bing 'மேட்டுப்பாளையம் மின்தடை': 12 items
-source google 'சூலூர் மின்தடை': 4 items
+source google 'சூலூர் மின்தடை': 0 items
 source bing 'சூலூர் மின்தடை': 10 items
-source google 'கோயம்புத்தூர் மின்தடை': 13 items
+source google 'கோயம்புத்தூர் மின்தடை': 8 items
 source bing 'கோயம்புத்தூர் மின்தடை': 12 items
-source google 'கோவை ஆட்சியர் அறிவிப்பு': 1 items
-source bing 'கோவை ஆட்சியர் அறிவிப்பு': 9 items
-source google 'கோவை மாவட்ட நிர்வாகம்': 9 items
+source google 'கோவை ஆட்சியர் அறிவிப்பு': 0 items
+source bing 'கோவை ஆட்சியர் அறிவிப்பு': 10 items
+source google 'கோவை மாவட்ட நிர்வாகம்': 10 items
 source bing 'கோவை மாவட்ட நிர்வாகம்': 12 items
 source google 'கோவை வேலைவாய்ப்பு முகாம்': 5 items
-source bing 'கோவை வேலைவாய்ப்பு முகாம்': 3 items
-source google 'கோவை ஆட்சேர்ப்பு': 6 items
-source bing 'கோவை ஆட்சேர்ப்பு': 1 items
-source google 'கோவை சிறப்பு முகாம்': 11 items
+source bing 'கோவை வேலைவாய்ப்பு முகாம்': 4 items
+source google 'கோவை ஆட்சேர்ப்பு': 4 items
+source bing 'கோவை ஆட்சேர்ப்பு': 2 items
+source google 'கோவை சிறப்பு முகாம்': 3 items
 source bing 'கோவை சிறப்பு முகாம்': 12 items
-source google 'கோவை குறைதீர் கூட்டம்': 2 items
+source google 'கோவை குறைதீர் கூட்டம்': 7 items
 source bing 'கோவை குறைதீர் கூட்டம்': 2 items
-source google 'Coimbatore power shutdown': 7 items
+source google 'Coimbatore power shutdown': 4 items
 source bing 'Coimbatore power shutdown': 10 items
-source google 'Coimbatore collector': 10 items
+source google 'Coimbatore collector': 3 items
 source bing 'Coimbatore collector': 11 items
-source google 'சிங்காநல்லூர்': 2 items
+source google 'சிங்காநல்லூர்': 1 items
 source bing 'சிங்காநல்லூர்': 12 items
-source google 'பீளமேடு': 2 items
+source google 'பீளமேடு': 7 items
 source bing 'பீளமேடு': 12 items
-source google 'சரவணம்பட்டி': 0 items
+source google 'சரவணம்பட்டி': 1 items
 source bing 'சரவணம்பட்டி': 12 items
-source google 'உக்கடம்': 1 items
+source google 'உக்கடம்': 5 items
 source bing 'உக்கடம்': 12 items
-source google 'காந்திபுரம்': 8 items
+source google 'காந்திபுரம்': 6 items
 source bing 'காந்திபுரம்': 12 items
 source google 'துடியலூர்': 0 items
 source bing 'துடியலூர்': 12 items
-source google 'பெரியநாயக்கன்பாளையம்': 4 items
+source google 'பெரியநாயக்கன்பாளையம்': 3 items
 source bing 'பெரியநாயக்கன்பாளையம்': 12 items
-source google 'சிறுமுகை': 0 items
-source bing 'சிறுமுகை': 4 items
-source google 'போத்தனூர்': 9 items
+source google 'சிறுமுகை': 2 items
+source bing 'சிறுமுகை': 6 items
+source google 'போத்தனூர்': 3 items
 source bing 'போத்தனூர்': 12 items
-source google 'வடவள்ளி': 3 items
+source google 'வடவள்ளி': 2 items
 source bing 'வடவள்ளி': 12 items
-source google 'குனியமுத்தூர்': 0 items
-source bing 'குனியமுத்தூர்': 8 items
+source google 'குனியமுத்தூர்': 1 items
+source bing 'குனியமுத்தூர்': 7 items
 source google 'நெகமம்': 0 items
-source bing 'நெகமம்': 3 items
+source bing 'நெகமம்': 2 items
 source google 'சோமனூர்': 0 items
 source bing 'சோமனூர்': 6 items
-source google 'மருதமலை': 1 items
+source google 'மருதமலை': 0 items
 source bing 'மருதமலை': 11 items
 source google 'Coimbatore': 100 items
 source bing 'Coimbatore': 12 items
 source google 'Kovai': 100 items
 source bing 'Kovai': 12 items
-source google 'Pollachi': 10 items
-source bing 'Pollachi': 12 items
-source google 'Mettupalayam': 33 items
+source google 'Pollachi': 9 items
+source bing 'Pollachi': 11 items
+source google 'Mettupalayam': 8 items
 source bing 'Mettupalayam': 12 items
 source google 'Valparai': 1 items
-source bing 'Valparai': 11 items
-source google 'Sulur': 9 items
-source bing 'Sulur': 12 items
+source bing 'Valparai': 12 items
+source google 'Sulur': 14 items
+source bing 'Sulur': 11 items
 source google 'Singanallur': 1 items
 source bing 'Singanallur': 12 items
-source google 'அன்னூர் மின்தடை': 2 items
-source bing 'அன்னூர் மின்தடை': 4 items
+source google 'அன்னூர் மின்தடை': 4 items
+source bing 'அன்னூர் மின்தடை': 6 items
 source google 'கிணத்துக்கடவு மின்தடை': 0 items
 source bing 'கிணத்துக்கடவு மின்தடை': 6 items
 source google 'மதுக்கரை மின்தடை': 0 items
-source bing 'மதுக்கரை மின்தடை': 1 items
-source google 'வால்பாறை மின்தடை': 0 items
-source bing 'வால்பாறை மின்தடை': 2 items
+source bing 'மதுக்கரை மின்தடை': 2 items
+source google 'வால்பாறை மின்தடை': 4 items
+source bing 'வால்பாறை மின்தடை': 5 items
 source google 'காரமடை மின்தடை': 0 items
 source bing 'காரமடை மின்தடை': 4 items
 source google 'தொண்டாமுத்தூர் மின்தடை': 0 items
 source bing 'தொண்டாமுத்தூர் மின்தடை': 1 items
-source google 'பேரூர் மின்தடை': 0 items
-source bing 'பேரூர் மின்தடை': 5 items
+source google 'பேரூர் மின்தடை': 1 items
+source bing 'பேரூர் மின்தடை': 6 items
 source google 'ஆனைமலை மின்தடை': 0 items
-source bing 'ஆனைமலை மின்தடை': 1 items
+source bing 'ஆனைமலை மின்தடை': 2 items
 source google 'கருமத்தம்பட்டி மின்தடை': 0 items
 source bing 'கருமத்தம்பட்டி மின்தடை': 0 items
 source google 'பெரியநாயக்கன்பாளையம் மின்தடை': 0 items
 source bing 'பெரியநாயக்கன்பாளையம் மின்தடை': 3 items
-source google 'கோவை மின்தடை நாளை': 14 items
-source bing 'கோவை மின்தடை நாளை': 12 items
-source google 'கோவை மின்தடை பகுதிகள்': 11 items
+source google 'கோவை மின்தடை நாளை': 9 items
+source bing 'கோவை மின்தடை நாளை': 10 items
+source google 'கோவை மின்தடை பகுதிகள்': 7 items
 source bing 'கோவை மின்தடை பகுதிகள்': 12 items
-source google 'Coimbatore power cut tomorrow': 3 items
-source bing 'Coimbatore power cut tomorrow': 10 items
+source google 'Coimbatore power cut tomorrow': 1 items
+source bing 'Coimbatore power cut tomorrow': 9 items
 source google 'Pollachi power cut': 0 items
 source bing 'Pollachi power cut': 3 items
-source google 'Mettupalayam power cut': 2 items
+source google 'Mettupalayam power cut': 0 items
 source bing 'Mettupalayam power cut': 5 items
 source google தினமலர் 'கோவை': 100 items
 source bing தினமலர் 'கோவை': 12 items
 source google தினமலர் 'கோயம்புத்தூர்': 100 items
-source bing தினமலர் 'கோயம்புத்தூர்': 12 items
-source google தினமலர் 'பொள்ளாச்சி': 100 items
+source bing தினமலர் 'கோயம்புத்தூர்': 11 items
+source google தினமலர் 'பொள்ளாச்சி': 70 items
 source bing தினமலர் 'பொள்ளாச்சி': 12 items
-source google தினமணி 'கோவை': 100 items
+source google தினமணி 'கோவை': 67 items
 source bing தினமணி 'கோவை': 12 items
-source google தினமணி 'கோயம்புத்தூர்': 89 items
+source google தினமணி 'கோயம்புத்தூர்': 50 items
 source bing தினமணி 'கோயம்புத்தூர்': 12 items
-source google தினமணி 'பொள்ளாச்சி': 2 items
+source google தினமணி 'பொள்ளாச்சி': 4 items
 source bing தினமணி 'பொள்ளாச்சி': 12 items
-source google கோவை மெயில் 'கோவை': 16 items
+source google கோவை மெயில் 'கோவை': 8 items
 source bing கோவை மெயில் 'கோவை': 12 items
-source google கோவை மெயில் 'கோயம்புத்தூர்': 16 items
+source google கோவை மெயில் 'கோயம்புத்தூர்': 8 items
 source bing கோவை மெயில் 'கோயம்புத்தூர்': 4 items
-source google கோவை மெயில் 'பொள்ளாச்சி': 1 items
+source google கோவை மெயில் 'பொள்ளாச்சி': 0 items
 source bing கோவை மெயில் 'பொள்ளாச்சி': 0 items
-source google அரசியல் டுடே 'கோவை': 67 items
+source google அரசியல் டுடே 'கோவை': 79 items
 source bing அரசியல் டுடே 'கோவை': 0 items
-source google அரசியல் டுடே 'கோயம்புத்தூர்': 67 items
+source google அரசியல் டுடே 'கோயம்புத்தூர்': 80 items
 source bing அரசியல் டுடே 'கோயம்புத்தூர்': 0 items
 source google அரசியல் டுடே 'பொள்ளாச்சி': 0 items
 source bing அரசியல் டுடே 'பொள்ளாச்சி': 0 items
@@ -343,39 +465,39 @@ source google தினகரன் 'கோயம்புத்தூர்': 1
 source bing தினகரன் 'கோயம்புத்தூர்': 12 items
 source google தினகரன் 'பொள்ளாச்சி': 2 items
 source bing தினகரன் 'பொள்ளாச்சி': 8 items
-source google தினத்தந்தி 'கோவை': 37 items
+source google தினத்தந்தி 'கோவை': 100 items
 source bing தினத்தந்தி 'கோவை': 12 items
-source google தினத்தந்தி 'கோயம்புத்தூர்': 10 items
+source google தினத்தந்தி 'கோயம்புத்தூர்': 100 items
 source bing தினத்தந்தி 'கோயம்புத்தூர்': 12 items
-source google தினத்தந்தி 'பொள்ளாச்சி': 3 items
-source bing தினத்தந்தி 'பொள்ளாச்சி': 6 items
-source google மாலைமலர் 'கோவை': 17 items
+source google தினத்தந்தி 'பொள்ளாச்சி': 14 items
+source bing தினத்தந்தி 'பொள்ளாச்சி': 7 items
+source google மாலைமலர் 'கோவை': 15 items
 source bing மாலைமலர் 'கோவை': 12 items
 source google மாலைமலர் 'கோயம்புத்தூர்': 5 items
 source bing மாலைமலர் 'கோயம்புத்தூர்': 4 items
-source google மாலைமலர் 'பொள்ளாச்சி': 1 items
+source google மாலைமலர் 'பொள்ளாச்சி': 3 items
 source bing மாலைமலர் 'பொள்ளாச்சி': 1 items
-source google தந்தி டிவி 'கோவை': 46 items
+source google தந்தி டிவி 'கோவை': 11 items
 source bing தந்தி டிவி 'கோவை': 12 items
-source google தந்தி டிவி 'கோயம்புத்தூர்': 23 items
+source google தந்தி டிவி 'கோயம்புத்தூர்': 5 items
 source bing தந்தி டிவி 'கோயம்புத்தூர்': 0 items
 source google தந்தி டிவி 'பொள்ளாச்சி': 0 items
 source bing தந்தி டிவி 'பொள்ளாச்சி': 0 items
-source google இந்து தமிழ் 'கோவை': 100 items
+source google இந்து தமிழ் 'கோவை': 14 items
 source bing இந்து தமிழ் 'கோவை': 12 items
-source google இந்து தமிழ் 'கோயம்புத்தூர்': 5 items
-source bing இந்து தமிழ் 'கோயம்புத்தூர்': 5 items
-source google இந்து தமிழ் 'பொள்ளாச்சி': 18 items
-source bing இந்து தமிழ் 'பொள்ளாச்சி': 4 items
-source google பாலிமர் 'கோவை': 3 items
+source google இந்து தமிழ் 'கோயம்புத்தூர்': 3 items
+source bing இந்து தமிழ் 'கோயம்புத்தூர்': 6 items
+source google இந்து தமிழ் 'பொள்ளாச்சி': 1 items
+source bing இந்து தமிழ் 'பொள்ளாச்சி': 5 items
+source google பாலிமர் 'கோவை': 1 items
 source bing பாலிமர் 'கோவை': 2 items
-source google பாலிமர் 'கோயம்புத்தூர்': 1 items
+source google பாலிமர் 'கோயம்புத்தூர்': 0 items
 source bing பாலிமர் 'கோயம்புத்தூர்': 0 items
 source google பாலிமர் 'பொள்ளாச்சி': 0 items
 source bing பாலிமர் 'பொள்ளாச்சி': 0 items
 source google மாலை முரசு 'கோவை': 3 items
 source bing மாலை முரசு 'கோவை': 0 items
-source google மாலை முரசு 'கோயம்புத்தூர்': 1 items
+source google மாலை முரசு 'கோயம்புத்தூர்': 3 items
 source bing மாலை முரசு 'கோயம்புத்தூர்': 0 items
 source google மாலை முரசு 'பொள்ளாச்சி': 1 items
 source bing மாலை முரசு 'பொள்ளாச்சி': 0 items
@@ -383,14 +505,14 @@ source google நியூஸ்18 தமிழ் 'கோவை': 100 items
 source bing நியூஸ்18 தமிழ் 'கோவை': 12 items
 source google நியூஸ்18 தமிழ் 'கோயம்புத்தூர்': 100 items
 source bing நியூஸ்18 தமிழ் 'கோயம்புத்தூர்': 12 items
-source google நியூஸ்18 தமிழ் 'பொள்ளாச்சி': 0 items
-source bing நியூஸ்18 தமிழ் 'பொள்ளாச்சி': 5 items
-source google இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'கோவை': 21 items
+source google நியூஸ்18 தமிழ் 'பொள்ளாச்சி': 1 items
+source bing நியூஸ்18 தமிழ் 'பொள்ளாச்சி': 3 items
+source google இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'கோவை': 25 items
 source bing இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'கோவை': 12 items
-source google இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'கோயம்புத்தூர்': 6 items
-source bing இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'கோயம்புத்தூர்': 8 items
-source google இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'பொள்ளாச்சி': 1 items
-source bing இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'பொள்ளாச்சி': 1 items
+source google இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'கோயம்புத்தூர்': 19 items
+source bing இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'கோயம்புத்தூர்': 10 items
+source google இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'பொள்ளாச்சி': 2 items
+source bing இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'பொள்ளாச்சி': 2 items
 source தினமணி கோவை: 5 items
 source தினகரன் கோவை: 10 items
 source பாலிமர் கோவை: 5 items
@@ -399,110 +521,99 @@ source விகடன் கோவை: 14 items
 source தினத்தந்தி கோவை: 0 items
 source மாலைமலர் கோவை: 1 items
 source மாலைமலர் கோவை (TN): 0 items
-Tamil outlets only: kept 2527 of 3052 items
-all sources: 2478 items -> 1113 different news
-manual link added: https://tamil.abplive.com/news/coimbatore/coimbatore-power-cut-19-12-2026-know-timings-areas-affected-by-power-shutdown-282152
-candidate filter: not written=687, not Coimbatore district news (state-wide=248, already filed=64, old=61, collected=40, not written=8, checked earlier=4, not written=1, checked earlier=1
-to write: 40 Coimbatore district candidates (max 3 stories)
-round: top 3 of 40 candidates + 9 power cut(s)
-candidates waiting: 40 Coimbatore; time left 51 min
-try (N) manual=True: https://tamil.abplive.com/news/coimbatore/coimbatore-power-c
-try (N) manual=False: இன்றைய மின்தடை: செல்லப்பம்பாளையம்
-try (N) manual=False: பவர்கட் அலெர்ட்: தமிழ்நாட்டின் பல்வேறு பகுதிகளில் நாளை(19.12
+Tamil outlets only: kept 2430 of 2896 items
+all sources: 2385 items -> 985 different news
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/tomorrow-power-outage-from-10-am-to-3-pm/4408866
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/today-s-power-outage-coimbatore/4408917
+candidate filter: not written=647, not Coimbatore district news (state-wide=192, old=53, already filed=46, collected=33, not written=8, checked earlier=6, not written=1, checked earlier=1
+to write: 33 Coimbatore district candidates (max 3 stories)
+round: top 3 of 33 candidates + 6 power cut(s)
+candidates waiting: 33 Coimbatore; time left 51 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=False: இன்றைய மின்தடை: அய்யா்பாடி
 skip (N) too old (2026-12-11T00:04:00+05:30): இன்றைய மின்தடை: வடுகபட்டி
-try (N) manual=False: சாலவாக்கத்தில் டிச.19 ல் மின்தடை
-skip (N) could not open: பவர்கட் அலெர்ட்: தமிழ்நாட்டின் பல்வேறு பகுதிகளில்  [https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb2p0NDB] 403 Client Error: Forbidden for url: https://tamil.news18.com/photogallery/tamil
-try (N) manual=False: நாளைய மின்தடை: காங்கயம், சிவன்மலை, ஆலாம்பாடி
-skip (N) no Coimbatore place in article: நாளைய மின்தடை: காங்கயம், சிவன்மலை, ஆலாம்பாடி
-try (N) manual=False: இன்றைய மின்தடை: தென்னமாதேவி, திருவமாத்தூா் பகுதிகள்!
-skip (N) too old (2026-12-15T04:27:11+05:30): இன்றைய மின்தடை: தென்னமாதேவி, திருவமாத்தூா் பகுதிகள
-try (N) manual=False: மாட்டுத்தாவணி, வாடிப்பட்டி பகுதிகளில் நாளை மின் தடை
-skip (N) no Coimbatore place in article: மாட்டுத்தாவணி, வாடிப்பட்டி 
-பகுதிகளில் நாளை மின் த
-try (N) manual=False: டிச.19 மின்தடை (காலை 10:00
-skip (N) no Coimbatore place in article: சாலவாக்கத்தில் டிச.19 ல் மின்தடை
-try (N) manual=False: நாளைய மின்தடை
-மன்னாா்குடி
-skip (N) no Coimbatore place in article: டிச.19 மின்தடை (காலை 10:00 – மதியம் 3:00 மணி)திண்ட
-try (N) manual=False: திருமங்கலத்தில் நாளை மின்தடை
-skip (N) no Coimbatore place in article: நாளைய மின்தடை
-மன்னாா்குடி
-try (N) manual=False: சோதனைச்சாவடியில் கஞ்சா பறிமுதல்
-skip (N) no Coimbatore place in article: சோதனைச்சாவடியில் கஞ்சா பறிமுதல்
-try (N) manual=False: போதைப்பொருள் பறிமுதல்: மூவா் கைது
-skip (N) too old (2026-12-12T04:40:00+05:30): போதைப்பொருள் பறிமுதல்: மூவா் கைது
-try (N) manual=False: மயான பாதையில் குழி தோண்டி இடையூறு செய்தவர் கைது
-skip (N) no Coimbatore place in article: திருமங்கலத்தில் நாளை மின்தடை
-try (N) manual=False: கால்வாய் சிலாப் அகற்றம் ரோட்டில் விபத்து அபாயம்
-skip (N) no Coimbatore place in article: மயான பாதையில் குழி தோண்டி இடையூறு செய்தவர் கைது
-try (N) manual=False: சாலை விரிவாக்கம் ‘அரைகுறை’; விபத்து அபாயம்
-skip (N) no Coimbatore place in article: சாலை விரிவாக்கம் ‘அரைகுறை’; விபத்து அபாயம்
-try (N) manual=False: குடிநீா்த் தொட்டியை சுத்தம் செய்யும் பணியில் ஈடுபட்ட மாநகராட
-skip (N) no Coimbatore place in article: குடிநீா்த் தொட்டியை சுத்தம் செய்யும் பணியில் ஈடுபட
-try (N) manual=False: பட்டாசுக் கழிவுகளைச் சாலையோரத்தில் கொட்டியதால் வெடி விபத்து 
-skip (N) no Coimbatore place in article: பட்டாசுக் கழிவுகளைச் சாலையோரத்தில் கொட்டியதால் வெட
-try (N) manual=False: கோவை: சாலையில் நடந்து சென்ற பெண்ணிடம் 3 பவுன் நகை பறிப்பு
+try (N) manual=False: மாநகரின் பல்வேறு இடங்களில்
+கஞ்சா விற்பனை: 7 போ் கைது!
+1.780
 auto images: 0 of 1 stories ({})
 posting job started at once
-try (N) manual=False: சட்டவிரோதமாக தங்கியிருந்த வங்கதேச இளைஞா்கள் இருவா் கைது
+try (N) manual=False: வணிகவரித் துறை உதவி ஆணையரின் கையெழுத்தை பயன்படுத்தி மோசடி
+auto images: 0 of 1 stories ({})
+try (N) manual=False: நாளைய மின்தடை: சிப்காட், ஈங்கூா், பெரியாண்டிபாளையம்,
+அறச்சலூ
+skip (N) no Coimbatore place in article: நாளைய மின்தடை: சிப்காட், ஈங்கூா், பெரியாண்டிபாளையம
+try (N) manual=False: நாளைய மின்தடை: காடையூா், பழையகோட்டை
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
-NOT filed (N) கோவை: சாலையில் நடந்து சென்ற பெண்ணிடம் 3 பவுன் நகை : not Coimbatore district news (the story's first lines name another place and no Coimbatore place)
-try (N) manual=False: கல்லூரி மாணவர் தூக்கிட்டு தற்கொலை
-try (N) manual=False: சிறுமி பாலியல் வன்கொடுமை: தொழிலாளிக்கு 20 ஆண்டுகள் சிறை
-skip (N) too old (2026-12-09T01:22:23+05:30): சட்டவிரோதமாக தங்கியிருந்த வங்கதேச இளைஞா்கள் இருவா்
-try (N) manual=False: மூதாட்டி வெட்டிக் கொலை: இளைஞா் கைது
-skip (N) no Coimbatore place in article: மூதாட்டி வெட்டிக் கொலை: இளைஞா் கைது
-try (N) manual=False: இளைஞரைத் தாக்கியவா் கைது
-skip (N) no Coimbatore place in article: சிறுமி பாலியல் வன்கொடுமை: தொழிலாளிக்கு 20 ஆண்டுகள்
-try (N) manual=False: எல்லையில் ஊடுருவிய பாக். நபர் சுட்டுக்கொலை
-skip (N) too old (2026-12-15T19:17:03+05:30): கல்லூரி மாணவர் தூக்கிட்டு தற்கொலை
-try (N) manual=False: சபரிமலையில் சட்டவிரோதமாக தங்கிய போலி ஐஏஎஸ் அதிகாரி கைது
-skip (N) no Coimbatore place in article: இளைஞரைத் தாக்கியவா் கைது
-try (N) manual=False: கோவையில் தனியார் குடோன், கடைகளில் பயங்கர தீ விபத்து!
-skip (N) no Coimbatore place in article: எல்லையில் ஊடுருவிய பாக். நபர் சுட்டுக்கொலை
-try (N) manual=False: காட்டு யானை தாக்குதல் குடகு அருகே 4 பேர் பலி
-skip (N) too old (2026-12-02T13:57:09+05:30): கோவையில் தனியார் குடோன், கடைகளில் பயங்கர தீ விபத்த
-try (N) manual=False: கன்டெய்னா் லாரி மோதியதில் மரம் முறிந்து விழுந்ததால் போக்குவர
-skip (N) no Coimbatore place in article: கன்டெய்னா் லாரி மோதியதில் மரம் முறிந்து விழுந்ததால
-try (N) manual=False: இருசக்கர வாகனம் மீது தனியாா் பேருந்து மோதியதில் 3 இளைஞா்கள் 
-skip (N) no Coimbatore place in article: சபரிமலையில் சட்டவிரோதமாக தங்கிய போலி ஐஏஎஸ் அதிகாரி
-try (N) manual=False: தடை செய்யப்பட்ட நெகிழிப் பொருள்கள் பறிமுதல்: ரூ. 30 ஆயிரம் அ
-skip (N) no Coimbatore place in article: காட்டு யானை தாக்குதல் குடகு அருகே 4 பேர் பலி
-try (N) manual=False: உசிலம்பட்டி அருகே விற்பனைக்காக கொண்டு சென்ற 6 கிலோ கஞ்சாவை ப
-skip (N) too old (2026-12-14T04:00:00+05:30): இருசக்கர வாகனம் மீது தனியாா் பேருந்து மோதியதில் 3 
-try (N) manual=False: Puzhal Prison | புழல் சிறைக்குள் வீசப்பட்ட கஞ்சா பொட்டலம்.. 
-skip (N) no Coimbatore place in article: தடை செய்யப்பட்ட நெகிழிப் பொருள்கள் பறிமுதல்: ரூ. 3
-try (N) manual=False: தேக்கம்பட்டி சிறையிலிருந்து தப்பிய மேலும் மூவா் குண்டா் ...
-skip (N) no Coimbatore place in article: தேக்கம்பட்டி சிறையிலிருந்து தப்பிய மேலும் மூவா் கு
-try (N) manual=False: Fire Accident | குப்பையில் பற்றிய தீ - விடாமல் எரிந்த இன்டர்
-skip (N) only a headline, 10 words of text: Puzhal Prison | புழல் சிறைக்குள் வீசப்பட்ட கஞ்சா ப [https://www.thanthitv.com/news/tamilnadu/packet-of-ganja-thr]
-try (N) manual=False: பள்ளி மாணவர்கள் இடையே பயங்கர மோதல்! வைரலாகும் அதிர்ச்சி வீடி
-skip (N) no Coimbatore place in article: உசிலம்பட்டி அருகே விற்பனைக்காக கொண்டு சென்ற 6 கிலோ
-try (N) manual=False: ரயில் என்ஜினில் தொங்கியபடி வந்த இளைஞரின் சடலம்
-skip (N) no Coimbatore place in article: ரயில் என்ஜினில் தொங்கியபடி வந்த இளைஞரின் சடலம்
-try (N) manual=False: பால் வியாபாரிக்கு 5 ஆண்டு சிறை
-skip (N) no Coimbatore place in article: பள்ளி மாணவர்கள் இடையே பயங்கர மோதல்!  வைரலாகும் அதி
-try (N) manual=False: காசுக்காக முறைகேடான கருத்தடை? விலங்குகள் நல அமைப்புகள் மோதல்
-skip (N) too old (2026-12-15 14:52:00): காசுக்காக முறைகேடான கருத்தடை? விலங்குகள் நல அமைப்ப
-try (N) manual=False: காரமடை அரங்கநாதர் கோயிலில் மார்கழி மாதப்பிறப்பு, பகல் பத்து 
-skip (N) too old (2026-12-16T04:47:00+05:30): காரமடை அரங்கநாதர் கோயிலில் மார்கழி மாதப்பிறப்பு, 
-try (N) manual=False: புதிய அரசு கார் விபத்தில் சிக்கியது; காங்கிரஸ் எம்.எல்.ஏ தார
-skip (N) no Coimbatore place in article: புதிய அரசு கார் விபத்தில் சிக்கியது; காங்கிரஸ் எம்
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-candidate loop ended: left 0, tried={'N': 40}, done={'N': 4}, time left 47 min
-filed: 4 Coimbatore district stories (target 3), reels only
+try (N) manual=False: மின்தடை ரத்து
+skip (N) no Coimbatore place in article: நாளைய மின்தடை: காடையூா், பழையகோட்டை
+try (N) manual=False: நாளை (டிச.,22) மின்தடை
+skip (N) too old (2026-05-11T21:53:21+05:30): மின்தடை ரத்து
+try (N) manual=False: நாளை மின் நிறுத்தம் ( 22ம் தேதி )
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+try (N) manual=False: மேட்டுப்பாளையம் அருகே பவானி ஆற்றில் மூழ்கி 2 மாணவர்கள் உயிரி
+skip (N) no Coimbatore place in article: நாளை (டிச.,22) மின்தடை
+skip (N) no Coimbatore place in article: நாளை மின் நிறுத்தம் ( 22ம் தேதி )
+try (N) manual=False: தொழிலாளியின் வங்கிக் கணக்கில் ரூ.2 லட்சம் திருட்டு
+try (N) manual=False: வணிகவரி அதிகாரிபோல கையெழுத்திட்டு மோசடி! ஜிஎஸ்டி ஊழியா் உள்ப
+skip (N) similar to a filed story: வணிகவரி அதிகாரிபோல கையெழுத்திட்டு மோசடி! ஜிஎஸ்டி ஊ
+try (N) manual=False: கா்ப்பிணி கொலை வழக்கில் மேலும் இருவா் கைது!
+skip (N) too old (2026-12-13T01:17:54+05:30): கா்ப்பிணி கொலை வழக்கில் மேலும் இருவா் கைது!
+try (N) manual=False: இணையவழி வா்த்தகத்தில் ரூ.60 லட்சம் மோசடி: 5 போ் கைது
+skip (N) no Coimbatore place in article: இணையவழி வா்த்தகத்தில் ரூ.60 லட்சம் மோசடி: 5 போ் க
+try (N) manual=False: மெகுல் சோக்சியின் ரூ.6,097 கோடி சொத்துகளை பறிமுதல் செய்ய நடவ
+skip (N) no Coimbatore place in article: மெகுல் சோக்சியின் ரூ.6,097 கோடி சொத்துகளை பறிமுதல்
+try (N) manual=False: டயர் வெடித்து தேங்காய் லோடு லாரி சாலையில் கவிழுந்து விபத்து:
+skip (N) no Coimbatore place in article: டயர் வெடித்து தேங்காய் லோடு லாரி சாலையில் கவிழுந்த
+try (N) manual=False: மங்களூரு-மும்பை எக்ஸ்பிரஸ் ரெயில் தடம்புரண்டு விபத்து
+skip (N) no Coimbatore place in article: மங்களூரு-மும்பை எக்ஸ்பிரஸ் ரெயில் தடம்புரண்டு விபத
+try (N) manual=False: வண்டலூர் உயிரியல் பூங்காவில் ஒரே வாரத்தில் 2 புலிகள் உயிரிழப
+skip (N) could not open: வண்டலூர் உயிரியல் பூங்காவில் ஒரே வாரத்தில் 2 புலிக [https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcFVlVUp] 403 Client Error: Forbidden for url: https://tamil.news18.com/photogallery/tamil
+try (N) manual=False: திருமணம் செய்து மோசடி 3 பேர் கும்பல் கைது
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+try (N) manual=False: திருமணம் செய்து மோசடி 3 பேர் கும்பல் கைது
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
+try (N) manual=False: தெருநாய்களை கருணைக் கொலை செய்வது தொடா்பாக சிறப்புக் குழு
+skip (N) no Coimbatore place in article: தெருநாய்களை கருணைக் கொலை செய்வது தொடா்பாக சிறப்புக
+try (N) manual=False: சத்துணவு மையத்துக்குள் புகுந்து
+3 பேரை தாக்கிய இளைஞா் கைது
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
+try (N) manual=False: தனியாா் மருத்துவமனையில் பெண்ணுக்கு பாலியல் தொல்லை:
+ஓட்டுநா் 
+NOT filed (N) திருமணம் செய்து மோசடி 3 பேர் கும்பல் கைது: duplicate after write
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 12})
+try (N) manual=False: போக்குவரத்து விதிமீறல் என்ற பெயரில் லிங்க் அனுப்பி ரூ.3.17 ல
+try (N) manual=False: போதைப் பொருள் கடத்தலில் ஈடுபட்ட 5 போ் கைது: 54,000 மாத்திரை
+skip (N) no Coimbatore place in article: தனியாா் மருத்துவமனையில் பெண்ணுக்கு பாலியல் தொல்லை:
+try (N) manual=False: தனியாா் பேருந்தில் குட்கா கடத்தல்: 2 போ் கைது
+skip (N) too old (2026-12-17T05:43:42+05:30): தனியாா் பேருந்தில் குட்கா கடத்தல்: 2 போ் கைது
+try (N) manual=False: 16 திருமணம் செய்து பணத்தை சுருட்டிய ‘கல்யாண ராணி’ கைது: 17வத
+skip (N) no Coimbatore place in article: போக்குவரத்து விதிமீறல் என்ற பெயரில் லிங்க் அனுப்பி
+try (N) manual=False: பொள்ளாச்சி ஜோதி நகர் சாந்தி பள்ளி அருகே ரோடு மோசமாக உள்ளதால்
+skip (N) no Coimbatore place in article: போதைப் பொருள் கடத்தலில் ஈடுபட்ட 5 போ் கைது: 54,00
+try (N) manual=False: கார் மோதி மாணவன் பலி
+skip (N) no Coimbatore place in article: 16 திருமணம் செய்து பணத்தை சுருட்டிய ‘கல்யாண ராணி’ 
+try (N) manual=False: பண்ணாரி வனத்தில் யானைகள் மோதல்: 50 வயது பெண் யானை உயிரிழப்பு
+skip (N) too old (2026-12-19T06:50:00+05:30): பண்ணாரி வனத்தில் யானைகள் மோதல்: 50 வயது பெண் யானை 
+try (N) manual=False: மின்சாரம் தாக்கி கோவில் பூஜாரி பலி
+skip (N) too old (2026-12-08T19:26:02+05:30): கார் மோதி மாணவன் பலி
+try (N) manual=False: கருத்துக்களை நாகரிகமான முறையில் வெளியிட வேண்டும்; அரசியல் வி
+skip (N) too old (2026-12-20T21:22:05+05:30): மின்சாரம் தாக்கி கோவில் பூஜாரி பலி
+skip (N) too old (2026-12-17 13:59:22): பொள்ளாச்சி ஜோதி நகர் சாந்தி பள்ளி அருகே ரோடு மோசமா
+skip (N) no Coimbatore place in article: கருத்துக்களை நாகரிகமான முறையில் வெளியிட வேண்டும்; 
+candidate loop ended: left 0, tried={'N': 33}, done={'N': 8}, time left 47 min
+filed: 8 Coimbatore district stories (target 3), reels only
 queue: 2 news waiting to be written
-All News sheet: {"ok":true,"added":59,"updated":1}
-All News sheet: {"ok":true,"added":60,"updated":0}
-All News sheet: {"ok":true,"added":45,"updated":15}
+All News sheet: {"ok":true,"added":53,"updated":7}
+All News sheet: {"ok":true,"added":44,"updated":16}
+All News sheet: {"ok":true,"added":28,"updated":32}
+All News sheet: {"ok":true,"added":36,"updated":24}
+All News sheet: {"ok":true,"added":47,"updated":13}
 All News sheet: {"ok":true,"added":31,"updated":29}
 All News sheet: {"ok":true,"added":60,"updated":0}
-All News sheet: {"ok":true,"added":55,"updated":5}
-All News sheet: {"ok":true,"added":42,"updated":18}
-All News sheet: {"ok":true,"added":58,"updated":2}
-All News sheet: {"ok":true,"added":46,"updated":14}
-All News sheet: {"ok":true,"added":55,"updated":5}
-All News sheet: {"ok":true,"added":60,"updated":0}
-All News sheet: {"ok":true,"added":15,"updated":28} 
-stories: 4
+All News sheet: {"ok":true,"added":47,"updated":13}
+All News sheet: {"ok":true,"added":45,"updated":15}
+All News sheet: {"ok":true,"added":52,"updated":8}
+All News sheet: {"ok":true,"added":22,"updated":38}
+All News sheet: {"ok":true,"added":0,"updated":6} 
+stories: 8
