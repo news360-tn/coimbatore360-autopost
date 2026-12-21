@@ -1,15 +1,11 @@
-16:03:18 1 held news to fix: ['RN-1386']
+16:49:50 2 held news to fix: ['RN-1386', 'RN-1389']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.6-flash for 10 min
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -17,42 +13,76 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
 dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22498 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22498 tokens, model takes 4096 - not sent
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3716 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3716 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The draft states the date as 'டிசம்பர் 20ஆம் தேதி' (December 20) in the reel_script and the caption; the article only says 'நேற்று ஞாயிற்றுக்கிழமை' (yesterday, Sunday) with no date, so the specific date is invented.
+  The reel_script says Sunday visitors came 'தடை குறித்து தெரியாமல்' (without knowing of the ban), but the article says visitors came to Aliyar and learned of the ban only upon arrival ('அறிந்து'), which is a different claim about their knowledge.
+  The caption says 'தடை தெரிந்து அவர்களும் ஏமாற்றத்துடன் திரும்பினர்', which is a slight mismatch: the article says they learned of the ban on arrival, not before, so 'தடை தெரிந்து' implies prior knowledge.
+  The caption and slides say 'ஆழியார் அருகே' and the headline places the falls at 'பொள்ளாச்சி' while the article's location is correctly Pollachi-adjacent; however the slide 'loc' field 'கவியருவி, ஆழியார்' is acceptable, so no issue there.
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The draft states the date as 'டிசம்பர் 20ஆம் தேதி' (December 20) in the reel_script and the caption; the article only says 'நேற்று ஞாயிற்றுக்கிழமை' (yesterday, Sunday) with no date, so the specific date is invented.
+  fact-check: The reel_script says Sunday visitors came 'தடை குறித்து தெரியாமல்' (without knowing of the ban), but the article says visitors came to Aliyar and learned of the ban only upon arrival ('அறிந்து'), which is a different claim about their knowledge.
+  fact-check: The caption says 'தடை தெரிந்து அவர்களும் ஏமாற்றத்துடன் திரும்பினர்', which is a slight mismatch: the article says they learned of the ban on arrival, not before, so 'தடை தெரிந்து' implies prior knowledge.
+  fact-check: The caption and slides say 'ஆழியார் அருகே' and the headline places the falls at 'பொள்ளாச்சி' while the article's location is correctly Pollachi-adjacent; however the slide 'loc' field 'கவியருவி, ஆழியார்' is acceptable, so no issue there.
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script states the Sunday holiday was on 'டிசம்பர் 20' (December 20), but the article gives no date for the Sunday, only that it was 'நேற்று ஞாயிற்றுக்கிழமை' (yesterday, Sunday), so the date is an invented detail.
-  The same invented date 'டிசம்பர் 20' also appears in the caption and slides_spec, repeating the unsupported claim.
-  The reel_script says the visitors who came 'தடை தெரியாமல்' (without knowing about the ban) returned disappointed, but the article says they came and learned of the ban on arrival ('தடை விதிக்கப்பட்டதை அறிந்து'), so the claim that they did not know beforehand is not supported.
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script states the Sunday holiday was on 'டிசம்பர் 20' (December 20), but the article gives no date for the Sunday, only that it was 'நேற்று ஞாயிற்றுக்கிழமை' (yesterday, Sunday), so the date is an invented detail.
-  fact-check: The same invented date 'டிசம்பர் 20' also appears in the caption and slides_spec, repeating the unsupported claim.
-  fact-check: The reel_script says the visitors who came 'தடை தெரியாமல்' (without knowing about the ban) returned disappointed, but the article says they came and learned of the ban on arrival ('தடை விதிக்கப்பட்டதை அறிந்து'), so the claim that they did not know beforehand is not supported.
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 72 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3516 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3516 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The reel_script, slides_spec and caption state the Sunday was 20 December (டிசம்பர் 20), but the article gives no date, only that the visit was on 'நேற்று ஞாயிற்றுக்கிழமை' (yesterday, Sunday).
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The reel_script, slides_spec and caption state the Sunday was 20 December (டிசம்பர் 20), but the article gives no date, only that the visit was on 'நேற்று ஞாயிற்றுக்கிழமை' (yesterday, Sunday).
+  The reel_script (and the slides/caption that repeat the date context) states the Sunday holiday was 'டிசம்பர் 20ஆம் தேதி', but the article only says 'நேற்று ஞாயிற்றுக்கிழமை' with no date; the date 20 December is an invented detail.
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: The reel_script (and the slides/caption that repeat the date context) states the Sunday holiday was 'டிசம்பர் 20ஆம் தேதி', but the article only says 'நேற்று ஞாயிற்றுக்கிழமை' with no date; the date 20 December is an invented detail.
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3025 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3025 tokens, model takes 4096 - not sent
-viral: caption - பொள்ளாச்சி கவியருவிக்கு செல்ல தடை: சுற்றுலா பயணிகள் ஏமாற்றம்
-16:05:46 RN-1386 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - fact-check: The reel_script, slides_spec and caption state the Sunday was 20 December (டிசம்பர் 20), but the article gives no date, only that the visit was on '
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3536 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3536 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The draft gives the date as December 20 (டிசம்பர் 20ஆம் தேதி) in the reel_script and caption, but the article only says the previous day was a Sunday holiday ('நேற்று ஞாயிற்றுக்கிழமை') and gives no calendar date, so the date is an invented detail.
+  The caption's English line 'Aliyar Kaviyaruvi falls closed to tourists | Coimbatore news' is not part of the article, but the 'Aliyar' and 'Coimbatore' references are only location labels; no factual claim beyond the article is made by that line, so this is not counted as a problem.
+  The reel_script states that visitors who came 'did not know about the ban' (தடை தெரியாமல் வந்தவர்கள் in slides_spec), while the article says tourists came to know of the ban on arrival ('தடைவிதிக்கப்பட்டதை அறிந்து'), so the claim that they didn't know beforehand is not supported by the article.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The draft gives the date as December 20 (டிசம்பர் 20ஆம் தேதி) in the reel_script and caption, but the article only says the previous day was a Sunday holiday ('நேற்று ஞாயிற்றுக்கிழமை') and gives no calendar date, so the date is an invented detail.
+  fact-check: The caption's English line 'Aliyar Kaviyaruvi falls closed to tourists | Coimbatore news' is not part of the article, but the 'Aliyar' and 'Coimbatore' references are only location labels; no factual claim beyond the article is made by that line, so this is not counted as a problem.
+  fact-check: The reel_script states that visitors who came 'did not know about the ban' (தடை தெரியாமல் வந்தவர்கள் in slides_spec), while the article says tourists came to know of the ban on arrival ('தடைவிதிக்கப்பட்டதை அறிந்து'), so the claim that they didn't know beforehand is not supported by the article.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3051 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3051 tokens, model takes 4096 - not sent
+viral: caption - பொள்ளாச்சி கவியருவியில் தண்ணீர் குறைவால் குளிக்கத் தடை: சுற்றுலா பயணிகள் ஏமாற்றம
+16:51:24 RN-1386 NOT fixed (try 2 of 2 ): still held: held: fact-check problems - fact-check: The reel_script (and the slides/caption that repeat the date context) states the Sunday holiday was 'டிசம்பர் 20ஆம் தேதி', but the article only says
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22308 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22308 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  event place wrong (இடம் தவறு) in reel_script: 'பெரியநாயக்கன்பாளையத்தில்' opens it but the article never names it - open with the place the event HAPPENED, from the article body
+  hl1 is 52 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கவுண்டம்பாளையம்' and the news itself, e.g. 'கவுண்டம்பாளையம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'கவுண்டம்பாளையத்தில் விவசாயிகள் குறைதீர் கூட்டம்' -> 'கவுண்டம்பாளையத்தில் குறைதீர் கூட்டம்'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2681 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2681 tokens, model takes 4096 - not sent
+viral: voice send line, caption - கவுண்டம்பாளையத்தில் விவசாயிகள் குறைதீர் கூட்டம்: 23ஆம் தேதி காலை 10.30 மணிக்கு
+16:51:52 RN-1389 FIXED - posts with the corrected text: கவுண்டம்பாளையத்தில் விவசாயிகள் குறைதீர் கூட்டம்: 23ஆம் தேதி காலை 10.30 மணிக்கு
