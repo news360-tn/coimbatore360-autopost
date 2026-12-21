@@ -86,6 +86,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `22dc492` | stories shared / Instagram pause |
+| 2026-12-21 | `6907550` | Posting time: cap the 05:45-09:00 crowd (per-hour caps), pre-dawn slot for the evening before's news, evening reserve to 18:00, 30 min between two power cuts of one page |
 | 2026-12-21 | `0752e9e` | Power cuts: never depend on an AI writer - code writer fallback (cut_code.py), merged notices opened, failed post retried every 10 min |
 | 2026-12-21 | `3a13879` | stories shared / Instagram pause |
 | 2026-12-21 | `57d8d0b` | stories shared / Instagram pause |
@@ -114,6 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `50e88aa` | stories shared / Instagram pause |
 | 2026-12-21 | `396ab43` | powercut: notices written |
 | 2026-12-21 | `20a682a` | stories shared / Instagram pause |
-| 2026-12-21 | `a8c3229` | stories shared / Instagram pause |
-| 2026-12-21 | `9b51b32` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
