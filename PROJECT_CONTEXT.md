@@ -86,6 +86,19 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-23 | `2b2ba9b` | One news design for every reel; power-cut notice without the photo tint; remove old designs |
+| 2026-12-22 | `fd154cd` | stories shared / Instagram pause |
+| 2026-12-22 | `60d4109` | pick: picked news saved |
+| 2026-12-22 | `0feb7cb` | pick: list sent |
+| 2026-12-22 | `47c623b` | stories shared / Instagram pause |
+| 2026-12-22 | `88d6327` | stories shared / Instagram pause |
+| 2026-12-22 | `f1becf1` | stories shared / Instagram pause |
+| 2026-12-22 | `44b1535` | stories shared / Instagram pause |
+| 2026-12-22 | `a9c9a1c` | stories shared / Instagram pause |
+| 2026-12-22 | `583c0e2` | stories shared / Instagram pause |
+| 2026-12-22 | `6820106` | stories shared / Instagram pause |
+| 2026-12-22 | `9c54978` | stories shared / Instagram pause |
+| 2026-12-22 | `0bb18ec` | stories shared / Instagram pause |
 | 2026-12-22 | `386b481` | Power-cut hook: keep the district HQ city when its areas belong to the cut (two towns at most) |
 | 2026-12-22 | `13d6461` | stories shared / Instagram pause |
 | 2026-12-22 | `15aae7c` | stories shared / Instagram pause |
@@ -103,17 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-22 | `623cc1d` | stories shared / Instagram pause |
 | 2026-12-22 | `4292774` | stories shared / Instagram pause |
 | 2026-12-22 | `18d619b` | stories shared / Instagram pause |
-| 2026-12-22 | `4bd0eec` | autofix: corrected held news |
-| 2026-12-22 | `8ef5b76` | stories shared / Instagram pause |
-| 2026-12-22 | `a843265` | stories shared / Instagram pause |
-| 2026-12-22 | `8e5ccd3` | stories shared / Instagram pause |
-| 2026-12-22 | `d9d5010` | stories shared / Instagram pause |
-| 2026-12-22 | `45ac053` | stories shared / Instagram pause |
-| 2026-12-22 | `29041a6` | stories shared / Instagram pause |
-| 2026-12-22 | `5ac34e0` | stories shared / Instagram pause |
-| 2026-12-22 | `3f7f8e5` | powercut: notices written |
-| 2026-12-22 | `3463be7` | stories shared / Instagram pause |
-| 2026-12-22 | `98fd59e` | autofix: corrected held news |
-| 2026-12-22 | `7f4bede` | facebook RN-1401 |
-| 2026-12-22 | `5c792dc` | posted RN-1401 |
 <!-- recent-changes:end -->
