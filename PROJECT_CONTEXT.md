@@ -86,6 +86,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-22 | `9d8fe19` | Power-cut hook names the known town |
+| 2026-12-22 | `4f09432` | stories shared / Instagram pause |
+| 2026-12-22 | `60fd4ff` | autofix: corrected held news |
+| 2026-12-22 | `56b562e` | facebook RN-1416 |
+| 2026-12-22 | `2351601` | posted RN-1416 |
+| 2026-12-22 | `5865bc3` | stories shared / Instagram pause |
 | 2026-12-22 | `932dc97` | Restore daily news volume per page; cap Facebook and YouTube at 10 a day |
 | 2026-12-22 | `00cf5c1` | stories shared / Instagram pause |
 | 2026-12-22 | `a8f68bd` | stories shared / Instagram pause |
@@ -110,10 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-22 | `97bee9c` | stories shared / Instagram pause |
 | 2026-12-22 | `dd02b6f` | stories shared / Instagram pause |
 | 2026-12-22 | `42d8d1e` | pick: written and posted |
-| 2026-12-22 | `550973b` | pick: picked news saved |
-| 2026-12-22 | `f2a5f46` | stories shared / Instagram pause |
-| 2026-12-22 | `2c0fc82` | stories shared / Instagram pause |
-| 2026-12-22 | `5431140` | pick: picked news saved |
-| 2026-12-22 | `cb42a70` | pick: list sent |
-| 2026-12-22 | `1714d25` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
