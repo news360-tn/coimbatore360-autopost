@@ -86,6 +86,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-22 | `e8c5740` | Power-cut hook: another district's town is never matched by its short alias |
+| 2026-12-22 | `a3f94ea` | stories shared / Instagram pause |
+| 2026-12-22 | `ccabe3e` | stories shared / Instagram pause |
+| 2026-12-22 | `10d80e1` | stories shared / Instagram pause |
+| 2026-12-22 | `ec8233a` | stories shared / Instagram pause |
+| 2026-12-22 | `952d772` | stories shared / Instagram pause |
+| 2026-12-22 | `caf1359` | stories shared / Instagram pause |
 | 2026-12-22 | `db68453` | Power-cut hook never swaps a named town for a smaller place (tiers, headline town first) |
 | 2026-12-22 | `0a94a26` | stories shared / Instagram pause |
 | 2026-12-22 | `3cfa3ac` | stories shared / Instagram pause |
@@ -109,11 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-22 | `f15be24` | stories shared / Instagram pause |
 | 2026-12-22 | `b2d232d` | stories shared / Instagram pause |
 | 2026-12-22 | `44066ee` | stories shared / Instagram pause |
-| 2026-12-22 | `1db91c7` | powercut: notices written |
-| 2026-12-22 | `56a9d84` | stories shared / Instagram pause |
-| 2026-12-22 | `3f1410e` | stories shared / Instagram pause |
-| 2026-12-22 | `d728743` | stories shared / Instagram pause |
-| 2026-12-22 | `0bd7df0` | stories shared / Instagram pause |
-| 2026-12-22 | `8b1587b` | stories shared / Instagram pause |
-| 2026-12-22 | `4700f57` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
