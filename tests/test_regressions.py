@@ -1,3 +1,4 @@
+import sys
 """Regression tests built from real cases the pipeline got wrong (26-27 Oct 2026). Run before every push:
 
     python3 -m unittest discover -s tests -v
@@ -619,7 +620,7 @@ class FullDetail(unittest.TestCase):
 
     def test_reel_max_seconds(self):
         self.assertEqual(json.loads((ROOT / "poster" / "config.json").read_text())["reel_max_seconds"], 45)      # owner 29 Oct
-        self.assertIn("fit_max(work, len(texts), lead, gap, max_seconds(spec))", (ROOT / "reel" / "reel4.py").read_text(encoding="utf-8"))
+        self.assertIn("fit_max(work, len(texts), lead, gap, limit_, 1.15 if cut_now else 1.2)", (ROOT / "reel" / "reel4.py").read_text(encoding="utf-8"))      # owner 22 Dec: 45 s for every reel
 
 class Proofread(unittest.TestCase):
     """28 Oct: the last Tamil proofread damaged posted reels (RN-158 'செல்லாமல் சென்றனர் செல்லாமல்', RN-155 நம்மக்கல்,
@@ -2099,13 +2100,14 @@ class PowerCutRules(unittest.TestCase):
 
     def test_power_cut_reel_limits(self):
         c = json.loads((ROOT / "poster" / "config.json").read_text(encoding="utf-8"))
-        self.assertEqual(88, c["power_cut"]["max_seconds"])      # owner 20 Dec: every area, the length does not matter
-        self.assertEqual(130, c["power_cut"]["script_max_words"])      # owner 20 Dec: the split size, no writer limit
-        ns = from_file(ROOT / "reel" / "reel4.py", {"max_seconds"})
-        self.assertEqual(88, ns["max_seconds"]({"cat": "மின் தடை", "mini": "பொள்ளாச்சியில் நாளை மின் தடை", "hook": ["", ""]}))
-        self.assertEqual(88, ns["max_seconds"]({"cat": "Civic Issues", "mini": "சூலூரில் நாளை மின்தடை", "hook": ["", ""]}))
-        self.assertEqual(45, ns["max_seconds"]({"cat": "Crime & Safety", "mini": "கோவையில் திருட்டு: 2 பேர் கைது", "hook": ["", ""]}))
-        self.assertEqual(45, ns["max_seconds"]())      # owner 31 Oct: every reel up to 90 s
+        self.assertEqual(45, c["power_cut"]["max_seconds"])      # owner 22 Dec: every reel 45 s at most, a power cut too (every area on screen)
+        self.assertEqual(62, c["power_cut"]["script_max_words"])      # owner 22 Dec: the power-cut voice budget; split_words keeps one notice = one reel
+        sys.path.insert(0, str(ROOT / "reel"))
+        import reel4
+        self.assertEqual(45, reel4.max_seconds({"cat": "மின் தடை", "mini": "பொள்ளாச்சியில் நாளை மின் தடை", "hook": ["", ""]}))
+        self.assertEqual(45, reel4.max_seconds({"cat": "Civic Issues", "mini": "சூலூரில் நாளை மின்தடை", "hook": ["", ""]}))
+        self.assertEqual(45, reel4.max_seconds({"cat": "Crime & Safety", "mini": "கோவையில் திருட்டு: 2 பேர் கைது", "hook": ["", ""]}))
+        self.assertEqual(45, reel4.max_seconds())
 
     def test_power_cut_script_may_be_longer(self):
         import validate
