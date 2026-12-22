@@ -539,8 +539,8 @@ class ReelOpening(unittest.TestCase):
         self.assertEqual("நாளை மின் தடை!", ns["punch_line"]({"hook": ["நாளை மின் தடை!", ""]}))
         self.assertEqual("மெட்ரோ ரயில் திட்டம்.", ns["punch_line"]({"hook": ["மெட்ரோ ரயில் திட்டம்.", ""]}))
         self.assertEqual("கவுன்சிலர் ராஜினாமா!", ns["punch_line"]({"hook": ["கவுன்சிலர் ராஜினாமா", ""]}))      # -மா that is not a question
-        # 14 Dec: the existing spoken opening punch is enabled for the first ~2 seconds.
-        self.assertTrue(json.loads((ROOT / "poster" / "config.json").read_text()).get("reel_punch"))
+        # owner 22 Dec: the punch line is off (Coimbatore's insights showed no gain, -5%); punch_line itself stays for a later test
+        self.assertFalse(json.loads((ROOT / "poster" / "config.json").read_text()).get("reel_punch"))
 
 
 class ReelWords(unittest.TestCase):

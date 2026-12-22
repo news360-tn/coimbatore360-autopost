@@ -31,7 +31,7 @@ def at(hm, day=28):
 class CommonPostingDay(unittest.TestCase):
     def test_settings(self):
         live = json.loads((ROOT / "poster" / "config.json").read_text(encoding="utf-8"))
-        self.assertTrue(live["reel_punch"])
+        self.assertFalse(live["reel_punch"])      # owner 22 Dec: off (no gain in the insights)
         self.assertTrue(live["prime_time"]["pace"]["enabled"])
         self.assertEqual(live["prime_time"]["pace"]["min_gap_min"], 15)
         self.assertEqual(live["posting"]["spacing_min"], 15)
