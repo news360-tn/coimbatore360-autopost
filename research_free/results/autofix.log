@@ -1,6 +1,6 @@
-08:49:01 1 held news to fix: ['RN-1404']
+09:33:22 1 held news to fix: ['RN-1410']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -20,46 +20,24 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message"
 dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22500 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22500 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  reel_script reads out phone / contact numbers (74184 70345, 94877 12210) - keep every contact number in the caption only; in the voice say: 'தொடர்பு எண்கள், முழு விவரம் விவரப்பகுதியில் உள்ளன'
+  reel_script has 80 words; need 46-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  caption talks about the article instead of the news (குறிப்பிடப்படவில்லை) - if the article has no real news, return an empty reel_script
+  known issue meta_article: caption talks about the article instead of the news ('குறிப்பிடப்படவில்லை') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  reel_script reads out phone / contact numbers (74184 70345, 94877 12210) - keep every contact number in the caption only; in the voice say: 'தொடர்பு எண்கள், முழு விவரம் விவரப்பகுதியில் உள்ளன'
+  reel_script has 85 words; need 46-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2643 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2643 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script says the road 'is still narrow' (இன்னும் ரோடு குறுகலாகவே உள்ளது), which is an added claim; the article only says the road was renovated 4 years ago and is very narrow, without stating it remains narrow after renovation as a contrast.
-  The reel_script says the road is 'near Valparai' and the 4 km distance is from Karumalai estate, but the sentence 'கருமலை எஸ்டேட்டில் இருந்து 4 கிலோமீட்டர் தொலைவில் உள்ள இந்த ரோடு நகராட்சி சார்பில் 4 ஆண்டுகளுக்கு முன் புதுப்பிக்கப்பட்டது' mixes two facts (distance from Karumalai and the renovation by the municipality 4 years ago) into one sentence, which the article keeps separate.
-  The reel_script's 'the municipality should widen the road for drivers' welfare' sentence repeats the demand, but the phrase 'வாகன ஓட்டுநர்களின் நலன் கருதி நகராட்சி இந்த ரோட்டை விரிவுபடுத்த வேண்டும் என்பதே அவர்களின் கோரிக்கை' is a redundant restatement that makes the script ungrammatical in flow, mixing the demand into a second sentence with an added 'the drivers' demand is this' framing not clearly stated in the article.
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script says the road 'is still narrow' (இன்னும் ரோடு குறுகலாகவே உள்ளது), which is an added claim; the article only says the road was renovated 4 years ago and is very narrow, without stating it remains narrow after renovation as a contrast.
-  fact-check: The reel_script says the road is 'near Valparai' and the 4 km distance is from Karumalai estate, but the sentence 'கருமலை எஸ்டேட்டில் இருந்து 4 கிலோமீட்டர் தொலைவில் உள்ள இந்த ரோடு நகராட்சி சார்பில் 4 ஆண்டுகளுக்கு முன் புதுப்பிக்கப்பட்டது' mixes two facts (distance from Karumalai and the renovation by the municipality 4 years ago) into one sentence, which the article keeps separate.
-  fact-check: The reel_script's 'the municipality should widen the road for drivers' welfare' sentence repeats the demand, but the phrase 'வாகன ஓட்டுநர்களின் நலன் கருதி நகராட்சி இந்த ரோட்டை விரிவுபடுத்த வேண்டும் என்பதே அவர்களின் கோரிக்கை' is a redundant restatement that makes the script ungrammatical in flow, mixing the demand into a second sentence with an added 'the drivers' demand is this' framing not clearly stated in the article.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21581s, gemini/gemini-3.5-fla
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The reel_script and slides_spec say the road was renovated 4 years ago 'by the municipality', but the article says it was renewed 4 years ago by the municipality (நகராட்சி) - this matches, so no issue there.
-  The reel_script says 'Akkamalai estate... Karumalai estate-லிருந்து 4 கிலோமீட்டர் தொலைவில் உள்ளது' - consistent with the article; however the slides_spec places the 4 km distance and the 4-year renovation in the same slide as the location, which is acceptable.
-  The reel_script's closing 'மேலும் செய்திகளுக்கு' is the fixed closing sentence and is not a problem.
-  The reel_script omits that drivers asked the municipality to widen the road for drivers' welfare; the reel_script does say the drivers requested widening but does not name the municipality as the party expected to widen it, which is an important detail of the demand that is missing.
-  The caption says 'எதிரே வரும் வாகனங்களுக்கு வழி விடுவதில் சிக்கல்' and related lines accurately reflect the article; no invented detail found in the caption.
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The reel_script and slides_spec say the road was renovated 4 years ago 'by the municipality', but the article says it was renewed 4 years ago by the municipality (நகராட்சி) - this matches, so no issue there.
-  fact-check: The reel_script says 'Akkamalai estate... Karumalai estate-லிருந்து 4 கிலோமீட்டர் தொலைவில் உள்ளது' - consistent with the article; however the slides_spec places the 4 km distance and the 4-year renovation in the same slide as the location, which is acceptable.
-  fact-check: The reel_script's closing 'மேலும் செய்திகளுக்கு' is the fixed closing sentence and is not a problem.
-  fact-check: The reel_script omits that drivers asked the municipality to widen the road for drivers' welfare; the reel_script does say the drivers requested widening but does not name the municipality as the party expected to widen it, which is an important detail of the demand that is missing.
-  fact-check: The caption says 'எதிரே வரும் வாகனங்களுக்கு வழி விடுவதில் சிக்கல்' and related lines accurately reflect the article; no invented detail found in the caption.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'வால்பாறை அக்காமலை சாலையில் விபத்து அதிகரிப்பு' -> 'வால்பாறை அக்காமலை விபத்து அதிகரிப்பு'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21571s, gemini/gemini-3.5-flash 21572s, gemini/gemini-3-flash-preview 21572s, groq/openai/gpt-oss-120b 21572s, groq/qwen/qwen3.8-27b 1772s, groq/openai/gpt-oss-20b 1773s) - tried again in the next round
-viral: caption - வால்பாறை அக்காமலை எஸ்டேட் சாலையில் விபத்துகள் அதிகரிப்பு: விரிவுபடுத்தக் கோரிக்க
-08:49:31 RN-1404 FIXED - posts with the corrected text: வால்பாறை அக்காமலை எஸ்டேட் சாலையில் விபத்துகள் அதிகரிப்பு: விரிவுபடுத்தக் கோரிக்க
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2924 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2924 tokens, model takes 4096 - not sent
+viral: caption - மேட்டுப்பாளையத்தில் தேங்காய் எண்ணெய் தயாரிக்க ஒரு நாள் பயிற்சி முகாம்
+09:33:48 RN-1410 FIXED - posts with the corrected text: மேட்டுப்பாளையத்தில் தேங்காய் எண்ணெய் தயாரிக்க ஒரு நாள் பயிற்சி முகாம்
