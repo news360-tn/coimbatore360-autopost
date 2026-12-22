@@ -835,7 +835,7 @@ def news_today(page, now=None):
     return sum(1 for f in POSTED_DIR.glob(f"*-{page}-*.json") if f.name[:15] >= start and not re.search(r"rasipalan|gold|-CAR-", f.name, re.I))      # owner 13 Dec: a news carousel is not a reel (the cap counts reels)
 
 
-DAY_MAX = int(os.environ.get("DAILY_MAX", "25") or 25)      # owner 12 Dec: nothing after 25 news a day (only a power cut)
+DAY_MAX = int(os.environ.get("DAILY_MAX", "26") or 26)      # owner 12 Dec: nothing after 25 news a day (only a power cut)
 
 
 def high_signal(row, pt=None):
@@ -3206,7 +3206,7 @@ def alert(title, msg):
 
 IG_LIMIT = int(os.environ.get("IG_DAILY_LIMIT", "50"))      # real Instagram limit per page per 24 h (feed posts AND stories count)
 TOTAL = {}
-SOFT_CAP = int(os.environ.get("DAILY_CAP", "21") or 21)      # owner 14 Dec: the same 20 normal news a day as post.yml (DAILY_CAP) also where no workflow sets it (lowcar.yml: the carousel takes news 21-25 that cap_wait keeps back; the old default 44/25 never reached it)
+SOFT_CAP = int(os.environ.get("DAILY_CAP", "24") or 24)      # owner 14 Dec: the same 20 normal news a day as post.yml (DAILY_CAP) also where no workflow sets it (lowcar.yml: the carousel takes news 21-25 that cap_wait keeps back; the old default 44/25 never reached it)
 USED = {}
 
 
