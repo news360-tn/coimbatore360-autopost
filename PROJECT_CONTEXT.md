@@ -86,6 +86,18 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-22 | `f1cd656` | Power cut night hold off (night posts get the most views); caption search line on line 2 (owner 22 Dec) |
+| 2026-12-22 | `97bee9c` | stories shared / Instagram pause |
+| 2026-12-22 | `dd02b6f` | stories shared / Instagram pause |
+| 2026-12-22 | `42d8d1e` | pick: written and posted |
+| 2026-12-22 | `550973b` | pick: picked news saved |
+| 2026-12-22 | `f2a5f46` | stories shared / Instagram pause |
+| 2026-12-22 | `2c0fc82` | stories shared / Instagram pause |
+| 2026-12-22 | `5431140` | pick: picked news saved |
+| 2026-12-22 | `cb42a70` | pick: list sent |
+| 2026-12-22 | `1714d25` | stories shared / Instagram pause |
+| 2026-12-22 | `2f4049d` | autofix: corrected held news |
+| 2026-12-22 | `41c9d49` | stories shared / Instagram pause |
 | 2026-12-22 | `e59675a` | Caption search line: + town, district and topic keywords; kept when the story has English names (owner 22 Dec) |
 | 2026-12-22 | `496b9b8` | stories shared / Instagram pause |
 | 2026-12-22 | `28bb3f6` | powercut: notices written |
@@ -104,16 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-22 | `29f5053` | stories shared / Instagram pause |
 | 2026-12-22 | `38efb48` | stories shared / Instagram pause |
 | 2026-12-22 | `82a4500` | stories shared / Instagram pause |
-| 2026-12-22 | `5dd8f7a` | stories shared / Instagram pause |
-| 2026-12-22 | `bc4394d` | powercut: notices written |
-| 2026-12-22 | `05a2cf9` | stories shared / Instagram pause |
-| 2026-12-22 | `bdc2634` | stories shared / Instagram pause |
-| 2026-12-22 | `9fd0094` | facebook RN-1408 |
-| 2026-12-22 | `e331486` | posted RN-1408 |
-| 2026-12-22 | `6e3e81b` | stories shared / Instagram pause |
-| 2026-12-22 | `8519ba0` | autofix: corrected held news |
-| 2026-12-22 | `04058cc` | stories shared / Instagram pause |
-| 2026-12-22 | `b764a0a` | stories shared / Instagram pause |
-| 2026-12-22 | `9ba03d3` | powercut: notices written |
-| 2026-12-22 | `0c547aa` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
