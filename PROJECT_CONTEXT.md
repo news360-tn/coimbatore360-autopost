@@ -86,34 +86,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-21 | `3774a4c` | Topic mix: mix weight only orders a round (not the extra-news test), carousel skips political news, tests updated for dropped politics |
-| 2026-12-21 | `eed3620` | Power-cut verify: a duplicate refusal repeated 3+ times no longer turns every run red |
-| 2026-12-21 | `12afe01` | stories shared / Instagram pause |
-| 2026-12-21 | `6f1b2f7` | autofix: corrected held news |
-| 2026-12-21 | `9ad8496` | stories shared / Instagram pause |
-| 2026-12-21 | `96dc124` | Topic mix: drop politics completely, boost crime / accident / civic / weather, keep a minimum for the weak topics |
-| 2026-12-21 | `5713427` | autofix: rewrite() finds the hold itself (main keeps calling rewrite(row, now)) |
-| 2026-12-21 | `6f13c17` | powercut: notices written |
-| 2026-12-21 | `b1685c4` | Lost-news fixes: free writer chain survives a timeout / one bad answer / all-paused (no more 'no free model answered: None'); autofix also rewrites location, english_in_voice and guilt-word holds; pick rounds keep a reserve for picked news refused after writing |
-| 2026-12-21 | `8c4f1b7` | stories shared / Instagram pause |
-| 2026-12-21 | `195e275` | Posting plan: 24 hours a day, 3/4/3/1/3/4/3 normal news per IST block (21 a day), power cuts outside the count |
-| 2026-12-21 | `5e89918` | stories shared / Instagram pause |
-| 2026-12-21 | `74d6c7e` | powercut: daily report |
-| 2026-12-21 | `5062664` | powercut: notices written |
-| 2026-12-21 | `c25d26e` | tests: the area check may follow the code-writer rescue |
-| 2026-12-21 | `004fb16` | stories shared / Instagram pause |
-| 2026-12-21 | `6e8498b` | Power-cut hook, faster voice, title and share call: sentence 1 carries place, area count, day and time; news reels read at +15%; no count line in the title; spoken, caption and end-card share call; news hook rule |
-| 2026-12-21 | `22dc492` | stories shared / Instagram pause |
-| 2026-12-21 | `6907550` | Posting time: cap the 05:45-09:00 crowd (per-hour caps), pre-dawn slot for the evening before's news, evening reserve to 18:00, 30 min between two power cuts of one page |
-| 2026-12-21 | `0752e9e` | Power cuts: never depend on an AI writer - code writer fallback (cut_code.py), merged notices opened, failed post retried every 10 min |
-| 2026-12-21 | `3a13879` | stories shared / Instagram pause |
-| 2026-12-21 | `57d8d0b` | stories shared / Instagram pause |
-| 2026-12-21 | `5ec3663` | pick: written and posted |
-| 2026-12-21 | `7e1f6c5` | pick: picked news saved |
-| 2026-12-21 | `097c3bd` | pick: picked news saved |
-| 2026-12-21 | `f8f7515` | pick: list sent |
-| 2026-12-21 | `2913324` | stories shared / Instagram pause |
-| 2026-12-21 | `391474d` | autofix: corrected held news |
-| 2026-12-21 | `4fcf0d6` | stories shared / Instagram pause |
-| 2026-12-21 | `93a55d6` | stories shared / Instagram pause |
+| 2026-12-22 | `a2290f5` | Design phase 2, more calm music, carousel fixes, per-page pick weight (owner 22 Dec) |
+| 2026-12-22 | `60f60ec` | Pick and post by the learned score (owner 22 Dec) |
+| 2026-12-22 | `4a3a194` | Power cut: night hold to 05:45, day word from the cut's own date, many-substation notices fit 45 s; review fixes |
+| 2026-12-22 | `765cae8` | Power cut: own AI picture per notice, best-known areas first, slower voice, music from 0 s; hook and sound tuned |
+| 2026-12-22 | `d394504` | Every reel 45 s at most; power cut: every area on screen in a paged panel, lead areas on the cover, voice trimmed to 45 s |
+| 2026-12-22 | `22dd030` | stories shared / Instagram pause |
+| 2026-12-22 | `a5c68d1` | stories shared / Instagram pause |
+| 2026-12-22 | `c64b707` | powercut: notices written |
+| 2026-12-22 | `9b87aed` | stories shared / Instagram pause |
+| 2026-12-22 | `b667751` | stories shared / Instagram pause |
+| 2026-12-22 | `e9ba557` | stories shared / Instagram pause |
+| 2026-12-22 | `20edd5c` | stories shared / Instagram pause |
+| 2026-12-22 | `2e41cf0` | stories shared / Instagram pause |
+| 2026-12-22 | `5d0bcb9` | stories shared / Instagram pause |
+| 2026-12-22 | `350b853` | powercut: notices written |
+| 2026-12-22 | `e95802d` | autofix: corrected held news |
+| 2026-12-22 | `bdbd8d2` | stories shared / Instagram pause |
+| 2026-12-22 | `b0f7d3a` | stories shared / Instagram pause |
+| 2026-12-22 | `1f4bcd7` | facebook RN-1412 |
+| 2026-12-22 | `63ca6b0` | posted RN-1412 |
+| 2026-12-22 | `c019a92` | stories shared / Instagram pause |
+| 2026-12-22 | `53b6ba9` | pick: written and posted |
+| 2026-12-22 | `9e154d5` | pick: picked news saved |
+| 2026-12-22 | `a243cdd` | stories shared / Instagram pause |
+| 2026-12-22 | `d7ed732` | pick: picked news saved |
+| 2026-12-22 | `70aad16` | pick: list sent |
+| 2026-12-22 | `2eed32c` | stories shared / Instagram pause |
+| 2026-12-22 | `8c62698` | stories shared / Instagram pause |
+| 2026-12-22 | `2ec8486` | stories shared / Instagram pause |
+| 2026-12-22 | `4db687a` | powercut: notices written |
 <!-- recent-changes:end -->
