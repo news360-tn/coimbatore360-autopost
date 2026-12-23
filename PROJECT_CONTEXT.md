@@ -86,34 +86,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-23 | `f5efdd8` | Give the condolence chip to an illness story only when it reports a death |
-| 2026-12-22 | `8e72de9` | stories shared / Instagram pause |
-| 2026-12-23 | `3c40e50` | Keep the picture turns and the place card on news reels that carry the news chip |
-| 2026-12-23 | `573881e` | Remove the old design-rotation records |
-| 2026-12-23 | `4944b31` | Remove the old design-rotation records |
-| 2026-12-22 | `80ea181` | stories shared / Instagram pause |
-| 2026-12-22 | `2db4eb3` | stories shared / Instagram pause |
-| 2026-12-22 | `0fccfcd` | facebook RN-1417 |
-| 2026-12-22 | `30764f7` | posted RN-1417 |
-| 2026-12-22 | `853420a` | pick: written and posted |
-| 2026-12-22 | `fa8f1cd` | pick: picked news saved |
-| 2026-12-23 | `2b2ba9b` | One news design for every reel; power-cut notice without the photo tint; remove old designs |
-| 2026-12-22 | `fd154cd` | stories shared / Instagram pause |
-| 2026-12-22 | `60d4109` | pick: picked news saved |
-| 2026-12-22 | `0feb7cb` | pick: list sent |
-| 2026-12-22 | `47c623b` | stories shared / Instagram pause |
-| 2026-12-22 | `88d6327` | stories shared / Instagram pause |
-| 2026-12-22 | `f1becf1` | stories shared / Instagram pause |
-| 2026-12-22 | `44b1535` | stories shared / Instagram pause |
-| 2026-12-22 | `a9c9a1c` | stories shared / Instagram pause |
-| 2026-12-22 | `583c0e2` | stories shared / Instagram pause |
-| 2026-12-22 | `6820106` | stories shared / Instagram pause |
-| 2026-12-22 | `9c54978` | stories shared / Instagram pause |
-| 2026-12-22 | `0bb18ec` | stories shared / Instagram pause |
-| 2026-12-22 | `386b481` | Power-cut hook: keep the district HQ city when its areas belong to the cut (two towns at most) |
-| 2026-12-22 | `13d6461` | stories shared / Instagram pause |
-| 2026-12-22 | `15aae7c` | stories shared / Instagram pause |
-| 2026-12-22 | `e8c5740` | Power-cut hook: another district's town is never matched by its short alias |
-| 2026-12-22 | `a3f94ea` | stories shared / Instagram pause |
-| 2026-12-22 | `ccabe3e` | stories shared / Instagram pause |
+| 2026-12-23 | `710b7ad` | Reels: keep words clear of Instagram's buttons, less empty space, complete headlines, numbers stay with their words in subtitles |
+| 2026-12-23 | `ea8749e` | facebook RN-1430 |
+| 2026-12-23 | `6889262` | posted RN-1430 |
+| 2026-12-23 | `4ff47c8` | stories shared / Instagram pause |
+| 2026-12-23 | `c537d25` | stories shared / Instagram pause |
+| 2026-12-23 | `65e68ff` | stories shared / Instagram pause |
+| 2026-12-23 | `a1d87cb` | powercut: notices written |
+| 2026-12-23 | `cdb2aa1` | stories shared / Instagram pause |
+| 2026-12-23 | `efed33b` | goldrate posted |
+| 2026-12-23 | `efc5d89` | autofix: corrected held news |
+| 2026-12-23 | `4a79572` | facebook RN-1428 |
+| 2026-12-23 | `db8390c` | posted RN-1428 |
+| 2026-12-23 | `10fb742` | stories shared / Instagram pause |
+| 2026-12-23 | `4b5d653` | stories shared / Instagram pause |
+| 2026-12-23 | `1bf43e4` | stories shared / Instagram pause |
+| 2026-12-23 | `58df3c6` | stories shared / Instagram pause |
+| 2026-12-23 | `e13ce6b` | stories shared / Instagram pause |
+| 2026-12-23 | `7649b33` | stories shared / Instagram pause |
+| 2026-12-23 | `7d69956` | stories shared / Instagram pause |
+| 2026-12-23 | `3b3a981` | powercut: notices written |
+| 2026-12-23 | `ae65ffe` | stories shared / Instagram pause |
+| 2026-12-23 | `28d2865` | stories shared / Instagram pause |
+| 2026-12-23 | `072fb59` | stories shared / Instagram pause |
+| 2026-12-23 | `be1abdd` | autofix: corrected held news |
+| 2026-12-23 | `b749108` | stories shared / Instagram pause |
+| 2026-12-23 | `61e148c` | stories shared / Instagram pause |
+| 2026-12-23 | `db557e4` | facebook RN-1437 |
+| 2026-12-23 | `5e95b8f` | posted RN-1437 |
+| 2026-12-23 | `6ff737f` | stories shared / Instagram pause |
+| 2026-12-23 | `505bef7` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
