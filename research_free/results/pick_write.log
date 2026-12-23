@@ -1,149 +1,22 @@
 held power cuts that never posted do not count as filed: ['RN-1312', 'RN-1335', 'RN-1373']
-writing [N]: நூலகப் புத்தகக் கொள்முதலில் AI முறைகேடு: ஐஏஎஸ் அதிகாரி ஜெயந்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-writing [N]: ஏஐ ஆதிக்கத்தால் எலக்ட்ரானிக் பொருட்கள் விலை உயர்வு: 2027ல் 8
-writing [N]: தினமலர் - பட்டம் இதழ் சார்பில் வினாடி - வினா: ரைஸ் மெட்ரிக் 
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-skip groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b: prompt ~24464 tokens, model takes 8000 - not sent
-free models unavailable: no free model answered: groq openai/gpt-oss-20b: prompt ~24464 tokens, model takes 8000 - not sent
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~24913 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~24913 tokens, model takes 4096 - not sent
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok anthropic/claude-haiku-5-5
-claude answer not JSON (Expecting ',' delimiter: line 1 column 2696 (char 2695)); stop_reason=end_turn blocks=['text'] usage={'input_tokens': 857, 'cache_creation_input_tokens': 22706, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 22706, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1760, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'} head='{"tamil_headline": "கோவை நூலகத் துறையில் AI புத்தக முறைகேடு: ஜெயந்தி நீக்கம், 5 அதிகாரிகள் சஸ்பெண்ட்", "english_headline": "AI-made substandard books bought at high price for public libraries includin'
-claude rewrite failed: Expecting ',' delimiter: line 1 column 2696 (char 2695)
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'மாணவர்கள்' is where the people in the news live / were going ('மாணவர்கள் ஆறாம் வகுப்பை சேர்ந்த'); the article says it happened at பள்ளியில் / பள்ளிகளை - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மாணவர்கள்' only as 'X-ஐச் சேர்ந்த' in the story
-  hl2 is 34 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 74 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  source/outlet name or link appears: தினமலர், dinamalar
-  numbers not found in the article: 6, 9
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  slide 2 line 2 longer than 60 characters
-  reel_script has 112 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 90 ('இதன் விளைவாக, தைவானில் இருந்து இறக்குமதியாகும் சிப்களின் வில'); 120 ('இதன் விளைவாக, தைவானில் இருந்து இறக்குமதியாகும் சிப்களின் வில'); 15,999 ('உதாரணமாக, கடந்த ஆண்டு ரூ.15,999-க்கு விற்கப்பட்ட சாம்சங் (எப'); 17 ('உதாரணமாக, கடந்த ஆண்டு ரூ.15,999-க்கு விற்கப்பட்ட சாம்சங் (எப'); 29,499 ('உதாரணமாக, கடந்த ஆண்டு ரூ.15,999-க்கு விற்கப்பட்ட சாம்சங் (எப'); 16,499 ('உதாரணமாக, கடந்த ஆண்டு ரூ.15,999-க்கு விற்கப்பட்ட சாம்சங் (எப')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  slides must have 3 or 4 items
-  slide 2 line 1 longer than 60 characters
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'மாணவர்கள்' is where the people in the news live / were going ('மாணவர்கள் ஆறாம் வகுப்பை சேர்ந்த'); the article says it happened at பள்ளியில் / பள்ளிகளை - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மாணவர்கள்' only as 'X-ஐச் சேர்ந்த' in the story
-  hl2 is 34 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  known issue meta_article: cards talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'மாணவர்கள்' is where the people in the news live / were going ('மாணவர்கள் ஆறாம் வகுப்பை சேர்ந்த'); the article says it happened at பள்ளியில் / பள்ளிகளை - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மாணவர்கள்' only as 'X-ஐச் சேர்ந்த' in the story
-  slide 2 line 1 longer than 60 characters
-  reel_script has 83 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  source/outlet name or link appears: தினமலர்
-hl2 shortened at a natural break: 'முதலிடம் அகில் அரசி, ஸ்ரீ விசாலினி' -> 'முதலிடம் அகில் ஸ்ரீ விசாலினி'
-claude rewrite 4 anthropic/claude-haiku-5-5: 2 problems
-  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  known issue meta_article: cards talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  slide 2 line 2 longer than 60 characters
-  reel_script has 96 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  source/outlet name or link appears: தினமலர்
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10,000 ('ஆனால், ரூ.10,000 முதல் ரூ.20,000 வரையிலான பட்ஜெட் மற்றும் நட'); 20,000 ('ஆனால், ரூ.10,000 முதல் ரூ.20,000 வரையிலான பட்ஜெட் மற்றும் நட')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21567s, gemini/gemini-3.5-flash 21567s, gemini/gemini-3-flash-preview 21567s, groq/openai/gpt-oss-120b 21567s, groq/qwen/qwen3.8-27b 1768s, groq/openai/gpt-oss-20b 1768s) - tried again in the next round
-viral: voice send line, caption - பொள்ளாச்சி பள்ளியில் வினாடி-வினா: ரைஸ் மெட்ரிக் மாணவர்கள் அசத்தல்
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21567s, gemini/gemini-3.5-flash 21567s, gemini/gemini-3-flash-preview 21567s, groq/openai/gpt-oss-120b 21567s, groq/qwen/qwen3.8-27b 1768s, groq/openai/gpt-oss-20b 1768s) - tried again in the next round
-viral: caption - கோவை நூலக புத்தக முறைகேடு: ஐஏஎஸ் அதிகாரி ஜெயந்தி நீக்கம்
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21567s, gemini/gemini-3.5-flash 21567s, gemini/gemini-3-flash-preview 21567s, groq/openai/gpt-oss-120b 21567s, groq/qwen/qwen3.8-27b 1768s, groq/openai/gpt-oss-20b 1768s) - tried again in the next round
-viral: caption - கோவையில் எலக்ட்ரானிக் பொருட்கள் விலை உயர்கிறது: 2027ல் 8% வரை உயர வாய்ப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~4412 tokens, model takes 4096 - not sent
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Electronics prices in Coimbatore may ris'
-bridge: 200 <!DOCTYPE html><html><head><script nonce="6E-3PIzE0Eu1a0y4n3mtxw">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261223-1238","first":"RN-1441"}
-posting job started at once
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Quiz competition at Rise Matric School, '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261223-1238","first":"RN-1442"}
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Coimbatore library book scam: IAS office'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261223-1238","first":"RN-1443"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/22/maha-shivaratri-adiyogi-yatra-begins-from-isha
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/can-you-become-an-ai-expert-for-just-rs-99/4410855
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/increase-in-cattle-supply-boosts-sales/4410491
-manual link added: https://www.thanthitv.com/news/tamilnadu/kovai-kidnapping-crime-tnpolice-rapido-thanthitv
-manual link added: https://www.dinakaran.com/news/ai-related-malpractice-library-book-procurement-ias-officer-jayanthi-removed-5-officials-suspended/amp
-manual link added: https://www.dinamalar.com/news/kalvimalar-news/dinamalar-pattam-quiz-competition/84690
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/ai-dominated-electronic-products-to-rise-up-to-8-per-cent-in-2027-buy-now-is-a-profit/4411118
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/not-taking-action-on-hostel-food-complaints-why/4411226
+manual link added (reserve): https://www.dinakaran.com/news/kerala-traders-increased-cattle-market-trade/amp
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/skill-development-centre-at-psg-polytechnic/4411223
+manual link added: https://www.dinakaran.com/news/tourists-hearts-beauty-mountains-valparai
+manual link added: https://www.thanthitv.com/news/tamilnadu/tirupur-kovai-production-halted-starting-today-textile-manufacturers-make-sudden-decision
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/teachers-complain-of-bribes-while-auditing-incentives/4411258
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/priority-is-given-to-renewing-and-reusing-old-batteries/4411222
 candidate filter: collected=7
 to write: 7 Coimbatore district candidates (max 4 stories)
 round: top 4 of 7 candidates
-daily maximum 25: 24 written today - this round writes at most 1
-candidates waiting: 7 Coimbatore; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/ai-dominated-
-try (N) manual=True: https://www.dinamalar.com/news/kalvimalar-news/dinamalar-pat
-try (N) manual=True: https://www.dinakaran.com/news/ai-related-malpractice-librar
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
-posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 4, tried={'N': 3}, done={'N': 3}, time left 77 min
-filed: 3 Coimbatore district stories (target 4), reels only
+daily cap: 27 stories already written today (cap 25) - only main / important news is written now
+archive round: priority scan only (urgent local news, if any)
+candidates waiting: 0 Coimbatore; time left 79 min
+candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min
+filed: 0 Coimbatore district stories (target 4), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":5,"updated":2} 
-stories: 3
+All News sheet: {"ok":true,"added":7,"updated":0} 
+stories: 0
