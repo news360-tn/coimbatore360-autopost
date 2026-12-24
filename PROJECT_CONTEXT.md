@@ -86,6 +86,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `ceaa41b` | YouTube: a power cut also uploads at night (after 22:00 and just after midnight) |
+| 2026-12-24 | `b6a8914` | stories shared / Instagram pause |
 | 2026-12-24 | `ed154cc` | Posting limits: Instagram 24 a day, Facebook and YouTube 10 a day |
 | 2026-12-24 | `72386de` | stories shared / Instagram pause |
 | 2026-12-24 | `2ae7628` | stories shared / Instagram pause |
@@ -114,6 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `c1781b3` | pick: picked news saved |
 | 2026-12-24 | `f1c4d47` | pick: list sent |
 | 2026-12-24 | `31901d4` | autofix: corrected held news |
-| 2026-12-24 | `15883b9` | stories shared / Instagram pause |
-| 2026-12-24 | `ab90414` | powercut: notices written |
 <!-- recent-changes:end -->
