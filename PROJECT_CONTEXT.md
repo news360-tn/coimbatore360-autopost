@@ -86,34 +86,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-24 | `0427e46` | Texts: the same verb in two tenses side by side is said once; no gap in the caption where the paper's name was |
-| 2026-12-24 | `af5c2e5` | stories shared / Instagram pause |
-| 2026-12-24 | `8b2769a` | autofix: corrected held news |
-| 2026-12-24 | `d3fc11f` | stories shared / Instagram pause |
-| 2026-12-24 | `3783ee0` | facebook RN-1459 |
-| 2026-12-24 | `482ae24` | posted RN-1459 |
-| 2026-12-24 | `3a70782` | stories shared / Instagram pause |
-| 2026-12-24 | `55812bd` | autofix: corrected held news |
-| 2026-12-24 | `b9a30e4` | stories shared / Instagram pause |
-| 2026-12-24 | `0f90b49` | powercut: notices written |
-| 2026-12-24 | `20ebf80` | stories shared / Instagram pause |
-| 2026-12-24 | `932bb74` | stories shared / Instagram pause |
-| 2026-12-24 | `6023329` | stories shared / Instagram pause |
-| 2026-12-24 | `dce8c78` | facebook RN-1457 |
-| 2026-12-24 | `83bce04` | posted RN-1457 |
-| 2026-12-24 | `a72dfd6` | pick: written and posted |
-| 2026-12-24 | `9860532` | pick: picked news saved |
-| 2026-12-24 | `c294440` | stories shared / Instagram pause |
-| 2026-12-24 | `0b9dde8` | Tests follow the 22 Dec rules (45 s power cuts, own AI pictures, one notice one reel) and no longer depend on the date |
-| 2026-12-24 | `fd85842` | pick: picked news saved |
-| 2026-12-24 | `8ac04be` | pick: list sent |
-| 2026-12-24 | `87e4384` | stories shared / Instagram pause |
-| 2026-12-24 | `3669bfe` | stories shared / Instagram pause |
-| 2026-12-24 | `ad3a9c5` | stories shared / Instagram pause |
-| 2026-12-24 | `c9ab0c3` | powercut: notices written |
-| 2026-12-24 | `63210ed` | stories shared / Instagram pause |
-| 2026-12-24 | `3aadbb5` | stories shared / Instagram pause |
-| 2026-12-24 | `32051aa` | autofix: corrected held news |
-| 2026-12-24 | `3d55cbf` | stories shared / Instagram pause |
-| 2026-12-24 | `12a404e` | stories shared / Instagram pause |
+| 2026-12-24 | `f3cb867` | News reels: two header looks take turns, the boxes and the improved red band (poster/config.json reel_looks); power cuts unchanged |
+| 2026-12-24 | `7b141eb` | pick: written and posted |
+| 2026-12-24 | `e13b2c6` | pick: picked news saved |
+| 2026-12-24 | `4ac9063` | stories shared / Instagram pause |
+| 2026-12-24 | `9704846` | stories shared / Instagram pause |
+| 2026-12-24 | `911c74c` | stories shared / Instagram pause |
+| 2026-12-24 | `0838cc0` | pick: picked news saved |
+| 2026-12-24 | `b2a794d` | pick: list sent |
+| 2026-12-24 | `64bda22` | stories shared / Instagram pause |
+| 2026-12-24 | `2ae7341` | stories shared / Instagram pause |
+| 2026-12-24 | `0b3ea1e` | stories shared / Instagram pause |
+| 2026-12-24 | `f1d1f3a` | powercut: notices written |
+| 2026-12-24 | `5b67301` | stories shared / Instagram pause |
+| 2026-12-24 | `b585fa0` | stories shared / Instagram pause |
+| 2026-12-24 | `1cbfc16` | autofix: corrected held news |
+| 2026-12-24 | `74672e6` | stories shared / Instagram pause |
+| 2026-12-24 | `3fbbcf2` | stories shared / Instagram pause |
+| 2026-12-24 | `a941857` | stories shared / Instagram pause |
+| 2026-12-24 | `d868d6d` | stories shared / Instagram pause |
+| 2026-12-24 | `85d3d9b` | stories shared / Instagram pause |
+| 2026-12-24 | `cd07021` | powercut: notices written |
+| 2026-12-24 | `1dbde9d` | stories shared / Instagram pause |
+| 2026-12-24 | `94be2ef` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-24 | `135c077` | stories shared / Instagram pause |
+| 2026-12-24 | `07b8a7c` | stories shared / Instagram pause |
+| 2026-12-24 | `32616a1` | stories shared / Instagram pause |
+| 2026-12-24 | `f8fda17` | autofix: corrected held news |
+| 2026-12-24 | `ee28d8c` | autofix: corrected held news |
+| 2026-12-24 | `3eee70a` | stories shared / Instagram pause |
+| 2026-12-24 | `fe46bdb` | powercut: notices written |
 <!-- recent-changes:end -->
