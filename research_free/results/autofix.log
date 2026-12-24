@@ -1,96 +1,17 @@
-12:48:59 2 held news to fix: ['RN-1461', 'RN-1462']
+13:33:18 1 held news to fix: ['RN-1461']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (52s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 ok gemini/gemini-3.6-flash (28s)
-attempt 1 gemini/gemini-3.6-flash: 1 problems
+factcheck by gemini/gemini-3.6-flash: 0 problems
+attempt 1 gemini/gemini-3.6-flash: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (43s)
+proofread rejected (1 problems)
   known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('கொலையாளிகளைப்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-ok gemini/gemini-3.5-flash (44s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-ok groq/openai/gpt-oss-120b (2s)
-factcheck by groq/openai/gpt-oss-120b: 1 problems
-  Caption adds year 2026 to the date (23 December 2026) which is not stated in the article
-attempt 2 gemini/gemini-3.5-flash: 1 problems
-  fact-check: Caption adds year 2026 to the date (23 December 2026) which is not stated in the article
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 77 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('என்பது குறித்துக் கண்டறியக் காவல்துறையினர் 4 தனிப்படைகள் அமை')
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~5522 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~5522 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  Place is wrong: the draft says Mettur (மேட்டூர்) in the headline, reel_script, slides_spec loc/hl1 and caption, but the article says the body was found at the Ramanujanagar cremation ground in Singanallur, Coimbatore (Mettur appears only in an unrelated news teaser).
-  The reel_script says the body was 'confirmed' as Swathi by police, but the article says only that the phone found at the scene belonged to Swathi and that the victim was confirmed as Swathi after preliminary investigation; the article's wording is 'confirmed' via the phone, which is acceptable, but the draft's 'Swathi is the person' claim is stated without that basis (minor).
-  The reel_script says Swathi was killed ('கொலை செய்யப்பட்டதாக'), while the article is describing the death as murder by its own reporting; this is consistent, but the reel_script omits that she was described as an IT employee and that she was celebrating with friends at the cemetery specifically at night (included), so no issue there.
-  The caption says the body was found by police and that 'சுவாதி ... சடலமாக போலீசாரால் மீட்கப்பட்டார்' while the article says the passers-by informed police first; the caption omits the passers-by role in the reel_script but the caption does include it, so no issue there.
-  Mettur (மேட்டூர்) is an invented location detail not supported by the article.
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: Place is wrong: the draft says Mettur (மேட்டூர்) in the headline, reel_script, slides_spec loc/hl1 and caption, but the article says the body was found at the Ramanujanagar cremation ground in Singanallur, Coimbatore (Mettur appears only in an unrelated news teaser).
-  fact-check: The reel_script says the body was 'confirmed' as Swathi by police, but the article says only that the phone found at the scene belonged to Swathi and that the victim was confirmed as Swathi after preliminary investigation; the article's wording is 'confirmed' via the phone, which is acceptable, but the draft's 'Swathi is the person' claim is stated without that basis (minor).
-  fact-check: The reel_script says Swathi was killed ('கொலை செய்யப்பட்டதாக'), while the article is describing the death as murder by its own reporting; this is consistent, but the reel_script omits that she was described as an IT employee and that she was celebrating with friends at the cemetery specifically at night (included), so no issue there.
-  fact-check: The caption says the body was found by police and that 'சுவாதி ... சடலமாக போலீசாரால் மீட்கப்பட்டார்' while the article says the passers-by informed police first; the caption omits the passers-by role in the reel_script but the caption does include it, so no issue there.
-  fact-check: Mettur (மேட்டூர்) is an invented location detail not supported by the article.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 85 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  known issue meta_article: script talks about the article instead of the news ('விவரங்கள் தெரியவரும்') - rewrite so it does not happen again
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (groq/openai/gpt-oss-120b 21569s, gemini/gemini-3.6-flash 21456s, gemini/gemini-3.5-flash 21502s, gemini/gemini-3-flash-preview 21567s, groq/qwen/qwen3.8-27b 1770s, groq/openai/gpt-oss-20b 1770s) - tried again in the next round
-viral: caption - கோவை சிங்காநல்லூரில் கொடூரம்: தலை இல்லாமல் ஐடி பெண் ஊழியர் சடலமாக மீட்பு
-12:51:51 RN-1461 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - fact-check: Caption adds year 2026 to the date (23 December 2026) which is not stated in the article
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~24005 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~24005 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 81 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('இத்தகைய குற்றங்கள் அதிகரிப்பதற்கு காரணம், எத்தகைய குற்றங்கள்')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  POCSO news: a person is named or given with an age in brackets - name NOBODY; say only the role (சிறுமி, மாணவி, உறவினர், இளைஞர்)
-  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
-  hl2 is 42 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
-  reel_script has 77 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளைக்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3298 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3298 tokens, model takes 4096 - not sent
-viral: caption - கோவை சிங்காநல்லூரில் ஐடி பெண் ஊழியர் படுகொலை: அன்புமணி ராமதாஸ் கண்டனம்
-12:52:18 RN-1462 FIXED - posts with the corrected text: கோவை சிங்காநல்லூரில் ஐடி பெண் ஊழியர் படுகொலை: அன்புமணி ராமதாஸ் கண்டனம்
+viral: caption - கோவையின் சிங்காநல்லூர் சுடுகாட்டில் ஐடி பெண் ஊழியர் சடலமாக மீட்பு: 4 தனிப்படைகள்
+13:36:30 RN-1461 FIXED - posts with the corrected text: கோவையின் சிங்காநல்லூர் சுடுகாட்டில் ஐடி பெண் ஊழியர் சடலமாக மீட்பு: 4 தனிப்படைகள்
