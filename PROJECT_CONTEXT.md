@@ -86,6 +86,27 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `9a91116` | News writing: 32 written a day (was 25), so refused drafts no longer empty the evening; posts stay at 24-25 |
+| 2026-12-24 | `b41fc21` | stories shared / Instagram pause |
+| 2026-12-24 | `34c2c53` | powercut: notices written |
+| 2026-12-24 | `b40a208` | stories shared / Instagram pause |
+| 2026-12-24 | `8319d50` | autofix: corrected held news |
+| 2026-12-24 | `f199b40` | stories shared / Instagram pause |
+| 2026-12-24 | `427c014` | stories shared / Instagram pause |
+| 2026-12-24 | `45f11e2` | stories shared / Instagram pause |
+| 2026-12-24 | `bceb4b4` | stories shared / Instagram pause |
+| 2026-12-24 | `a84fa9a` | stories shared / Instagram pause |
+| 2026-12-24 | `fd0b161` | powercut: notices written |
+| 2026-12-24 | `f24b94d` | stories shared / Instagram pause |
+| 2026-12-24 | `7f71541` | stories shared / Instagram pause |
+| 2026-12-24 | `b5546a4` | stories shared / Instagram pause |
+| 2026-12-24 | `776fc30` | stories shared / Instagram pause |
+| 2026-12-24 | `873a088` | autofix: corrected held news |
+| 2026-12-24 | `281ec94` | facebook RN-1467 |
+| 2026-12-24 | `c45adbf` | posted RN-1467 |
+| 2026-12-24 | `5b359c6` | stories shared / Instagram pause |
+| 2026-12-24 | `bf5ff90` | powercut: notices written |
+| 2026-12-24 | `55167b4` | stories shared / Instagram pause |
 | 2026-12-24 | `ceaa41b` | YouTube: a power cut also uploads at night (after 22:00 and just after midnight) |
 | 2026-12-24 | `b6a8914` | stories shared / Instagram pause |
 | 2026-12-24 | `ed154cc` | Posting limits: Instagram 24 a day, Facebook and YouTube 10 a day |
@@ -95,25 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `0e713da` | facebook RN-1468 |
 | 2026-12-24 | `0c23091` | posted RN-1468 |
 | 2026-12-24 | `369d7c7` | stories shared / Instagram pause |
-| 2026-12-24 | `0920ee7` | Every reel ends with the same spoken line: Follow <page> Three Sixty for more local news; no spoken share request |
-| 2026-12-24 | `1376ed1` | autofix: corrected held news |
-| 2026-12-24 | `7d4ab5f` | stories shared / Instagram pause |
-| 2026-12-24 | `dc3a7ff` | stories shared / Instagram pause |
-| 2026-12-24 | `1c20437` | stories shared / Instagram pause |
-| 2026-12-24 | `bf5f5d2` | stories shared / Instagram pause |
-| 2026-12-24 | `6038332` | YouTube: Coimbatore uploads only when the login is for the Coimbatore 360 channel |
-| 2026-12-24 | `767820e` | powercut: notices written |
-| 2026-12-24 | `840d29a` | stories shared / Instagram pause |
-| 2026-12-24 | `38a3602` | Reel header: the page name at its medium size again; a taller red band with the place half on its yellow edge; the boxes back to their 23 Dec size |
-| 2026-12-24 | `98305eb` | stories shared / Instagram pause |
-| 2026-12-24 | `5e8ce45` | facebook RN-1466 |
-| 2026-12-24 | `b0ea8d6` | posted RN-1466 |
-| 2026-12-24 | `81745b7` | pick: written and posted |
-| 2026-12-24 | `8c9520d` | pick: picked news saved |
-| 2026-12-24 | `b85a092` | stories shared / Instagram pause |
-| 2026-12-24 | `5da0c51` | stories shared / Instagram pause |
-| 2026-12-24 | `0a302eb` | stories shared / Instagram pause |
-| 2026-12-24 | `c1781b3` | pick: picked news saved |
-| 2026-12-24 | `f1c4d47` | pick: list sent |
-| 2026-12-24 | `31901d4` | autofix: corrected held news |
 <!-- recent-changes:end -->
