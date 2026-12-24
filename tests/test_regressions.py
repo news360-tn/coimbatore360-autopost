@@ -2289,7 +2289,7 @@ class RoundsTopThree(unittest.TestCase):
         times = sorted(((int(h) * 60 + int(m) + 330) % 1440) / 60 for m, hs in re.findall(r'cron: "(\d+) ([\d,]+) \* \* \*"', wf)
                        for h in hs.split(","))
         self.assertEqual([0.25, 4.25, 8.25, 12.25, 16.25, 20.25], times)
-        self.assertIn('PICK_ROUND_TOP: "0=3,4=6,8=5,12=4,16=4,20=2"', wf)      # 19 news a day
+        self.assertIn('PICK_ROUND_TOP: "0=3,4=6,8=5,12=4,16=4,20=2"', wf)      # 24 news a day (owner 24 Dec)
         self.assertIn('PICK_EXTRA_MAX: "0"', wf)
         self.assertIn('PICK_ALL: "0"', wf)
         self.assertIn('PICK_EMAIL: "0"', wf)

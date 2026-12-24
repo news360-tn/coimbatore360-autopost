@@ -56,8 +56,8 @@ def env(monkeypatch, tmp_path):
 
 
 # ---------------------------------------------------------------- config
-SHAPE = [3, 5, 4, 2, 4, 4, 2]      # owner 22 Dec: block quotas of this page (21 Dec plan was 3/4/3/1/3/4/3)
-CAP = 24      # owner 22 Dec: DAILY_CAP of this page
+SHAPE = [3, 5, 4, 2, 4, 4, 2]      # owner 24 Dec: the same block quotas on every page (21 Dec plan was 3/4/3/1/3/4/3)
+CAP = 24      # owner 24 Dec: DAILY_CAP of this page
 PLAN = list(zip(("00:00", "06:00", "09:00", "12:00", "15:00", "18:00", "21:00"), ("06:00", "09:00", "12:00", "15:00", "18:00", "21:00", "24:00"), SHAPE))
 PLAN = [(a, b, c) for a, b, c in PLAN]
 
