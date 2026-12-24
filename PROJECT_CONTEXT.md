@@ -86,6 +86,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `0920ee7` | Every reel ends with the same spoken line: Follow <page> Three Sixty for more local news; no spoken share request |
+| 2026-12-24 | `1376ed1` | autofix: corrected held news |
+| 2026-12-24 | `7d4ab5f` | stories shared / Instagram pause |
+| 2026-12-24 | `dc3a7ff` | stories shared / Instagram pause |
+| 2026-12-24 | `1c20437` | stories shared / Instagram pause |
+| 2026-12-24 | `bf5f5d2` | stories shared / Instagram pause |
 | 2026-12-24 | `6038332` | YouTube: Coimbatore uploads only when the login is for the Coimbatore 360 channel |
 | 2026-12-24 | `767820e` | powercut: notices written |
 | 2026-12-24 | `840d29a` | stories shared / Instagram pause |
@@ -110,10 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `dca69ae` | stories shared / Instagram pause |
 | 2026-12-24 | `6994b4c` | stories shared / Instagram pause |
 | 2026-12-24 | `1ba94ed` | stories shared / Instagram pause |
-| 2026-12-24 | `199f378` | stories shared / Instagram pause |
-| 2026-12-24 | `a7709c1` | stories shared / Instagram pause |
-| 2026-12-24 | `da48c1e` | powercut: notices written |
-| 2026-12-24 | `03a9797` | autofix: corrected held news |
-| 2026-12-24 | `b03059c` | stories shared / Instagram pause |
-| 2026-12-24 | `240f609` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
