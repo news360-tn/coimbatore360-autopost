@@ -86,6 +86,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `6038332` | YouTube: Coimbatore uploads only when the login is for the Coimbatore 360 channel |
+| 2026-12-24 | `767820e` | powercut: notices written |
+| 2026-12-24 | `840d29a` | stories shared / Instagram pause |
 | 2026-12-24 | `38a3602` | Reel header: the page name at its medium size again; a taller red band with the place half on its yellow edge; the boxes back to their 23 Dec size |
 | 2026-12-24 | `98305eb` | stories shared / Instagram pause |
 | 2026-12-24 | `5e8ce45` | facebook RN-1466 |
@@ -113,7 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `03a9797` | autofix: corrected held news |
 | 2026-12-24 | `b03059c` | stories shared / Instagram pause |
 | 2026-12-24 | `240f609` | stories shared / Instagram pause |
-| 2026-12-24 | `6598f55` | stories shared / Instagram pause |
-| 2026-12-24 | `12a31c6` | stories shared / Instagram pause |
-| 2026-12-24 | `434eea3` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
