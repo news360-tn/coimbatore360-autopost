@@ -1,4 +1,4 @@
-05:03:09 5 held news to fix: ['RN-1480', 'RN-1481', 'RN-1483', 'RN-1484', 'RN-1487']
+05:43:24 4 held news to fix: ['RN-1480', 'RN-1483', 'RN-1484', 'RN-1487']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -11,6 +11,7 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -23,54 +24,24 @@ too large for groq/qwen/qwen3.8-27b - skipped for 30 min
 skip groq/allam-2-7b: groq allam-2-7b: prompt ~23046 tokens, model takes 4096 - not sent
 free models unavailable: no free model answered: groq allam-2-7b: prompt ~23046 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
   slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
   slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
   slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
-
-viral: caption - கோவை இளம்பெண் கொலை வழக்கு: முக்கிய ஆதாரங்கள் கிடைத்துள்ளன - டிஜிபி தகவல்
-05:03:34 RN-1480 NOT fixed (try 1 of 2 ): still held: held: location is only the district - the town from the article is missing
+hl1 shortened at a natural break: 'கோவையில் இளம்பெண் கொலை வழக்கில் ஆதாரங்கள்' -> 'கோவையில் இளம்பெண் வழக்கில் ஆதாரங்கள்'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~25059 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~25059 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 80 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~4926 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~4926 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script says the accused, Sanjay, was arrested, but the article never mentions an arrest. It only says Sanjay is the accused and that his parents are sub-inspectors in the police.
-  The reel_script attributes the arrest of Sanjay to police, which is not supported by the article.
-  The article says the victim was killed by her boyfriend, but the reel_script and caption present this as news reported without attribution, which is consistent; however the important fact that the accused's parents are police sub-inspectors is missing from the reel_script and slides.
-  The article's point that a robust protection system is absent and that the helpline/app should respond within 10-15 minutes is covered, but the caption's claim that the news 'says' the victim was killed by her boyfriend is hedged, while the reel_script's 'கொல்லப்பட்ட சம்பவம்' omits the stated cruelty of the murder, which is a minor omission.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script says the accused, Sanjay, was arrested, but the article never mentions an arrest. It only says Sanjay is the accused and that his parents are sub-inspectors in the police.
-  fact-check: The reel_script attributes the arrest of Sanjay to police, which is not supported by the article.
-  fact-check: The article says the victim was killed by her boyfriend, but the reel_script and caption present this as news reported without attribution, which is consistent; however the important fact that the accused's parents are police sub-inspectors is missing from the reel_script and slides.
-  fact-check: The article's point that a robust protection system is absent and that the helpline/app should respond within 10-15 minutes is covered, but the caption's claim that the news 'says' the victim was killed by her boyfriend is hedged, while the reel_script's 'கொல்லப்பட்ட சம்பவம்' omits the stated cruelty of the murder, which is a minor omission.
-hl2 shortened at a natural break: 'அரசு உடனடி நடவடிக்கை வேண்டும்' -> 'அரசு நடவடிக்கை வேண்டும்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3314 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3314 tokens, model takes 4096 - not sent
-viral: caption - கோவையில் பெண் ஐ.டி. ஊழியர் கொலை: அண்ணாமலை அரசுக்கு கேள்வி
-05:03:59 RN-1481 FIXED - posts with the corrected text: கோவையில் பெண் ஐ.டி. ஊழியர் கொலை: அண்ணாமலை அரசுக்கு கேள்வி
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3035 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3035 tokens, model takes 4096 - not sent
+viral: caption - கோவையில் இளம்பெண் கொலை: முக்கிய ஆதாரங்கள் கிடைத்தன- டிஜிபி
+05:44:51 RN-1480 NOT fixed (try 2 of 2 ): still held: held: location is only the district - the town from the article is missing
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
@@ -78,49 +49,70 @@ too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl2 is 37 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 73 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
   hl2 is 35 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script has 76 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21524s, gemini/gemini-3.5-fla
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The tamil_headline says Sanjay has been arrested (கைது செய்யப்பட்டவர்), but the article only says he is wanted and being searched for; no arrest is reported.
-  The reel_script says the CCTV shows Sanjay going to the railway station, but omits the key fact that he walked along the railway track at midnight after parking his bike near the SP office, and that police are checking whether he escaped by train.
-  The caption says Sanjay 'is wanted' and that CCTV shows him walking to the railway station, but it omits that he walked on the railway track; this is a missing detail relative to the article.
-  The caption says the cause was a love-affair clash and that Sanjay 'may have fled' after killing her, while the reel_script states this as a plain fact about Sanjay killing her; the article only says police suspect the ex-lover may have killed her and fled, so the reel_script presents an unconfirmed suspicion as established.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The tamil_headline says Sanjay has been arrested (கைது செய்யப்பட்டவர்), but the article only says he is wanted and being searched for; no arrest is reported.
-  fact-check: The reel_script says the CCTV shows Sanjay going to the railway station, but omits the key fact that he walked along the railway track at midnight after parking his bike near the SP office, and that police are checking whether he escaped by train.
-  fact-check: The caption says Sanjay 'is wanted' and that CCTV shows him walking to the railway station, but it omits that he walked on the railway track; this is a missing detail relative to the article.
-  fact-check: The caption says the cause was a love-affair clash and that Sanjay 'may have fled' after killing her, while the reel_script states this as a plain fact about Sanjay killing her; the article only says police suspect the ex-lover may have killed her and fled, so the reel_script presents an unconfirmed suspicion as established.
-hl2 shortened at a natural break: 'தேடப்படும் நபர் புகைப்படம் வெளியீடு' -> 'தேடப்படும் நபர் வெளியீடு'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3422 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3422 tokens, model takes 4096 - not sent
-viral: caption - கோவை சிங்காநல்லூரில் பெண் ஐ.டி. ஊழியர் கொலை: கைது செய்யப்பட்டவர் தேடப்படுகிறார்
-05:04:27 RN-1483 NOT fixed (try 1 of 2 ): still held: held: voice script too short (59 words, needs 60+ for 40-45 s) - rewritten with every key fact
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3944 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3944 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  tamil_headline says 'கைது செய்யப்பட்டவர் சஞ்சயைத் தேடும் போலீசார்' (arrested person being searched for) - contradictory: article says Sanjay is wanted/absconding, not arrested
+  reel_script says 'குற்றம் சாட்டப்பட்ட சஞ்சயைத் தேடி' while the headline's 'கைது செய்யப்பட்டவர்' claims an arrest, which the article does not report
+  reel_script says the body was found 'டிசம்பர் 24ஆம் தேதி அதிகாலை' which matches the article; however the reel_script omits the key fact that the victim's head was severed is included, but the reel_script omits the CCTV/railway track detail of the suspect's escape route (an important fact of who did what)
+  reel_script says the photo was found 'செல்போனில்' - article says it was found from the phone recovered by police; acceptable, but the reel_script omits that the girlfriend-suspect relationship (former lover) is the core motive detail
+  slides_spec 'புதிய தகவல்' slide says Sanjay's phone-based photo and video with Swathi, and 'சஞ்சயுடன் சுவாதி இருக்கும் வீடியோவும்' - article supports this, no error
+  caption adds 'கேக் வெட்டிப் பிறந்தநாள் கொண்டாடியதற்கான தடயங்களும் இருந்தன' which is supported by the article, but the caption includes the CCTV/railway detail that the reel_script omits, creating inconsistency between reel and caption
+claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: tamil_headline says 'கைது செய்யப்பட்டவர் சஞ்சயைத் தேடும் போலீசார்' (arrested person being searched for) - contradictory: article says Sanjay is wanted/absconding, not arrested
+  fact-check: reel_script says 'குற்றம் சாட்டப்பட்ட சஞ்சயைத் தேடி' while the headline's 'கைது செய்யப்பட்டவர்' claims an arrest, which the article does not report
+  fact-check: reel_script says the body was found 'டிசம்பர் 24ஆம் தேதி அதிகாலை' which matches the article; however the reel_script omits the key fact that the victim's head was severed is included, but the reel_script omits the CCTV/railway track detail of the suspect's escape route (an important fact of who did what)
+  fact-check: reel_script says the photo was found 'செல்போனில்' - article says it was found from the phone recovered by police; acceptable, but the reel_script omits that the girlfriend-suspect relationship (former lover) is the core motive detail
+  fact-check: slides_spec 'புதிய தகவல்' slide says Sanjay's phone-based photo and video with Swathi, and 'சஞ்சயுடன் சுவாதி இருக்கும் வீடியோவும்' - article supports this, no error
+  fact-check: caption adds 'கேக் வெட்டிப் பிறந்தநாள் கொண்டாடியதற்கான தடயங்களும் இருந்தன' which is supported by the article, but the caption includes the CCTV/railway detail that the reel_script omits, creating inconsistency between reel and caption
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 87 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+hl2 shortened at a natural break: 'தேடப்படும் சஞ்சயின் புகைப்படம்' -> 'தேடப்படும் புகைப்படம்'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21518s, gemini/gemini-3.5-flash 21519s, gemini/ge
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21483s, gemini/gemini-3.5-flash 21483s, gemini/gemini-3-flash-preview 21549s, groq/openai/gpt-oss-120b 21549s, groq/qwen/qwen3.8-27b 1749s, groq/openai/gpt-oss-20b 1770s) - tried again in the next round
+viral: caption - கோவை சிங்காநல்லூர் அருகே ஐ.டி. ஊழியர் கொலை: சஞ்சயின் புகைப்படம் வெளியீடு
+05:45:21 RN-1483 FIXED - posts with the corrected text: கோவை சிங்காநல்லூர் அருகே ஐ.டி. ஊழியர் கொலை: சஞ்சயின் புகைப்படம் வெளியீடு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21480s, gemini/gemini-3.5-flash 21480s, gemini/ge
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
   known issue guilt_word_before_verdict: headline calls a person guilty before any court verdict ('குற்றவாளிகள்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide'); 28 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide'); 6253 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide'); 2117 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide'); 4 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide'); 5 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகள்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21455s, gemini/gemini-3.5-flash 21455s, gemini/gemini-3-flash-preview 21520s, groq/openai/gpt-oss-120b 21521s, groq/qwen/qwen3.8-27b 1721s, groq/openai/gpt-oss-20b 1742s) - tried again in the next round
+viral: caption - கோவையில் ஐடி பெண் ஊழியர் கொலை: நடவடிக்கை கோரி இபிஎஸ், அண்ணாமலை அறிக்கை
+05:45:49 RN-1484 NOT fixed (try 2 of 2 ): still held: known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகள்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say w
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21454s, gemini/gemini-3.5-flash 21455s, gemini/ge
+ok anthropic/claude-haiku-5-5
+claude answer not JSON (Expecting ',' delimiter: line 1 column 2367 (char 2366)); stop_reason=end_turn blocks=['text'] usage={'input_tokens': 1144, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 22706, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1636, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'} head='{"tamil_headline": "கோவை ஐடி ஊழியர் கொலை வழக்கில் முக்கிய ஆதாரம், குற்றவாளி விரைவில் கைது: டிஜிபி", "english_headline": "Key evidence found in Coimbatore IT employee murder case; DGP says accused will'
+claude rewrite failed: Expecting ',' delimiter: line 1 column 2367 (char 2366)
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  slides must have 3 or 4 items
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  known issue meta_article: cards talks about the article instead of the news ('விவரம் இன்னும் வெளியிடப்படவில்லை') - rewrite so it does not happen again
+  known issue guilt_word_before_verdict: caption calls a person guilty before any court verdict ('குற்றவாளி') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
 claude rewrite failed: claude not available
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21510s, gemini/gemini-3.5-flash 21510s, gemini/gemini-3-flash-preview 21510s, groq/openai/gpt-oss-120b 21510s, groq/qwen/qwen3.8-27b 1711s, groq/openai/gpt-oss-20b 1760s) - tried again in the next round
-viral: caption - கோவையில் ஐடி பெண் ஊழியர் கொலை: குற்றவாளிகள் மீது நடவடிக்கை கோரி இபிஎஸ், அண்ணாமலை
-05:04:39 RN-1484 NOT fixed (try 1 of 2 ): still held: known issue guilt_word_before_verdict: headline calls a person guilty before any court verdict ('குற்றவாளிகள்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21509s, gemini/gemini-3.5-flash 21509s, gemini/ge
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-05:04:40 RN-1487 NOT fixed (try 1 of 2 ): all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21509s, g
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21439s, gemini/gemini-3.5-flash 21439s, gemini/gemini-3-flash-preview 21504s, groq/openai/gpt-oss-120b 21504s, groq/qwen/qwen3.8-27b 1704s, groq/openai/gpt-oss-20b 1725s) - tried again in the next round
+viral: caption - கோவை ஐடி ஊழியர் கொலை வழக்கில் முக்கிய ஆதாரம் சிக்கியது
+05:46:05 RN-1487 NOT fixed (try 2 of 2 ): still held: held: location is only the district - the town from the article is missing
