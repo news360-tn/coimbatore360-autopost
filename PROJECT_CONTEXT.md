@@ -88,6 +88,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-26 | `2b086da` | First comment on every news, source and link above the hashtags, correction box on the end card, copy and child-name checks |
+| 2026-12-26 | `def96ae` | stories shared / Instagram pause |
+| 2026-12-26 | `5de8ad0` | autofix: corrected held news |
+| 2026-12-26 | `da387cb` | stories shared / Instagram pause |
 | 2026-12-26 | `e6097e6` | Picture library: opening picture per kind of news, one-day rest, private copy with a read-only key |
 | 2026-12-26 | `ac5d56e` | powercut: notices written |
 | 2026-12-26 | `da95f50` | stories shared / Instagram pause |
@@ -114,8 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-26 | `0422141` | stories shared / Instagram pause |
 | 2026-12-26 | `e3463ae` | stories shared / Instagram pause |
 | 2026-12-26 | `72bc98f` | stories shared / Instagram pause |
-| 2026-12-26 | `8b93c37` | stories shared / Instagram pause |
-| 2026-12-26 | `a78ed52` | stories shared / Instagram pause |
-| 2026-12-26 | `b287edc` | Picture library: two vision models must agree; switched on. New pictures: the check has free models left |
-| 2026-12-26 | `acb4661` | autofix: corrected held news |
 <!-- recent-changes:end -->
