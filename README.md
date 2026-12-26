@@ -1,7 +1,7 @@
 # Coimbatore 360 – கோயம்புத்தூர் 360 auto-posting
 
 
-> **Now: Coimbatore CITY only** (owner 29 Oct). Stories about towns outside the city (Pollachi, Mettupalayam, Sulur, Annur, Valparai ...) are skipped. To cover the whole district later, set `CITY_ONLY: "0"` in `.github/workflows/research_free.yml`, `write_stories.yml` and `post.yml`.
+> **Whole Coimbatore district** (`CITY_ONLY: "0"` in the workflows): Pollachi, Mettupalayam, Sulur, Annur, Valparai ... are ours too.
 
 Automatic Coimbatore-district news reels for the Instagram page **கோயம்புத்தூர் 360** (`@coimbatore360.official`, hashtag `#Coimbatore360`).
 This is a separate copy of the Namakkal project (`news360-autopost`): its own GitHub repository, its own Google account,
@@ -9,42 +9,32 @@ Sheet and Apps Script, its own Instagram token, Cloudinary account and free API 
 Everything runs on GitHub Actions; the Google Sheet (through the Apps Script bridge) is the working store.
 Owner rules, main files and recent changes: see `PROJECT_CONTEXT.md`.
 
-**Status: not live.** There is no `LIVE` file and no `research_free/ENABLED` file, so nothing is collected or posted
-until the owner finishes the setup checklist below.
+**Status: live** (the `LIVE` file is present and posting runs on GitHub Actions; checked 26 Dec 2026).
 
 ## How a story gets from news to Instagram
 
 ```
-research_free.yml (every 2 h) -> queue.json -> write_stories.yml (every 20 min) -> Google Sheet -> post.yml (every 5 min) -> Instagram
-                                                                                                        ^
-                                                                    insights.yml (daily) -> topic weights for the writer
+pick.yml (6 rounds a day) + powercut.yml (every 30 min) -> Google Sheet -> post.yml (every 5 min) -> Instagram (+ Facebook, YouTube)
+      ^
+insights.yml (daily) -> topic weights for the pick
 ```
 
-1. **Collect** (`.github/workflows/research_free.yml`, every 2 hours at :07, `research_free/collect.py`).
-   Searches newspaper sites (Dinamalar Coimbatore district page and others) and Google/Bing News, opens and checks each
-   article, keeps only **Coimbatore-district** news of today or yesterday (Tiruppur, Nilgiris, Erode, Palakkad and every
-   other district are rejected), removes duplicates and queues the rest by priority in `research_free/archive/queue.json`.
-   Priority: **power cut (TNEB) > crime > accident > civic > the rest.**
-   Manual run with `manual_url` = one article link written and posted at once.
-2. **Write** (`.github/workflows/write_stories.yml`, every 20 minutes, same `collect.py` in write mode).
-   Takes the queue by priority (3 at a time), writes the Tamil headline, caption and reel script with the **free** LLM chain
-   only (Claude backup is off: `CLAUDE_MAX_CALLS=0`, no `ANTHROPIC_API_KEY`), makes **one** AI image of the main scene of
-   the news (free first: Cloudflare FLUX schnell -> NVIDIA FLUX; paid FAL `flux/schnell` then `flux/dev` only if both free
-   sources fail), uploads it to Cloudinary, saves the story in the Sheet and starts the posting job at once.
-   After 25 stories in a day (`DAILY_CAP=25`) only the main / important news is written.
-3. **Post** (`.github/workflows/post.yml`, every 5 minutes, `poster/post.py`).
-   - `check`: reads the Sheet queue and skips stories that are on hold, stale (older than yesterday, finished power cut,
-     passed date - `poster/freshness.py`), not Coimbatore-district news, or a duplicate of an already posted story.
-     No fixed posting times (owner 29 Oct): every reel posts the moment it is made (`poster/config.json` `prime_time.enabled: false`). At most 50 reels a day (Instagram's limit) (`DAILY_CAP` in `post.yml`).
-     A watchdog restarts the collector or writer if GitHub skipped their schedule.
-   - `run`: builds the **reel only** (no carousel) from the one image (different camera moves / crops per scene, headline
-     cards, subtitles, logo), voice **Valluvar** (free edge-tts `ta-IN-ValluvarNeural`, never Google), runs the checks
-     (`poster/verify.py`) and publishes through the bridge on the one page கோயம்புத்தூர் 360 (no collaborator).
-     Finished media is kept in `poster/prebuilt/` so a retry does not rebuild.
-4. **Insights** (`.github/workflows/insights.yml`, daily 02:10 IST, `poster/insights.py`): Instagram insights become
-   learned topic weights used for the writer's priority.
+1. **Collect and write** (`.github/workflows/pick.yml`, 00:15 / 04:15 / 08:15 / 12:15 / 16:15 / 20:15 IST, `research_free/pick.py` and `collect.py`).
+   Searches newspaper pages and Google/Bing News, keeps only **Coimbatore-district** news of today or yesterday, removes duplicates and
+   writes the round's best news at once (`PICK_ROUND_TOP`, 24 a day): Tamil headline, caption and reel script with free models first (paid
+   Claude Haiku only when all of them failed), and up to 3 AI pictures (free services first, paid FAL only when all fail).
+2. **Power cuts** (`powercut.yml`, every 30 minutes, 05:15-22:15 IST): written and posted before every other news.
+3. **Post** (`post.yml`, every 5 minutes, `poster/post.py`).
+   - `check`: skips stories that are on hold, stale (`poster/freshness.py`), not Coimbatore-district news, or duplicates. At most 24 normal news
+     a day (`DAILY_CAP`; 25 with a must / viral topic, `DAILY_MAX`), spread over the day by `time_shape` in `poster/config.json`, 15 minutes apart.
+     Power cuts are outside the count. A watchdog restarts jobs that GitHub skipped.
+   - `run`: builds the reel (at most 45 seconds, voice **Valluvar**, free edge-tts), runs the checks (`poster/verify.py`) and publishes through
+     the bridge. Low-view kinds of news go out together as one carousel. Finished media is kept in `poster/prebuilt/`.
+   - Facebook and YouTube: at most 10 posts a day each - power cuts, rasipalan, the morning gold rate and important news.
+4. **Daily**: `rasipalan.yml` (from 05:00 IST), `goldrate.yml` (from 09:40 IST), `insights.yml` (02:10 IST, Instagram views become topic weights).
+5. **By hand**: `research_free.yml` with `manual_url` writes and posts one article link; `write_stories.yml` has no schedule either.
 
-Website: **off for now** (`poster/website.py` does nothing without `WEBSITE_INGEST_KEY`, and no workflow passes it).
+Website: `poster/website.py` sends a posted story only when the secret `WEBSITE_INGEST_KEY` is set (`post.yml` passes it).
 
 ## Switches
 
@@ -60,9 +50,9 @@ see `docs/manual_story_prompt.md`. Posting always runs the duplicate check and t
 All bridge e-mails use the tag **COIMBATORE360** (not NEWS360), so the Namakkal bridge never reads Coimbatore mails.
 
 Repair tools (Actions, run by hand): **repost** (post a removed reel again), **reoffer-stories**, **rewrite**, **audit**,
-**website-backfill** (does nothing while the website is off).
+**website-backfill** (does nothing without `WEBSITE_INGEST_KEY`).
 
-## Owner setup checklist (in this order)
+## Owner setup checklist (done - kept for a new page)
 
 1. **Instagram**: create the page (professional / creator account, handle e.g. `coimbatore360.official`), connect it to a Meta developer
    app with Instagram API, and make a long-lived token for it.
@@ -83,7 +73,7 @@ Repair tools (Actions, run by hand): **repost** (post a removed reel again), **r
 6. **Secrets** (Settings -> Secrets and variables -> Actions):
    `BRIDGE_URL`, `BRIDGE_KEY`, `GEMINI_API_KEY`, `GROQ_API_KEY`, `NVIDIA_API_KEY`, `CLOUDFLARE_API_TOKEN`,
    `CLOUDFLARE_ACCOUNT_ID`, `CLOUDINARY_CLOUD`, `CLOUDINARY_PRESET`, optional `MISTRAL_API_KEY`, `OPENROUTER_API_KEY`,
-   `GH_MODELS_TOKEN`, `FAL_KEY`. Not used here: `ANTHROPIC_API_KEY`, `GOOGLE_TTS_API_KEY`, `WEBSITE_INGEST_KEY`.
+   `GH_MODELS_TOKEN`, `FAL_KEY`, `ANTHROPIC_API_KEY`, `WEBSITE_INGEST_KEY`. Not used here: `GOOGLE_TTS_API_KEY`.
    Local copies live only in `.env` (git-ignored).
 7. Test: Actions -> **ig-probe**, then **Post stories** with `dry_run` on.
 8. **Go live**: add an (empty) `LIVE` file to the repository root, then Actions -> **collect-switch** -> `start`.
