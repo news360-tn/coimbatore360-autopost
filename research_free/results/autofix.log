@@ -1,4 +1,4 @@
-05:03:50 5 held news to fix: ['RN-1503', 'RN-1510', 'RN-1511', 'RN-1518', 'RN-1516']
+05:48:24 3 held news to fix: ['RN-1511', 'RN-1518', 'RN-1516']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -11,7 +11,6 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -25,114 +24,59 @@ fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21527s, gemini/gemini-3.5-fla
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The reel_script says Udhayanidhi Stalin condemned the murder and states the incident happened 'following Coimbatore' — the article supports this, but the reel_script omits that the victim was murdered by beheading only in the sense of 'தலை துண்டித்து' which is present; no major issue here, however the reel_script says 'ஒருவர்' without any description, which is acceptable.
-  The slides_spec slide 2 title 'உதயநிதியின்' and slide 3 title 'அவர் எழுப்பிய' are ungrammatical/incomplete Tamil fragments without a clear meaning.
-  The slides_spec line 'இன்னும் எத்தனை தலைகள் உருளும் வரை முதலமைச்சரின் தூக்கம்' is an incomplete sentence with no clear meaning in Tamil.
-  The slides_spec line 'இது அவரது எக்ஸ் தளப் பதிவில் வெளியானது' combines the X post source with the 11th-beheading claim, mixing two facts into one line.
-  The reel_script states 'இந்தச் சம்பவம் நடந்துள்ளதாக அவர் கூறினார்' and the caption says the 'Kanniyakumari beheading murder' with the 'Coimbatore news' tag, but the article does not state the Coimbatore case was a beheading of the same kind; the caption's English tail line 'Kanniyakumari beheading murder, Udhayanidhi Stalin condemns | Coimbatore news' is extra content outside the article's Tamil text.
-claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The reel_script says Udhayanidhi Stalin condemned the murder and states the incident happened 'following Coimbatore' — the article supports this, but the reel_script omits that the victim was murdered by beheading only in the sense of 'தலை துண்டித்து' which is present; no major issue here, however the reel_script says 'ஒருவர்' without any description, which is acceptable.
-  fact-check: The slides_spec slide 2 title 'உதயநிதியின்' and slide 3 title 'அவர் எழுப்பிய' are ungrammatical/incomplete Tamil fragments without a clear meaning.
-  fact-check: The slides_spec line 'இன்னும் எத்தனை தலைகள் உருளும் வரை முதலமைச்சரின் தூக்கம்' is an incomplete sentence with no clear meaning in Tamil.
-  fact-check: The slides_spec line 'இது அவரது எக்ஸ் தளப் பதிவில் வெளியானது' combines the X post source with the 11th-beheading claim, mixing two facts into one line.
-  fact-check: The reel_script states 'இந்தச் சம்பவம் நடந்துள்ளதாக அவர் கூறினார்' and the caption says the 'Kanniyakumari beheading murder' with the 'Coimbatore news' tag, but the article does not state the Coimbatore case was a beheading of the same kind; the caption's English tail line 'Kanniyakumari beheading murder, Udhayanidhi Stalin condemns | Coimbatore news' is extra content outside the article's Tamil text.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2647 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2647 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The reel_script and caption say Udhayanidhi Stalin condemned the killing and that the murder happened 'following Coimbatore' — the article does say this, so no issue there; however the reel_script states the killing was 'சம்பவத்துக்கு' condemned and the slide says the victim was 'ஒருவர' with no further detail — acceptable. A real problem: the slides_spec line 'இந்தக் கொலைக்கு எதிர்க்கட்சித் தலைவர் உதயநிதி ஸ்டாலின்' is an incomplete sentence with no verb, so it has no clear meaning in Tamil.
-  The slide line 'டம்மி முதலமைச்சருக்கு இது கேட்கவில்லையா என்று அவர் கேட்டார்' and the reel_script's 'தினமும் தலைத்துண்டிப்புச் செய்திகள் வருவதாகவும்' are fine, but the reel_script omits that the post itself is a political attack calling the CM a 'dummy CM' and questioning law and order via a 'Shutter' jibe; the article's core framing of this criticism is only partly conveyed, but the main facts are present.
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The reel_script and caption say Udhayanidhi Stalin condemned the killing and that the murder happened 'following Coimbatore' — the article does say this, so no issue there; however the reel_script states the killing was 'சம்பவத்துக்கு' condemned and the slide says the victim was 'ஒருவர' with no further detail — acceptable. A real problem: the slides_spec line 'இந்தக் கொலைக்கு எதிர்க்கட்சித் தலைவர் உதயநிதி ஸ்டாலின்' is an incomplete sentence with no verb, so it has no clear meaning in Tamil.
-  fact-check: The slide line 'டம்மி முதலமைச்சருக்கு இது கேட்கவில்லையா என்று அவர் கேட்டார்' and the reel_script's 'தினமும் தலைத்துண்டிப்புச் செய்திகள் வருவதாகவும்' are fine, but the reel_script omits that the post itself is a political attack calling the CM a 'dummy CM' and questioning law and order via a 'Shutter' jibe; the article's core framing of this criticism is only partly conveyed, but the main facts are present.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21509s, gemini/gemini-3.5-fla
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The article gives no place detail beyond Kanniyakumari; the draft says 'ஒருவர் தலை துண்டித்துக் கொல்லப்பட்டார்' which matches, but the reel_script says 'இந்தக் கொலைக்கு' linking to Coimbatore loosely — acceptable. However, the reel_script and caption state the Udhayanidhi criticism was about a 'கொலை' in a way consistent with the article, so no factual error there.
-  The reel_script says 'சட்டம் ஒழுங்கு குறித்து முதலமைச்சர் கவனம் செலுத்தவில்லை என்று அவர் கேள்வி எழுப்பினார்' — the article does not explicitly say he claimed the CM did not pay attention; it says he asked whether the CM's ears did not hear and accused him of shutting law and order, which is a loose paraphrase, not a clear error.
-  The slides_spec line 'இந்தக் கொலைக்கு எதிர்க்கட்சித் தலைவர் உதயநிதி ஸ்டாலின்' is truncated and the slide 'உதயநிதியின்' second line 'இந்த ஆட்சியில் இது 11வது தலைத்துண்டிப்பு கொலை என்றார்' is accurate.
-  The reel_script and caption omit the article's sarcastic reference to 'Reels ஆட்சி' and the 'Dummy CM' label is rendered as 'டம்மி முதலமைச்சர்' in the slide, which is an accurate translation.
-  The caption attributes the criticism to 'அவர் தனது எக்ஸ் பதிவில்' which matches the article's X post reference.
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The article gives no place detail beyond Kanniyakumari; the draft says 'ஒருவர் தலை துண்டித்துக் கொல்லப்பட்டார்' which matches, but the reel_script says 'இந்தக் கொலைக்கு' linking to Coimbatore loosely — acceptable. However, the reel_script and caption state the Udhayanidhi criticism was about a 'கொலை' in a way consistent with the article, so no factual error there.
-  fact-check: The reel_script says 'சட்டம் ஒழுங்கு குறித்து முதலமைச்சர் கவனம் செலுத்தவில்லை என்று அவர் கேள்வி எழுப்பினார்' — the article does not explicitly say he claimed the CM did not pay attention; it says he asked whether the CM's ears did not hear and accused him of shutting law and order, which is a loose paraphrase, not a clear error.
-  fact-check: The slides_spec line 'இந்தக் கொலைக்கு எதிர்க்கட்சித் தலைவர் உதயநிதி ஸ்டாலின்' is truncated and the slide 'உதயநிதியின்' second line 'இந்த ஆட்சியில் இது 11வது தலைத்துண்டிப்பு கொலை என்றார்' is accurate.
-  fact-check: The reel_script and caption omit the article's sarcastic reference to 'Reels ஆட்சி' and the 'Dummy CM' label is rendered as 'டம்மி முதலமைச்சர்' in the slide, which is an accurate translation.
-  fact-check: The caption attributes the criticism to 'அவர் தனது எக்ஸ் பதிவில்' which matches the article's X post reference.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2709 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2709 tokens, model takes 4096 - not sent
-viral: caption - கன்னியாகுமரியில் ஒருவர் தலை துண்டித்து கொலை: உதயநிதி ஸ்டாலின் கண்டனம்
-05:05:24 RN-1503 NOT fixed (try 3 of 3 ): still held: held: fact-check problems - fact-check: The reel_script and caption say Udhayanidhi Stalin condemned the killing and that the murder happened 'following Coimbatore' — the article does say 
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21504s, gemini/gemini-3.5-flash 21504s, gemini/ge
-ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 78 words; need 46-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 28 ('கிருஷ்ணகிரி மாவட்டம் சூளகிரியைச் சேர்ந்த சண்முகம், 30, தனது ')
+  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl2 is 42 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 75 words; need 46-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script has 88 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  known issue meta_article: cards talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
+  known issue guilt_word_before_verdict: cards calls a person guilty before any court verdict ('குற்றவாளிகள்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2971 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2971 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3381 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3381 tokens, model takes 4096 - not sent
+viral: caption - கோவையில் ஐ.டி. இளம்பெண் கொலை: மாதர் சங்கம் போராட்டம்
+05:48:51 RN-1511 FIXED - posts with the corrected text: கோவையில் ஐ.டி. இளம்பெண் கொலை: மாதர் சங்கம் போராட்டம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21572s, gemini/gemini-3.5-flash 21572s, gemini/ge
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script and slides say 'பூமலூர்' is where the wife was stabbed/where the incident happened (in the tamil_headline, 'திருப்பூர் பூமலூரில்'), but the article says the wife was staying at her mother's house in Poomalur; the stabbing location is not stated, so the place 'Poomalur' attached to the killing is an unsupported claim in the headline and slides_spec loc field.
-  The reel_script says the victim was killed 'திருப்பூர் அருகே பூமலூரில்', while the article only places her stay at Poomalur, not the site of the stabbing; the caption also says 'திருப்பூர் அருகே' consistently, so the headline and reel mix the residence with the crime scene.
-  The reel_script states 'போலீசார் தெரிவித்தனர்' (police said) about the family dispute cause, which is an attribution not present in the article; the article simply states the cause as a family problem.
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  known issue meta_article: cards talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'நெல்லை' and the news itself, e.g. 'நெல்லை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 74 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  known issue meta_article: cards talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3162 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3162 tokens, model takes 4096 - not sent
+viral: caption - நெல்லையில் 12ஆம் வகுப்பு மாணவியை கடத்தி பாலியல் தொல்லை: கிருஷ்ணசாமி கண்டனம்
+05:49:17 RN-1518 NOT fixed (try 2 of 3 ): not Coimbatore district news (the story's first lines name another place and no Coimbatore place)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21546s, gemini/gemini-3.5-flash 21546s, gemini/ge
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  numbers not found in the article: 23
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  numbers not found in the article: 23
+ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script and slides say 'பூமலூர்' is where the wife was stabbed/where the incident happened (in the tamil_headline, 'திருப்பூர் பூமலூரில்'), but the article says the wife was staying at her mother's house in Poomalur; the stabbing location is not stated, so the place 'Poomalur' attached to the killing is an unsupported claim in the headline and slides_spec loc field.
-  fact-check: The reel_script says the victim was killed 'திருப்பூர் அருகே பூமலூரில்', while the article only places her stay at Poomalur, not the site of the stabbing; the caption also says 'திருப்பூர் அருகே' consistently, so the headline and reel mix the residence with the crime scene.
-  fact-check: The reel_script states 'போலீசார் தெரிவித்தனர்' (police said) about the family dispute cause, which is an attribution not present in the article; the article simply states the cause as a family problem.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3401 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3401 tokens, model takes 4096 - not sent
-viral: caption - திருப்பூர் பூமலூரில் மனைவியைக் கத்தியால் குத்திக் கொலை: கணவர் தலைமறைவு
-05:05:52 RN-1510 FIXED - posts with the corrected text: திருப்பூர் பூமலூரில் மனைவியைக் கத்தியால் குத்திக் கொலை: கணவர் தலைமறைவு
+  reel_script has 75 words; need 56-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  numbers not found in the article: 23
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('இதன் பின் புறம், 20க்கும் மேற்பட்ட மரங்கள் உள்ளன.')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21466s, gemini/gemini-3.5-flash 21466s, gemini/ge
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 83 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 13 ('மாவட்டக் குழு உறுப்பினா் மலையரசி, 13ஆவது வாா்டு மாநகராட்சி க')
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-factcheck unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21448s, gemini/gemini-3.5-flash 21448s, gemini/gemini-3-flash-preview 21513s, groq/openai/gpt-oss-120b 1713s, groq/qwen/qwen3.8-27b 1713s, groq/openai/gpt-oss-20b 1713s) - tried again in the next round
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: could not be run
-claude rewrite failed: claude not available
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3733 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3733 tokens, model takes 4096 - not sent
-viral: caption - கோவையில் ஐ.டி. இளம்பெண் படுகொலை: ஜனநாயக மாதர் சங்கம் கண்டனப் போராட்டம்
-05:06:23 RN-1511 NOT fixed (try 1 of 3 ): still held: held: fact-check problems - fact-check: could not be run
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21446s, gemini/gemini-3.5-flash 21447s, gemini/ge
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-05:06:24 RN-1518 NOT fixed (try 1 of 3 ): all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21446s, g
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21445s, gemini/gemini-3.5-flash 21445s, gemini/ge
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-05:06:26 RN-1516 NOT fixed (try 1 of 2 ): all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21445s, g
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21524s, gemini/gemini-3.5-flash 21524s, gemini/gemini-3-flash-preview 21524s, groq/openai/gpt-oss-120b 1724s, groq/qwen/qwen3.8-27b 1724s, groq/openai/gpt-oss-20b 1725s) - tried again in the next round
+viral: caption - வால்பாறையில் நள்ளிரவு தீ: மரங்கள் எரிந்தன, யாருக்கும் பாதிப்பு இல்லை
+05:49:41 RN-1516 NOT fixed (try 2 of 2 ): still held: held: fact-check problems - numbers not found in the article: 23
