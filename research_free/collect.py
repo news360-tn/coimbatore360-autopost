@@ -40,10 +40,10 @@ STEP 1 - "facts": read the article and list ONLY what a camera could see, copied
  what happened (the event itself), the exact place and its type, the people by role and their number, vehicles (exact type and colour if given),
  objects (seized goods, damaged things, tools), animals, buildings, weather, time of day. Write "unknown" for anything the article does not say. Never invent.
 
-STEP 2 - "scenes": exactly TWO photographs of THIS news (owner 30 Oct: 2 pictures per reel): scene 1 = the COVER - the main event itself;
+STEP 2 - "scenes": exactly THREE photographs of THIS news (6 Dec: 3 pictures per reel): scene 1 = the COVER - the main event itself;
  scene 2 = a DETAIL close-up of the one object or sign that tells the story (seized goods, the damaged vehicle, the transformer, the garbage
- heap, water on the road, the documents) or, if there is no such object, a WIDE shot of the place with the event in it. Each scene
- 100-150 words of plain English, written in THIS order:
+ heap, water on the road, the documents) or, if there is no such object, a WIDE shot of the place with the event in it; scene 3 = a WIDE shot of the place with the event in it, from a
+ different angle than the cover (if scene 2 is already wide: a medium shot of the people or officials of the news). Each scene 100-150 words of plain English, written in THIS order:
  1. SUBJECT + ACTION: the main thing of THIS news happening, in the first sentence (e.g. "A TNEB lineman on a ladder repairs a transformer ...").
  2. PLACE: the real place type in Coimbatore city with its look (see CITY LOOK), named area if the article gives it.
  3. PEOPLE: by role, number, clothes, what each group is doing; seen from behind or far away.
@@ -68,7 +68,7 @@ CATEGORY GUIDE: power cut = TNEB lineman on a pole or a substation, shops and a 
  behind; school = students in Tamil Nadu school uniform from behind; temple = the gopuram and devotees; wild elephant = elephants at the forest edge.
 NEVER: readable text, letters, numbers, signboards, logos, brand or company names, product labels, watermarks, a recognisable face of any real person or politician, blood, injuries,
  dead bodies, weapons pointed at people, collages or split frames. People only from behind, far away or slightly blurred.
-Return ONLY JSON: {"facts": "...", "scenes": ["cover scene", "detail scene"]}"""
+Return ONLY JSON: {"facts": "...", "scenes": ["cover scene", "detail scene", "wide scene"]}"""
 
 # owner 29 Oct: the news scene comes FIRST (some image models read only the start of a long prompt), the photo style after it
 IMG_TEMPLATE = ("{scene} "
@@ -1056,6 +1056,8 @@ def make_images(group, log=None):
                         print(f"second try not made for '{sid}' (the first one is used): {str(e)[:120]}")
                 urls.append(ai_link(_upload_image(data)))
             st["images"] = urls
+            if len(urls) < len(prompts):      # 26 Dec: the bridge queues a news only when it has a picture for EVERY prompt - a missing 2nd / 3rd picture must not hold it
+                st["prompts"] = "\n---\n".join(prompts[:len(urls)])
             print(f"images made: {len(urls)} for '{sid}'")
         except Exception as e:
             print(f"image NOT made for '{sid}': {str(e)[:200]}")
