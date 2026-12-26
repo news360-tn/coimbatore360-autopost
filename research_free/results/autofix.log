@@ -1,14 +1,4 @@
-14:55:38 1 held news to fix: ['RN-1530']
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-ok gemini/gemini-3.6-flash (37s)
-attempt 1 gemini/gemini-3.6-flash: 2 problems
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+15:38:18 1 held news to fix: ['RN-1530']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -16,25 +6,11 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-ok gemini/gemini-3.5-flash (47s)
-attempt 2 gemini/gemini-3.5-flash: 1 problems
-  event place wrong (இடம் தவறு) in voice sentence 1: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் மூழ்கி கோவையைச் சேர்ந்த'); the article says it happened at அட்டப்பாடிக்கு / அட்டப்பாடி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3.5-flash (27s)
-attempt 3 gemini/gemini-3.5-flash: 3 problems
-  caption has letters of another script (നടത്) - write only Tamil (and English names)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  letters of another script inside Tamil words: ട ത ന ി ് - write every word only in Tamil letters
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
@@ -45,27 +21,28 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message"
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~23840 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~23840 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~23701 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~23701 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
   event place wrong (இடம் தவறு) in tamil_headline: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் மூழ்கி கோவையைச் சேர்ந்த'); the article says it happened at அட்டப்பாடிக்கு / அட்டப்பாடி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script must tell how the story ENDED, as the article's last lines say ('கோவையை சேர்ந்த கல்லூரி மாணவர்கள் 4 பேர் ஆற்றில் மூழ்கி பலி: கேரளாவுக்கு சுற்றுலா சென்றபோது பரிதாபம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  scenes must be a list of TWO clear English image prompts (1: the main scene of this news, 2: a detail of it; each at least 40 characters)
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் மூழ்கி கோவையைச் சேர்ந்த'); the article says it happened at அட்டப்பாடிக்கு / அட்டப்பாடி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் மூழ்கி கோவையைச் சேர்ந்த'); the article says it happened at அட்டப்பாடிக்கு / அட்டப்பாடி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('அவரை காப்பாற்ற அடுத்தடுத்து 3 மாணவர்கள் முய ன்றனர்.'); 3 ('அவரை காப்பாற்றச் சென்ற 3 மாணவர்களும் நீரில் மூழ்கி பரிதாபமாக')
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
   event place wrong (இடம் தவறு) in tamil_headline: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் மூழ்கி கோவையைச் சேர்ந்த'); the article says it happened at அட்டப்பாடிக்கு / அட்டப்பாடி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
   event place wrong (இடம் தவறு) in hl1: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் மூழ்கி கோவையைச் சேர்ந்த'); the article says it happened at அட்டப்பாடிக்கு / அட்டப்பாடி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
   event place wrong (இடம் தவறு) in voice sentence 1: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் மூழ்கி கோவையைச் சேர்ந்த'); the article says it happened at அட்டப்பாடிக்கு / அட்டப்பாடி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
   known issue meta_article: caption talks about the article instead of the news ('விவரங்கள் தெரியவில்லை') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் மூழ்கி கோவையைச் சேர்ந்த'); the article says it happened at அட்டப்பாடிக்கு / அட்டப்பாடி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in voice sentence 1: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் மூழ்கி கோவையைச் சேர்ந்த'); the article says it happened at அட்டப்பாடிக்கு / அட்டப்பாடி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('அவரை காப்பாற்ற அடுத்தடுத்து 3 மாணவர்கள் முய ன்றனர்.'); 3 ('அவரை காப்பாற்றச் சென்ற 3 மாணவர்களும் நீரில் மூழ்கி பரிதாபமாக')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
-
-viral: caption - அட்டப்பாடி பவானி ஆற்றில் மூழ்கி கோவையைச் சேர்ந்த 4 கல்லூரி மாணவர்கள் உயிரிழப்பு
-15:01:38 RN-1530 NOT fixed (try 1 of 3 ): still held: held: fact-check problems - event place wrong (இடம் தவறு) in voice sentence 1: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் மூழ்கி கோவையைச் சேர்ந்த')
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3296 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3296 tokens, model takes 4096 - not sent
+viral: caption - அட்டப்பாடியில் ஆற்றில் மூழ்கி கோவை கல்லூரி மாணவர்கள் 4 பேர் பலி
+15:39:49 RN-1530 NOT fixed (try 2 of 3 ): still held: held: voice script too short (58 words, needs 60+ for 40-45 s) - rewritten with every key fact
