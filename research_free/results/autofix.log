@@ -1,1 +1,139 @@
-16:13:09 0 held news to fix: []
+17:00:32 4 held news to fix: ['RN-1545', 'RN-1549', 'RN-1551', 'RN-1553']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22507 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22507 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+hl1 shortened at a natural break: 'கோவையில் ஐடி ஊழியர் சுவாதி உடல் ஒப்படைப்பு' -> 'கோவையில் ஐடி ஊழியர் உடல் ஒப்படைப்பு'
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 41 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+hl1 shortened at a natural break: 'கோவையில் ஐடி ஊழியர் சுவாதி உடல் ஒப்படைப்பு' -> 'கோவையில் ஐடி ஊழியர் உடல் ஒப்படைப்பு'
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  slides must have 3 or 4 items
+  reel_script has 43 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+hl1 shortened at a natural break: 'கோவையில் கொலை: ஐடி ஊழியர் உடல் ஒப்படைப்பு' -> 'கோவையில் கொலை: ஐடி உடல் ஒப்படைப்பு'
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 43 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  known issue meta_article: cards talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+viral: caption - கோவையில் கொலை செய்யப்பட்ட ஐடி ஊழியர் சுவாதி உடல், குடும்பத்தினரிடம் ஒப்படைப்பு
+17:02:16 RN-1545 NOT fixed (try 1 of 2 ): still held: held: voice script too short (41 words, needs 45+ for 40-45 s) - rewritten with every key fact
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~23464 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~23464 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+hl2 shortened at a natural break: 'சஞ்சய் கோவை அழைத்து வரப்பட்டார்' -> 'சஞ்சய் அழைத்து வரப்பட்டார்'
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  slide 2 line 1 longer than 60 characters
+  reel_script has 79 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'நீலிக்கோணாம்பாளையம்' and the news itself, e.g. 'நீலிக்கோணாம்பாளையம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+hl2 shortened at a natural break: 'கைது செய்யப்பட்டவர் கோவை வந்தார்' -> 'கைது கோவை வந்தார்'
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 81 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+viral: caption - கோவை ஐ.டி. பெண் சுவாதி கொலை வழக்கு: கைது செய்யப்பட்டவர் கோவை அழைத்து வரப்பட்டார்
+17:02:44 RN-1549 FIXED - posts with the corrected text: கோவை ஐ.டி. பெண் சுவாதி கொலை வழக்கு: கைது செய்யப்பட்டவர் கோவை அழைத்து வரப்பட்டார்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  slide 2 must have 2-3 lines
+  reel_script has 43 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 29 ('டிச.29-இல் முதல்வா் விஜய் அம்பாசமுத்திரம் வருகை: நெல்லை மாநக')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 43 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  slides must have 3 or 4 items
+  known issue meta_article: cards talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+every free model is paused - waiting 49 s
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+proofread skipped: no free model answered: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h26m6.963440342s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/go
+viral: caption - சிங்காநல்லூர் காவல் நிலையத்தில் சஞ்சய்: காவலர்கள் தீவிர விசாரணை
+17:03:53 RN-1551 NOT fixed (try 1 of 2 ): still held: held: voice script too short (43 words, needs 45+ for 40-45 s) - rewritten with every key fact
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~28522 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~28522 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  caption talks about the article instead of the news (தகவல் இல்லை) - if the article has no real news, return an empty reel_script
+  event place wrong (இடம் தவறு) in tamil_headline: 'வாலாங்குளம்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளம்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in slides_spec.loc: 'வாலாங்குளம்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளம்' only as 'X-ஐச் சேர்ந்த' in the story
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): வெள்ளலூர் ('இவர், கடந்த 23ம் தேதி இரவு 8.15 மணி அளவில் தலை துண்டிக்கப்பட'); 50 ('இது தொடர்பாக சஞ்சயிடம் விசாரித்தபோது அவர் துண்டிக்கப்பட்ட தல')
+  known issue meta_article: caption talks about the article instead of the news ('தகவல் இல்லை') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 76 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('பெண் ஊழியர் சுவாதியின் தலை 3 நாட்களுக்கு பிறகு அழுகிய நிலையி'); வெள்ளலூர் ('இவர், கடந்த 23ம் தேதி இரவு 8.15 மணி அளவில் தலை துண்டிக்கப்பட')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'வாலாங்குளத்தில்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளத்தில்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in hl1: 'வாலாங்குளத்தில்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளத்தில்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in slides_spec.loc: 'வாலாங்குளம்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளம்' only as 'X-ஐச் சேர்ந்த' in the story
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'வாலாங்குளம்' and the news itself, e.g. 'வாலாங்குளம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('பெண் ஊழியர் சுவாதியின் தலை 3 நாட்களுக்கு பிறகு அழுகிய நிலையி'); வெள்ளலூர் ('இவர், கடந்த 23ம் தேதி இரவு 8.15 மணி அளவில் தலை துண்டிக்கப்பட'); 50 ('இது தொடர்பாக சஞ்சயிடம் விசாரித்தபோது அவர் துண்டிக்கப்பட்ட தல')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~4460 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~4460 tokens, model takes 4096 - not sent
+viral: caption - கோவை சிங்காநல்லூரில் சுவாதி கொலை: கைதான காதலன் கோவாவில் கைது
+17:04:30 RN-1553 FIXED - posts with the corrected text: கோவை சிங்காநல்லூரில் சுவாதி கொலை: கைதான காதலன் கோவாவில் கைது
