@@ -1,12 +1,12 @@
-writing [N]: கோவை சிங்காநல்லூரில் உள்ள மயானத்தில் சுவாதியின் உடல் அடக்கம்
-writing [N]: சுவாதி கொலை | “கருத்து வேறுபாட்டால் சஞ்சய் கடும் செயல்; தவறா
-writing [N]: சிங்காநல்லூர் காவல் நிலையத்தில் சஞ்சய்: காவலர்கள் தீவிர விசா
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: வாகனம் மோதி முள்ளம்பன்றி காயம்
+writing [N]: கஞ்சா கடத்திய வாலிபர் மீது பாய்ந்தது குண்டர் சட்டம்
+writing [N]: குடிநீர் தட்டுப்பாடு ஏற்படாமல் தடுக்க என்ன செய்வது? 100 அடி 
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-litegemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -17,6 +17,16 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -32,45 +42,77 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22324 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22324 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  slides must have 3 or 4 items
-ok anthropic/claude-haiku-5-5
-hl2 shortened at a natural break: 'காதல் விவகாரம், டிசம்பர் 24 கொலை' -> 'காதல் விவகாரம் 24 கொலை'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-too large for groq/allam-2-7b - skipped for 30 min
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The article says the head was found yesterday (the day before the post's date, relative to the article's publication), but the draft gives the specific date December 26; the article gives no such date.
-  The article says the post-mortem was completed 'today', but the draft gives the specific date December 27; the article gives no such date.
-  The draft says the suspect is accused of killing Swathi, but the article only says she was killed by her male friend; the draft's phrasing 'குற்றச்சாட்டு உள்ளது' (there is an accusation) softens and differs from the article's direct statement.
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The article says the head was found yesterday (the day before the post's date, relative to the article's publication), but the draft gives the specific date December 26; the article gives no such date.
-  fact-check: The article says the post-mortem was completed 'today', but the draft gives the specific date December 27; the article gives no such date.
-  fact-check: The draft says the suspect is accused of killing Swathi, but the article only says she was killed by her male friend; the draft's phrasing 'குற்றச்சாட்டு உள்ளது' (there is an accusation) softens and differs from the article's direct statement.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  slides must have 3 or 4 items
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
-
-viral: caption - கோவை சிங்காநல்லூர் மயானத்தில் சுவாதியின் உடல் அடக்கம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 6 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'பொள்ளாச்சி' is where the people in the news live / were going ('பொள்ளாச்சி நோக்கி'); the article says it happened at சின்னம்பாளையம் / மின்நகர் / பக்க - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பொள்ளாச்சி' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in hl1: 'பொள்ளாச்சியில்' is where the people in the news live / were going ('பொள்ளாச்சி நோக்கி'); the article says it happened at சின்னம்பாளையம் / மின்நகர் / பக்க - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பொள்ளாச்சியில்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in slides_spec.loc: 'பொள்ளாச்சி' is where the people in the news live / were going ('பொள்ளாச்சி நோக்கி'); the article says it happened at சின்னம்பாளையம் / மின்நகர் / பக்க - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பொள்ளாச்சி' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in 📍 இடம்: 'பொள்ளாச்சி' is where the people in the news live / were going ('பொள்ளாச்சி நோக்கி'); the article says it happened at சின்னம்பாளையம் / மின்நகர் / பக்க - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பொள்ளாச்சி' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in voice sentence 1: 'பொள்ளாச்சி' is where the people in the news live / were going ('பொள்ளாச்சி நோக்கி'); the article says it happened at சின்னம்பாளையம் / மின்நகர் / பக்க - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பொள்ளாச்சி' only as 'X-ஐச் சேர்ந்த' in the story
+  reel_script has 50 words; need 51-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  copied sentences: the caption repeats 14 words in a row of the article - tell the same facts in your own short sentences
+ok gemini/gemini-3.1-flash-lite (3s)
+attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
+  hl2 is 36 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 1 gemini/gemini-3.1-flash-lite: 6 -> 1 problems
+  reel_script has 48 words; need 51-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 shortened at a natural break: 'கோவைக்கு குடிநீர் தட்டுப்பாடு' -> 'கோவைக்கு தட்டுப்பாடு'
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (0s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (42s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The reel_script and slides_spec claim the forest department arrived 'quickly' (விரைந்து வந்த), but the article states they arrived after more than two hours.
+proofread rejected (1 problems)
+  fact-check: The reel_script and slides_spec claim the forest department arrived 'quickly' (விரைந்து வந்த), but the article states they arrived after more than two hours.
+viral: voice send line, caption - சின்னம்பாளையம் மின்நகர் பகுதியில் வாகனம் மோதி முள்ளம்பன்றி காயம்: வனத்துறையினர் 
+ok gemini/gemini-3.1-flash-lite (3s)
+hl2 shortened at a natural break: 'கோவை குடிநீர் தட்டுப்பாடு அபாயம்' -> 'கோவை தட்டுப்பாடு அபாயம்'
+attempt 2 gemini/gemini-3.1-flash-lite: 2 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 100 ('அணையில் இருந்து திறந்து விடும் தண்ணீரில் 100 மெகா வாட் மின்ச'); 1990 ('இப்படியே விட்டால் நாங்கள் நீர் மின் உறபத்தியை நிறுத்த வேண்டி'); அன்னூர் ('அப்போது திருப்பூர், காரமடை, மேட்டுப்பாளையம், சிறுமுகை, அன்னூ'); காரமடை ('அப்போது திருப்பூர், காரமடை, மேட்டுப்பாளையம், சிறுமுகை, அன்னூ'); சிறுமுகை ('அப்போது திருப்பூர், காரமடை, மேட்டுப்பாளையம், சிறுமுகை, அன்னூ'); 100 ('100 அடி பில்லூர் அணையில் 60 அடி சேறு')
+ok gemini/gemini-3.1-flash-lite (2s)
 picture library: the private copy is used
-library check: nothing fits
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+ok gemini/gemini-3.1-flash-lite (4s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script has 46 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+library check: tn_wild_animals_01.jpg 0
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script has 49 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+opening check: th_accident_1.jpg 25, th_accident_2.jpg 30, th_accident_3.jpg 15, th_accident_4.jpg 20, th_accident_5.jpg 30, th_accident_6.jpg 25, th_accident_7.jpg 15, th_accident_8.jpg 20
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 6056, cached 0, cache write 0, out 1673)
+claude repair 1 anthropic/claude-haiku-5-5: 2 -> 1 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
 imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -81,96 +123,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-free models unavailable: no free model answered: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded 
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  slides must have 3 or 4 items
-  slide 2 must have 2-3 lines
-  reel_script has 43 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
-  caption talks about the article instead of the news (தகவல் இல்லை) - if the article has no real news, return an empty reel_script
-  reel_script has 78 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  known issue meta_article: caption talks about the article instead of the news ('தகவல் இல்லை') - rewrite so it does not happen again
-  day word wrong: the draft says நாளை but its day (27 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 43 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-image match: False The image shows a burial site with a newly dug grave and grave markers in a field with palm trees, which represents a bu
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  slide 3 must have 2-3 lines
-  reel_script has 36 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('டிச.29-இல் முதல்வா் விஜய் அம்பாசமுத்திரம் வருகை: நெல்லை மாநகர்ப் பகுதிகளில் ட்ரோன் பறக்க தடை சிங்காநல்லூர் காவல் நிலையத்தில் சஞ்சய்: காவலர்கள் தீவிர விசாரணை!') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  hl1 (the first headline on screen) must name the place 'அம்பாசமுத்திரம்', e.g. 'அம்பாசமுத்திரம்: ...' or 'அம்பாசமுத்திரம்-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): சிங்காநல்லூர் ('டிச.29-இல் முதல்வா் விஜய் அம்பாசமுத்திரம் வருகை: நெல்லை மாநக')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21582s, gemini/gemini-3.5-flash 21517s, gemini/gemini-3-flash-preview 21582s, groq/openai/gpt-oss-120b 1717s, groq/qwen/qwen3.8-27b 1718s, groq/openai/gpt-oss-20b 1782s) - tried again in the next round
-viral: caption - சிங்காநல்லூர் காவல் நிலையத்தில் சஞ்சய்: காவலர்கள் தீவிர விசாரணை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
-  caption talks about the article instead of the news (தகவல் இல்லை) - if the article has no real news, return an empty reel_script
-  reel_script has 80 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('விசாரணை தொடர்ந்து நடைபெற்று வருகிறது.” என்றார்..கோவை சுவாதி கொடூர கொலை: காதலன் சஞ்சய் கோவாவில் கைது - முழு விவரம் சுவாதி கொலை | “கருத்து வேறுபாட்டால் சஞ்சய் கடு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  known issue meta_article: caption talks about the article instead of the news ('தகவல் இல்லை') - rewrite so it does not happen again
-  day word wrong: the draft says நாளை but its day (27 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok anthropic/claude-haiku-5-5
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Swathi's body laid to rest at Singanallu' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 91 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளி') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21573s, gemini/gemini-3.5-flash 21508s, gemini/gemini-3-flash-preview 21573s, groq/openai/gpt-oss-120b 1708s, groq/qwen/qwen3.8-27b 1709s, groq/openai/gpt-oss-20b 1773s) - tried again in the next round
-viral: caption - கோவை: சுவாதி கொலை வழக்கில் காதலன் சஞ்சய் கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok anthropic/claude-haiku-5-5
-image match: True The image shows a newly buried grave with fresh brown soil and white flowers laid on top, consistent with a funeral or c
+image match: True The image shows a porcupine on the Pollachi-Udumalaipettai National Highway, surrounded by onlookers, which aligns with 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -179,7 +132,47 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: False The image shows a group of people in white standing in an open dirt field with many small markers, resembling a Christia
+image match: True The image shows a porcupine on a road surrounded by people, which aligns with the reported event of a porcupine being in
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - பொள்ளாச்சியில் கஞ்சா கடத்திய வாலிபர் மீது குண்டர் சட்டம் பாய்ந்தது
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (2s)
+image match: False The image appears to be AI-generated, as evidenced by the distorted anatomy of the people, unnatural lighting, and the s
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Porcupine injured after being hit by an ' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (3 problems)
+  hl2 is 36 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 100 ('அணையில் இருந்து திறந்து விடும் தண்ணீரில் 100 மெகா வாட் மின்ச'); 1990 ('இப்படியே விட்டால் நாங்கள் நீர் மின் உறபத்தியை நிறுத்த வேண்டி'); அன்னூர் ('அப்போது திருப்பூர், காரமடை, மேட்டுப்பாளையம், சிறுமுகை, அன்னூ'); காரமடை ('அப்போது திருப்பூர், காரமடை, மேட்டுப்பாளையம், சிறுமுகை, அன்னூ'); சிறுமுகை ('அப்போது திருப்பூர், காரமடை, மேட்டுப்பாளையம், சிறுமுகை, அன்னூ'); 100 ('100 அடி பில்லூர் அணையில் 60 அடி சேறு')
+viral: voice send line, caption - மேட்டுப்பாளையம் பில்லூர் அணை: 100 அடியில் 60 அடி சேறு; குடிநீர் தட்டுப்பாடு வராம
+images made: 3 for 'Porcupine injured after being hit by an '
+ok gemini/gemini-3.1-flash-lite (2s)
+bridge: 200 <!DOCTYPE html><html><head><script nonce="xILbH6I-lqL1T5Aa_AzOBw">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
+bridge: 200 <!DOCTYPE html><html><head><script nonce="Rf_J9us7eGMYBQHBWwPFMg">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
+bridge: 200 <!DOCTYPE html><html><head><script nonce="1vU6clM7osDQButLsoJNyA">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
+bridge failed: Expecting value: line 1 column 1 (char 0)
+library check: lib_ganja_seized_1.jpg 85, tn_ganja_01.jpg 85, tn_goondas_jail_02.jpg 25
+opening check: th_drugs_1.jpg 85, th_drugs_2.jpg 80, th_drugs_3.jpg 25, th_drugs_4.jpg 88
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -188,71 +181,39 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-second try not made for 'Swathi's body laid to rest at Singanallu' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for 'Swathi's body laid to rest at Singanallu'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1648","first":"RN-1550"}
+image match: False The image shows packaged drugs and police officers, but there is no specific visual evidence confirming the news story a
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Goonda Act invoked against youth for smu' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows police officers at a railway station with 'Pollerten Paltye' text, which does not match Pollachi or a ga
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Goonda Act invoked against youth for smu' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Goonda Act invoked against youth for smu'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2044","first":"RN-1554"}
 posting job started at once
-writing [N]: ’சுவாதியை கொலை செய்தது ஏன்?’ – சஞ்சய் அளித்த வாக்குமூலம் என்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21517s, gemini/gemini-3.5-flash 21452s, gemini/ge
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 79 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 73 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-library check, gemini-3.5-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
-library check: lib_police_station_front_1.jpg 85
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21487s, gemini/gemini-3.5-fla
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 7 problems
-  reel_script says the incident happened on 'டிசம்பர் 23ஆம் தேதி' (December 23), but the article only says 'கடந்த 23ம் தேதி' without naming the month; the month is an unsupported addition
-  reel_script states the head was found after three days of searching, but the article says the search had gone on for three days and the head was recovered 'நேற்று மாலை' - the reel_script omits the recovery timing, while the caption assigns the recovery to 'டிசம்பர் 26 மாலை', a date not stated in the article
-  caption gives dates for the arrest (டிசம்பர் 26), body post-mortem and cremation (டிசம்பர் 27), and the Goa arrest and police questioning (டிசம்பர் 27 காலை), none of which are stated in the article
-  reel_script says 'டிசம்பர் 28ஆம் தேதி கஸ்டடி விசாரணை நடைபெறும்' and caption says the same; the article only says custody interrogation will happen 'நாளை' (tomorrow) relative to the article date, not a specific date
-  reel_script and slides say the head was found in 'வாலாங்குளம்' after searching; the caption adds 'போலீசார் தெரிவித்தபடி' attribution that is not quite in the article for the head's location, a minor attribution addition
-  slides_spec 'போலீஸ் சொல்வது' slide says 'ரிலேஷன்ஷிப்பில் புரிதல் இல்லாததால்' and 'காதல் மறுப்பால்' as two separate statements but the article gives both as the deputy commissioner's statement, which is acceptable, however the caption's 'போலீசார் தெரிவித்தபடி' phrase attached to the death sentence misattributes the cause of death to police statements in a way the article does not state
-  reel_script says 'சந்தேகத்தின் பேரில்' arrest, while the article says Sanjay was arrested in Goa without that qualifier; the 'suspicion' wording is an unsupported addition
-claude rewrite 3 anthropic/claude-haiku-5-5: 7 problems
-  fact-check: reel_script says the incident happened on 'டிசம்பர் 23ஆம் தேதி' (December 23), but the article only says 'கடந்த 23ம் தேதி' without naming the month; the month is an unsupported addition
-  fact-check: reel_script states the head was found after three days of searching, but the article says the search had gone on for three days and the head was recovered 'நேற்று மாலை' - the reel_script omits the recovery timing, while the caption assigns the recovery to 'டிசம்பர் 26 மாலை', a date not stated in the article
-  fact-check: caption gives dates for the arrest (டிசம்பர் 26), body post-mortem and cremation (டிசம்பர் 27), and the Goa arrest and police questioning (டிசம்பர் 27 காலை), none of which are stated in the article
-  fact-check: reel_script says 'டிசம்பர் 28ஆம் தேதி கஸ்டடி விசாரணை நடைபெறும்' and caption says the same; the article only says custody interrogation will happen 'நாளை' (tomorrow) relative to the article date, not a specific date
-  fact-check: reel_script and slides say the head was found in 'வாலாங்குளம்' after searching; the caption adds 'போலீசார் தெரிவித்தபடி' attribution that is not quite in the article for the head's location, a minor attribution addition
-  fact-check: slides_spec 'போலீஸ் சொல்வது' slide says 'ரிலேஷன்ஷிப்பில் புரிதல் இல்லாததால்' and 'காதல் மறுப்பால்' as two separate statements but the article gives both as the deputy commissioner's statement, which is acceptable, however the caption's 'போலீசார் தெரிவித்தபடி' phrase attached to the death sentence misattributes the cause of death to police statements in a way the article does not state
-  fact-check: reel_script says 'சந்தேகத்தின் பேரில்' arrest, while the article says Sanjay was arrested in Goa without that qualifier; the 'suspicion' wording is an unsupported addition
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21484s, gemini/gemini-3.5-flash 21419s, gemini/gemini-3-flash-preview 21484s, groq/openai/gpt-oss-120b 1619s, groq/qwen/qwen3.8-27b 1619s, groq/openai/gpt-oss-20b 1684s) - tried again in the next round
-viral: caption - கோவை சிங்காநல்லூரில் ஐ.டி ஊழியர் சுவாதி கொலை: சஞ்சய் கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match: False The photo shows two policemen walking away from the camera toward the Singallur Police Station, not a specific news subj
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok anthropic/claude-haiku-5-5
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Sanjay at Singanallur police station; po' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+library check: lib_water_pots_queue_1.jpg 85, tn_dam_level_01.jpg 50, tn_drinking_water_01.jpg 70
+opening check: th_water_3.jpg 25, th_water_4.jpg 92
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -261,7 +222,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: False The image shows a stack of documents on a desk with a blurred figure in what appears to be an office, but there is no sp
+image match: False The image shows muddy water and silt accumulated against a concrete wall, but there is no specific visual evidence linki
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -270,7 +231,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-second try not made for 'Sanjay at Singanallur police station; po' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+second try not made for 'Mettupalayam Pillur dam: 60 feet of silt' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -279,7 +240,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: False The image shows a building with the sign 'Singan Nallur' and people standing outside, but there is no visual evidence of
+image match: False The image shows three men looking at a dam with brownish water in the reservoir basin, but there is no specific visual e
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -288,169 +249,35 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-second try not made for 'Sanjay at Singanallur police station; po' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for 'Sanjay at Singanallur police station; po'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1650","first":"RN-1551"}
-writing [N]: கோவையில் துண்டிக்கப்பட்டு வீசப்பட்ட சுவாதியின் தலை 3 நாளுக்க
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21389s, gemini/gemini-3.5-flash 21324s, gemini/ge
-writing [N]: சிறுமியிடம் ஆபாச சைகை வாலிபர் மீது ‘போக்சோ’
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21384s, gemini/gemini-3.5-flash 21319s, gemini/ge
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 6 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'வாலாங்குளத்தில்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளத்தில்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in hl1: 'வாலாங்குளத்தில்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளத்தில்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'வாலாங்குளம்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளம்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'வாலாங்குளத்தில்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளத்தில்' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script has 100 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): வெள்ளலூர் ('இவர், கடந்த 23ம் தேதி இரவு 8.15 மணி அளவில் தலை துண்டிக்கப்பட'); 5 ('சுவாதியை தனியார் நிறுவன ஊழியரான சஞ்சய் கடந்த 5 ஆண்டுகளாக காத'); 25 ('டிசம்பர் 25ம் தேதி சுவாதியின் பிறந்தநாள்.'); 50 ('இது தொடர்பாக சஞ்சயிடம் விசாரித்தபோது அவர் துண்டிக்கப்பட்ட தல')
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  POCSO news: a person is named (சிலம்பரசன்) - name NOBODY (not the child, the family, the accused or a witness); say only the role: சிறுமி, மாணவி, உறவினர், இளைஞர், ஆசிரியர்
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  slides must have 3 or 4 items
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 7 problems
-  caption talks about the article instead of the news (தகவல் இல்லை) - if the article has no real news, return an empty reel_script
-  event place wrong (இடம் தவறு) in tamil_headline: 'காளப்பட்டி' is where the people in the news live / were going ('கோவை காளப்பட்டி பகுதியை சேர்ந்த'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'காளப்பட்டி' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'வாலாங்குளம்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளம்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'வாலாங்குளத்தில்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளத்தில்' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script has 75 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('இதையடுத்து அங்கிருந்து கோவைக்கு இரவு 8.20 மணிக்கு புறப்படும்')
-  known issue meta_article: caption talks about the article instead of the news ('தகவல் இல்லை') - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  POCSO news: a person is named (சிலம்பரசன்) - name NOBODY (not the child, the family, the accused or a witness); say only the role: சிறுமி, மாணவி, உறவினர், இளைஞர், ஆசிரியர்
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21363s, gemini/gemini-3.5-flash 21298s, gemini/gemini-3-flash-preview 21363s, groq/openai/gpt-oss-120b 1498s, groq/qwen/qwen3.8-27b 1498s, groq/allam-2-7b 1510s) - tried again in the next round
-viral: caption - தாராபுரத்தில் சிறுமியிடம் ஆபாச சைகை: இளைஞர் போக்சோவில் கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'வாலாங்குளத்தில்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளத்தில்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in hl1: 'வாலாங்குளத்தில்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளத்தில்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'வாலாங்குளம்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளம்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'வாலாங்குளத்தில்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளத்தில்' only as 'X-ஐச் சேர்ந்த' in the story
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('பெண் ஊழியர் சுவாதியின் தலை 3 நாட்களுக்கு பிறகு அழுகிய நிலையி'); வெள்ளலூர் ('இவர், கடந்த 23ம் தேதி இரவு 8.15 மணி அளவில் தலை துண்டிக்கப்பட'); 5 ('சுவாதியை தனியார் நிறுவன ஊழியரான சஞ்சய் கடந்த 5 ஆண்டுகளாக காத'); 25 ('டிசம்பர் 25ம் தேதி சுவாதியின் பிறந்தநாள்.')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21357s, gemini/gemini-3.5-flash 21292s, gemini/gemini-3-flash-preview 21357s, groq/openai/gpt-oss-120b 1492s, groq/qwen/qwen3.8-27b 1493s, groq/openai/gpt-oss-20b 1557s) - tried again in the next round
-viral: caption - கோவை வாலாங்குளத்தில் சுவாதியின் தலை அழுகிய நிலையில் மீட்பு: காதலன் கோவாவில் கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-library check: lib_child_safety_1.jpg 40, lib_handcuffs_table_1.jpg 85, tn_child_protect_01.jpg 75
-opening check: th_arrest_1.jpg 95, th_arrest_2.jpg 90, th_arrest_3.jpg 85, th_arrest_4.jpg 70, th_arrest_5.jpg 80, th_arrest_6.jpg 65, th_crime_1.jpg 75, th_crime_2.jpg 95
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The image shows an office interior with a desk, papers, a cap, and a chair, but there is no depiction of the event or pe
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Tarapuram: youth arrested under POCSO fo' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The image shows a woman walking down a residential street in a tropical area, not an arrest of a youth for a POCSO case.
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Tarapuram: youth arrested under POCSO fo' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for 'Tarapuram: youth arrested under POCSO fo'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1653","first":"RN-1552"}
-library check: lib_arrest_escort_1.jpg 35, lib_handcuffs_table_1.jpg 35
-opening check: th_arrest_2.jpg 85, th_arrest_3.jpg 40, th_arrest_4.jpg 75, th_arrest_5.jpg 40, th_arrest_6.jpg 75, th_crime_1.jpg 75, th_crime_2.jpg 50, th_crime_3.jpg 40
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: True The image shows Valankulam lake in Coimbatore, matching the location of the news story regarding Swathi's severed head f
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The image shows a routine scene of police officers standing by a road near a lake, likely a public area or tourist spot.
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Swathi's severed head found decomposed i' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for 'Swathi's severed head found decomposed i'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1654","first":"RN-1553"}
+second try not made for 'Mettupalayam Pillur dam: 60 feet of silt' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Mettupalayam Pillur dam: 60 feet of silt'
+bridge: 200 <!DOCTYPE html><html><head><script nonce="YYvEP0I90I5tyqhwLpzMJw">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
+bridge: 200 <!DOCTYPE html><html><head><script nonce="g67TVDf_enGMO9zw54lsVg">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2047","first":"RN-1555"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/love-is-not-permanent-division-is-not-a-crime/4413967
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/poxo-on-youth-who-made-lewd-gesture-to-girl/4414456
-manual link added (reserve): https://www.dinakaran.com/news/coimbatore_swathi_head_recovery_police_investigation
-manual link added: https://www.vikatan.com/crime/sanjays-statement-explaining-why-he-murdered-swathi
-manual link added: https://www.hindutamil.in/news/tamilnadu/swathi-murder-case-disagreement-misunderstanding-led-to-sanjays-act
-manual link added: https://www.dinamani.com/videos/video-news/2026/Dec/27/coimbatore-murder-case-sanjay-brought-to-singanallur-police-station
-manual link added: https://www.dinakaran.com/news/swathis-body-laid-rest-singanallur-coimbatore
-candidate filter: collected=7
-to write: 7 Coimbatore district candidates (max 4 stories)
-round: top 4 of 7 candidates
-candidates waiting: 7 Coimbatore; time left 79 min
-try (N) manual=True: https://www.dinakaran.com/news/swathis-body-laid-rest-singan
-try (N) manual=True: https://www.dinamani.com/videos/video-news/2026/Dec/27/coimb
-try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/swathi-murder-case-
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})
-posting job started at once
-try (N) manual=True: https://www.vikatan.com/crime/sanjays-statement-explaining-w
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 6})
-NOT filed (N) சுவாதி கொலை | “கருத்து வேறுபாட்டால் சஞ்சய் கடும் ச: duplicate after write
-try (N) manual=True: https://www.dinakaran.com/news/coimbatore_swathi_head_recove
-NOT filed (N) ’சுவாதியை கொலை செய்தது ஏன்?’ – சஞ்சய் அளித்த வாக்க: duplicate after write
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/satya-saibaba-centenary-celebrations/4414718
+manual link added (reserve): https://www.dinakaran.com/news/coimbatore-swathi-murder-case-sanjay-produced-before-judge/amp
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/fugitive-in-jewellery-theft-case-arrested/4414931
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/what-can-be-done-to-prevent-water-scarcity-60-feet-of-mud-in-the-100-feet-billur-dam/4414932
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/gangster-act-slapped-on-youth-who-smuggled-ganja/4414939
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/peacock-hit-by-car-injured/4414943
+candidate filter: collected=6
+to write: 6 Coimbatore district candidates (max 3 stories)
+round: top 3 of 6 candidates
+candidates waiting: 6 Coimbatore; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 8})
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 10})
-candidate loop ended: left 1, tried={'N': 6}, done={'N': 4}, time left 71 min
-filed: 4 Coimbatore district stories (target 4), reels only
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})
+addStories failed: Expecting value: line 1 column 1 (char 0)
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 5})
+posting job started at once
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 7})
+candidate loop ended: left 3, tried={'N': 3}, done={'N': 3}, time left 70 min
+filed: 3 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":4,"updated":3} 
-stories: 4
+All News sheet: {"ok":true,"added":6,"updated":0} 
+stories: 3
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2047","first":"RN-1556"}
