@@ -2,36 +2,175 @@ writing [N]: அட்டப்பாடி ஆற்றில் மூழ்�
 writing [N]: Breaking | Kovai Case | தலை துண்டித்து பலியான சுவாதி | போஸ்ட
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20bgroq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+writing [N]: பரம்பிக்குளம் அணையில் மூழ்கி பள்ளி மாணவன் பலி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+ok gemini/gemini-3.6-flash (36s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  not grounded: only 16% of the words come from the article (e.g. பெண், செய்யப்பட்ட, சம்பவம், குறித்து, போலீசார்); use the article's own words and facts
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+ok gemini/gemini-3.6-flash (45s)
+attempt 1 gemini/gemini-3.6-flash: 3 problems
+  numbers not found in the article: 6
+  hl1 (the first headline on screen) must name the place 'அட்டப்பாடி', e.g. 'அட்டப்பாடி: ...' or 'அட்டப்பாடி-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('தமிழ்நாட்டின் கோயம்புத்தூர் கவுண்டம்பாளையம் பகுதியைச் சேர்ந்'); 10 ('இவர்கள் நால்வர் உள்பட 8 நண்பர்கள் கொண்ட குழுவினர் இன்று காலை')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (46s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 3 min
+ok gemini/gemini-3.5-flash (57s)
+attempt 2 gemini/gemini-3.5-flash: 2 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  numbers not found in the article: 6
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.5-flash (48s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (49s)
+factcheck by gemini/gemini-3-flash-preview: 4 problems
+  The year '2026' in the caption date is an invented detail
+  The reel_script incorrectly attributes the recovery of the body to the police, which is not stated in the article
+  The draft uses 'deep area' (ஆழமான பகுதி) instead of the article's 'low-lying area' (தாழ்வான பகுதி)
+  Slide 2 states the student died 'on the spot' (சம்பவ இடத்திலேயே), which is a detail not mentioned in the article
+attempt 2 gemini/gemini-3.5-flash: 4 problems
+  fact-check: The year '2026' in the caption date is an invented detail
+  fact-check: The reel_script incorrectly attributes the recovery of the body to the police, which is not stated in the article
+  fact-check: The draft uses 'deep area' (ஆழமான பகுதி) instead of the article's 'low-lying area' (தாழ்வான பகுதி)
+  fact-check: Slide 2 states the student died 'on the spot' (சம்பவ இடத்திலேயே), which is a detail not mentioned in the article
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (12s)
+attempt 2 gemini/gemini-3-flash-preview: 3 problems
+  not grounded: only 9% of the words come from the article (e.g. நிலையில், பெண், சடலம், மீட்கப்பட்ட, சம்பவம்); use the article's own words and facts
+  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
+  known issue meta_article: script talks about the article instead of the news ('விவரங்கள் தெரியவரும்') - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (19s)
+attempt 3 gemini/gemini-3-flash-preview: 2 problems
+  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('கேரள மாநிலம், பாலக்காடு மாவட்டம் பட்டாம்பி விளையூர் சுண்டன்ப')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (13s)
+attempt 4 gemini/gemini-3-flash-preview: 1 problems
+  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (10s)
+attempt 5 gemini/gemini-3-flash-preview: 3 problems
+  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 74 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('கேரள மாநிலம், பாலக்காடு மாவட்டம் பட்டாம்பி விளையூர் சுண்டன்ப')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (15s)
+attempt 6 gemini/gemini-3-flash-preview: 1 problems
+  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+no connection to gemini/gemini-3-flash-preview after 3 tries - skipped for 3 min
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22132 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22132 tokens, model takes 4096 - not sent
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ::error title=Claude backup cannot write::anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. - the news is kept for the next round; no more Claude calls in this run
 claude rewrite failed: anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+no connection to gemini/gemini-3-flash-preview after 3 tries - skipped for 3 min
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 3 min
+free models unavailable: no free model answered: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is curre
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 writing [N]: கோவை மாணவர்கள் 4 பேர் கேரளாவில் ஆற்றில் மூழ்கி பலி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
@@ -40,122 +179,171 @@ free models unavailable: no free model answered: groq allam-2-7b: prompt ~23047 
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 writing [N]: குழந்தை பெற்றெடுத்த இளம்பெண் உயிரிழப்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22872 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22872 tokens, model takes 4096 - not sent
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 writing [N]: ஆா்.எஸ்.புரம் பகுதியில் தீ விபத்து: வியாபாரி உயிரிழப்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21596s, gemini/gemini-3.5-flash 21596s, gemini/ge
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-writing [N]: Swathi Murder | குலைநடுக்கவிட்ட கொ*ல - சுவாதி அணிந்திருந்த க
+every free model is paused - waiting 153 s
+ok gemini/gemini-3-flash-preview (22s)
+attempt 7 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('கேரள மாநிலம், பாலக்காடு மாவட்டம் பட்டாம்பி விளையூர் சுண்டன்ப')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22346 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22346 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22766 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22766 tokens, model takes 4096 - not sent
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-writing [N]: பரம்பிக்குளம் அணையில் மூழ்கி பள்ளி மாணவன் பலி
+writing [N]: கோவையில் துண்டிக்கப்பட்டு வீசப்பட்ட சுவாதியின் தலை 3 நாளுக்க
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+every free model is paused - waiting 131 s
+ok gemini/gemini-3.6-flash (41s)
+proofread by gemini/gemini-3.6-flash: 1 problems
+viral: caption - அட்டப்பாடி பவானி ஆற்றில் மூழ்கி கோவையைச் சேர்ந்த 4 மாணவர்கள் பரிதாப பலி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+every free model is paused - waiting 113 s
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flashgemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22647 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22647 tokens, model takes 4096 - not sent
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+free models unavailable: no free model answered: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded 
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 writing [N]: ஐ.டி. பெண் சுவாதி கொலை: கோவை அழைத்து வரப்பட்டார் சஞ்சய்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: கோவையில் துண்டிக்கப்பட்டு வீசப்பட்ட சுவாதியின் தலை 3 நாளுக்க
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21595s, gemini/gemini-3.5-flash 21595s, gemini/ge
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~23109 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~23109 tokens, model takes 4096 - not sent
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+writing [N]: கோவையில் கொலை செய்யப்பட்ட ஐடி ஊழியர் சுவாதி உடல், குடும்பத்த
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21595s, gemini/gemini-3.5-flash 21595s, gemini/ge
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22330 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22330 tokens, model takes 4096 - not sent
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 writing [N]: அச்சுறுத்தும் வறட்சி: எதிா்காலத் தேவையாகும் ஆழ்துளை மழைநீா் 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21594s, gemini/gemini-3.5-flash 21594s, gemini/ge
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-writing [N]: கோவையில் துண்டிக்கப்பட்டு வீசப்பட்ட சுவாதியின் தலை 3 நாளுக்க
+every free model is paused - waiting 22 s
+ok gemini/gemini-3-flash-preview (6s)
+picture library: the private copy is used
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+library check: lib_drowning_rescue_1.jpg 75
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  event place wrong (இடம் தவறு) in 📍 இடம்: 'சாலை' is where the people in the news live / were going ('சாலை மேற்கு பகுதியைச் சேர்ந்த'); the article says it happened at புரம் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'சாலை' only as 'X-ஐச் சேர்ந்த' in the story
+  reel_script has 98 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~27597 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~27597 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~23192 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~23192 tokens, model takes 4096 - not sent
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-writing [N]: போலி மின்னஞ்சல்: தனியாா் நிறுவனத்திடம் ரூ.65 லட்சம் மோசடி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+image match: True The image shows emergency personnel or onlookers standing by a riverbank with mountainous terrain characteristic of Atta
+ok gemini/gemini-3.5-flash (52s)
+attempt 1 gemini/gemini-3.5-flash: 3 problems
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30 ('பவானி, சிறுவாணி, ஆழியாறு உள்ளிட்ட நீராதாரங்களும் கோவை மக்களி'); ஆழியாறு ('பவானி, சிறுவாணி, ஆழியாறு உள்ளிட்ட நீராதாரங்களும் கோவை மக்களி'); 1,000 ('மாவட்டத்தின் பல ஊரகப் பகுதிகளில் ஆழ்துளைக் கிணறுகள் மூலம் நீ'); 50, ('இத்திட்டத்தைச் செயல்படுத்துவதற்கு முதற்கட்டமாக 5 முதல் 10 ஏக'); 100 ('இத்திட்டத்தைச் செயல்படுத்துவதற்கு முதற்கட்டமாக 5 முதல் 10 ஏக')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~23117 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~23117 tokens, model takes 4096 - not sent
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-writing [N]: ஆவணம் இன்றி தங்கிய நைஜீரியர் இருவர் கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22592 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22592 tokens, model takes 4096 - not sent
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-free models unavailable: no free model answered: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your c
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~27316 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~27316 tokens, model takes 4096 - not sent
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+image match: False The image shows an ambulance at Agali Government Hospital with people standing nearby, but it does not depict any drowni
+image match: False The photo shows two men standing behind an ambulance outside a hospital building, rather than the river or the drowning 
+image match: True The image shows a river resembling the Bhavani river at Attappadi with students gathered on the bank, which aligns with 
+images made: 3 for 'Four Plus-2 students from Coimbatore dro'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1513","first":"RN-1539"}
+posting job started at once
+writing [N]: கோவை ஐ.டி. பெண் ஊழியர் கொலை வழக்கில் கைதான சஞ்சய், தமிழ்நாடு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22319 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22319 tokens, model takes 4096 - not sent
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+writing [N]: சிறுமியிடம் ஆபாச சைகை வாலிபர் மீது ‘போக்சோ’
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22560 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22560 tokens, model takes 4096 - not sent
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+writing [N]: தனியாக வசித்த மூதாட்டி கொலை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.5-flash 21554s, gemini/gemini-3.6-flash 21295s, gemini/ge
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/26/போலி-மின்னஞ்சல்-தனியாா்-நிறுவனத்திடம்-ரூ65-லட்சம்-மோசடி
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/two-undocumented-nigerians-arrested/4414411
-manual link added (reserve): https://www.dinakaran.com/news/coimbatore_swathi_head_recovery_police_investigation
+manual link added (reserve): https://www.dinakaran.com/news/sanjay_handed_tamilnadu_police
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/poxo-on-youth-who-made-lewd-gesture-to-girl/4414456
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/lonely-woman-murdered/4414457
 manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/27/the-threat-of-drought-deep-well-rainwater-recharge-as-a-future-necessity
+manual link added: https://www.dinakaran.com/news/coimbatore-murder-it-employee-swathi-handing-over-body/amp
 manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/27/it-employee-swathi-case-murderer-sanjay-has-been-brought-to-coimbatore
-manual link added: https://www.dinakaran.com/news/coimbatore_swathi_head_recovery_police_investigation/amp
-manual link added: https://www.thanthitv.com/news/tamilnadu/a-murder-that-sent-shivers-down-the-spine-the-mothers-heart-wrenching-words-upon-seeing-the-earring-swathi-had-been-wearing
+manual link added: https://www.dinakaran.com/news/coimbatore_swathi_head_recovery_police_investigation
 manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/26/ஆா்எஸ்புரம்-பகுதியில்-தீ-விபத்து-வியாபாரி-உயிரிழப்பு
 manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/26/குழந்தை-பெற்றெடுத்த-இளம்பெண்-உயிரிழப்பு
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/4-coimbatore-students-drown-in-river-in-kerala/4414280
+manual link added: https://www.vikatan.com/crime/accidents/four-students-from-coimbatore-drowned-and-died-in-attapadi-river
 manual link added: https://www.dinamalar.com/news/tamil-nadu-news/schoolboy-drowns-in-parambikulam-dam/4414362
 manual link added: https://www.thanthitv.com/news/breaking/breaking-kovai-case-swathi-killed-by-beheading-when-will-the-post-mortem-take-place
-manual link added: https://www.vikatan.com/crime/accidents/four-students-from-coimbatore-drowned-and-died-in-attapadi-river
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/4-coimbatore-students-drown-in-river-in-kerala/4414280
 candidate filter: collected=13
 to write: 13 Coimbatore district candidates (max 10 stories)
 round: top 10 of 13 candidates
 candidates waiting: 13 Coimbatore; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/4-coimbatore-
-try (N) manual=True: https://www.vikatan.com/crime/accidents/four-students-from-c
 try (N) manual=True: https://www.thanthitv.com/news/breaking/breaking-kovai-case-
-NOT filed (N) Breaking | Kovai Case | தலை துண்டித்து பலியான சுவா: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/schoolboy-dro
-NOT filed (N) கோவை மாணவர்கள் 4 பேர் கேரளாவில் ஆற்றில் மூழ்கி பலி: all free models failed: no free model answered: groq allam-2-7b: prompt ~23047 tokens, model takes 4096 
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
-NOT filed (N) குழந்தை பெற்றெடுத்த இளம்பெண் உயிரிழப்பு: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Reques
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
-NOT filed (N) ஆா்.எஸ்.புரம் பகுதியில் தீ விபத்து: வியாபாரி உயிரி: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21596s, g
-try (N) manual=True: https://www.thanthitv.com/news/tamilnadu/a-murder-that-sent-
-NOT filed (N) Swathi Murder | குலைநடுக்கவிட்ட கொ*ல - சுவாதி அணிந: all free models failed: no free model answered: groq allam-2-7b: prompt ~22346 tokens, model takes 4096 
-try (N) manual=True: https://www.dinakaran.com/news/coimbatore_swathi_head_recove
-NOT filed (N) பரம்பிக்குளம் அணையில் மூழ்கி பள்ளி மாணவன் பலி: all free models failed: no free model answered: groq allam-2-7b: prompt ~22647 tokens, model takes 4096 
-try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/27/it-employee-s
-NOT filed (N) ஐ.டி. பெண் சுவாதி கொலை: கோவை அழைத்து வரப்பட்டார் ச: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21595s, g
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
-NOT filed (N) கோவையில் துண்டிக்கப்பட்டு வீசப்பட்ட சுவாதியின் தலை: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21595s, g
-try (N) manual=True: https://www.dinakaran.com/news/coimbatore_swathi_head_recove
-NOT filed (N) அச்சுறுத்தும் வறட்சி: எதிா்காலத் தேவையாகும் ஆழ்துள: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21594s, g
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-NOT filed (N) கோவையில் துண்டிக்கப்பட்டு வீசப்பட்ட சுவாதியின் தலை: all free models failed: no free model answered: groq allam-2-7b: prompt ~27597 tokens, model takes 4096 
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
-NOT filed (N) போலி மின்னஞ்சல்: தனியாா் நிறுவனத்திடம் ரூ.65 லட்சம: all free models failed: no free model answered: groq allam-2-7b: prompt ~23117 tokens, model takes 4096 
-NOT filed (N) ஆவணம் இன்றி தங்கிய நைஜீரியர் இருவர் கைது: all free models failed: no free model answered: groq allam-2-7b: prompt ~22592 tokens, model takes 4096 
-NOT filed (N) அட்டப்பாடி ஆற்றில் மூழ்கி கோவை மாணவர்கள் 4 பேர் பல: all free models failed: no free model answered: gemini gemini-3.5-flash 429: {
+try (N) manual=True: https://www.vikatan.com/crime/accidents/four-students-from-c
+NOT filed (N) Breaking | Kovai Case | தலை துண்டித்து பலியான சுவா: all free models failed: no free model answered: gemini gemini-3.5-flash 503: {
   "error": {
     "code": 
-candidate loop ended: left 0, tried={'N': 13}, done={'N': 0}, time left 78 min
-filed: 0 Coimbatore district stories (target 10), reels only
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/4-coimbatore-
+NOT filed (N) கோவை மாணவர்கள் 4 பேர் கேரளாவில் ஆற்றில் மூழ்கி பலி: all free models failed: no free model answered: groq allam-2-7b: prompt ~23047 tokens, model takes 4096 
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
+NOT filed (N) குழந்தை பெற்றெடுத்த இளம்பெண் உயிரிழப்பு: all free models failed: no free model answered: groq allam-2-7b: prompt ~22872 tokens, model takes 4096 
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
+NOT filed (N) பரம்பிக்குளம் அணையில் மூழ்கி பள்ளி மாணவன் பலி: all free models failed: no free model answered: groq allam-2-7b: prompt ~22766 tokens, model takes 4096 
+try (N) manual=True: https://www.dinakaran.com/news/coimbatore_swathi_head_recove
+NOT filed (N) கோவையில் துண்டிக்கப்பட்டு வீசப்பட்ட சுவாதியின் தலை: all free models failed: no free model answered: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "c
+try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/27/it-employee-s
+NOT filed (N) ஐ.டி. பெண் சுவாதி கொலை: கோவை அழைத்து வரப்பட்டார் ச: all free models failed: no free model answered: groq allam-2-7b: prompt ~23109 tokens, model takes 4096 
+try (N) manual=True: https://www.dinakaran.com/news/coimbatore-murder-it-employee
+NOT filed (N) கோவையில் கொலை செய்யப்பட்ட ஐடி ஊழியர் சுவாதி உடல், : all free models failed: no free model answered: groq allam-2-7b: prompt ~22330 tokens, model takes 4096 
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+posting job started at once
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+NOT filed (N) ஆா்.எஸ்.புரம் பகுதியில் தீ விபத்து: வியாபாரி உயிரி: all free models failed: no free model answered: groq allam-2-7b: prompt ~23192 tokens, model takes 4096 
+NOT filed (N) அச்சுறுத்தும் வறட்சி: எதிா்காலத் தேவையாகும் ஆழ்துள: all free models failed: no free model answered: groq allam-2-7b: prompt ~27316 tokens, model takes 4096 
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.dinakaran.com/news/sanjay_handed_tamilnadu_polic
+NOT filed (N) கோவை ஐ.டி. பெண் ஊழியர் கொலை வழக்கில் கைதான சஞ்சய்,: all free models failed: no free model answered: groq allam-2-7b: prompt ~22319 tokens, model takes 4096 
+NOT filed (N) சிறுமியிடம் ஆபாச சைகை வாலிபர் மீது ‘போக்சோ’: all free models failed: no free model answered: groq allam-2-7b: prompt ~22560 tokens, model takes 4096 
+NOT filed (N) தனியாக வசித்த மூதாட்டி கொலை: all free models failed: no free model answered: every model is paused (gemini/gemini-3.5-flash 21554s, g
+candidate loop ended: left 0, tried={'N': 13}, done={'N': 1}, time left 66 min
+filed: 1 Coimbatore district stories (target 10), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":11} 
-stories: 0
+All News sheet: {"ok":true,"added":1,"updated":12} 
+stories: 1
