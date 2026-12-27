@@ -89,6 +89,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-27 | `ec19b84` | Rasipalan and gold rate: not on Madurai, Ranipet, Kallakurichi yet |
+| 2026-12-27 | `9f9be78` | stories shared / Instagram pause |
+| 2026-12-27 | `33443a6` | powercut: notices written |
+| 2026-12-27 | `ed48be3` | autofix: corrected held news |
+| 2026-12-27 | `30cc875` | stories shared / Instagram pause |
+| 2026-12-27 | `e58ea90` | stories shared / Instagram pause |
+| 2026-12-27 | `5882edb` | powercut: notices written |
+| 2026-12-27 | `f3f4a3f` | stories shared / Instagram pause |
+| 2026-12-27 | `f662973` | facebook RN-1549 |
+| 2026-12-27 | `f8e908b` | posted RN-1549 |
+| 2026-12-27 | `3792668` | stories shared / Instagram pause |
 | 2026-12-27 | `b054ac3` | Free models write and repair the news, the paid one is only the backup |
 | 2026-12-27 | `029d40a` | Rasipalan and gold rate: two collaborations of 5 pages, none on Rasipuram 360 |
 | 2026-12-27 | `d8f8734` | stories shared / Instagram pause |
@@ -108,15 +119,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-27 | `41e7391` | stories shared / Instagram pause |
 | 2026-12-27 | `cba129b` | stories shared / Instagram pause |
 | 2026-12-27 | `cb16e85` | facebook RN-1541 |
-| 2026-12-27 | `ab0693d` | posted RN-1541 |
-| 2026-12-27 | `d4afe8a` | autofix: corrected held news |
-| 2026-12-27 | `6d49a01` | stories shared / Instagram pause |
-| 2026-12-27 | `432310c` | stories shared / Instagram pause |
-| 2026-12-27 | `af63051` | powercut: notices written |
-| 2026-12-27 | `17a6585` | stories shared / Instagram pause |
-| 2026-12-27 | `f4b69f8` | stories shared / Instagram pause |
-| 2026-12-27 | `627448a` | stories shared / Instagram pause |
-| 2026-12-27 | `7d060f6` | autofix: corrected held news |
-| 2026-12-27 | `5890fcd` | stories shared / Instagram pause |
-| 2026-12-27 | `d2dfe50` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
