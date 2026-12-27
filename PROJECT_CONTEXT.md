@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-26 | `00dd99a` | Rasipalan and gold reels: bigger words, the panchangam times side by side, the gold rates on screen from the first frame |
-| 2026-12-26 | `b5514c6` | facebook RN-1534 |
-| 2026-12-26 | `f5dd47b` | posted RN-1534 |
-| 2026-12-26 | `afe70a3` | stories shared / Instagram pause |
-| 2026-12-26 | `5bbf9ef` | powercut: notices written |
-| 2026-12-26 | `46eaffb` | stories shared / Instagram pause |
-| 2026-12-26 | `c642e9a` | stories shared / Instagram pause |
-| 2026-12-26 | `1bf1311` | First comment and end card: 'news video link' instead of 'Reel link' |
-| 2026-12-26 | `2b471a3` | stories shared / Instagram pause |
-| 2026-12-26 | `73cd316` | Rasipalan: whole sentences only, one lucky list for cover, voice and caption, cards inside the mat, long names fit; Pudukottai notice page address |
-| 2026-12-26 | `8535676` | stories shared / Instagram pause |
-| 2026-12-26 | `5209a94` | autofix: corrected held news |
-| 2026-12-26 | `bef2c40` | End card: no condolence line on the release or bail of an accused person |
-| 2026-12-26 | `633a1b5` | stories shared / Instagram pause |
-| 2026-12-26 | `434d0f6` | stories shared / Instagram pause |
-| 2026-12-26 | `4ca17a9` | facebook RN-1532 |
-| 2026-12-26 | `2df9df5` | posted RN-1532 |
-| 2026-12-26 | `f9a48bc` | Picture library: the picking job has the key of the private copy too |
-| 2026-12-26 | `117df44` | pick: written and posted |
-| 2026-12-26 | `c32d2c9` | pick: picked news saved |
-| 2026-12-26 | `29e17a4` | powercut: notices written |
-| 2026-12-26 | `32e8700` | stories shared / Instagram pause |
-| 2026-12-26 | `ea10f68` | stories shared / Instagram pause |
-| 2026-12-26 | `523f416` | stories shared / Instagram pause |
-| 2026-12-26 | `35a6bc3` | pick: picked news saved |
-| 2026-12-26 | `9ed4a68` | pick: list sent |
-| 2026-12-26 | `33cf18a` | stories shared / Instagram pause |
-| 2026-12-26 | `dac8e16` | stories shared / Instagram pause |
-| 2026-12-26 | `d8f37ce` | stories shared / Instagram pause |
-| 2026-12-26 | `841bfac` | stories shared / Instagram pause |
+| 2026-12-27 | `cc81fc0` | Fewer paid AI calls for power cuts, same checks |
+| 2026-12-27 | `c201dbf` | stories shared / Instagram pause |
+| 2026-12-27 | `7b52f83` | stories shared / Instagram pause |
+| 2026-12-27 | `2557aac` | facebook RN-1542 |
+| 2026-12-27 | `9a0385e` | posted RN-1542 |
+| 2026-12-27 | `57cc06b` | pick: written and posted |
+| 2026-12-27 | `6cc04c0` | pick: picked news saved |
+| 2026-12-27 | `820ae76` | stories shared / Instagram pause |
+| 2026-12-27 | `aec3d88` | powercut: notices written |
+| 2026-12-27 | `e4f83ff` | stories shared / Instagram pause |
+| 2026-12-27 | `4b738bc` | autofix: corrected held news |
+| 2026-12-27 | `81ed888` | stories shared / Instagram pause |
+| 2026-12-27 | `3a1f342` | pick: picked news saved |
+| 2026-12-27 | `5995656` | pick: list sent |
+| 2026-12-27 | `da267d8` | stories shared / Instagram pause |
+| 2026-12-27 | `4b408e3` | stories shared / Instagram pause |
+| 2026-12-27 | `e003fba` | stories shared / Instagram pause |
+| 2026-12-27 | `218e9b0` | stories shared / Instagram pause |
+| 2026-12-27 | `b2f439b` | powercut: notices written |
+| 2026-12-27 | `90f8266` | stories shared / Instagram pause |
+| 2026-12-27 | `19dcaae` | stories shared / Instagram pause |
+| 2026-12-27 | `309bf9d` | stories shared / Instagram pause |
+| 2026-12-27 | `7d01f57` | stories shared / Instagram pause |
+| 2026-12-27 | `aff5c63` | autofix: corrected held news |
+| 2026-12-27 | `e61cd18` | stories shared / Instagram pause |
+| 2026-12-27 | `0678c3b` | stories shared / Instagram pause |
+| 2026-12-27 | `f6cdf96` | powercut: notices written |
+| 2026-12-27 | `0c37c4c` | stories shared / Instagram pause |
+| 2026-12-27 | `d43199b` | stories shared / Instagram pause |
+| 2026-12-27 | `1b23bbf` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
