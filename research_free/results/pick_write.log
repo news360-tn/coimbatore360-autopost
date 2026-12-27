@@ -1,15 +1,11 @@
-writing [N]: Breaking | Kovai Case | தலை துண்டித்து பலியான சுவாதி | போஸ்ட
+writing [N]: கோவை சிங்காநல்லூரில் உள்ள மயானத்தில் சுவாதியின் உடல் அடக்கம்
+writing [N]: சுவாதி கொலை | “கருத்து வேறுபாட்டால் சஞ்சய் கடும் செயல்; தவறா
+writing [N]: சிங்காநல்லூர் காவல் நிலையத்தில் சஞ்சய்: காவலர்கள் தீவிர விசா
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-writing [N]: பரம்பிக்குளம் அணையில் மூழ்கி பள்ளி மாணவன் பலி
-writing [N]: கோவை மாணவர்கள் 4 பேர் கேரளாவில் ஆற்றில் மூழ்கி பலி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
@@ -26,14 +22,11 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -43,480 +36,421 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message"
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m5
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok gemini/gemini-3-flash-preview (20s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  event place wrong (இடம் தவறு) in hl1: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் குளித்த, கோவையை சேர்ந்த'); the article says it happened at கேரள / அட்டப்பாடி / அட்டப்பாடிக்கு - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3-flash-preview 21598s, gemini/gemini-3.6-flash 21598s, gem
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22324 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22324 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
   slides must have 3 or 4 items
-  reel_script has 31 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 34% of the words come from the article (e.g. நிலையில், உயிரிழந்தார், உயிரிழப்பு, குறித்து, போலீசார்); use the article's own words and facts
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் குளித்த, கோவையை சேர்ந்த'); the article says it happened at கேரள / அட்டப்பாடி / அட்டப்பாடிக்கு - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் குளித்த, கோவையை சேர்ந்த'); the article says it happened at கேரள / அட்டப்பாடி / அட்டப்பாடிக்கு - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script has 78 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
-  caption talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
-  slides must have 3 or 4 items
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 43 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 36% of the words come from the article (e.g. உயிரிழந்த, சம்பவம், விசாரிக்கப்படுகிறது, நகரையே, அதிர்ச்சியில்); use the article's own words and facts
-  known issue meta_article: script talks about the article instead of the news ('தகவல் இன்னும் வெளியிடப்படவில்லை') - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
-  reel_script talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
-  caption talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
-  slides must have 3 or 4 items
-  slide 2 line 1 longer than 60 characters
-  not grounded: only 29% of the words come from the article (e.g. உயிரிழந்த, பரபரப்பை, ஏற்படுத்தியுள்ளது, உடல், நிலையில்); use the article's own words and facts
-  known issue meta_article: script talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
+hl2 shortened at a natural break: 'காதல் விவகாரம், டிசம்பர் 24 கொலை' -> 'காதல் விவகாரம் 24 கொலை'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3-flash-preview 21581s, gemini/gemini-3.6-flash 21581s, gemini/gemini-3.5-flash 21496s, groq/openai/gpt-oss-120b 1781s, groq/qwen/qwen3.8-27b 1782s, groq/openai/gpt-oss-20b 1782s) - tried again in the next round
-viral: caption - கோவை கொலை வழக்கு: தலை துண்டித்து பலியான சுவாதி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+too large for groq/allam-2-7b - skipped for 30 min
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
 ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The article says the head was found yesterday (the day before the post's date, relative to the article's publication), but the draft gives the specific date December 26; the article gives no such date.
+  The article says the post-mortem was completed 'today', but the draft gives the specific date December 27; the article gives no such date.
+  The draft says the suspect is accused of killing Swathi, but the article only says she was killed by her male friend; the draft's phrasing 'குற்றச்சாட்டு உள்ளது' (there is an accusation) softens and differs from the article's direct statement.
 claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் குளித்த, கோவையை சேர்ந்த'); the article says it happened at கேரள / அட்டப்பாடி / அட்டப்பாடிக்கு - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in hl1: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் குளித்த, கோவையை சேர்ந்த'); the article says it happened at கேரள / அட்டப்பாடி / அட்டப்பாடிக்கு - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் குளித்த, கோவையை சேர்ந்த'); the article says it happened at கேரள / அட்டப்பாடி / அட்டப்பாடிக்கு - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
+  fact-check: The article says the head was found yesterday (the day before the post's date, relative to the article's publication), but the draft gives the specific date December 26; the article gives no such date.
+  fact-check: The article says the post-mortem was completed 'today', but the draft gives the specific date December 27; the article gives no such date.
+  fact-check: The draft says the suspect is accused of killing Swathi, but the article only says she was killed by her male friend; the draft's phrasing 'குற்றச்சாட்டு உள்ளது' (there is an accusation) softens and differs from the article's direct statement.
 ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  slides must have 3 or 4 items
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+viral: caption - கோவை சிங்காநல்லூர் மயானத்தில் சுவாதியின் உடல் அடக்கம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
 picture library: the private copy is used
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் குளித்த, கோவையை சேர்ந்த'); the article says it happened at கேரள / அட்டப்பாடி / அட்டப்பாடிக்கு - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'ஆற்றில்' is where the people in the news live / were going ('ஆற்றில் குளித்த, கோவையை சேர்ந்த'); the article says it happened at கேரள / அட்டப்பாடி / அட்டப்பாடிக்கு - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஆற்றில்' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script has 79 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+library check: nothing fits
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3230 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3230 tokens, model takes 4096 - not sent
-viral: caption - அட்டப்பாடி பவானி ஆற்றில் மூழ்கி கோவையைச் சேர்ந்த 4 மாணவர்கள் உயிரிழப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2763 tokens, model takes 4096 - not sent
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-library check: lib_murder_scene_tape_1.jpg 75, tn_murder_01.jpg 70
-ok anthropic/claude-haiku-5-5
-opening check: th_murder_4.jpg 45, th_murder_1.jpg 85, th_murder_2.jpg 75, th_murder_3.jpg 72
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-image match: False The image shows police officers in an office and a notebook with a red stain on a desk, but there is no visual evidence 
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22647 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22647 tokens, model takes 4096 - not sent
-image match: False The image shows a police officer standing in a quiet office with a notebook on a table, which does not depict a murder c
-image match: False The image shows a group of police officers and parked vehicles in front of a building, which does not depict the specifi
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  slide 2 line 1 longer than 60 characters
-image match: False The image shows a group of police officers and civilians walking in an open courtyard in front of a building, but it doe
-images made: 3 for 'Kovai murder case: Swathi dies after hea'
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  slide 1 line 1 longer than 60 characters
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1612","first":"RN-1540"}
-posting job started at once
-writing [N]: குழந்தை பெற்றெடுத்த இளம்பெண் உயிரிழப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22872 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22872 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2762 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2762 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The caption states the date as 'டிசம்பர் 26, 2026' in the footer but this is a posting-date line and is excluded; however the reel_script and slides describe the event as occurring 'இன்று (டிசம்பர் 26)' which matches the article's 'இன்று (டிச.,26)' — no date problem there.
-  The reel_script and slides say the student was a 'மாணவர்' from 'கேரளா, பாலக்காடு மாவட்டம்' and the article names him as Sahal; the draft omits the name, which is permitted, so no problem.
-  The slides_spec 'அடுத்து என்ன?' slide includes the line 'அணையில் குளிக்கும்போது கவனமாக இருங்கள்', a safety advisory not present in the article.
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The caption states the date as 'டிசம்பர் 26, 2026' in the footer but this is a posting-date line and is excluded; however the reel_script and slides describe the event as occurring 'இன்று (டிசம்பர் 26)' which matches the article's 'இன்று (டிச.,26)' — no date problem there.
-  fact-check: The reel_script and slides say the student was a 'மாணவர்' from 'கேரளா, பாலக்காடு மாவட்டம்' and the article names him as Sahal; the draft omits the name, which is permitted, so no problem.
-  fact-check: The slides_spec 'அடுத்து என்ன?' slide includes the line 'அணையில் குளிக்கும்போது கவனமாக இருங்கள்', a safety advisory not present in the article.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3293 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3293 tokens, model takes 4096 - not sent
-viral: caption - பரம்பிக்குளம் அணையில் மூழ்கி பள்ளி மாணவன் பலி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m5enxj94ehaa5
-writing [N]: விபத்தில் சிக்கும் வாகன ஓட்டிகள்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22370 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22370 tokens, model takes 4096 - not sent
+dead for this round: gemini/gemini-3.6-flash
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+free models unavailable: no free model answered: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded 
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  slide 1 line 1 longer than 60 characters
-  reel_script has 76 words; need 56-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  slides must have 3 or 4 items
+  slide 2 must have 2-3 lines
+  reel_script has 43 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl2 is 35 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  caption talks about the article instead of the news (தகவல் இல்லை) - if the article has no real news, return an empty reel_script
+  reel_script has 78 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  known issue meta_article: caption talks about the article instead of the news ('தகவல் இல்லை') - rewrite so it does not happen again
+  day word wrong: the draft says நாளை but its day (27 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3140 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3140 tokens, model takes 4096 - not sent
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m5enxj94ehaa5
-switching away from groq/allam-2-7b for 3 min
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 43 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+image match: False The image shows a burial site with a newly dug grave and grave markers in a field with palm trees, which represents a bu
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl2 is 35 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
   slide 3 must have 2-3 lines
+  reel_script has 36 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('டிச.29-இல் முதல்வா் விஜய் அம்பாசமுத்திரம் வருகை: நெல்லை மாநகர்ப் பகுதிகளில் ட்ரோன் பறக்க தடை சிங்காநல்லூர் காவல் நிலையத்தில் சஞ்சய்: காவலர்கள் தீவிர விசாரணை!') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  hl1 (the first headline on screen) must name the place 'அம்பாசமுத்திரம்', e.g. 'அம்பாசமுத்திரம்: ...' or 'அம்பாசமுத்திரம்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): சிங்காநல்லூர் ('டிச.29-இல் முதல்வா் விஜய் அம்பாசமுத்திரம் வருகை: நெல்லை மாநக')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21582s, gemini/gemini-3.5-flash 21517s, gemini/gemini-3-flash-preview 21582s, groq/openai/gpt-oss-120b 1717s, groq/qwen/qwen3.8-27b 1718s, groq/openai/gpt-oss-20b 1782s) - tried again in the next round
+viral: caption - சிங்காநல்லூர் காவல் நிலையத்தில் சஞ்சய்: காவலர்கள் தீவிர விசாரணை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  reel_script says the woman Sukanya was 30 years old and names her as the subject, but the article gives her age as 30 only in parentheses after the name, so this matches; however the reel_script omits that she is the wife of Arunkumar (not a problem by itself)
-  reel_script says 'டிசம்பர் 21ஆம் தேதி வேறு தனியார் மருத்துவமனைக்கும்' and then 'பின்னர் கோவை அரசு மருத்துவமனைக்கும்' – the article says the transfer to the government hospital happened the same day (21st afternoon), so the sentence order is fine but the slides_spec line 'பின்னர் கோவை அரசு மருத்துவமனையில் சிகிச்சை' is acceptable
-  caption says 'மருத்துவர்களின் அறிவுறுத்தலின்படி டிசம்பர் 21ஆம் தேதி காலை வேறு தனியார் மருத்துவமனையிலும், பிற்பகல் கோவை அரசு மருத்துவமனையிலும் சிகிச்சை அளிக்கப்பட்டது' which matches the article
-  slides_spec 'hl1' and tamil_headline say the woman gave birth 'in Sai Baba Colony' and reel_script says 'சாய்பாபா காலனி தனியார் மருத்துவமனையில்' – consistent with article
-  reel_script says 'அன்றே உடல்நலம் மோசமடைந்தது' and slide says 'அன்றே உடல்நலம் மோசமடைந்து மீண்டும் அனுமதி' – the article says she was re-admitted on the same day as the sudden illness, matching
-  caption English line 'Coimbatore woman dies after childbirth, police probe' is in the footer area and is not a claim to check
 claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: reel_script says the woman Sukanya was 30 years old and names her as the subject, but the article gives her age as 30 only in parentheses after the name, so this matches; however the reel_script omits that she is the wife of Arunkumar (not a problem by itself)
-  fact-check: reel_script says 'டிசம்பர் 21ஆம் தேதி வேறு தனியார் மருத்துவமனைக்கும்' and then 'பின்னர் கோவை அரசு மருத்துவமனைக்கும்' – the article says the transfer to the government hospital happened the same day (21st afternoon), so the sentence order is fine but the slides_spec line 'பின்னர் கோவை அரசு மருத்துவமனையில் சிகிச்சை' is acceptable
-  fact-check: caption says 'மருத்துவர்களின் அறிவுறுத்தலின்படி டிசம்பர் 21ஆம் தேதி காலை வேறு தனியார் மருத்துவமனையிலும், பிற்பகல் கோவை அரசு மருத்துவமனையிலும் சிகிச்சை அளிக்கப்பட்டது' which matches the article
-  fact-check: slides_spec 'hl1' and tamil_headline say the woman gave birth 'in Sai Baba Colony' and reel_script says 'சாய்பாபா காலனி தனியார் மருத்துவமனையில்' – consistent with article
-  fact-check: reel_script says 'அன்றே உடல்நலம் மோசமடைந்தது' and slide says 'அன்றே உடல்நலம் மோசமடைந்து மீண்டும் அனுமதி' – the article says she was re-admitted on the same day as the sudden illness, matching
-  fact-check: caption English line 'Coimbatore woman dies after childbirth, police probe' is in the footer area and is not a claim to check
+  caption talks about the article instead of the news (தகவல் இல்லை) - if the article has no real news, return an empty reel_script
+  reel_script has 80 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('விசாரணை தொடர்ந்து நடைபெற்று வருகிறது.” என்றார்..கோவை சுவாதி கொடூர கொலை: காதலன் சஞ்சய் கோவாவில் கைது - முழு விவரம் சுவாதி கொலை | “கருத்து வேறுபாட்டால் சஞ்சய் கடு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  known issue meta_article: caption talks about the article instead of the news ('தகவல் இல்லை') - rewrite so it does not happen again
+  day word wrong: the draft says நாளை but its day (27 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  slide 3 must have 2-3 lines
-hl2 shortened at a natural break: 'இருசக்கர வாகனங்கள் விழுந்து விபத்து' -> 'இருசக்கர விழுந்து விபத்து'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3-flash-preview 21500s, gemini/gemini-3.6-flash 21499s, gemini/gemini-3.5-flash 21550s, groq/openai/gpt-oss-120b 1700s, groq/qwen/qwen3.8-27b 1700s, groq/openai/gpt-oss-20b 1701s) - tried again in the next round
-viral: voice send line, caption - ஆவாரம்பாளையம் ராமகிருஷ்ணா ஆஸ்பத்திரி சாலையில் உயரமான கான்கிரீட்டால் விபத்து
-library check: lib_drowning_rescue_1.jpg 65
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-every free model is paused - waiting 173 s
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Swathi's body laid to rest at Singanallu' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 75 words; need 56-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-hl2 shortened at a natural break: 'போலீசார் விசாரணை நடத்துகின்றனர்' -> 'போலீசார் நடத்துகின்றனர்'
+  reel_script has 91 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளி') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3-flash-preview 21498s, gemini/gemini-3.6-flash 21498s, gemini/gemini-3.5-flash 21549s, groq/openai/gpt-oss-120b 1698s, groq/qwen/qwen3.8-27b 1699s, groq/openai/gpt-oss-20b 1699s) - tried again in the next round
-viral: caption - கோவையில் குழந்தை பெற்ற இளம்பெண் உயிரிழப்பு
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21573s, gemini/gemini-3.5-flash 21508s, gemini/gemini-3-flash-preview 21573s, groq/openai/gpt-oss-120b 1708s, groq/qwen/qwen3.8-27b 1709s, groq/openai/gpt-oss-20b 1773s) - tried again in the next round
+viral: caption - கோவை: சுவாதி கொலை வழக்கில் காதலன் சஞ்சய் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match: False The image shows police officers and a civilian standing by a lake or dam, but there is no depiction of a drowning, a rec
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-every free model is paused - waiting 165 s
-image match: False the image shows police officers and officials looking at a dam, but there is no depiction of a drowning incident or body
-image match: False The photo shows a close-up of rocks near water, not a news story about a student drowning.
-image match: False The image shows a pair of sandals on a stone ledge near a railing, which does not depict a drowning incident, a dam, or 
-image match: True The image shows a water body resembling a dam with people gathered on the shore and police present, which aligns with th
-images made: 3 for 'School student drowns in Parambikulam da'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1614","first":"RN-1541"}
-writing [N]: ஆா்.எஸ்.புரம் பகுதியில் தீ விபத்து: வியாபாரி உயிரிழப்பு
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+image match: True The image shows a newly buried grave with fresh brown soil and white flowers laid on top, consistent with a funeral or c
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows a group of people in white standing in an open dirt field with many small markers, resembling a Christia
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Swathi's body laid to rest at Singanallu' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Swathi's body laid to rest at Singanallu'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1648","first":"RN-1550"}
+posting job started at once
+writing [N]: ’சுவாதியை கொலை செய்தது ஏன்?’ – சஞ்சய் அளித்த வாக்குமூலம் என்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-every free model is paused - waiting 131 s
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22962 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22962 tokens, model takes 4096 - not sent
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-library check: tn_death_condolence_01.jpg 85
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21517s, gemini/gemini-3.5-flash 21452s, gemini/ge
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 74 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-image match: True The image shows a police officer and an ambulance outside Coimbatore Government Hospital, which aligns with the news sto
-image match: False the image shows a male guard in a hospital hallway, not a young woman who recently gave birth or related specific event 
+  reel_script has 79 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
   reel_script has 73 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-image match: False The image shows a hospital hallway and a man in uniform in the background, but there is no specific visual evidence of a
+library check, gemini-3.5-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
+library check: lib_police_station_front_1.jpg 85
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 74 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21487s, gemini/gemini-3.5-fla
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 7 problems
+  reel_script says the incident happened on 'டிசம்பர் 23ஆம் தேதி' (December 23), but the article only says 'கடந்த 23ம் தேதி' without naming the month; the month is an unsupported addition
+  reel_script states the head was found after three days of searching, but the article says the search had gone on for three days and the head was recovered 'நேற்று மாலை' - the reel_script omits the recovery timing, while the caption assigns the recovery to 'டிசம்பர் 26 மாலை', a date not stated in the article
+  caption gives dates for the arrest (டிசம்பர் 26), body post-mortem and cremation (டிசம்பர் 27), and the Goa arrest and police questioning (டிசம்பர் 27 காலை), none of which are stated in the article
+  reel_script says 'டிசம்பர் 28ஆம் தேதி கஸ்டடி விசாரணை நடைபெறும்' and caption says the same; the article only says custody interrogation will happen 'நாளை' (tomorrow) relative to the article date, not a specific date
+  reel_script and slides say the head was found in 'வாலாங்குளம்' after searching; the caption adds 'போலீசார் தெரிவித்தபடி' attribution that is not quite in the article for the head's location, a minor attribution addition
+  slides_spec 'போலீஸ் சொல்வது' slide says 'ரிலேஷன்ஷிப்பில் புரிதல் இல்லாததால்' and 'காதல் மறுப்பால்' as two separate statements but the article gives both as the deputy commissioner's statement, which is acceptable, however the caption's 'போலீசார் தெரிவித்தபடி' phrase attached to the death sentence misattributes the cause of death to police statements in a way the article does not state
+  reel_script says 'சந்தேகத்தின் பேரில்' arrest, while the article says Sanjay was arrested in Goa without that qualifier; the 'suspicion' wording is an unsupported addition
+claude rewrite 3 anthropic/claude-haiku-5-5: 7 problems
+  fact-check: reel_script says the incident happened on 'டிசம்பர் 23ஆம் தேதி' (December 23), but the article only says 'கடந்த 23ம் தேதி' without naming the month; the month is an unsupported addition
+  fact-check: reel_script states the head was found after three days of searching, but the article says the search had gone on for three days and the head was recovered 'நேற்று மாலை' - the reel_script omits the recovery timing, while the caption assigns the recovery to 'டிசம்பர் 26 மாலை', a date not stated in the article
+  fact-check: caption gives dates for the arrest (டிசம்பர் 26), body post-mortem and cremation (டிசம்பர் 27), and the Goa arrest and police questioning (டிசம்பர் 27 காலை), none of which are stated in the article
+  fact-check: reel_script says 'டிசம்பர் 28ஆம் தேதி கஸ்டடி விசாரணை நடைபெறும்' and caption says the same; the article only says custody interrogation will happen 'நாளை' (tomorrow) relative to the article date, not a specific date
+  fact-check: reel_script and slides say the head was found in 'வாலாங்குளம்' after searching; the caption adds 'போலீசார் தெரிவித்தபடி' attribution that is not quite in the article for the head's location, a minor attribution addition
+  fact-check: slides_spec 'போலீஸ் சொல்வது' slide says 'ரிலேஷன்ஷிப்பில் புரிதல் இல்லாததால்' and 'காதல் மறுப்பால்' as two separate statements but the article gives both as the deputy commissioner's statement, which is acceptable, however the caption's 'போலீசார் தெரிவித்தபடி' phrase attached to the death sentence misattributes the cause of death to police statements in a way the article does not state
+  fact-check: reel_script says 'சந்தேகத்தின் பேரில்' arrest, while the article says Sanjay was arrested in Goa without that qualifier; the 'suspicion' wording is an unsupported addition
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21484s, gemini/gemini-3.5-flash 21419s, gemini/gemini-3-flash-preview 21484s, groq/openai/gpt-oss-120b 1619s, groq/qwen/qwen3.8-27b 1619s, groq/openai/gpt-oss-20b 1684s) - tried again in the next round
+viral: caption - கோவை சிங்காநல்லூரில் ஐ.டி ஊழியர் சுவாதி கொலை: சஞ்சய் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+image match: False The photo shows two policemen walking away from the camera toward the Singallur Police Station, not a specific news subj
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Sanjay at Singanallur police station; po' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows a stack of documents on a desk with a blurred figure in what appears to be an office, but there is no sp
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Sanjay at Singanallur police station; po' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows a building with the sign 'Singan Nallur' and people standing outside, but there is no visual evidence of
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Sanjay at Singanallur police station; po' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Sanjay at Singanallur police station; po'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1650","first":"RN-1551"}
+writing [N]: கோவையில் துண்டிக்கப்பட்டு வீசப்பட்ட சுவாதியின் தலை 3 நாளுக்க
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3438 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3438 tokens, model takes 4096 - not sent
-viral: caption - ஆர்.எஸ்.புரத்தில் வீட்டில் தீ விபத்து: வியாபாரி உயிரிழப்பு
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21389s, gemini/gemini-3.5-flash 21324s, gemini/ge
+writing [N]: சிறுமியிடம் ஆபாச சைகை வாலிபர் மீது ‘போக்சோ’
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match: False The image shows a hospital exterior with two security guards and parked vehicles, which does not depict a specific news 
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21384s, gemini/gemini-3.5-flash 21319s, gemini/ge
 ok anthropic/claude-haiku-5-5
-image match: True The image shows a hospital exterior labeled 'Maternity Hospital' with police officers standing guard, matching the conte
-images made: 3 for 'Young woman dies in Coimbatore days afte'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1617","first":"RN-1542"}
-library check: nothing fits
-writing [N]: கோவையில் கொலை செய்யப்பட்ட ஐடி ஊழியர் சுவாதி உடல், குடும்பத்த
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22330 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22330 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl2 is 35 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 34 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  slides must have 3 or 4 items
-  reel_script has 44 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-opening check: th_accident_1.jpg 45, th_accident_2.jpg 30, th_accident_3.jpg 25, th_accident_4.jpg 40, th_accident_5.jpg 60, th_accident_6.jpg 45, th_accident_7.jpg 55, th_accident_8.jpg 30
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 43 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3-flash-preview 21262s, gemini/gemini-3.6-flash 21261s, gemini/gemini-3.5-flash 21312s, groq/openai/gpt-oss-120b 1462s, groq/qwen/qwen3.8-27b 1462s, groq/openai/gpt-oss-20b 1463s) - tried again in the next round
-viral: caption - கோவையில் கொலை செய்யப்பட்ட ஐடி ஊழியர் சுவாதியின் உடல் குடும்பத்தினரிடம் ஒப்படைப்ப
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match: True The image shows a raised concrete patch on a road surface with two-wheelers navigating around it, which aligns with the 
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/allam-2-7b (0s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
-image match: False The location is an underpass highway, not Avarampalayam Ramakrishna Hospital road.
-ok anthropic/claude-haiku-5-5
-image match: False The image shows a two-wheeler approaching a raised concrete patch on a bridge-like road, whereas the described news stor
-image match: True The image clearly shows a raised concrete patch (pothole repair) on a road beneath a flyover, causing two-wheelers to na
-images made: 3 for 'Concrete patch on Avarampalayam Ramakris'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1617","first":"RN-1543"}
-library check: lib_house_fire_1.jpg 75, lib_fire_engine_1.jpg 75, tn_death_condolence_01.jpg 25
-opening check: th_fire_1.jpg 85, th_fire_2.jpg 70, th_fire_3.jpg 85, th_fire_4.jpg 85
-image match: False The image shows parcels and a red fuel container near an opening, but it does not depict a house fire or the mentioned t
-image match: False The image shows stacked cardboard and a red container, but there are no people, no visible fire, and no context confirmi
-image match: False The image shows a police officer standing in front of a house, but it is not possible to verify the specific location as
-image match: False The image shows a building with fire damage and Indian police officers in front of a jeep, but there is no specific visu
-images made: 3 for 'Fire in house at R.S. Puram, Coimbatore:'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1618","first":"RN-1544"}
-writing [N]: அச்சுறுத்தும் வறட்சி: எதிா்காலத் தேவையாகும் ஆழ்துளை மழைநீா் 
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~26823 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~26823 tokens, model takes 4096 - not sent
-writing [N]: குடிநீர் குழாய்கள் சேதம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22416 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22416 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21180s, gemini/gemini-3.5-fla
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 75 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30 ('பவானி, சிறுவாணி, ஆழியாறு உள்ளிட்ட நீராதாரங்களும் கோவை மக்களி'); ஆழியாறு ('பவானி, சிறுவாணி, ஆழியாறு உள்ளிட்ட நீராதாரங்களும் கோவை மக்களி'); 5 ('இத்திட்டத்தைச் செயல்படுத்துவதற்கு முதற்கட்டமாக 5 முதல் 10 ஏக'); 50, ('இத்திட்டத்தைச் செயல்படுத்துவதற்கு முதற்கட்டமாக 5 முதல் 10 ஏக'); 100 ('இத்திட்டத்தைச் செயல்படுத்துவதற்கு முதற்கட்டமாக 5 முதல் 10 ஏக'); 200 ('இத்திட்டத்தைச் செயல்படுத்துவதற்கு முதற்கட்டமாக 5 முதல் 10 ஏக')
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  slides_spec line 'வீடுகளில் தண்ணீரை சிக்கனமாக பயன்படுத்துங்கள்' (use water sparingly at home) is an advice not in the article
-  slides_spec line 'மக்கள் சார்பில் குறைபாடு சுட்டிக்காட்டப்பட்டுள்ளது' is a paraphrase that adds a claim (complaint raised on behalf of residents) not stated in the article
-  reel_script says the complaint was 'raised with officials' as a request (கோரிக்கை வைக்கப்பட்டுள்ளது) - article only says officials should take action, not that a formal request was made in this way; minor but unsupported
-  caption states residents 'expect' officials to act (மக்கள் எதிர்பார்க்கின்றனர்), an addition not in the article
-  caption's added advice line 'வீடுகளில் தண்ணீரை சிக்கனமாக பயன்படுத்துங்கள்' is not in the article
-claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: slides_spec line 'வீடுகளில் தண்ணீரை சிக்கனமாக பயன்படுத்துங்கள்' (use water sparingly at home) is an advice not in the article
-  fact-check: slides_spec line 'மக்கள் சார்பில் குறைபாடு சுட்டிக்காட்டப்பட்டுள்ளது' is a paraphrase that adds a claim (complaint raised on behalf of residents) not stated in the article
-  fact-check: reel_script says the complaint was 'raised with officials' as a request (கோரிக்கை வைக்கப்பட்டுள்ளது) - article only says officials should take action, not that a formal request was made in this way; minor but unsupported
-  fact-check: caption states residents 'expect' officials to act (மக்கள் எதிர்பார்க்கின்றனர்), an addition not in the article
-  fact-check: caption's added advice line 'வீடுகளில் தண்ணீரை சிக்கனமாக பயன்படுத்துங்கள்' is not in the article
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21170s, gemini/gemini-3.5-fla
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21170s, gemini/gemini-3.5-flash 21220s, gemini/gemini-3-flash-preview 21170s, groq/openai/gpt-oss-120b 1370s, groq/qwen/qwen3.8-27b 1371s, groq/openai/gpt-oss-20b 1371s) - tried again in the next round
-viral: voice send line, caption - செல்வபுரம் சரோஜினி நகரில் குடிநீர் குழாய்கள் சேதம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
-library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
-ok anthropic/claude-haiku-5-5
-library check: lib_murder_scene_tape_1.jpg 35, tn_murder_01.jpg 45
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'அன்னூர்' and the news itself, e.g. 'அன்னூர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok anthropic/claude-haiku-5-5
-opening check: th_murder_4.jpg 65, th_murder_2.jpg 80, th_murder_3.jpg 80
-image match: False The image shows the rear interior of a mortuary vehicle with a gurney, but does not provide specific contextual evidence
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  hl2 is 33 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 88 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30 ('பவானி, சிறுவாணி, ஆழியாறு உள்ளிட்ட நீராதாரங்களும் கோவை மக்களி'); ஆழியாறு ('பவானி, சிறுவாணி, ஆழியாறு உள்ளிட்ட நீராதாரங்களும் கோவை மக்களி'); 5 ('இத்திட்டத்தைச் செயல்படுத்துவதற்கு முதற்கட்டமாக 5 முதல் 10 ஏக'); 50, ('இத்திட்டத்தைச் செயல்படுத்துவதற்கு முதற்கட்டமாக 5 முதல் 10 ஏக'); 100 ('இத்திட்டத்தைச் செயல்படுத்துவதற்கு முதற்கட்டமாக 5 முதல் 10 ஏக'); 200 ('இத்திட்டத்தைச் செயல்படுத்துவதற்கு முதற்கட்டமாக 5 முதல் 10 ஏக')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~5080 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~5080 tokens, model takes 4096 - not sent
-viral: caption - கோவை: நிலத்தடி நீர்மட்டம் 10.28 மீட்டரிலிருந்து 13.73 மீட்டருக்கு உயர்வு; மழைநீர
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match: False The image shows an empty ambulance interior with a stretcher and a man inside, but lacks context confirming the specific
-ok anthropic/claude-haiku-5-5
-image match: False The image shows a general hospital scene with a crowd and street traffic, but there is no specific visual evidence or te
-image match: False The image shows a hospital building with crowds and auto-rickshaws outside, but there is no visual evidence depicting th
-images made: 3 for 'Body of IT employee Swathi, murdered in '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1619","first":"RN-1545"}
-writing [N]: குடிநீர் திருட்டு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21133s, gemini/gemini-3.5-flash 21184s, gemini/ge
-library check: lib_illegal_water_sale_1.jpg 85, tn_dam_level_01.jpg 45, tn_rain_01.jpg 10
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl2 is 37 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-opening check: th_water_1.jpg 85, th_water_2.jpg 92, th_water_3.jpg 70, th_water_4.jpg 45
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21117s, gemini/gemini-3.5-fla
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3001 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3001 tokens, model takes 4096 - not sent
-viral: caption - கோவை இடையர்பாளையத்தில் குடிநீர் திருட்டு: நடவடிக்கை கோரிக்கை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match: False The image shows a close-up of a drainpipe discharging water into a basin, not a news story about Coimbatore groundwater 
-image match: False The image shows a water pump and drainage pipe discharging water into a small well or basin, but it does not depict any 
-ok anthropic/claude-haiku-5-5
-image match: False The image shows a tranquil rural pond and a bicycle, but there is no depiction of specific groundwater level data measur
-image match: False The image shows a rural landscape with a pond and a bicycle, but there is no specific visual evidence confirming the gro
-images made: 3 for 'Coimbatore groundwater level rose from 1'
-bridge: 200 <!DOCTYPE html><html><head><script nonce="LnrSY4nqw10PFIMZpHdTxA">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1620","first":"RN-1546"}
-library check: lib_drinking_water_project_1.jpg 85, tn_drinking_water_01.jpg 45
-opening check: th_water_2.jpg 85, th_water_3.jpg 40, th_water_4.jpg 60
-image match: False The image shows a close-up of a damaged industrial or drainage pipe connected to a mounting block, not specifically drin
-image match: False The image shows a broken plastic pipe leaking wastewater into a pool on the ground near an electrical box, not a news ev
-image match: False The image shows a residential street in what appears to be South Asia with puddles and a pipe on the side, but there is 
-image match: False The image shows a street scene with people walking and carrying containers, but there is no explicit visual evidence of 
-images made: 3 for 'Drinking water pipes damaged in Saroji N'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1621","first":"RN-1547"}
-posting job started at once
-writing [N]: ஐ.டி. பெண் சுவாதி கொலை: கோவை அழைத்து வரப்பட்டார் சஞ்சய்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21013s, gemini/gemini-3.5-flash 21064s, gemini/ge
-library check: tn_house_theft_01.jpg 0
-opening check: th_theft_1.jpg 20, th_theft_2.jpg 20, th_theft_3.jpg 20, th_theft_4.jpg 20
+claude rewrite 1 anthropic/claude-haiku-5-5: 6 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'வாலாங்குளத்தில்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளத்தில்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in hl1: 'வாலாங்குளத்தில்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளத்தில்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in slides_spec.loc: 'வாலாங்குளம்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளம்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in voice sentence 1: 'வாலாங்குளத்தில்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளத்தில்' only as 'X-ஐச் சேர்ந்த' in the story
+  reel_script has 100 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): வெள்ளலூர் ('இவர், கடந்த 23ம் தேதி இரவு 8.15 மணி அளவில் தலை துண்டிக்கப்பட'); 5 ('சுவாதியை தனியார் நிறுவன ஊழியரான சஞ்சய் கடந்த 5 ஆண்டுகளாக காத'); 25 ('டிசம்பர் 25ம் தேதி சுவாதியின் பிறந்தநாள்.'); 50 ('இது தொடர்பாக சஞ்சயிடம் விசாரித்தபோது அவர் துண்டிக்கப்பட்ட தல')
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 75 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('மேலும், கொலை செய்யப்பட்ட சுவாதியின் தலையை 3 நாள்களாக காவல்து')
-image match: False The image shows a group of people waiting in line with metal containers on a narrow street, but there is no specific vis
+  POCSO news: a person is named (சிலம்பரசன்) - name NOBODY (not the child, the family, the accused or a witness); say only the role: சிறுமி, மாணவி, உறவினர், இளைஞர், ஆசிரியர்
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  slide 1 line 2 longer than 60 characters
-  reel_script has 78 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-image match: False The image shows a crowd in Sri Lanka (evident from the traditional sarees and attire, and temple context), while the sto
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  slides must have 3 or 4 items
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 7 problems
+  caption talks about the article instead of the news (தகவல் இல்லை) - if the article has no real news, return an empty reel_script
+  event place wrong (இடம் தவறு) in tamil_headline: 'காளப்பட்டி' is where the people in the news live / were going ('கோவை காளப்பட்டி பகுதியை சேர்ந்த'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'காளப்பட்டி' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in slides_spec.loc: 'வாலாங்குளம்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளம்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in voice sentence 1: 'வாலாங்குளத்தில்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளத்தில்' only as 'X-ஐச் சேர்ந்த' in the story
+  reel_script has 75 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('இதையடுத்து அங்கிருந்து கோவைக்கு இரவு 8.20 மணிக்கு புறப்படும்')
+  known issue meta_article: caption talks about the article instead of the news ('தகவல் இல்லை') - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl2 is 34 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  known issue guilt_word_before_verdict: headline calls a person guilty before any court verdict ('குற்றவாளி') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
-hl2 shortened at a natural break: 'குற்றவாளி கோவை அழைத்து வரப்பட்டார்' -> 'குற்றவாளி கோவை வரப்பட்டார்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 20986s, gemini/gemini-3.5-flash 21037s, gemini/gemini-3-flash-preview 20986s, groq/openai/gpt-oss-120b 1186s, groq/qwen/qwen3.8-27b 1187s, groq/openai/gpt-oss-20b 1187s) - tried again in the next round
-viral: caption - கோவை நீலிக்கோணாம்பாளையத்தில் ஐ.டி. பெண் கொலை: குற்றவாளி சஞ்சய் கோவை அழைத்து வரப்
+  POCSO news: a person is named (சிலம்பரசன்) - name NOBODY (not the child, the family, the accused or a witness); say only the role: சிறுமி, மாணவி, உறவினர், இளைஞர், ஆசிரியர்
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2824 tokens, model takes 4096 - not sent
-image match: False The image shows a household water filtration or pump system and buckets on a patio, not a news event or residents demons
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21363s, gemini/gemini-3.5-flash 21298s, gemini/gemini-3-flash-preview 21363s, groq/openai/gpt-oss-120b 1498s, groq/qwen/qwen3.8-27b 1498s, groq/allam-2-7b 1510s) - tried again in the next round
+viral: caption - தாராபுரத்தில் சிறுமியிடம் ஆபாச சைகை: இளைஞர் போக்சோவில் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
-image match: False The image shows a black water filter or container with some pots on the ground, not a news story about water theft in Id
-image match: False The image shows a sunny village or suburban street with mountains in the background, not a news event about water theft 
-image match: False The image shows a rural or semi-urban street scene with mountains in the background, not an urban neighborhood or a prot
-images made: 3 for 'Water theft in Idaiyarpalayam, Coimbator'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1622","first":"RN-1548"}
-image cap 40 per run reached (credit guard): the remaining stories get their images in the posting job
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261227-1622","first":"RN-1549"}
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'வாலாங்குளத்தில்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளத்தில்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in hl1: 'வாலாங்குளத்தில்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளத்தில்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in slides_spec.loc: 'வாலாங்குளம்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளம்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in voice sentence 1: 'வாலாங்குளத்தில்' is where the people in the news live / were going ('வாலாங்குளம் நோக்கி'); the article says it happened at வேட்டை / அதே / மாநகரில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'வாலாங்குளத்தில்' only as 'X-ஐச் சேர்ந்த' in the story
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('பெண் ஊழியர் சுவாதியின் தலை 3 நாட்களுக்கு பிறகு அழுகிய நிலையி'); வெள்ளலூர் ('இவர், கடந்த 23ம் தேதி இரவு 8.15 மணி அளவில் தலை துண்டிக்கப்பட'); 5 ('சுவாதியை தனியார் நிறுவன ஊழியரான சஞ்சய் கடந்த 5 ஆண்டுகளாக காத'); 25 ('டிசம்பர் 25ம் தேதி சுவாதியின் பிறந்தநாள்.')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21357s, gemini/gemini-3.5-flash 21292s, gemini/gemini-3-flash-preview 21357s, groq/openai/gpt-oss-120b 1492s, groq/qwen/qwen3.8-27b 1493s, groq/openai/gpt-oss-20b 1557s) - tried again in the next round
+viral: caption - கோவை வாலாங்குளத்தில் சுவாதியின் தலை அழுகிய நிலையில் மீட்பு: காதலன் கோவாவில் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+library check: lib_child_safety_1.jpg 40, lib_handcuffs_table_1.jpg 85, tn_child_protect_01.jpg 75
+opening check: th_arrest_1.jpg 95, th_arrest_2.jpg 90, th_arrest_3.jpg 85, th_arrest_4.jpg 70, th_arrest_5.jpg 80, th_arrest_6.jpg 65, th_crime_1.jpg 75, th_crime_2.jpg 95
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows an office interior with a desk, papers, a cap, and a chair, but there is no depiction of the event or pe
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Tarapuram: youth arrested under POCSO fo' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows a woman walking down a residential street in a tropical area, not an arrest of a youth for a POCSO case.
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Tarapuram: youth arrested under POCSO fo' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Tarapuram: youth arrested under POCSO fo'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1653","first":"RN-1552"}
+library check: lib_arrest_escort_1.jpg 35, lib_handcuffs_table_1.jpg 35
+opening check: th_arrest_2.jpg 85, th_arrest_3.jpg 40, th_arrest_4.jpg 75, th_arrest_5.jpg 40, th_arrest_6.jpg 75, th_crime_1.jpg 75, th_crime_2.jpg 50, th_crime_3.jpg 40
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: True The image shows Valankulam lake in Coimbatore, matching the location of the news story regarding Swathi's severed head f
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows a routine scene of police officers standing by a road near a lake, likely a public area or tourist spot.
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Swathi's severed head found decomposed i' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Swathi's severed head found decomposed i'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1654","first":"RN-1553"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/love-is-not-permanent-division-is-not-a-crime/4413967
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/poxo-on-youth-who-made-lewd-gesture-to-girl/4414456
 manual link added (reserve): https://www.dinakaran.com/news/coimbatore_swathi_head_recovery_police_investigation
-manual link added (reserve): https://www.dinamani.com/tamilnadu/2026/Dec/27/it-employee-swathi-case-murderer-sanjay-has-been-brought-to-coimbatore
-manual link added: https://pukaarpetti.dailythanthi.com/water/news-69595
-manual link added: https://pukaarpetti.dailythanthi.com/water/news-69594
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/27/the-threat-of-drought-deep-well-rainwater-recharge-as-a-future-necessity
-manual link added: https://www.dinakaran.com/news/coimbatore-murder-it-employee-swathi-handing-over-body/amp
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/26/ஆா்எஸ்புரம்-பகுதியில்-தீ-விபத்து-வியாபாரி-உயிரிழப்பு
-manual link added: https://pukaarpetti.dailythanthi.com/road/news-69593
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/26/குழந்தை-பெற்றெடுத்த-இளம்பெண்-உயிரிழப்பு
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/4-coimbatore-students-drown-in-river-in-kerala/4414280
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/schoolboy-drowns-in-parambikulam-dam/4414362
-manual link added: https://www.thanthitv.com/news/breaking/breaking-kovai-case-swathi-killed-by-beheading-when-will-the-post-mortem-take-place
-candidate filter: collected=13
-to write: 13 Coimbatore district candidates (max 10 stories)
-round: top 10 of 13 candidates
-candidates waiting: 13 Coimbatore; time left 79 min
-try (N) manual=True: https://www.thanthitv.com/news/breaking/breaking-kovai-case-
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/schoolboy-dro
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/4-coimbatore-
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+manual link added: https://www.vikatan.com/crime/sanjays-statement-explaining-why-he-murdered-swathi
+manual link added: https://www.hindutamil.in/news/tamilnadu/swathi-murder-case-disagreement-misunderstanding-led-to-sanjays-act
+manual link added: https://www.dinamani.com/videos/video-news/2026/Dec/27/coimbatore-murder-case-sanjay-brought-to-singanallur-police-station
+manual link added: https://www.dinakaran.com/news/swathis-body-laid-rest-singanallur-coimbatore
+candidate filter: collected=7
+to write: 7 Coimbatore district candidates (max 4 stories)
+round: top 4 of 7 candidates
+candidates waiting: 7 Coimbatore; time left 79 min
+try (N) manual=True: https://www.dinakaran.com/news/swathis-body-laid-rest-singan
+try (N) manual=True: https://www.dinamani.com/videos/video-news/2026/Dec/27/coimb
+try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/swathi-murder-case-
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})
 posting job started at once
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
-NOT filed (N) கோவை மாணவர்கள் 4 பேர் கேரளாவில் ஆற்றில் மூழ்கி பலி: duplicate after write
-try (N) manual=True: https://pukaarpetti.dailythanthi.com/road/news-69593
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 9})
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 14})
-try (N) manual=True: https://www.dinakaran.com/news/coimbatore-murder-it-employee
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 18})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 22})
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
-try (N) manual=True: https://pukaarpetti.dailythanthi.com/water/news-69594
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 26})
-try (N) manual=True: https://pukaarpetti.dailythanthi.com/water/news-69595
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 30})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 34})
-posting job started at once
-try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/27/it-employee-s
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 40})
-image cap 40 per run reached (credit guard): the remaining stories get their images in the posting job
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 40})
-candidate loop ended: left 2, tried={'N': 11}, done={'N': 10}, time left 67 min
-filed: 10 Coimbatore district stories (target 10), reels only
+try (N) manual=True: https://www.vikatan.com/crime/sanjays-statement-explaining-w
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 6})
+NOT filed (N) சுவாதி கொலை | “கருத்து வேறுபாட்டால் சஞ்சய் கடும் ச: duplicate after write
+try (N) manual=True: https://www.dinakaran.com/news/coimbatore_swathi_head_recove
+NOT filed (N) ’சுவாதியை கொலை செய்தது ஏன்?’ – சஞ்சய் அளித்த வாக்க: duplicate after write
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 8})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 10})
+candidate loop ended: left 1, tried={'N': 6}, done={'N': 4}, time left 71 min
+filed: 4 Coimbatore district stories (target 4), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":10} 
-stories: 10
+All News sheet: {"ok":true,"added":4,"updated":3} 
+stories: 4
