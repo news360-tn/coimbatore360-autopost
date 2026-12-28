@@ -29,6 +29,20 @@ LEFT_HOURS = 24
 # owner 14 Nov: the news a round writes at least (IST hour of the round = count). A round starts with every news not posted yet
 # (this round's new news + earlier rounds' leftovers < 24 h old) and writes only its top N by this page's insights.
 ROUND_TOP = os.environ.get("PICK_ROUND_TOP", "1=2,5=5,9=5,13=3,17=5,21=4")
+
+
+def _poster_day():
+    """owner 27 Dec: config.json news_poster while it is on ({} = off): its round_top (30 news a day) replaces the workflow's counts"""
+    try:
+        c = json.loads((HERE.parent / "poster" / "config.json").read_text(encoding="utf-8")).get("news_poster") or {}
+        return c if (os.environ.get("NEWS_POSTER") or str(int(c.get("on") is True))) == "1" else {}
+    except Exception:
+        return {}
+
+
+if "PICK_ROUND_TOP" in os.environ:
+    ROUND_TOP = _poster_day().get("round_top") or ROUND_TOP
+
 INSIGHT_RANK = os.environ.get("PICK_INSIGHT_RANK", "1") == "1"      # 0 = the earlier order (power cut, then score)
 # owner 14 Nov 15:12: the round's count is the MINIMUM - more news people watch is written too: news of a topic that reaches well on
 # this page (insight weight >= EXTRA_WEIGHT) beyond the count, at most EXTRA_MAX more a round (Instagram's 50 posts a day stay safe)
@@ -251,6 +265,11 @@ def candidates(log_lines, since=None):
                     log_lines.append(f"{cfg.get('name', cfg['url'])} list failed: {str(e)[:100]}")
     except Exception as e:
         log_lines.append(f"Dinamani list failed: {str(e)[:120]}")
+    try:      # owner 28 Dec: the papers' own news sitemaps (every news of two days, with its headline)
+        import sitemaps
+        items += sitemaps.items(lambda title, url: allnews.has_place(title) and not allnews.other_district(title), log_lines)
+    except Exception as e:
+        log_lines.append(f"news sitemaps not read: {str(e)[:100]}")
     t_end = _ROUND.get("t_end") or now()
     floor = search_floor(since, t_end)      # owner 27 Nov: the last SEARCH_HOURS, not only the round's own window
 
@@ -505,7 +524,7 @@ def round_top(t):
     return hit[-1] if hit else slots[-1][1]
 
 
-CATCHUP_MAX = int(os.environ.get("PICK_CATCHUP_MAX", "9"))      # owner 16 Nov: a late round writes the skipped round's count too
+CATCHUP_MAX = int(os.environ.get("PICK_CATCHUP_MAX", "12" if _poster_day() else "9"))      # owner 16 Nov: a late round writes the skipped round's count too
 
 
 def window_top(t_start, t_end):
