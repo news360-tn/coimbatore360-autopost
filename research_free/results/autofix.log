@@ -1,1 +1,53 @@
-08:02:25 0 held news to fix: []
+08:43:12 1 held news to fix: ['RN-1574']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (19s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  not grounded: only 46% of the words come from the article (e.g. கோவையில், சின்ன, கிலோ, ரூபாய், விற்பனையாகிறது); use the article's own words and facts
+  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 24 ('உழவர் சந்தைகாய்கறி விலை(27.12.26)==கத்திரி (ஹைபிரிட்) | 18 –')
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (4s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 4 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'கோயம்புத்தூர்' opens it but the article never names it - open with the place the event HAPPENED, from the article body
+  event place wrong (இடம் தவறு) in reel_script: 'கோயம்புத்தூர்' opens it but the article never names it - open with the place the event HAPPENED, from the article body
+  not grounded: place word 'கோயம்புத்தூர்' is not in the article
+  not grounded: only 47% of the words come from the article (e.g. கோயம்புத்தூர், நிலவரம், வெளியானது, டிசம்பர், தேதி); use the article's own words and facts
+ok gemini/gemini-3.1-flash-lite (4s)
+repair 2 gemini/gemini-3.1-flash-lite: 3 -> 5 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'கோயம்புத்தூர்' opens it but the article never names it - open with the place the event HAPPENED, from the article body
+  event place wrong (இடம் தவறு) in reel_script: 'கோயம்புத்தூர்' opens it but the article never names it - open with the place the event HAPPENED, from the article body
+  reel_script has 50 words; need 51-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  not grounded: place word 'கோயம்புத்தூர்' is not in the article
+  not grounded: only 48% of the words come from the article (e.g. கோயம்புத்தூர், நிலவரம், வெளியாகியுள்ளது, டிசம்பர், தேதி); use the article's own words and facts
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+ok gemini/gemini-3.1-flash-lite (3s)
+attempt 2 gemini/gemini-3.1-flash-lite: 3 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'கோயம்புத்தூர்' opens it but the article never names it - open with the place the event HAPPENED, from the article body
+  event place wrong (இடம் தவறு) in reel_script: 'கோயம்புத்தூர்' opens it but the article never names it - open with the place the event HAPPENED, from the article body
+  not grounded: place word 'கோயம்புத்தூர்' is not in the article
+ok gemini/gemini-3.1-flash-lite (3s)
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (3s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - உழவர் சந்தை: டிசம்பர் 27ஆம் தேதி காய்கறி விலை நிலவரம்
+08:46:06 RN-1574 FIXED - posts with the corrected text: உழவர் சந்தை: டிசம்பர் 27ஆம் தேதி காய்கறி விலை நிலவரம்
