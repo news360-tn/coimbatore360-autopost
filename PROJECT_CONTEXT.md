@@ -102,6 +102,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `ce8a381` | A January date read in December is next year's: job camps and power cuts of January are no longer refused as over |
+| 2026-12-29 | `5a3d4eb` | powercut: notices written |
+| 2026-12-29 | `2b6aa6f` | stories shared / Instagram pause |
+| 2026-12-29 | `edad87f` | stories shared / Instagram pause |
 | 2026-12-29 | `46dfda1` | Posters without a news picture get a suiting topic picture instead of the drawn scene (60 pictures, posters only) |
 | 2026-12-29 | `d60e67d` | stories shared / Instagram pause |
 | 2026-12-29 | `72a9bd8` | pick: written and posted |
@@ -128,8 +132,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `fb9a4bb` | pick: list sent |
 | 2026-12-29 | `2604a9f` | stories shared / Instagram pause |
 | 2026-12-29 | `bf8766e` | stories shared / Instagram pause |
-| 2026-12-29 | `01cf1c8` | stories shared / Instagram pause |
-| 2026-12-29 | `1f11666` | stories shared / Instagram pause |
-| 2026-12-29 | `1b742eb` | powercut: notices written |
-| 2026-12-29 | `b86cae1` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
