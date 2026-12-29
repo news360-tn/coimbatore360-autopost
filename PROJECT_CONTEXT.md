@@ -101,34 +101,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `44bd0b5` | An adult listed before a boy of 17 is not taken for the child; a book review already in the Sheet is held |
+| 2026-12-29 | `28a54ec` | autofix: corrected held news |
+| 2026-12-29 | `a61212c` | stories shared / Instagram pause |
+| 2026-12-29 | `f9f8882` | powercut: daily report |
+| 2026-12-29 | `c9ef2c9` | powercut: notices written |
+| 2026-12-29 | `bbc8656` | stories shared / Instagram pause |
+| 2026-12-29 | `fea852c` | stories shared / Instagram pause |
+| 2026-12-29 | `0a67e46` | pick: written and posted |
+| 2026-12-29 | `7087a0a` | pick: picked news saved |
+| 2026-12-29 | `fc3aded` | stories shared / Instagram pause |
+| 2026-12-29 | `a8bc265` | stories shared / Instagram pause |
+| 2026-12-29 | `36b4b34` | pick: picked news saved |
+| 2026-12-29 | `fb9a4bb` | pick: list sent |
+| 2026-12-29 | `2604a9f` | stories shared / Instagram pause |
+| 2026-12-29 | `bf8766e` | stories shared / Instagram pause |
+| 2026-12-29 | `01cf1c8` | stories shared / Instagram pause |
+| 2026-12-29 | `1f11666` | stories shared / Instagram pause |
+| 2026-12-29 | `1b742eb` | powercut: notices written |
+| 2026-12-29 | `b86cae1` | stories shared / Instagram pause |
+| 2026-12-29 | `75c9ca6` | stories shared / Instagram pause |
+| 2026-12-29 | `292beee` | autofix: corrected held news |
+| 2026-12-29 | `cda7855` | stories shared / Instagram pause |
+| 2026-12-29 | `ff46f35` | stories shared / Instagram pause |
+| 2026-12-29 | `4b9c7b3` | stories shared / Instagram pause |
 | 2026-12-29 | `937f2b2` | Suicide news recognised without the word (method held, helpline added, article text checked before the pick); reviews of books, films and stories are never written |
 | 2026-12-29 | `e1a8ff3` | stories shared / Instagram pause |
 | 2026-12-29 | `48dcf2d` | powercut: notices written |
 | 2026-12-29 | `92a39eb` | stories shared / Instagram pause |
 | 2026-12-29 | `ee2d43b` | stories shared / Instagram pause |
 | 2026-12-29 | `b397cb2` | stories shared / Instagram pause |
-| 2026-12-29 | `16b08bf` | powercut: notices written |
-| 2026-12-29 | `f2f0916` | stories shared / Instagram pause |
-| 2026-12-29 | `f252fe8` | Website: news posted as a poster is sent to the website too (only reels were sent since the posters began on 28 Dec) |
-| 2026-12-29 | `a7ef428` | Names, streets and how to apply: an accused person's home street is left out, nobody under 18 is named in sad news, an adult accused may be named, official portal / phone / e-mail of job and scheme news reach the caption |
-| 2026-12-29 | `96a8abd` | Pictures: NVIDIA prompt cut to 800 characters, one timeout or a too-long prompt no longer switches the model off, plainer second try after its content filter |
-| 2026-12-29 | `64954a2` | autofix: corrected held news |
-| 2026-12-29 | `b8a79c7` | stories shared / Instagram pause |
-| 2026-12-29 | `3b02e41` | stories shared / Instagram pause |
-| 2026-12-29 | `a2724ed` | powercut: notices written |
-| 2026-12-29 | `744b104` | stories shared / Instagram pause |
-| 2026-12-29 | `3ec80d4` | stories shared / Instagram pause |
-| 2026-12-29 | `f53e753` | stories shared / Instagram pause |
-| 2026-12-29 | `a294bc1` | stories shared / Instagram pause |
-| 2026-12-29 | `a1858d2` | stories shared / Instagram pause |
-| 2026-12-29 | `97400c5` | stories shared / Instagram pause |
-| 2026-12-29 | `20d55ef` | powercut: notices written |
-| 2026-12-29 | `c4b5804` | stories shared / Instagram pause |
-| 2026-12-29 | `e53cdaa` | autofix: corrected held news |
-| 2026-12-29 | `cd3d1c1` | stories shared / Instagram pause |
-| 2026-12-29 | `f0951f5` | stories shared / Instagram pause |
-| 2026-12-29 | `ece1361` | stories shared / Instagram pause |
-| 2026-12-29 | `03816b8` | stories shared / Instagram pause |
-| 2026-12-29 | `c2c3237` | stories shared / Instagram pause |
-| 2026-12-29 | `82fc37d` | powercut: notices written |
 <!-- recent-changes:end -->
