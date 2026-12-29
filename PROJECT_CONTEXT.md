@@ -105,6 +105,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `ddaebf6` | An event in another district is not ours because somebody's home is here; star lists and photo stories are not written, a person's name is not a town |
+| 2026-12-29 | `3c04e16` | powercut: notices written |
+| 2026-12-29 | `5891a1a` | stories shared / Instagram pause |
+| 2026-12-29 | `b45c4bb` | stories shared / Instagram pause |
 | 2026-12-29 | `96fa3eb` | The opening headline is no longer shortened into another meaning: it stays whole on two or three lines, only describing words are left out |
 | 2026-12-29 | `cc7b088` | stories shared / Instagram pause |
 | 2026-12-29 | `f2583b4` | stories shared / Instagram pause |
@@ -131,8 +135,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `7f4e44e` | pick: picked news saved |
 | 2026-12-29 | `8316f31` | pick: list sent |
 | 2026-12-29 | `838f28b` | stories shared / Instagram pause |
-| 2026-12-29 | `2faacd7` | stories shared / Instagram pause |
-| 2026-12-29 | `5fa267c` | Posters: one page for a simple news, 2 or 3 airy pages for the rest, big letters, no detail left out or cut; list numbers stay with their line; heads in the photo are never cut; drawing 5 times faster |
-| 2026-12-29 | `db63c69` | stories shared / Instagram pause |
-| 2026-12-29 | `44bd0b5` | An adult listed before a boy of 17 is not taken for the child; a book review already in the Sheet is held |
 <!-- recent-changes:end -->
