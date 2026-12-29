@@ -105,6 +105,19 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `19543fc` | A readers' question and answer column is not news, and news about something sent to or from another state stays with the place it happened |
+| 2026-12-29 | `3241fe3` | stories shared / Instagram pause |
+| 2026-12-29 | `d09ddad` | pick: written and posted |
+| 2026-12-29 | `0d93521` | pick: picked news saved |
+| 2026-12-29 | `8060737` | stories shared / Instagram pause |
+| 2026-12-29 | `f01a654` | stories shared / Instagram pause |
+| 2026-12-29 | `a72e5f5` | pick: picked news saved |
+| 2026-12-29 | `996a710` | pick: list sent |
+| 2026-12-29 | `1e1faa4` | facebook RN-1644 |
+| 2026-12-29 | `84ca6d7` | posted RN-1644 |
+| 2026-12-29 | `0ae2d26` | stories shared / Instagram pause |
+| 2026-12-29 | `4d0717d` | stories shared / Instagram pause |
+| 2026-12-29 | `4b97a17` | posted RN-1620 |
 | 2026-12-30 | `89fcfaa` | A place the paper prints in short (ப.வேலூர், கோவை) is the same place as its full name, and a story held for it is judged again |
 | 2026-12-29 | `3f009f3` | stories shared / Instagram pause |
 | 2026-12-29 | `77f49ca` | stories shared / Instagram pause |
@@ -122,17 +135,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `7e2ad60` | stories shared / Instagram pause |
 | 2026-12-29 | `b47a3b5` | autofix: corrected held news |
 | 2026-12-29 | `ed18e32` | stories shared / Instagram pause |
-| 2026-12-29 | `44f750a` | stories shared / Instagram pause |
-| 2026-12-29 | `6698c02` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-29 | `4f2c667` | stories shared / Instagram pause |
-| 2026-12-29 | `60f2656` | stories shared / Instagram pause |
-| 2026-12-29 | `707b22f` | By-election, Prime Minister and court news that names our own town is local news again, not dropped as state-wide |
-| 2026-12-29 | `c710f3f` | stories shared / Instagram pause |
-| 2026-12-29 | `3ca6765` | stories shared / Instagram pause |
-| 2026-12-29 | `4d89865` | stories shared / Instagram pause |
-| 2026-12-29 | `033ed5a` | Every post is compared with its source article: right dates for evening uploads, no claim, office, case or other district the article does not give, day words and doubled dates put right, send lines that fit the news |
-| 2026-12-29 | `bc0bcfe` | stories shared / Instagram pause |
-| 2026-12-29 | `34547ab` | stories shared / Instagram pause |
-| 2026-12-29 | `0da677b` | autofix: corrected held news |
-| 2026-12-29 | `a5b3f33` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
