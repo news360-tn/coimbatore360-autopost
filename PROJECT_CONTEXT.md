@@ -102,6 +102,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `b5ea24b` | A date without a year is read near the day the news was published: a notice of last January is never taken for next January |
+| 2026-12-29 | `68be99d` | stories shared / Instagram pause |
+| 2026-12-29 | `681eb80` | stories shared / Instagram pause |
+| 2026-12-29 | `4d17657` | stories shared / Instagram pause |
 | 2026-12-29 | `ce8a381` | A January date read in December is next year's: job camps and power cuts of January are no longer refused as over |
 | 2026-12-29 | `5a3d4eb` | powercut: notices written |
 | 2026-12-29 | `2b6aa6f` | stories shared / Instagram pause |
@@ -128,8 +132,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `7087a0a` | pick: picked news saved |
 | 2026-12-29 | `fc3aded` | stories shared / Instagram pause |
 | 2026-12-29 | `a8bc265` | stories shared / Instagram pause |
-| 2026-12-29 | `36b4b34` | pick: picked news saved |
-| 2026-12-29 | `fb9a4bb` | pick: list sent |
-| 2026-12-29 | `2604a9f` | stories shared / Instagram pause |
-| 2026-12-29 | `bf8766e` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
