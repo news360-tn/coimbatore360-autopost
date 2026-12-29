@@ -102,6 +102,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `96fa3eb` | The opening headline is no longer shortened into another meaning: it stays whole on two or three lines, only describing words are left out |
+| 2026-12-29 | `cc7b088` | stories shared / Instagram pause |
+| 2026-12-29 | `f2583b4` | stories shared / Instagram pause |
+| 2026-12-29 | `9be805f` | powercut: notices written |
 | 2026-12-29 | `90ce8a8` | stories shared / Instagram pause |
 | 2026-12-29 | `907998b` | Poster design test: the drawing needs a browser, the test job has none |
 | 2026-12-29 | `e5f4cf9` | Posters: every news gets its own design - colours by subject, layout by kind of news and amount of text, never the look of the page's last posters; a name's initial stays with the name; a verb is not said twice |
@@ -128,8 +132,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `5fa267c` | Posters: one page for a simple news, 2 or 3 airy pages for the rest, big letters, no detail left out or cut; list numbers stay with their line; heads in the photo are never cut; drawing 5 times faster |
 | 2026-12-29 | `db63c69` | stories shared / Instagram pause |
 | 2026-12-29 | `44bd0b5` | An adult listed before a boy of 17 is not taken for the child; a book review already in the Sheet is held |
-| 2026-12-29 | `28a54ec` | autofix: corrected held news |
-| 2026-12-29 | `a61212c` | stories shared / Instagram pause |
-| 2026-12-29 | `f9f8882` | powercut: daily report |
-| 2026-12-29 | `c9ef2c9` | powercut: notices written |
 <!-- recent-changes:end -->
