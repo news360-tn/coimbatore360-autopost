@@ -201,7 +201,8 @@ PLACE_STEMS = list(dict.fromkeys(f for w in COIMBATORE_WORDS if not w.isascii() 
     "சின்னதடாக", "சின்னவேடம்பட்டி", "சின்னியம்பாளைய", "சின்னமேட்டுப்பாளைய"]      # owner 14 Dec: own places that start with சின்ன (a prefix alone is not a match)
 # words that contain a place stem but are not the place: பேரூராட்சி = town panchayat (every district), கோவைக்காய் = a vegetable,
 # கோபிசெட்டிபாளையம் = Gobi in Erode district (contains செட்டிபாளையம்)
-NOT_PLACE = ["பேரூராட்சி", "பேரூர் கழக", "பேரூர் செயலாளர்", "கோவைக்காய்", "கோபிசெட்டிபாளைய", "கோபிச்செட்டிபாளைய"]
+# owner 29 Dec: an actress, not the city (Erode RN-1138 took the actress Priya Bhavani Shankar for the town Bhavani)
+NOT_PLACE = ["கோவை சரளா", "Kovai Sarala", "பேரூராட்சி", "பேரூர் கழக", "பேரூர் செயலாளர்", "கோவைக்காய்", "கோபிசெட்டிபாளைய", "கோபிச்செட்டிபாளைய"]
 
 
 # owner 29 Oct: START WITH COIMBATORE CITY ONLY (the whole district later: env CITY_ONLY=0 in the workflows).
@@ -928,7 +929,7 @@ def written_elsewhere(headline, script):
 
 # owner 23 Nov: towns of OTHER Tamil Nadu districts that came through as ours ("திருச்செந்தூர்" - Thoothukudi district - was posted as
 # Trichy news, RN-123). A headline that names one of these and no place of this page's district is not our news.
-SOUTH_AND_OTHER_TOWNS = ["திருச்செந்தூர்", "தூத்துக்குடி", "கோவில்பட்டி", "திருநெல்வேலி", "நெல்லை", "நாகர்கோவில்", "கன்னியாகுமரி", "ராமேஸ்வரம்",
+SOUTH_AND_OTHER_TOWNS = ["திருத்தணி", "ஊத்துக்கோட்டை", "கும்மிடிப்பூண்டி", "திருச்செந்தூர்", "தூத்துக்குடி", "கோவில்பட்டி", "திருநெல்வேலி", "நெல்லை", "நாகர்கோவில்", "கன்னியாகுமரி", "ராமேஸ்வரம்",
                          "காரைக்குடி", "சிவகங்கை", "விருதுநகர்", "சிவகாசி", "திண்டுக்கல்", "கொடைக்கானல்", "கும்பகோணம்", "மயிலாடுதுறை", "நாகப்பட்டினம்",
                          "வேளாங்கண்ணி", "திருவண்ணாமலை", "விழுப்புரம்", "கள்ளக்குறிச்சி", "பெரம்பலூர்", "அரியலூர்", "புதுக்கோட்டை", "தருமபுரி",
                          "கிருஷ்ணகிரி", "ஓசூர்", "தஞ்சாவூர்", "திருவாரூர்", "மதுரை", "சென்னை", "திருப்பரங்குன்றம்",
