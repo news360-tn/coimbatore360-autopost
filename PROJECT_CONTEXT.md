@@ -105,6 +105,27 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `89fcfaa` | A place the paper prints in short (ப.வேலூர், கோவை) is the same place as its full name, and a story held for it is judged again |
+| 2026-12-29 | `3f009f3` | stories shared / Instagram pause |
+| 2026-12-29 | `77f49ca` | stories shared / Instagram pause |
+| 2026-12-29 | `048f722` | stories shared / Instagram pause |
+| 2026-12-29 | `a5fb265` | stories shared / Instagram pause |
+| 2026-12-29 | `ecf941f` | stories shared / Instagram pause |
+| 2026-12-29 | `4b1c8a4` | stories shared / Instagram pause |
+| 2026-12-29 | `b29e8e9` | stories shared / Instagram pause |
+| 2026-12-29 | `871b01e` | stories shared / Instagram pause |
+| 2026-12-29 | `b811da4` | stories shared / Instagram pause |
+| 2026-12-29 | `2aef5c3` | stories shared / Instagram pause |
+| 2026-12-29 | `c3ec76d` | stories shared / Instagram pause |
+| 2026-12-29 | `eb6eced` | stories shared / Instagram pause |
+| 2026-12-29 | `620e269` | stories shared / Instagram pause |
+| 2026-12-29 | `7e2ad60` | stories shared / Instagram pause |
+| 2026-12-29 | `b47a3b5` | autofix: corrected held news |
+| 2026-12-29 | `ed18e32` | stories shared / Instagram pause |
+| 2026-12-29 | `44f750a` | stories shared / Instagram pause |
+| 2026-12-29 | `6698c02` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-29 | `4f2c667` | stories shared / Instagram pause |
+| 2026-12-29 | `60f2656` | stories shared / Instagram pause |
 | 2026-12-29 | `707b22f` | By-election, Prime Minister and court news that names our own town is local news again, not dropped as state-wide |
 | 2026-12-29 | `c710f3f` | stories shared / Instagram pause |
 | 2026-12-29 | `3ca6765` | stories shared / Instagram pause |
@@ -114,25 +135,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `34547ab` | stories shared / Instagram pause |
 | 2026-12-29 | `0da677b` | autofix: corrected held news |
 | 2026-12-29 | `a5b3f33` | stories shared / Instagram pause |
-| 2026-12-29 | `ddaebf6` | An event in another district is not ours because somebody's home is here; star lists and photo stories are not written, a person's name is not a town |
-| 2026-12-29 | `3c04e16` | powercut: notices written |
-| 2026-12-29 | `5891a1a` | stories shared / Instagram pause |
-| 2026-12-29 | `b45c4bb` | stories shared / Instagram pause |
-| 2026-12-29 | `96fa3eb` | The opening headline is no longer shortened into another meaning: it stays whole on two or three lines, only describing words are left out |
-| 2026-12-29 | `cc7b088` | stories shared / Instagram pause |
-| 2026-12-29 | `f2583b4` | stories shared / Instagram pause |
-| 2026-12-29 | `9be805f` | powercut: notices written |
-| 2026-12-29 | `90ce8a8` | stories shared / Instagram pause |
-| 2026-12-29 | `907998b` | Poster design test: the drawing needs a browser, the test job has none |
-| 2026-12-29 | `e5f4cf9` | Posters: every news gets its own design - colours by subject, layout by kind of news and amount of text, never the look of the page's last posters; a name's initial stays with the name; a verb is not said twice |
-| 2026-12-29 | `4580c68` | stories shared / Instagram pause |
-| 2026-12-29 | `5d069e8` | autofix: corrected held news |
-| 2026-12-29 | `1407396` | stories shared / Instagram pause |
-| 2026-12-29 | `b5ea24b` | A date without a year is read near the day the news was published: a notice of last January is never taken for next January |
-| 2026-12-29 | `68be99d` | stories shared / Instagram pause |
-| 2026-12-29 | `681eb80` | stories shared / Instagram pause |
-| 2026-12-29 | `4d17657` | stories shared / Instagram pause |
-| 2026-12-29 | `ce8a381` | A January date read in December is next year's: job camps and power cuts of January are no longer refused as over |
-| 2026-12-29 | `5a3d4eb` | powercut: notices written |
-| 2026-12-29 | `2b6aa6f` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
