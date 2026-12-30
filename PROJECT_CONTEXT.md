@@ -107,34 +107,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-30 | `da263d8` | A leader's name (எடப்பாடி பழனிசாமி) is not read as a town, so news about the leader is not refused as another district's |
-| 2026-12-29 | `bd01337` | facebook RN-1648 |
-| 2026-12-29 | `1ab716b` | posted RN-1648 |
-| 2026-12-29 | `5648aa1` | stories shared / Instagram pause |
-| 2026-12-29 | `81263c7` | stories shared / Instagram pause |
-| 2026-12-30 | `19543fc` | A readers' question and answer column is not news, and news about something sent to or from another state stays with the place it happened |
-| 2026-12-29 | `3241fe3` | stories shared / Instagram pause |
-| 2026-12-29 | `d09ddad` | pick: written and posted |
-| 2026-12-29 | `0d93521` | pick: picked news saved |
-| 2026-12-29 | `8060737` | stories shared / Instagram pause |
-| 2026-12-29 | `f01a654` | stories shared / Instagram pause |
-| 2026-12-29 | `a72e5f5` | pick: picked news saved |
-| 2026-12-29 | `996a710` | pick: list sent |
-| 2026-12-29 | `1e1faa4` | facebook RN-1644 |
-| 2026-12-29 | `84ca6d7` | posted RN-1644 |
-| 2026-12-29 | `0ae2d26` | stories shared / Instagram pause |
-| 2026-12-29 | `4d0717d` | stories shared / Instagram pause |
-| 2026-12-29 | `4b97a17` | posted RN-1620 |
-| 2026-12-30 | `89fcfaa` | A place the paper prints in short (ப.வேலூர், கோவை) is the same place as its full name, and a story held for it is judged again |
-| 2026-12-29 | `3f009f3` | stories shared / Instagram pause |
-| 2026-12-29 | `77f49ca` | stories shared / Instagram pause |
-| 2026-12-29 | `048f722` | stories shared / Instagram pause |
-| 2026-12-29 | `a5fb265` | stories shared / Instagram pause |
-| 2026-12-29 | `ecf941f` | stories shared / Instagram pause |
-| 2026-12-29 | `4b1c8a4` | stories shared / Instagram pause |
-| 2026-12-29 | `b29e8e9` | stories shared / Instagram pause |
-| 2026-12-29 | `871b01e` | stories shared / Instagram pause |
-| 2026-12-29 | `b811da4` | stories shared / Instagram pause |
-| 2026-12-29 | `2aef5c3` | stories shared / Instagram pause |
-| 2026-12-29 | `c3ec76d` | stories shared / Instagram pause |
+| 2026-12-30 | `9ca9ac9` | The same step of a running case from a second paper is not posted twice; towns of far districts are known on every page; child-protection news leaves out the neighbourhood |
+| 2026-12-30 | `5f76fd1` | stories shared / Instagram pause |
+| 2026-12-30 | `29906b3` | stories shared / Instagram pause |
+| 2026-12-30 | `cb164d4` | stories shared / Instagram pause |
+| 2026-12-30 | `ff3d7bc` | facebook RN-1652 |
+| 2026-12-30 | `00b38cf` | posted RN-1652 |
+| 2026-12-30 | `f1a9f6e` | stories shared / Instagram pause |
+| 2026-12-30 | `5f7de45` | autofix: corrected held news |
+| 2026-12-30 | `d1a8894` | stories shared / Instagram pause |
+| 2026-12-30 | `57689b6` | powercut: notices written |
+| 2026-12-30 | `0480d19` | stories shared / Instagram pause |
+| 2026-12-30 | `1b0104c` | stories shared / Instagram pause |
+| 2026-12-30 | `aee9ac3` | facebook RN-1655 |
+| 2026-12-30 | `c9a79cb` | posted RN-1655 |
+| 2026-12-30 | `275209c` | stories shared / Instagram pause |
+| 2026-12-30 | `e2cd20f` | stories shared / Instagram pause |
+| 2026-12-30 | `694da21` | stories shared / Instagram pause |
+| 2026-12-30 | `9388724` | powercut: notices written |
+| 2026-12-30 | `90a321f` | stories shared / Instagram pause |
+| 2026-12-30 | `ddb8d93` | posted RN-1647 |
+| 2026-12-30 | `ef67888` | stories shared / Instagram pause |
+| 2026-12-30 | `40dac0a` | autofix: corrected held news |
+| 2026-12-30 | `75ebe0c` | stories shared / Instagram pause |
+| 2026-12-30 | `82075a2` | stories shared / Instagram pause |
+| 2026-12-30 | `ea9b266` | powercut: notices written |
+| 2026-12-30 | `37efc43` | stories shared / Instagram pause |
+| 2026-12-30 | `6c4c3ea` | facebook RN-1638 |
+| 2026-12-30 | `cf437f9` | posted RN-1638 |
+| 2026-12-30 | `a25cbc9` | stories shared / Instagram pause |
+| 2026-12-30 | `b66b71a` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
