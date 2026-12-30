@@ -113,6 +113,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `1b12da3` | A town name that exists twice is read by its article; a news our own check refuses never stops the page; the fact check uses only the article |
 | 2026-12-30 | `caad2e9` | A town name that exists twice is read by its article; a news our own check refuses never stops the page; the fact check uses only the article |
 | 2026-12-30 | `f956457` | stories shared / Instagram pause |
 | 2026-12-30 | `f5cc275` | stories shared / Instagram pause |
@@ -142,5 +143,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `3e61fe5` | powercut: notices written |
 | 2026-12-30 | `3eab0e1` | stories shared / Instagram pause |
 | 2026-12-30 | `a5fd6d5` | stories shared / Instagram pause |
-| 2026-12-30 | `a0533fb` | autofix: corrected held news |
 <!-- recent-changes:end -->
