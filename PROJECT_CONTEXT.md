@@ -111,6 +111,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `d2efcae` | A page tells only its own district's news: no story without a place of ours, towns of the sister districts are known, a leader's name is no town, the article is read once more before posting; an MP's seat the article does not give is left out |
+| 2026-12-30 | `355e8be` | stories shared / Instagram pause |
+| 2026-12-30 | `d3f7a4f` | stories shared / Instagram pause |
+| 2026-12-30 | `7dfbd1b` | stories shared / Instagram pause |
+| 2026-12-30 | `8ab30e4` | powercut: notices written |
+| 2026-12-30 | `506858e` | stories shared / Instagram pause |
+| 2026-12-30 | `e3d5371` | stories shared / Instagram pause |
+| 2026-12-30 | `e7b6b97` | stories shared / Instagram pause |
+| 2026-12-30 | `33054a3` | stories shared / Instagram pause |
 | 2026-12-30 | `71c021f` | One news of two papers goes out once, a misprinted total is refused, and a town of ours that is another district's by the story's place line is refused before posting |
 | 2026-12-30 | `e810f34` | pick: written and posted |
 | 2026-12-30 | `4d60ac5` | pick: picked news saved |
@@ -132,13 +141,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `3245eee` | powercut: notices written |
 | 2026-12-30 | `08da917` | stories shared / Instagram pause |
 | 2026-12-30 | `08c4173` | stories shared / Instagram pause |
-| 2026-12-30 | `63c34d7` | autofix: corrected held news |
-| 2026-12-30 | `d062bd1` | stories shared / Instagram pause |
-| 2026-12-30 | `94e9ec9` | stories shared / Instagram pause |
-| 2026-12-30 | `4579079` | stories shared / Instagram pause |
-| 2026-12-30 | `c1149b0` | powercut: notices written |
-| 2026-12-30 | `d330ea5` | stories shared / Instagram pause |
-| 2026-12-30 | `d7e8067` | stories shared / Instagram pause |
-| 2026-12-30 | `d213c80` | stories shared / Instagram pause |
-| 2026-12-30 | `5e5e730` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
