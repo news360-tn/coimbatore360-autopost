@@ -112,34 +112,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-30 | `d2efcae` | A page tells only its own district's news: no story without a place of ours, towns of the sister districts are known, a leader's name is no town, the article is read once more before posting; an MP's seat the article does not give is left out |
-| 2026-12-30 | `355e8be` | stories shared / Instagram pause |
-| 2026-12-30 | `d3f7a4f` | stories shared / Instagram pause |
-| 2026-12-30 | `7dfbd1b` | stories shared / Instagram pause |
-| 2026-12-30 | `8ab30e4` | powercut: notices written |
-| 2026-12-30 | `506858e` | stories shared / Instagram pause |
-| 2026-12-30 | `e3d5371` | stories shared / Instagram pause |
-| 2026-12-30 | `e7b6b97` | stories shared / Instagram pause |
-| 2026-12-30 | `33054a3` | stories shared / Instagram pause |
-| 2026-12-30 | `71c021f` | One news of two papers goes out once, a misprinted total is refused, and a town of ours that is another district's by the story's place line is refused before posting |
-| 2026-12-30 | `e810f34` | pick: written and posted |
-| 2026-12-30 | `4d60ac5` | pick: picked news saved |
-| 2026-12-30 | `82cb61f` | posted RN-1666 |
-| 2026-12-30 | `0770fe4` | stories shared / Instagram pause |
-| 2026-12-30 | `e227f07` | pick: picked news saved |
-| 2026-12-30 | `482d05b` | pick: list sent |
-| 2026-12-30 | `f3535cb` | stories shared / Instagram pause |
-| 2026-12-30 | `e608851` | stories shared / Instagram pause |
-| 2026-12-30 | `278a2f9` | powercut: notices written |
-| 2026-12-30 | `e72a8b2` | autofix: corrected held news |
-| 2026-12-30 | `1736573` | stories shared / Instagram pause |
-| 2026-12-30 | `22e8e3d` | stories shared / Instagram pause |
-| 2026-12-30 | `c90a1eb` | stories shared / Instagram pause |
-| 2026-12-30 | `5e0d0fe` | posted RN-1659 |
-| 2026-12-30 | `10f6a0c` | stories shared / Instagram pause |
-| 2026-12-30 | `c394e9d` | stories shared / Instagram pause |
-| 2026-12-30 | `11d49c9` | stories shared / Instagram pause |
-| 2026-12-30 | `3245eee` | powercut: notices written |
-| 2026-12-30 | `08da917` | stories shared / Instagram pause |
-| 2026-12-30 | `08c4173` | stories shared / Instagram pause |
+| 2026-12-30 | `caad2e9` | A town name that exists twice is read by its article; a news our own check refuses never stops the page; the fact check uses only the article |
+| 2026-12-30 | `f956457` | stories shared / Instagram pause |
+| 2026-12-30 | `f5cc275` | stories shared / Instagram pause |
+| 2026-12-30 | `43e357f` | powercut: notices written |
+| 2026-12-30 | `dd99054` | facebook RN-1686 |
+| 2026-12-30 | `465786a` | posted RN-1686 |
+| 2026-12-30 | `942e822` | stories shared / Instagram pause |
+| 2026-12-30 | `8199e61` | stories shared / Instagram pause |
+| 2026-12-30 | `4d52e9d` | stories shared / Instagram pause |
+| 2026-12-30 | `8066d65` | stories shared / Instagram pause |
+| 2026-12-30 | `f63074d` | powercut: notices written |
+| 2026-12-30 | `2dabda4` | autofix: corrected held news |
+| 2026-12-30 | `dd9835f` | stories shared / Instagram pause |
+| 2026-12-30 | `22bf7f5` | powercut: notices written |
+| 2026-12-30 | `5318408` | stories shared / Instagram pause |
+| 2026-12-30 | `1b1370b` | stories shared / Instagram pause |
+| 2026-12-30 | `51fc482` | facebook RN-1682 |
+| 2026-12-30 | `30d01fe` | posted RN-1682 |
+| 2026-12-30 | `d5c4cf4` | pick: written and posted |
+| 2026-12-30 | `10f72c2` | pick: picked news saved |
+| 2026-12-30 | `6dbd3bc` | stories shared / Instagram pause |
+| 2026-12-30 | `64908a4` | pick: picked news saved |
+| 2026-12-30 | `272cce4` | pick: list sent |
+| 2026-12-30 | `2bd9ca6` | stories shared / Instagram pause |
+| 2026-12-30 | `02bcc9c` | stories shared / Instagram pause |
+| 2026-12-30 | `65eb1c7` | stories shared / Instagram pause |
+| 2026-12-30 | `3e61fe5` | powercut: notices written |
+| 2026-12-30 | `3eab0e1` | stories shared / Instagram pause |
+| 2026-12-30 | `a5fd6d5` | stories shared / Instagram pause |
+| 2026-12-30 | `a0533fb` | autofix: corrected held news |
 <!-- recent-changes:end -->
