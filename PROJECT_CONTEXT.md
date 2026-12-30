@@ -114,6 +114,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `4b7dffb` | Cinema news only when it happens in our district |
+| 2026-12-30 | `c75c470` | facebook RN-1684 |
+| 2026-12-30 | `361a162` | posted RN-1684 |
+| 2026-12-30 | `ae54b51` | stories shared / Instagram pause |
+| 2026-12-30 | `299f328` | stories shared / Instagram pause |
+| 2026-12-30 | `4b309b2` | stories shared / Instagram pause |
+| 2026-12-30 | `0bb81ac` | autofix: corrected held news |
+| 2026-12-30 | `a674247` | stories shared / Instagram pause |
 | 2026-12-30 | `1b12da3` | A town name that exists twice is read by its article; a news our own check refuses never stops the page; the fact check uses only the article |
 | 2026-12-30 | `caad2e9` | A town name that exists twice is read by its article; a news our own check refuses never stops the page; the fact check uses only the article |
 | 2026-12-30 | `f956457` | stories shared / Instagram pause |
@@ -136,12 +144,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `d5c4cf4` | pick: written and posted |
 | 2026-12-30 | `10f72c2` | pick: picked news saved |
 | 2026-12-30 | `6dbd3bc` | stories shared / Instagram pause |
-| 2026-12-30 | `64908a4` | pick: picked news saved |
-| 2026-12-30 | `272cce4` | pick: list sent |
-| 2026-12-30 | `2bd9ca6` | stories shared / Instagram pause |
-| 2026-12-30 | `02bcc9c` | stories shared / Instagram pause |
-| 2026-12-30 | `65eb1c7` | stories shared / Instagram pause |
-| 2026-12-30 | `3e61fe5` | powercut: notices written |
-| 2026-12-30 | `3eab0e1` | stories shared / Instagram pause |
-| 2026-12-30 | `a5fd6d5` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
