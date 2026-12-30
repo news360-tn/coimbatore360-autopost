@@ -1,39 +1,42 @@
-02:13:55 1 held news to fix: ['RN-1694']
+05:03:09 1 held news to fix: ['RN-1700']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.6-flash for 3 min
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3-flash-preview (15s)
-attempt 1 gemini/gemini-3-flash-preview: 4 problems
-  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  slide 1 line 1 longer than 60 characters
-  caption needs 5 hashtags (Instagram max), has 6
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 6 ('மதுரை தமிழக சிறப்புக் காவல் படை, 6ம் பட்டாலியன் கமாண்டர் மது')
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 ok gemini/gemini-3.1-flash-lite (3s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The article states Ashish Puniya is appointed as 'Madurai North Police Commissioner', but the article text actually says 'Madurai North Police Commissioner' (மதுரை வடக்கு போலீஸ் கமிஷனர்) for Ashish Puniya, which is factually incorrect as the article lists him as 'மதுரை வடக்கு போலீஸ் கமிஷனர்' while the context of the article implies he is an ASP promoted to a post, and the article lists 'Madurai North Deputy Commissioner' (மதுரை வடக்கு துணை கமிஷனர்) separately for Karthik. The article actually says 'மதுரை வடக்கு போலீஸ் கமிஷனர்' for Ashish Puniya which is an error in the source text provided, but the draft repeats this error.
-repair 1 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
-  fact-check: The article states Ashish Puniya is appointed as 'Madurai North Police Commissioner', but the article text actually says 'Madurai North Police Commissioner' (மதுரை வடக்கு போலீஸ் கமிஷனர்) for Ashish Puniya, which is factually incorrect as the article lists him as 'மதுரை வடக்கு போலீஸ் கமிஷனர்' while the context of the article implies he is an ASP promoted to a post, and the article lists 'Madurai North Deputy Commissioner' (மதுரை வடக்கு துணை கமிஷனர்) separately for Karthik. The article actually says 'மதுரை வடக்கு போலீஸ் கமிஷனர்' for Ashish Puniya which is an error in the source text provided, but the draft repeats this error.
-ok gemini/gemini-3.1-flash-lite (3s)
-repair 2 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 6 ('மதுரை தமிழக சிறப்புக் காவல் படை, 6ம் பட்டாலியன் கமாண்டர் மது')
-ok gemini/gemini-3.1-flash-lite (3s)
-hl2 stays whole (37 letters): 'தமிழகத்தில் ஐபிஎஸ் அதிகாரிகள் மாற்றம்'
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: caption - கோவை மாநகர புதிய போலீஸ் கமிஷனராக பிரவீன் குமார் அபினபு நியமனம்: தமிழகத்தில் ஐபிஎ
-02:15:45 RN-1694 FIXED - posts with the corrected text: கோவை மாநகர புதிய போலீஸ் கமிஷனராக பிரவீன் குமார் அபினபு நியமனம்: தமிழகத்தில் ஐபிஎ
+attempt 1 gemini/gemini-3.1-flash-lite: 6 problems
+  reel_script has English words (in, rcp, uei) - the voice cannot read them; write them in Tamil letters
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('புதிய தொழில்முனைவோரை உருவாக்கும் திட்டங்கள்: விண்ணப்பிக்க அழைப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  known issue english_in_voice: voice script has English words the voice skips (in, rcp, uei) - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 6 -> 1 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('புதிய தொழில்முனைவோரை உருவாக்கும் திட்டங்கள்: விண்ணப்பிக்க அழைப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 4 problems
+  reel_script has English words (in, rcp, uei) - the voice cannot read them; write them in Tamil letters
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  reel_script must tell how the story ENDED, as the article's last lines say ('புதிய தொழில்முனைவோரை உருவாக்கும் திட்டங்கள்: விண்ணப்பிக்க அழைப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  known issue english_in_voice: voice script has English words the voice skips (in, rcp, uei) - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (31 letters): 'ஜனவரி 9 விண்ணப்பிக்க கடைசி நாள்'
+proofread rejected (2 problems)
+  reel_script must tell how the story ENDED, as the article's last lines say ('புதிய தொழில்முனைவோரை உருவாக்கும் திட்டங்கள்: விண்ணப்பிக்க அழைப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  hl1 (the first headline on screen) must name the place 'தமிழ்நாடு', e.g. 'தமிழ்நாடு: ...' or 'தமிழ்நாடு-இல் ...' - viewers share news of their own area
+viral: caption - புதிய தொழில்முனைவோருக்கு மத்திய அரசின் 'ரேம்ப்' திட்டம்: ஜனவரி 9-க்குள் விண்ணப்ப
+05:03:18 RN-1700 NOT fixed (try 1 of 2 ): still held: held: location is only the district - the town from the article is missing
