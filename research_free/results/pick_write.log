@@ -1,28 +1,29 @@
 held power cuts that never posted do not count as filed: ['RN-1565']
-writing [N]: கோவை சம்பவத்துக்கு சினிமா காரணமா? - ஆர்.கே செல்வமணி அளித்த ப
-writing [N]: புத்தாண்டு கொண்டாட்டம் தங்கும் விடுதிகளுக்கு எச்சரிக்கை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+writing [N]: கோவையில் முதல்வர், வித்யா ராமராஜ் சாதனை, பெரியார் அறிவுலக ஊழ
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-writing [N]: பள்ளிகளுக்கு பாட புத்தகங்கள் பயணம்
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.6-flash for 3 min
+writing [N]: போலீஸ் செய்திகள்: கோயம்புத்தூர்
+writing [N]: நாளை இரவு! நகரம் முழுவதும் 1,600 போலீஸ் கண்காணிப்பு: விபத்து
+ok gemini/gemini-3.6-flash (51s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('நகரம் முழுவதும் 1,600 போலீஸ் கண்காணிப்பு: விபத்து நடக்காமல் தடுக்க முழு கண்காணிப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 41 ('கோவை மாநகரில், 41 முக்கிய சந்திப்பு உள்ளிட்ட, 35 இடங்களில் வ'); 14 ('14 அதிவிரைவுப் படையினரும் ரோந்துப் பணியில் ஈடுபடவும், 7 அதித')
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1,600 ('நகரம் முழுவதும் 1,600 போலீஸ் கண்காணிப்பு: விபத்து நடக்காமல் ')
+ok gemini/gemini-3.6-flash (58s)
+attempt 1 gemini/gemini-3.6-flash: 3 problems
+  numbers not found in the article: 20
+  not grounded: location 'பொள்ளாச்சி' is not in the article
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 29 ('ஆந்திரா மாநிலம், இருப்பி புட்டு பகுதியை சேர்ந்தவர் ஜித்து, 2'); 10 ('அப்போது, குழாயினுள் இருந்து, 2 கஞ்சா பொட்டலத்தை (தலா 10 கிரா')
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  reel_script has 52 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (7s)
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 29 ('ஆந்திரா மாநிலம், இருப்பி புட்டு பகுதியை சேர்ந்தவர் ஜித்து, 2')
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
     "code": 503,
@@ -32,141 +33,166 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.5-flash for 3 min
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.5-flash for 3 min
-ok gemini/gemini-3-flash-preview (11s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption needs 5 hashtags (Instagram max), has 6
-ok gemini/gemini-3-flash-preview (11s)
-attempt 1 gemini/gemini-3-flash-preview: 4 problems
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு கோயம்புத்தூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
-  reel_script has 82 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption needs 5 hashtags (Instagram max), has 6
-  numbers not found in the article: 8
-ok gemini/gemini-3.1-flash-lite (1s)
-hl1 stays whole (42 letters): 'பொள்ளாச்சியில் பாடப் புத்தகங்கள் விநியோகம்'
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  numbers not found in the article: 8
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
-hl1 stays whole (42 letters): 'பொள்ளாச்சியில் பாடப் புத்தகங்கள் விநியோகம்'
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (2s)
-hl1 stays whole (42 letters): 'பொள்ளாச்சியில் பாடப் புத்தகங்கள் விநியோகம்'
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - பொள்ளாச்சியில் 87 பள்ளிகளுக்கு பாடப் புத்தகங்கள் அனுப்பும் பணி தொடக்கம்: 10,300 
-ok gemini/gemini-3-flash-preview (6s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-1638","first":"RN-1685"}
-posting job started at once
-ok gemini/gemini-3.1-flash-lite (18s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: caption - கோவையில் வெப்சீரிஸ் பார்த்து கொலையா? - ஆர்.கே. செல்வமணி விளக்கம்
-ok gemini/gemini-3-flash-preview (7s)
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3-flash-preview (9s)
-picture library: the private copy is used
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: lib_murder_scene_tape_1.jpg 35, tn_murder_02.jpg 35
-library check, gemini-3.5-flash-lite: RuntimeError 503
-opening check: th_murder_4.jpg 70
-imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ..., 'finishReason': 'CONTENT_FILTERED'}]}
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-image match: True The scene depicts a press conference setup with a table and microphones, which is suitable for announcements regarding w
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-no connection to gemini/gemini-3.6-flash after 3 tries - skipped for 3 min
-image match: True The scene depicts a press conference setting which is appropriate for the story, but the text on the document and the mi
-image match: refused - garbled letters on a board
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-second try not made for 'R.K. Selvamani reacts to Coimbatore Swat' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
-ok gemini/gemini-3-flash-preview (10s)
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  reel_script has 81 words; need 48-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption needs 5 hashtags (Instagram max), has 6
-ok gemini/gemini-3.1-flash-lite (1s)
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-image match: True The scene shows a press meet/conference setting which is appropriate for film union officials (like FEFSI president R.K.
-images made: 3 for 'R.K. Selvamani reacts to Coimbatore Swat'
-bridge: 200 <!DOCTYPE html><html><head><script nonce="8TTWOznciOsZFq74k8XbKA">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
-ok gemini/gemini-3.1-flash-lite (50s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (2s)
-hl2 stays whole (34 letters): 'நள்ளிரவு 12 மணி வரை மட்டுமே அனுமதி'
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - வால்பாறையில் புத்தாண்டு கொண்டாட்டம்: நள்ளிரவு 12 மணிக்கு மேல் சாலையில் கூடத் தடை
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3.1-flash-lite (5s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The caption mentions '1,600 போலீஸ் கண்காணிப்பு' which contradicts the article's headline and body stating 1,750 police.
+  The caption states '41 முக்கிய சந்திப்புகள் உள்ளிட்ட 35 இடங்களில் வாகனத் தணிக்கை' which is a logical error as 35 cannot include 41.
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 2 problems
+  fact-check: The caption mentions '1,600 போலீஸ் கண்காணிப்பு' which contradicts the article's headline and body stating 1,750 police.
+  fact-check: The caption states '41 முக்கிய சந்திப்புகள் உள்ளிட்ட 35 இடங்களில் வாகனத் தணிக்கை' which is a logical error as 35 cannot include 41.
+ok gemini/gemini-3.1-flash-lite (4s)
+proofread rejected (3 problems)
+  reel_script has 81 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 29 ('ஆந்திரா மாநிலம், இருப்பி புட்டு பகுதியை சேர்ந்தவர் ஜித்து, 2')
+viral: caption - நெகமத்தில் விபத்தில் தொழிலாளி உயிரிழப்பு: கஞ்சா மற்றும் மோட்டார் திருட்டு வழக்கி
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+ok gemini/gemini-3.1-flash-lite (2s)
+picture library: the private copy is used
+ok gemini/gemini-3.1-flash-lite (3s)
+hl2 stays whole (31 letters): '252 இடங்களில் தீவிர கண்காணிப்பு'
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - கோவையில் புத்தாண்டு கொண்டாட்டத்திற்கு 1,750 போலீசார் பாதுகாப்பு: 252 இடங்களில் த
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+library check: lib_ganja_seized_1.jpg 85, lib_handcuffs_table_2.jpg 80, tn_death_condolence_01.jpg 60, tn_ganja_01.jpg 85, tn_house_theft_01.jpg 50
+library check, gemini-3.5-flash-lite: RuntimeError 503
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
   "error": {
     "code": 503,
-    "message": "This model is currently experiencing high d
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261230-1641","first":"RN-1686"}
-ok gemini/gemini-3.5-flash (47s)
-ok gemini/gemini-3.5-flash (56s)
-library check: tn_new_year_01.jpg 85, tn_seed_shop_01.jpg 0
-opening check: th_road_2.jpg 35, th_road_3.jpg 30, th_road_4.jpg 50
+    "message": "This model is currently experiencing h
+opening check: th_theft_2.jpg 20, th_theft_3.jpg 15, th_theft_4.jpg 10, th_theft_1.jpg 25
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
 imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
 imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-image match: True The image shows a police officer addressing a gathering, which fits a news story about police rules and strict enforceme
+image match: True The scene shows a police officer and a man by a motorbike, which suits a news story about vehicle theft. However, the la
+image match: refused - garbled letters on a board
+ok gemini/gemini-3.1-flash-lite (7s)
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ..., 'finishReason': 'CONTENT_FILTERED'}]}
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+second try not made for 'Negamam police arrest 3 persons in ganja' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
 imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
 imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-image match: True The image shows police officers and a checkpost barricade on a hill road, which accurately matches the news about police
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+image match: True The scene shows items related to a ganja arrest case on a table, which suitably illustrates the news story. There are no
 imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
 imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-image match: True The illustration depicts police personnel on a road in a scenic hilly landscape reminiscent of Valparai, fitting the con
-images made: 3 for 'Valparai New Year rules: No road celebra'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261230-1644","first":"RN-1687"}
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  caption needs 5 hashtags (Instagram max), has 6
+  not grounded: place word 'கோயம்புத்தூர்' is not in the article
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+image match: True The image shows a police vehicle on a road, which fits the theme of police and road incidents in the news story. There a
+images made: 3 for 'Negamam police arrest 3 persons in ganja'
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - கோவை 2026: முதல்வர் வருகை முதல் சாதனை வரை
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261230-2042","first":"RN-1688"}
+posting job started at once
+writing [N]: பாஜக தேசிய தலைவரின் பொங்கல் முதல் பரபரப்பான தேர்தல், சூலூர் 
+ok gemini/gemini-3.1-flash-lite (7s)
+ok gemini/gemini-3.1-flash-lite (3s)
+attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): சூலூர் ('-Kovai Photo Rewind Part 1 பாஜக தேசிய தலைவரின் பொங்கல் முதல்')
+  copied sentences: the caption repeats 17 words in a row of the article - tell the same facts in your own short sentences
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-2042","first":"RN-1689"}
+ok gemini/gemini-3.1-flash-lite (1s)
+writing [N]: கொலை நகரமாக மாறி வரும் கோவை!
+ok gemini/gemini-3.1-flash-lite (2s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (3s)
+attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
+  reel_script has 50 words; need 54-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோயம்புத்தூர்' and the news itself, e.g. 'கோயம்புத்தூர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 6 ('வீடியோ: https://www.youtube.com/watch?v=Gr6ffBLMG4s கொலை நகர'); 4 ('வீடியோ: https://www.youtube.com/watch?v=Gr6ffBLMG4s கொலை நகர')
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-2042","first":"RN-1690"}
+ok gemini/gemini-3.1-flash-lite (2s)
+hl2 stays whole (31 letters): 'மறக்க முடியாத முக்கிய தருணங்கள்'
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+ok gemini/gemini-3.1-flash-lite (3s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
+  reel_script has 51 words; need 54-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  source/outlet name or link appears: http, www.
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
+  reel_script has 46 words; need 54-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  source/outlet name or link appears: http, www.
+ok gemini/gemini-3.1-flash-lite (9s)
+proofread rejected (4 problems)
+  reel_script has 49 words; need 54-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 6 ('வீடியோ: https://www.youtube.com/watch?v=Gr6ffBLMG4s கொலை நகர'); 4 ('வீடியோ: https://www.youtube.com/watch?v=Gr6ffBLMG4s கொலை நகர')
+viral: caption - கோவையில் தொடரும் கொலைச் சம்பவங்கள்: பொதுமக்கள் அச்சம்
+ok gemini/gemini-3.1-flash-lite (5s)
+ok gemini/gemini-3.1-flash-lite (29s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - கோவையின் 2026-ம் ஆண்டின் மறக்க முடியாத தருணங்கள்: ரேக்ளா முதல் தேர்தல் வரை - கோவ
+library check, gemini-3.1-flash-lite: RuntimeError 503
+ok gemini/gemini-3.1-flash-lite (5s)
+library check: lib_murder_scene_tape_1.jpg 85, tn_murder_02.jpg 85
+opening check: th_murder_4.jpg 85
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ..., 'finishReason': 'CONTENT_FILTERED'}]}
+image match: True The scene shows a yellow crime scene tape across a street, which suits a story about murder incidents. However, the tape
+image match: refused - garbled letters on a board
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+second try not made for 'Public concern over rising murder incide' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene depicts a police vehicle on a city street in India, which is relevant for a local news story about crime and p
+images made: 3 for 'Public concern over rising murder incide'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261230-2044","first":"RN-1691"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-2044","first":"RN-1692"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/warning-for-new-year-s-eve-hostels/4417265
-manual link added: https://cinema.dinamalar.com/news/kollywood/is-cinema-responsible-for-the-coimbatore-incident-rk-selvama/143136
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/textbook-trips-to-schools/4416579
-candidate filter: collected=3
-to write: 3 Coimbatore district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Coimbatore; time left 79 min
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/snake-attacks-in-front-of-collector-s-office/4417680
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/a-separate-department-is-required-for-senior-citizens/4417755
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/tasmac-workers-stage-protest/4417495
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/stores-lying-unutilised-in-municipal-market-premises/4417556
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/municipal-land-that-will-again-become-a-garbage-dump-will-it-be-put-to-use/4417555
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/people-hope-to-save-rainwater-without-filling-garbage-in-abandoned-quarries/4417598
+manual link added: https://www.dailythanthi.com/videos/coimbatore-is-turning-into-a-city-of-murders
+manual link added: https://www.vikatan.com/government-and-politics/governance/january-to-june-coimbatore-photo-rewind-of-the-year-2026
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/police-news-coimbatore/4417552
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/4417404/tonight-1600-police-surveillance-across-the-city-full-surveillance-to-prevent-accidents
+manual link added: https://www.vikatan.com/government-and-politics/governance/kovai-2026-cm-visit-vidya-ramraj-periyar-arivulagam-scam-allegations-swathis-murder-photo-rewind-2026
+candidate filter: collected=11
+to write: 11 Coimbatore district candidates (max 8 stories)
+round: top 8 of 11 candidates
+daily maximum 45: 42 written today - this round writes at most 3
+candidates waiting: 11 Coimbatore; time left 79 min
+try (N) manual=True: https://www.vikatan.com/government-and-politics/governance/k
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://cinema.dinamalar.com/news/kollywood/is-cinema-respon
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-auto images: 0 of 1 stories ({})
-posting job started at once
 auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 72 min
-filed: 3 Coimbatore district stories (target 3), reels only
+posting job started at once
+try (N) manual=True: https://www.vikatan.com/government-and-politics/governance/j
+auto images: 0 of 1 stories ({'fal-ai/flux/schnell': 3})
+try (N) manual=True: https://www.dailythanthi.com/videos/coimbatore-is-turning-in
+auto images: 0 of 1 stories ({'fal-ai/flux/schnell': 3})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 5})
+auto images: 0 of 1 stories ({'fal-ai/flux/schnell': 5})
+candidate loop ended: left 6, tried={'N': 5}, done={'N': 5}, time left 74 min
+filed: 5 Coimbatore district stories (target 8), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":1} 
-stories: 3
+All News sheet: {"ok":true,"added":11,"updated":0} 
+stories: 5
