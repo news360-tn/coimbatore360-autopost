@@ -1,21 +1,183 @@
 held power cuts that never posted do not count as filed: ['RN-1565']
+writing [N]: மீண்டும் குப்பை கிடங்காக மாறும் நகராட்சி நிலம்: பயன்பாட்டிற்
+writing [N]: கோவை, சேலத்திற்கு போலீஸ் கமிஷனர்கள் நியமனம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+writing [N]: கைவிட்ட குவாரிகளில் குப்பை நிரப்பாமல் மழை நீரை சேமிக்க மக்கள
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 4 problems
+  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  caption needs 5 hashtags (Instagram max), has 6
+  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 6 ('மதுரை தமிழக சிறப்புக் காவல் படை, 6ம் பட்டாலியன் கமாண்டர் மது')
+ok gemini/gemini-3.1-flash-lite (8s)
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
+  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோயம்புத்தூர்' and the news itself, e.g. 'கோயம்புத்தூர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok gemini/gemini-3.6-flash (20s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok gemini/gemini-3.1-flash-lite (0s)
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 6 ('மதுரை தமிழக சிறப்புக் காவல் படை, 6ம் பட்டாலியன் கமாண்டர் மது')
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (4s)
+ok gemini/gemini-3.1-flash-lite (4s)
+hl2 stays whole (34 letters): 'பிரவீன் குமார் அபினபு பொறுப்பேற்பு'
+proofread by gemini/gemini-3.1-flash-lite: 2 problems
+viral: caption - கோவை, சேலத்திற்கு புதிய போலீஸ் கமிஷனர்கள் நியமனம்
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - கோவையில் 70-க்கும் மேற்பட்ட கைவிடப்பட்ட குவாரிகள்: கழிவுகள் கொட்டுவதை தடுத்து மழ
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+ok gemini/gemini-3.1-flash-lite (5s)
+ok gemini/gemini-3-flash-preview (8s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0039","first":"RN-1693"}
+posting job started at once
+picture library: the private copy is used
+library check: nothing fits
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+writing [N]: பயன்பாடின்றி வீணாகும் கடைகள் நகராட்சி சந்தை வளாகத்தில் அவலம்
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+ok gemini/gemini-3.1-flash-lite (3s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  hl2 is 33 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (32 letters): 'ரூ.6.84 கோடியில் வீணாகும் கடைகள்'
+ok gemini/gemini-3.1-flash-lite (1s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+hl2 stays whole (32 letters): 'ரூ.6.84 கோடியில் வீணாகும் கடைகள்'
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+ok gemini/gemini-3.1-flash-lite (2s)
+hl2 stays whole (32 letters): 'ரூ.6.84 கோடியில் வீணாகும் கடைகள்'
+proofread rejected (1 problems)
+  slide 2 title longer than 18 characters
+viral: caption - உடுமலை நகராட்சி சந்தை வளாகத்தில் 60 கடைகள் பயன்பாடின்றி வீணாகிறது: ரூ.6.84 கோடி 
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+image match: True The scene correctly depicts a police commissioner's office with police personnel and a police vehicle, making it suitabl
+image match: refused - garbled letters on a board
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+second try not made for 'New Police Commissioners appointed for C' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+ok gemini/gemini-3.1-flash-lite (3s)
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The illustration shows an Indian Police Service (IPS) uniform in an office setting, which correctly matches a news story
+ok gemini/gemini-3.1-flash-lite (5s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+attempt 1 gemini/gemini-3.1-flash-lite: 0 problems
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+ok gemini/gemini-3.1-flash-lite (2s)
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The illustration depicts a police courtyard in India with police personnel in uniform and white off-road vehicles common
+images made: 3 for 'New Police Commissioners appointed for C'
+ok gemini/gemini-3.1-flash-lite (14s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - உடுமலை: 6.5 ஏக்கர் நகராட்சி நிலத்தில் மீண்டும் குப்பை கொட்டப்படுவதால் மக்கள் அவத
+ok gemini/gemini-3.1-flash-lite (1s)
+bridge: 200 <!DOCTYPE html><html><head><script nonce="elc8laFNKmNRhi5Ce3pu2Q">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use st
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0041","first":"RN-1694"}
+writing [N]: ‘மைவி3’ மோசடி: 3,500 பேர் புகார்
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0041","first":"RN-1695"}
+library check: lib_garbage_heap_1.jpg 98, tn_council_tax_01.jpg 40, tn_garbage_01.jpg 95
+ok gemini/gemini-3.1-flash-lite (7s)
+attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
+  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'கோவை', e.g. 'கோவை: ...' or 'கோவை-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 100 ('பிற மாநிலத்தை சேர்ந்த 100க்கும் மேற்பட்டோர், மாநகர போலீஸ் கம')
+opening check: th_civic_3.jpg 35, th_civic_4.jpg 20, th_civic_1.jpg 85, th_civic_2.jpg 90
+ok gemini/gemini-3.1-flash-lite (11s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+images made: 3 for 'Udumalaipettai: 6.5-acre municipal land '
+ok gemini/gemini-3.1-flash-lite (6s)
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: voice send line, caption - ‘மைவி3’ மோசடி: 3,500 பேர் புகார், ரூ.29 கோடி ஏமாற்றப்பட்டதாக அதிர்ச்சி தகவல்
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0041","first":"RN-1696"}
+ok gemini/gemini-3.1-flash-lite (4s)
+library check: tn_money_fraud_01.jpg 75
+opening check: th_fraud_2.jpg 85, th_fraud_3.jpg 78, th_fraud_4.jpg 30, th_fraud_1.jpg 35
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene depicts a police officer in an office setting with paperwork, which is appropriate for a fraud investigation s
+image match: refused - garbled letters on a board
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+second try not made for '‘MyV3’ scam: 3,500 more victims file com' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene shows a crowd gathered outside a police station to file complaints, which fits the news story about victims fi
+image match: refused - garbled letters on a board
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+second try not made for '‘MyV3’ scam: 3,500 more victims file com' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
+images made: 3 for '‘MyV3’ scam: 3,500 more victims file com'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0043","first":"RN-1697"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/a-separate-department-is-required-for-senior-citizens/4417755
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/tasmac-workers-stage-protest/4417495
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/physical-education-teachers-ordered-not-to-be-taken-to-water-bodies/4417756
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/snake-attacks-in-front-of-collector-s-office/4417680
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/4417265/warning-for-new-year-s-eve-hostels
 manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/miv3-scam-3500-people-complain/4417783
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/stores-lying-unutilised-in-municipal-market-premises/4417556
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/people-hope-to-save-rainwater-without-filling-garbage-in-abandoned-quarries/4417598
 manual link added: https://www.dinamalar.com/news/tamil-nadu-news/police-commissioners-appointed-for-coimbatore-salem/4417808
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/a-separate-department-is-required-for-senior-citizens/4417755
-candidate filter: collected=6
-to write: 6 Coimbatore district candidates (max 3 stories)
-round: top 3 of 6 candidates
-daily cap: 47 stories already written today (cap 45) - only main / important news is written now
-archive round: priority scan only (urgent local news, if any)
-candidates waiting: 0 Coimbatore; time left 79 min
-candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min
-filed: 0 Coimbatore district stories (target 3), reels only
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/municipal-land-that-will-again-become-a-garbage-dump-will-it-be-put-to-use/4417555
+candidate filter: collected=8
+to write: 8 Coimbatore district candidates (max 5 stories)
+round: top 5 of 8 candidates
+candidates waiting: 8 Coimbatore; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/police-commis
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+auto images: 0 of 1 stories ({})
+posting job started at once
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+auto images: 0 of 1 stories ({'fal-ai/flux/schnell': 3})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 5})
+candidate loop ended: left 3, tried={'N': 5}, done={'N': 5}, time left 74 min
+filed: 5 Coimbatore district stories (target 5), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":3} 
-stories: 0
+All News sheet: {"ok":true,"added":1,"updated":7} 
+stories: 5
