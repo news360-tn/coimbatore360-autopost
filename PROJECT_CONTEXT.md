@@ -128,6 +128,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-31 | `170c04d` | Power cuts: a stopped page gives an empty list, not a failed run |
+| 2026-12-31 | `b0eabef` | powercut: notices written |
+| 2026-12-31 | `c10a26c` | stories shared / Instagram pause |
+| 2026-12-31 | `1b41c63` | posting stopped: Instagram account error |
+| 2026-12-31 | `b2a0e00` | Posting starts again: 15 news a day, the power cuts on top |
+| 2026-12-31 | `328b45a` | 15 news a day with the power cuts on top, 45 minutes between posts (20 for urgent news); who comments LINK gets paper, date, link and our video by message; new end card; 4 PM mail with the news that was not posted and finished videos to download; the News360 Backend is removed |
+| 2026-12-31 | `d6940e2` | Safe posting: at most 15 a day one hour apart, spread over the day; best news first, 3 crime news at most; sensitive news on Instagram only; suspended pages off; nothing goes out until the owner starts |
+| 2026-12-31 | `2db6ce1` | posted RN-1724 |
+| 2026-12-31 | `6331810` | stories shared / Instagram pause |
+| 2026-12-31 | `99ad362` | pick: written and posted |
+| 2026-12-31 | `2e5043d` | pick: picked news saved |
 | 2026-12-31 | `6c69157` | Crime news is told in general: no private person's name, only role and town; tests follow the new rule |
 | 2026-12-31 | `8d6151c` | stories shared / Instagram pause |
 | 2026-12-31 | `d5bb0b4` | stories shared / Instagram pause |
@@ -147,15 +158,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-31 | `211eb0a` | Check whether a page may answer a LINK comment with a message (nothing is sent) |
 | 2026-12-31 | `4baecec` | A second paper's report is stopped, a day word keeps its own date, a scheme's age stays, a leader is no town |
 | 2026-12-31 | `5340fb3` | powercut: notices written |
-| 2026-12-31 | `a97eee4` | stories shared / Instagram pause |
-| 2026-12-31 | `827e843` | stories shared / Instagram pause |
-| 2026-12-31 | `d251557` | stories shared / Instagram pause |
-| 2026-12-31 | `6867a53` | powercut: notices written |
-| 2026-12-31 | `4b48fd0` | stories shared / Instagram pause |
-| 2026-12-31 | `917d03e` | stories shared / Instagram pause |
-| 2026-12-31 | `cc12e5b` | stories shared / Instagram pause |
-| 2026-12-31 | `484a00c` | autofix: corrected held news |
-| 2026-12-31 | `4f0e40f` | stories shared / Instagram pause |
-| 2026-12-31 | `b6d1ca5` | autofix: corrected held news |
-| 2026-12-31 | `8a4241e` | posted RN-1705 |
 <!-- recent-changes:end -->
