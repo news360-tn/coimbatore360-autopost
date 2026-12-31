@@ -1,4 +1,4 @@
-05:03:09 1 held news to fix: ['RN-1700']
+05:47:36 2 held news to fix: ['RN-1700', 'RN-1705']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -11,32 +11,71 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (13s)
+attempt 1 gemini/gemini-3-flash-preview: 4 problems
+  reel_script has 76 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('புதிய தொழில்முனைவோரை உருவாக்கும் திட்டங்கள்: விண்ணப்பிக்க அழைப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  source/outlet name or link appears: www.
+  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (41 letters): 'கோயம்புத்தூர்: 1000 பேருக்கு இலவச பயிற்சி'
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('புதிய தொழில்முனைவோரை உருவாக்கும் திட்டங்கள்: விண்ணப்பிக்க அழைப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (41 letters): 'கோயம்புத்தூர்: 1000 பேருக்கு இலவச பயிற்சி'
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('புதிய தொழில்முனைவோரை உருவாக்கும் திட்டங்கள்: விண்ணப்பிக்க அழைப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+hl1 stays whole (41 letters): 'கோயம்புத்தூர்: 1000 பேருக்கு இலவச பயிற்சி'
+hl1 stays whole (41 letters): 'கோயம்புத்தூர்: 1000 பேருக்கு இலவச பயிற்சி'
+ok gemini/gemini-3.1-flash-lite (2s)
+hl1 stays whole (41 letters): 'கோயம்புத்தூர்: 1000 பேருக்கு இலவச பயிற்சி'
+hl2 stays whole (31 letters): 'ஜனவரி 9 விண்ணப்பிக்க கடைசி நாள்'
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: voice send line, caption - கோவையில் 1000 புதிய தொழில்முனைவோருக்கான இலவச பயிற்சி: ஜனவரி 9க்குள் விண்ணப்பிக்க
+05:47:55 RN-1700 NOT fixed (try 2 of 2 ): still held: held: location is only the district - the town from the article is missing
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok gemini/gemini-3.1-flash-lite (3s)
+ok gemini/gemini-3.1-flash-lite (2s)
 attempt 1 gemini/gemini-3.1-flash-lite: 6 problems
-  reel_script has English words (in, rcp, uei) - the voice cannot read them; write them in Tamil letters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('புதிய தொழில்முனைவோரை உருவாக்கும் திட்டங்கள்: விண்ணப்பிக்க அழைப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  hl2 is 40 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script never says the place 'கோவை மாவட்டம்' - say WHERE it happened (shorter must not mean incomplete)
+  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
   slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  known issue english_in_voice: voice script has English words the voice skips (in, rcp, uei) - rewrite so it does not happen again
+  caption full details are too short - at least 3-4 sentences with every fact of the article
 ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 6 -> 1 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('புதிய தொழில்முனைவோரை உருவாக்கும் திட்டங்கள்: விண்ணப்பிக்க அழைப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+hl2 stays whole (30 letters): 'நீர் நிலைகளுக்குச் செல்லத் தடை'
+repair 1 gemini/gemini-3.1-flash-lite: 6 -> 3 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'கோவை', e.g. 'கோவை: ...' or 'கோவை-இல் ...' - viewers share news of their own area
+  caption full details are too short - at least 3-4 sentences with every fact of the article
 ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 4 problems
-  reel_script has English words (in, rcp, uei) - the voice cannot read them; write them in Tamil letters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  reel_script must tell how the story ENDED, as the article's last lines say ('புதிய தொழில்முனைவோரை உருவாக்கும் திட்டங்கள்: விண்ணப்பிக்க அழைப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  known issue english_in_voice: voice script has English words the voice skips (in, rcp, uei) - rewrite so it does not happen again
+hl2 stays whole (30 letters): 'நீர் நிலைகளுக்குச் செல்லத் தடை'
+repair 2 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
+  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption full details are too short - at least 3-4 sentences with every fact of the article
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 2 gemini/gemini-3.1-flash-lite: 4 problems
+  reel_script never says the place 'கோவை மாவட்டம்' - say WHERE it happened (shorter must not mean incomplete)
+  reel_script must tell how the story ENDED, as the article's last lines say ('நீர் நிலைகளுக்கு அழைத்து செல்லக்கூடாது உடற்கல்வி ஆசிரியர்களுக்கு ‘கறார்’ உத்தரவு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (31 letters): 'ஜனவரி 9 விண்ணப்பிக்க கடைசி நாள்'
-proofread rejected (2 problems)
-  reel_script must tell how the story ENDED, as the article's last lines say ('புதிய தொழில்முனைவோரை உருவாக்கும் திட்டங்கள்: விண்ணப்பிக்க அழைப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  hl1 (the first headline on screen) must name the place 'தமிழ்நாடு', e.g. 'தமிழ்நாடு: ...' or 'தமிழ்நாடு-இல் ...' - viewers share news of their own area
-viral: caption - புதிய தொழில்முனைவோருக்கு மத்திய அரசின் 'ரேம்ப்' திட்டம்: ஜனவரி 9-க்குள் விண்ணப்ப
-05:03:18 RN-1700 NOT fixed (try 1 of 2 ): still held: held: location is only the district - the town from the article is missing
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
+  reel_script has 46 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (30 letters): 'நீர் நிலைகளுக்குச் செல்லத் தடை'
+proofread rejected (4 problems)
+  reel_script never says the place 'கோவை' - say WHERE it happened (shorter must not mean incomplete)
+  reel_script has 52 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோவை' and the news itself, e.g. 'கோவை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+viral: caption - மாநில விளையாட்டுப் போட்டிகள்: நீர் நிலைகளுக்கு மாணவர்களை அழைத்துச் செல்ல ஆசிரியர
+05:48:11 RN-1705 FIXED - posts with the corrected text: மாநில விளையாட்டுப் போட்டிகள்: நீர் நிலைகளுக்கு மாணவர்களை அழைத்துச் செல்ல ஆசிரியர
