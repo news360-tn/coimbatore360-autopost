@@ -116,6 +116,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-31 | `eb51c22` | A LINK comment gets the full news link as a private message; the reel's voice, end card, caption and first comment say so |
+| 2026-12-31 | `418b6f0` | stories shared / Instagram pause |
+| 2026-12-31 | `23c3301` | stories shared / Instagram pause |
+| 2026-12-31 | `df901da` | powercut: notices written |
+| 2026-12-31 | `7db11ac` | stories shared / Instagram pause |
+| 2026-12-31 | `19917ee` | autofix: corrected held news |
+| 2026-12-31 | `96c0e18` | posted RN-1710 |
+| 2026-12-31 | `de78608` | stories shared / Instagram pause |
+| 2026-12-31 | `8a2faec` | stories shared / Instagram pause |
 | 2026-12-31 | `211eb0a` | Check whether a page may answer a LINK comment with a message (nothing is sent) |
 | 2026-12-31 | `4baecec` | A second paper's report is stopped, a day word keeps its own date, a scheme's age stays, a leader is no town |
 | 2026-12-31 | `5340fb3` | powercut: notices written |
@@ -137,13 +146,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-31 | `fb81561` | posted RN-1706 |
 | 2026-12-31 | `16a9c65` | stories shared / Instagram pause |
 | 2026-12-31 | `80109b8` | A thief's home town does not make a theft our news; the day in a dateline is read |
-| 2026-12-31 | `2278c53` | stories shared / Instagram pause |
-| 2026-12-31 | `5fab0b9` | stories shared / Instagram pause |
-| 2026-12-31 | `ca5d493` | stories shared / Instagram pause |
-| 2026-12-31 | `ad5dd22` | powercut: notices written |
-| 2026-12-31 | `f4952f0` | autofix: corrected held news |
-| 2026-12-31 | `6dee124` | stories shared / Instagram pause |
-| 2026-12-31 | `476b4fa` | stories shared / Instagram pause |
-| 2026-12-31 | `c213cf7` | stories shared / Instagram pause |
-| 2026-12-31 | `577cc96` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
