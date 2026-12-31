@@ -56,7 +56,7 @@ class RoundsFirst12Dec(unittest.TestCase):
                 with mock.patch.dict(post.CONFIG, hold):
                     for h, m in ((0, 5), (3, 0), (5, 44)):
                         self.assertIn("05:45", post.prime_wait(cut, at(h, m)), (h, m, age))
-        self.assertTrue(CFG["prime_time"]["pace"]["enabled"])
+        self.assertFalse(CFG["prime_time"]["pace"]["enabled"])      # owner 31 Dec: one hour after every post, nothing else
 
     def test_round_restarted_15_min_late(self):
         old = [("completed", at(20, 20) - d.timedelta(days=1))]

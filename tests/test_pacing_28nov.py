@@ -32,9 +32,9 @@ class CommonPostingDay(unittest.TestCase):
     def test_settings(self):
         live = json.loads((ROOT / "poster" / "config.json").read_text(encoding="utf-8"))
         self.assertFalse(live["reel_punch"])      # owner 22 Dec: off (no gain in the insights)
-        self.assertTrue(live["prime_time"]["pace"]["enabled"])
+        self.assertFalse(live["prime_time"]["pace"]["enabled"])      # owner 31 Dec: one hour between two posts (posting.spacing_min), no pace that shrinks
         self.assertEqual(live["prime_time"]["pace"]["min_gap_min"], 15)
-        self.assertEqual(live["posting"]["spacing_min"], 15)
+        self.assertEqual(live["posting"]["spacing_min"], 60)
         self.assertEqual(live["reel_max_seconds"], 45)      # news duration is unchanged
         pt = CFG["prime_time"]
         self.assertEqual(pt["windows"], [["06:00", "12:00"], ["14:00", "22:00"]])      # owner 10 Dec: 12:00-14:00 urgent news only
@@ -45,7 +45,7 @@ class CommonPostingDay(unittest.TestCase):
         for a, b in p["best"]:      # every best block lies inside the posting hours
             self.assertTrue(any(w[0] <= a < b <= w[1] for w in pt["windows"]), (a, b))
         self.assertEqual((p["gap_min"], p["best_gap_min"], p["min_gap_min"], p["lead_min"], p["max_wait_hours"]), (26, 15, 15, 120, 12))
-        self.assertEqual(CFG["posting"]["spacing_min"], 15)
+        self.assertEqual(CFG["posting"]["spacing_min"], 60)      # owner 31 Dec
         best = sum(pacing._m(b) - pacing._m(a) for a, b in p["best"])
         normal = pacing.minutes_left(at("00:00"), pt["windows"]) - best
         self.assertGreaterEqual(best // p["best_gap_min"] + normal // p["gap_min"], 30)      # 30 news a day still fit
@@ -86,8 +86,8 @@ class CommonPostingDay(unittest.TestCase):
 
     def test_switched_off_is_the_old_gap(self):
         off = json.loads(json.dumps(CFG))
-        off["prime_time"]["pace"]["enabled"] = False
-        self.assertEqual(pacing.gap(at("09:00"), 9, off), 15)
+        off["prime_time"]["pace"]["enabled"], off["posting"]["spacing_min"] = False, 5
+        self.assertEqual(pacing.gap(at("09:00"), 9, off), 5)
         self.assertEqual(pacing.order([1, 2, 3], at("07:00"), off), [1, 2, 3])
         self.assertEqual(pacing.gap(at("09:00"), 9, {"posting": {"spacing_min": 15}}), 15)
         none = json.loads(json.dumps(CFG))
@@ -112,7 +112,7 @@ class CommonPostingDay(unittest.TestCase):
 
     def test_wired_into_the_posting_check(self):
         for k in ("import pacing", "spacing = pacing.gap(None, n, CONFIG)",
-                  "pacing.order(pick_all(rows), None, CONFIG, gap_exempt, age_hours)",      # owner 14 Dec: the writer's 'High' alone is not urgent
+                  "pacing.order(pick_all(rows), None, CONFIG, goes_first, age_hours)",      # owner 14 Dec: the writer's 'High' alone is not urgent
                   "return pacing.why_outside(now, pt.get(\"windows\", []))", "minutes_since_last_post(p) < spacing",
                   "waits for the {spacing:.0f}-minute gap after the last post on"):
             self.assertIn(k, SRC, k)
