@@ -1,88 +1,89 @@
-writing [N]: வெள்ளலூர் பஸ் ஸ்டாண்ட் 29ம் தேதி டெண்டர் திறப்பு
+writing [N]: பொள்ளாச்சி மேற்கு புறவழிச்சாலையில் கவனம்! விபத்துகளை தவிர்க்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-writing [N]: பத்திரிகை வினியோகஸ்தர்களுக்கு தேனீர் விருந்து வழங்கி கவுரவிப
+writing [N]: சேவல் சூதாட்டம் நெகத்தில் 6 பேர் கைது
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+ok gemini/gemini-3.6-flash (42s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+attempt 1 gemini/gemini-3.6-flash: 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - நெகமம் அருகே சேவல் சூதாட்டம்: 6 பேர் கைது, 1 சேவல் மற்றும் ரூ.1,500 பணம் பறிமுதல
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (11s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('கோவை: கடும் குளிர், மழை, வெயிலை அன்றாடம் சந்தித்து அதிகாலை 3')
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script has 46 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('கோவை: கடும் குளிர், மழை, வெயிலை அன்றாடம் சந்தித்து அதிகாலை 3')
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('கோவை: கடும் குளிர், மழை, வெயிலை அன்றாடம் சந்தித்து அதிகாலை 3')
-ok gemini/gemini-3.6-flash (34s)
-attempt 1 gemini/gemini-3.6-flash: 2 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 168 ('கோவை: அதிமுக ஆட்சியில் வெள்ளலூரில் ரூ.168 கோடியில் ஒருங்கிணை')
-  copied sentences: the caption repeats 14 words in a row of the article - tell the same facts in your own short sentences
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread rejected (3 problems)
-  slide 1 title longer than 18 characters
-  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('கோவை: கடும் குளிர், மழை, வெயிலை அன்றாடம் சந்தித்து அதிகாலை 3')
-viral: caption - கோவையில் 38 பத்திரிகை வினியோகஸ்தர்களுக்கு தேனீர் விருந்து: போர்வைகள் வழங்கி கவுர
-ok gemini/gemini-3.1-flash-lite (1s)
-fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing h
-ok gemini/gemini-3.5-flash-lite (0s)
-factcheck by gemini/gemini-3.5-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
-ok gemini/gemini-3.5-flash-lite (4s)
-proofread rejected (1 problems)
-  caption has letters of another script (ка) - write only Tamil (and English names)
-viral: caption - கோவையில் ரூ.80 கோடியில் வெள்ளலூர் பஸ் ஸ்டாண்ட் பணி: ஜனவரி 29-ல் டெண்டர் திறப்பு
-ok gemini/gemini-3-flash-preview (9s)
+ok gemini/gemini-3-flash-preview (6s)
 picture library: the private copy is used
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: tn_bees_01.jpg 0
-ok gemini/gemini-3-flash-preview (7s)
-image match: True The scene depicts people handing out blankets, which suits the news story about honoring newspaper distributors with bla
-image match: True The illustration depicts blankets and cups of tea on a table, which directly relates to the news story about honoring ne
-image match: True The scene shows a meeting hall with people attending an event, which suits the story of honoring newspaper distributors 
-image match: refused - garbled letters on a board
-image match: True The scene depicts a gathering of people indoors, matching a tea party or meeting for distributors, but the banner in the
-image match: refused - garbled letters on a board
-images made: 3 for '38 newspaper distributors honored with t'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-2100","first":"RN-1739"}
+library check: lib_cash_seized_1.jpg 50, lib_handcuffs_table_2.jpg 55, lib_arrest_escort_1.jpg 50
+ok gemini/gemini-3.6-flash (46s)
+attempt 1 gemini/gemini-3.6-flash: 3 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 18 ('பொள்ளாச்சி நகரில் நெரிசலை கட்டுப்படுத்த, மேற்கு புறவழிச்சாலை'); 10 ('இந்த சாலை, கோவை ரோடு ஆச்சிப்பட்டி சக்தி மில் அருகே துவங்கி, ')
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
+  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 18 ('பொள்ளாச்சி நகரில் நெரிசலை கட்டுப்படுத்த, மேற்கு புறவழிச்சாலை'); 10 ('இந்த சாலை, கோவை ரோடு ஆச்சிப்பட்டி சக்தி மில் அருகே துவங்கி, ')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 18 ('பொள்ளாச்சி நகரில் நெரிசலை கட்டுப்படுத்த, மேற்கு புறவழிச்சாலை')
+library check, gemini-3.5-flash-lite: RuntimeError 503
+ok gemini/gemini-3.1-flash-lite (2s)
+hl2 stays whole (29 letters): 'சக்தி மில் அருகே தொடர் ஆபத்து'
+proofread by gemini/gemini-3.1-flash-lite: 2 problems
+viral: voice send line, caption - பொள்ளாச்சி மேற்கு புறவழிச்சாலை சந்திப்பில் விபத்து: ரவுண்டானா அமைக்க கோரிக்கை
+opening check: th_arrest_6.jpg 65, th_crime_3.jpg 70, th_crime_5.jpg 75, th_crime_7.jpg 78, th_arrest_1.jpg 92, th_arrest_2.jpg 92, th_crime_4.jpg 90, th_arrest_3.jpg 88
+ok gemini/gemini-3-flash-preview (10s)
+image match: True The illustration depicts a rooster with piles of cash, which directly relates to the rooster gambling story. The text on
+image match: True The illustration depicts police personnel walking towards a police vehicle, which suits the story about a police arrest 
+images made: 3 for 'Six arrested for rooster gambling at And'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0041","first":"RN-1741"}
 posting job started at once
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-2100","first":"RN-1740"}
+library check: nothing fits
+opening check: th_accident_5.jpg 85, th_accident_7.jpg 80, th_accident_8.jpg 85, th_accident_1.jpg 82, th_accident_2.jpg 85, th_accident_3.jpg 80, th_accident_4.jpg 85, th_accident_6.jpg 80
+image match: True The scene shows a road sign related to an accident-prone bypass, matching the news story, but the sign contains gibberis
+image match: refused - garbled letters on a board
+image match: True The scene matches the story topic of a road and roundabout issue, but the sign clearly displays misspelled and garbled w
+image match: refused - garbled letters on a board
+image match: True The illustration depicts a road junction suitable for a news story about accidents and road widening at a bypass entranc
+images made: 3 for 'Frequent accidents at Pollachi West Bypa'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0041","first":"RN-1742"}
 earlier stories still waiting for images: []
 instagram check: 46 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/demand-for-renaming-of-apartment-public-drinking-water-connections-in-the-name-of-the-association/4419038
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/trying-to-sell-drugs-arrested/4419306
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/6-people-at-rooster-casino-arrested/4419169
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/tender-opens-at-vellalur-bus-stand-on-29th/4419484
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/tea-party-to-be-held-to-honour-newspaper-distributors/4419027
+manual link added (reserve): https://www.dinakaran.com/news/swathi-murder-case-andhra-youth-gives-sensational-statement/amp
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/tiger-death-2-people-arrested/4419642
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/foot-transplant-operation-2-doctors-suspended/4419601
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/6-people-at-rooster-casino-arrested/4419169
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/attention-pollachi-west-bypass-steps-needed-to-avoid-accidents/4419074
 candidate filter: collected=5
 to write: 5 Coimbatore district candidates (max 2 stories)
 round: top 2 of 5 candidates
 candidates waiting: 5 Coimbatore; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 78 min
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 76 min
 filed: 2 Coimbatore district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":3} 
+All News sheet: {"ok":true,"added":4,"updated":1} 
 stories: 2
