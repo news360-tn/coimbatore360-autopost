@@ -1,0 +1,96 @@
+writing [N]: தடுப்புச் சுவரில் இருசக்கர வாகனம் மோதி ஒருவா் உயிரிழப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+writing [N]: லாரியில் சிக்கி போலீஸ் ஏட்டு உயிரிழப்பு
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 3 min
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+ok gemini/gemini-3-flash-preview (8s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+attempt 1 gemini/gemini-3-flash-preview: 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (30 letters): 'தடுப்புச் சுவரில் மோதி விபத்து'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The caption incorrectly lists the date of the incident/death as December 29, whereas the article states the death occurred on Wednesday (December 30, 2026, based on the article's context of the accident happening on the 29th).
+proofread rejected (1 problems)
+  fact-check: The caption incorrectly lists the date of the incident/death as December 29, whereas the article states the death occurred on Wednesday (December 30, 2026, based on the article's context of the accident happening on the 29th).
+viral: caption - கோவையில் தடுப்புச் சுவரில் பைக் மோதி ஒருவர் உயிரிழப்பு: நஞ்சுண்டாபுரம் சாலையில் 
+ok gemini/gemini-3-flash-preview (10s)
+picture library: the private copy is used
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+library check: lib_bike_accident_1.jpg 95, tn_death_condolence_01.jpg 60
+opening check: th_accident_3.jpg 70, th_accident_4.jpg 65, th_accident_5.jpg 65, th_accident_6.jpg 95, th_accident_7.jpg 70, th_accident_8.jpg 60, th_accident_1.jpg 90, th_accident_2.jpg 70
+image match: True The illustration depicts a two-wheeler rider on a road with a median, which matches the news story subject about a two-w
+images made: 3 for 'One dead after two-wheeler hits median o'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0838","first":"RN-1727"}
+posting job started at once
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (9s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  reel_script has 84 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 40 ('போடிபாளையம்: கோவை, செட்டிபாளையம் போலீஸ் ஸ்டேஷன் ஏட்டு ஜவகர் ')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 40 ('போடிபாளையம்: கோவை, செட்டிபாளையம் போலீஸ் ஸ்டேஷன் ஏட்டு ஜவகர் ')
+ok gemini/gemini-3.1-flash-lite (0s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 40 ('போடிபாளையம்: கோவை, செட்டிபாளையம் போலீஸ் ஸ்டேஷன் ஏட்டு ஜவகர் ')
+ok gemini/gemini-3.1-flash-lite (1s)
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: voice send line, caption - போடிபாளையம் அருகே லாரி மோதி போலீஸ் ஏட்டு உயிரிழப்பு: பணிக்குச் சென்றபோது சோகம்
+ok gemini/gemini-3-flash-preview (5s)
+library check: tn_death_condolence_01.jpg 65
+opening check: th_accident_3.jpg 85, th_accident_4.jpg 0, th_accident_5.jpg 78, th_accident_7.jpg 65, th_accident_8.jpg 0, th_accident_1.jpg 0, th_accident_2.jpg 70
+image match: True The scene shows a motorcycle headlight, scattered debris, and a police cap on a road, which suits a road accident involv
+image match: refused - garbled letters on a board
+image match: True The scene depicts a motorcycle accident with a police hat on the ground, which suits the story. However, the text on the
+image match: refused - garbled letters on a board
+image match: True The illustration depicts a road with traffic cones and police tape, which suits the story of a road accident, and there 
+images made: 3 for 'Police Head Constable Jawahar Boopathi d'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0839","first":"RN-1728"}
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added (reserve): https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/31/four-youths-from-bihar-arrested-for-possessing-4-kg-of-ganja-for-sale
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/pregnant-lawyer-killed-why-woman-cop-deepa-confesses/4418852
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/4418560/pedestrian-killed-in-road-mishap
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/policeman-dies-after-being-hit-by-truck/4418868
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/31/தடுப்புச்-சுவரில்-இருசக்கர-வாகனம்-மோதி-ஒருவா்-உயிரிழப்பு
+candidate filter: collected=5
+to write: 5 Coimbatore district candidates (max 2 stories)
+round: top 2 of 5 candidates
+candidates waiting: 5 Coimbatore; time left 79 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
+posting job started at once
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 77 min
+filed: 2 Coimbatore district stories (target 2), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":5,"updated":0} 
+stories: 2
