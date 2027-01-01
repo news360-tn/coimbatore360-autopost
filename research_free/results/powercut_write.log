@@ -11165,3 +11165,62 @@ filed: 1 Coimbatore district stories (target 1), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":1,"updated":0} 
 stories: 1
+writing [N]: தமிழகத்தில் நாளை (ஜனவரி 2, 2027) மின்தடை எங்கே? கோவை, திருச்
+cut share: headline, English headline time, caption, cover box/cat, cover town hl1/loc - கோவை உக்கடம் பகுதியில் நாளை (ஜனவரி 2) மின்தடை: மின்சாரம் தடை செய்யப்பட உள்ளது உள்ளிட்ட பகு
+cut share: headline, English headline time, caption, cover box/cat, cover town hl1/loc - கோவை உக்கடம் பகுதியில் நாளை (ஜனவரி 2) மின்தடை: மின்சாரம் தடை செய்யப்பட உள்ளது உள்ளிட்ட பகு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (12s)
+place opening fixed: ['hl1']
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('அறிவிப்பு 1: தமிழகத்தில் நாளை (ஜனவரி 2, 2027) மின்தடை எங்கே?')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('அறிவிப்பு 1: தமிழகத்தில் நாளை (ஜனவரி 2, 2027) மின்தடை எங்கே?')
+ok gemini/gemini-3.1-flash-lite (0s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('அறிவிப்பு 1: தமிழகத்தில் நாளை (ஜனவரி 2, 2027) மின்தடை எங்கே?')
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (3 problems)
+  slide 2 title longer than 18 characters
+  post_to must be 'Coimbatore 360'
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('அறிவிப்பு 1: தமிழகத்தில் நாளை (ஜனவரி 2, 2027) மின்தடை எங்கே?')
+cut share: headline, English headline time, voice (owner form), caption, cover hl2/loc, cover town hl1 - கோவை உக்கடம் பகுதியில் நாளை (ஜனவரி 2) மின்தடை: காலை 10 மணி முதல் பிற்பகல் 3 மணி வரை
+ok gemini/gemini-3-flash-preview (6s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+image match: True The illustration depicts a utility worker on a ladder fixing overhead power lines, which directly matches a news story a
+image match: True The illustration depicts an electrical worker clearing vegetation from a transformer, which is directly relevant to a st
+image match: True The scene depicts police officers near electrical utility boxes on a street in Coimbatore, matching the utility work / p
+image match: refused - garbled letters on a board
+image match: True The scene depicts workers inspecting electrical infrastructure which fits a power cut news story, but the text on the bu
+image match: refused - garbled letters on a board
+images made: 3 for 'Ukkadam power cut tomorrow Jan 2 | Coimb'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-1152","first":"RN-1732"}
+posting job started at once
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://tamil.samayam.com/tamil-nadu/news/tamil-nadu-power-cut-tomorrow-january-2-2027-coimbatore-trichy-chennai-timings-tnpdcl/articleshow/137217303.cms#district-section||https://tamil.abplive.com/news/coimbatore/coimbatore-power-cut-02-01-2027-know-timings-areas-affected-by-power-shutdown-283165#district-section
+candidate filter: collected=1
+to write: 1 Coimbatore district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Coimbatore; time left 39 min
+try (N) manual=True: https://tamil.samayam.com/tamil-nadu/news/tamil-nadu-power-c
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+posting job started at once
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 37 min
+filed: 1 Coimbatore district stories (target 1), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":1,"updated":0} 
+stories: 1
