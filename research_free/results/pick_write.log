@@ -1,128 +1,88 @@
-writing [N]: கோவையில் கார் மோதி பிளஸ் 2 மாணவர்கள் இருவர் பலி!
+writing [N]: வெள்ளலூர் பஸ் ஸ்டாண்ட் 29ம் தேதி டெண்டர் திறப்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-writing [N]: டெட் எழுதும் ஆசிரியர்கள் முறைகேடில் ஈடுபட கூடாது: கல்வித்துற
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+writing [N]: பத்திரிகை வினியோகஸ்தர்களுக்கு தேனீர் விருந்து வழங்கி கவுரவிப
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.6-flash for 3 min
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.6-flash for 3 min
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (9s)
-attempt 1 gemini/gemini-3-flash-preview: 5 problems
-  hl2 is 34 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 76 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption needs 5 hashtags (Instagram max), has 6
-  hl1 (the first headline on screen) must name the place 'பொள்ளாச்சி', e.g. 'பொள்ளாச்சி: ...' or 'பொள்ளாச்சி-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('கோவை: கடும் குளிர், மழை, வெயிலை அன்றாடம் சந்தித்து அதிகாலை 3')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  reel_script has 46 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('கோவை: கடும் குளிர், மழை, வெயிலை அன்றாடம் சந்தித்து அதிகாலை 3')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('கோவை: கடும் குளிர், மழை, வெயிலை அன்றாடம் சந்தித்து அதிகாலை 3')
+ok gemini/gemini-3.6-flash (34s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 168 ('கோவை: அதிமுக ஆட்சியில் வெள்ளலூரில் ரூ.168 கோடியில் ஒருங்கிணை')
+  copied sentences: the caption repeats 14 words in a row of the article - tell the same facts in your own short sentences
 ok gemini/gemini-3.1-flash-lite (2s)
-hl1 stays whole (45 letters): 'பொள்ளாச்சி: ஆசிரியர்களுக்கு விசித்திர உத்தரவு'
-hl2 stays whole (29 letters): 'தேர்வில் பிட் அடிக்கக் கூடாது'
-repair 1 gemini/gemini-3.1-flash-lite: 5 -> 1 problems
-  reel_script has 51 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (2s)
-hl1 stays whole (45 letters): 'பொள்ளாச்சி: ஆசிரியர்களுக்கு விசித்திர உத்தரவு'
-hl2 stays whole (34 letters): 'டெட் தேர்வில் பிட் அடிக்கக் கூடாது'
-repair 2 gemini/gemini-3.1-flash-lite: 5 -> 1 problems
-  reel_script has 50 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-hl2 stays whole (34 letters): 'டெட் தேர்வில் பிட் அடிக்கக் கூடாது'
-hl2 stays whole (34 letters): 'டெட் தேர்வில் பிட் அடிக்கக் கூடாது'
-ok gemini/gemini-3.1-flash-lite (2s)
-hl2 stays whole (34 letters): 'டெட் தேர்வில் பிட் அடிக்கக் கூடாது'
-proofread by gemini/gemini-3.1-flash-lite: 3 problems
-viral: caption - கோவையில் சிறப்பு டெட் தேர்வு: "பிட் அடிக்கக் கூடாது" என ஆசிரியர்களுக்கு வந்த உத்
-ok gemini/gemini-3-flash-preview (7s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-2038","first":"RN-1737"}
-posting job started at once
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+proofread rejected (3 problems)
+  slide 1 title longer than 18 characters
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('கோவை: கடும் குளிர், மழை, வெயிலை அன்றாடம் சந்தித்து அதிகாலை 3')
+viral: caption - கோவையில் 38 பத்திரிகை வினியோகஸ்தர்களுக்கு தேனீர் விருந்து: போர்வைகள் வழங்கி கவுர
+ok gemini/gemini-3.1-flash-lite (1s)
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
   "error": {
     "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.5-flash for 3 min
-ok gemini/gemini-3-flash-preview (11s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  reel_script has 84 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 2 problems
-  Child named: a person under 18 is named (பரவஞ்சன், சாகித்) in a crime / accident / death / missing news - never tell the name of a child in such a news (victim, accused, witness or relative); say only சிறுவன், சிறுமி, மாணவர், மாணவி, குழந்தை
-  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (0s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (1s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: voice send line, caption - கோவை சுங்கம் மேம்பாலத்தில் கார் மோதி 17 வயது மாணவர்கள் 2 பேர் உயிரிழப்பு
+    "message": "This model is currently experiencing h
+ok gemini/gemini-3.5-flash-lite (0s)
+factcheck by gemini/gemini-3.5-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.5-flash-lite (4s)
+proofread rejected (1 problems)
+  caption has letters of another script (ка) - write only Tamil (and English names)
+viral: caption - கோவையில் ரூ.80 கோடியில் வெள்ளலூர் பஸ் ஸ்டாண்ட் பணி: ஜனவரி 29-ல் டெண்டர் திறப்பு
+ok gemini/gemini-3-flash-preview (9s)
+picture library: the private copy is used
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+library check: tn_bees_01.jpg 0
 ok gemini/gemini-3-flash-preview (7s)
-writing [N]: வேலை வாய்ப்பு முகாம்
-ok gemini/gemini-3-flash-preview (18s)
-attempt 1 gemini/gemini-3-flash-preview: 5 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  slide 1 line 2 is cut off mid-phrase ('ிமுத்து பாலிடெக்னிக்') - write a complete short phrase
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  known issue card_cut_mid_phrase: card cut off mid-phrase ('ாச்சிமுத்து பாலிடெக்னிக்') - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (1s)
-hl1 stays whole (42 letters): 'சூலூர், பொள்ளாச்சியில் வேலைவாய்ப்பு முகாம்'
-repair 1 gemini/gemini-3.1-flash-lite: 5 -> 2 problems
-  slide 1 line 2 is cut off mid-phrase ('ிமுத்து பாலிடெக்னிக்') - write a complete short phrase
-  known issue card_cut_mid_phrase: card cut off mid-phrase ('ாச்சிமுத்து பாலிடெக்னிக்') - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (1s)
-hl1 stays whole (42 letters): 'சூலூர், பொள்ளாச்சியில் வேலைவாய்ப்பு முகாம்'
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  slide 1 line 2 is cut off mid-phrase ('ிமுத்து பாலிடெக்னிக்') - write a complete short phrase
-  known issue card_cut_mid_phrase: card cut off mid-phrase ('ாச்சிமுத்து பாலிடெக்னிக்') - rewrite so it does not happen again
-hl1 stays whole (42 letters): 'சூலூர், பொள்ளாச்சியில் வேலைவாய்ப்பு முகாம்'
-hl1 stays whole (42 letters): 'சூலூர், பொள்ளாச்சியில் வேலைவாய்ப்பு முகாம்'
-ok gemini/gemini-3.1-flash-lite (2s)
-hl1 stays whole (42 letters): 'சூலூர், பொள்ளாச்சியில் வேலைவாய்ப்பு முகாம்'
-proofread by gemini/gemini-3.1-flash-lite: 2 problems
-viral: voice send line, caption - சூலூர், பொள்ளாச்சியில் தனியார் துறை வேலைவாய்ப்பு முகாம்: ஜனவரி 9 மற்றும் 30-ல் ந
-ok gemini/gemini-3-flash-preview (6s)
-ok gemini/gemini-3-flash-preview (7s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-2040","first":"RN-1738"}
+image match: True The scene depicts people handing out blankets, which suits the news story about honoring newspaper distributors with bla
+image match: True The illustration depicts blankets and cups of tea on a table, which directly relates to the news story about honoring ne
+image match: True The scene shows a meeting hall with people attending an event, which suits the story of honoring newspaper distributors 
+image match: refused - garbled letters on a board
+image match: True The scene depicts a gathering of people indoors, matching a tea party or meeting for distributors, but the banner in the
+image match: refused - garbled letters on a board
+images made: 3 for '38 newspaper distributors honored with t'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-2100","first":"RN-1739"}
+posting job started at once
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-2100","first":"RN-1740"}
 earlier stories still waiting for images: []
 instagram check: 46 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/demand-for-renaming-of-apartment-public-drinking-water-connections-in-the-name-of-the-association/4419038
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/trying-to-sell-drugs-arrested/4419306
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/6-people-at-rooster-casino-arrested/4419169
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/job-placement-camp/4419057
-manual link added: https://www.dinamalar.com/news/kalvimalar-news/teachers-taking-the-tet-must-not-engage-in-malpractice-education-department-directive-causes-a-stir/84923
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/2027/Jan/01/two-plus-2-students-killed-after-being-hit-by-a-car-in-coimbatore
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/tender-opens-at-vellalur-bus-stand-on-29th/4419484
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/tea-party-to-be-held-to-honour-newspaper-distributors/4419027
 candidate filter: collected=5
 to write: 5 Coimbatore district candidates (max 2 stories)
 round: top 2 of 5 candidates
 candidates waiting: 5 Coimbatore; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/202
-try (N) manual=True: https://www.dinamalar.com/news/kalvimalar-news/teachers-taki
-auto images: 0 of 1 stories ({})
-posting job started at once
-NOT filed (N) கோவையில் கார் மோதி பிளஸ் 2 மாணவர்கள் இருவர் பலி!: duplicate after write
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-auto images: 0 of 1 stories ({})
-candidate loop ended: left 2, tried={'N': 3}, done={'N': 2}, time left 76 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+posting job started at once
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 78 min
 filed: 2 Coimbatore district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":4,"updated":1} 
+All News sheet: {"ok":true,"added":2,"updated":3} 
 stories: 2
