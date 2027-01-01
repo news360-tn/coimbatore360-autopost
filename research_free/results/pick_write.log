@@ -1,100 +1,96 @@
-writing [N]: கோவையில் பசுமையான அலங்காரத்துடன் பயணிகளை கவரும் அரசுப் பேருந
-writing [N]: கோவை கொடூரம் - சுவாதியின் ஆண் நண்பரிடம் விசாரணை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+writing [N]: கோவை அருகே நள்ளிரவில் ஏற்பட்ட சாலை விபத்தில் 2 சிறுவர்கள் உய
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+writing [N]: இன்ஸ்பெக்டர்கள் பணியிட மாற்றம்
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (21s)
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  not as in the article: tamil_headline tells a death (உயிரிழப்பு), the article does not - tell only what the article says
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  not grounded: only 37% of the words come from the article (e.g. நடந்த, சம்பவம், தொடர்பாக, இளம், பெண்ணின்); use the article's own words and facts
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.5-flash (14s)
+attempt 1 gemini/gemini-3.5-flash: 4 problems
+  slide 1 line 2 longer than 60 characters
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  copied sentences: the caption repeats 18 words in a row of the article - tell the same facts in your own short sentences
 ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
-  reel_script has 36 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (0s)
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
+  slide 1 line 2 longer than 60 characters
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): பெரியநாயக்கன்பாளையம் ('நீலாம்பூர் இன்ஸ்பெக்டர் தியாகராஜன், மாவட்ட போதைப் பொருள் தடு'); நீலாம்பூர் ('நீலாம்பூர் இன்ஸ்பெக்டர் தியாகராஜன், மாவட்ட போதைப் பொருள் தடு')
+ok gemini/gemini-3.1-flash-lite (1s)
+fail gemini/gemini-3.6-flash: Expecting ',' delimiter: line 1 column 1095 (char 1094)
+poor answer twice - skipped for 10 min: gemini/gemini-3.6-flash
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (1s)
-proofread rejected (1 problems)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-viral: caption - கோவை கொடூரம்: சுவாதியின் ஆண் நண்பரிடம் போலீசார் தீவிர விசாரணை
-ok gemini/gemini-3.6-flash (29s)
-attempt 1 gemini/gemini-3.6-flash: 3 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): உக்கடம் ('கோவை: கோவையில் பசுமையான அலங்காரக் கட்டமைப்புகளுடன் உள்ள அரசு'); சிங்காநல்லூர் ('கோவை: கோவையில் பசுமையான அலங்காரக் கட்டமைப்புகளுடன் உள்ள அரசு'); 2 ('அரசுப் போக்குவரத்துக்கழக சேவை பயணிகளுக்கு இனிமையாக இருக்கும்')
-ok gemini/gemini-3.1-flash-lite (1s)
-hl1 stays whole (41 letters): 'கோவையில் பூங்கா போல மாறிய அரசுப் பேருந்து'
-hl2 stays whole (31 letters): '115பி பேருந்தில் பூங்கா தோற்றம்'
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('அரசுப் போக்குவரத்துக்கழக சேவை பயணிகளுக்கு இனிமையாக இருக்கும்')
-ok gemini/gemini-3.1-flash-lite (1s)
-repair not done: the repair changed nothing
-hl1 stays whole (41 letters): 'கோவையில் பூங்கா போல மாறிய அரசுப் பேருந்து'
-hl2 stays whole (31 letters): '115பி பேருந்தில் பூங்கா தோற்றம்'
-hl1 stays whole (41 letters): 'கோவையில் பூங்கா போல மாறிய அரசுப் பேருந்து'
-hl2 stays whole (31 letters): '115பி பேருந்தில் பூங்கா தோற்றம்'
-ok gemini/gemini-3-flash-preview (7s)
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
 ok gemini/gemini-3.1-flash-lite (2s)
-hl2 stays whole (32 letters): '115பி பேருந்தில் பசுமை அலங்காரம்'
-proofread rejected (4 problems)
-  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'காந்திபுரம்', e.g. 'காந்திபுரம்: ...' or 'காந்திபுரம்-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('அரசுப் போக்குவரத்துக்கழக சேவை பயணிகளுக்கு இனிமையாக இருக்கும்')
-viral: caption - கோவை காந்திபுரம் - சிட்ரா அரசுப் பேருந்தில் பூங்கா போல் பசுமை அலங்காரம்: பயணிகள்
-picture library: the private copy is used
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-ok gemini/gemini-3.1-flash-lite (3s)
-library check: mhs_police_inquiry_1.jpg 65
-image match: True The scene shows a police vehicle and officers, which fits the news context. However, the sign above reads 'PALILO SATTE'
-image match: refused - garbled letters on a board
-image match: True The scene shows a police vehicle and officers in uniform, which fits the news story, but the text on the police light ba
-image match: refused - garbled letters on a board
-image match: True The illustration depicts a police station setting with a cap and file on a desk, which suits a news story about a police
-image match: True The scene correctly depicts a police station context matching the news story about a police interrogation, but the large
-image match: refused - garbled letters on a board
-image match: True The illustration depicts three men standing outside an Indian police station, which appropriately suits a news story abo
-images made: 3 for 'Coimbatore police interrogate male frien'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-1238","first":"RN-1733"}
+hl2 stays whole (35 letters): 'மேட்டுப்பாளையம், பொள்ளாச்சி நியமனம்'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - கோவை மாவட்டத்தில் இன்ஸ்பெக்டர்கள் திடீர் பணியிட மாற்றம்: மேட்டுப்பாளையம், பொள்ளா
+ok gemini/gemini-3.5-flash (14s)
+attempt 1 gemini/gemini-3.5-flash: 3 problems
+  Child-in-crime news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
+  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): உக்கடம் ('புத்தாண்டு கொண்டாட்டத்தின் போது அசம்பாவிதச் சம்பவங்கள் நடைபெ')
+ok gemini/gemini-3.5-flash (12s)
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): உக்கடம் ('புத்தாண்டு கொண்டாட்டத்தின் போது அசம்பாவிதச் சம்பவங்கள் நடைபெ')
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The caption states the accident happened on 'January 1' at 2 AM, but the article specifies the accident occurred at 2 AM on the night of December 31 (the transition into January 1).
+  The caption identifies the victims by name (Paravanjan and Mohamed Sahid) which violates the rule against naming private persons in crime/accident news.
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  fact-check: The caption states the accident happened on 'January 1' at 2 AM, but the article specifies the accident occurred at 2 AM on the night of December 31 (the transition into January 1).
+  fact-check: The caption identifies the victims by name (Paravanjan and Mohamed Sahid) which violates the rule against naming private persons in crime/accident news.
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 2 problems
+viral: voice send line, caption - கோவை சுங்கம் மேம்பாலத்தில் கார் மோதி 2 மாணவர்கள் உயிரிழப்பு: போலீசார் விசாரணை
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-1638","first":"RN-1735"}
 posting job started at once
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-1238","first":"RN-1734"}
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.5-flash (7s)
+picture library: the private copy is used
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+library check: lib_car_accident_1.jpg 35, mhs_police_inquiry_1.jpg 50, tn_death_condolence_01.jpg 25
+opening check: th_accident_4.jpg 85, th_accident_5.jpg 80, th_accident_7.jpg 70, th_accident_8.jpg 75, th_accident_1.jpg 85, th_accident_2.jpg 75
+image match: True The illustration depicts a damaged motorcycle and debris on a road, which fits the news story about a collision, and the
+image match: True The illustration depicts a flyover road at night with police figures, which directly matches the context of a road accid
+images made: 3 for 'Two students die in car-bike collision o'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-1640","first":"RN-1736"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/inspectors-transferred/4418842
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/man-arrested-for-making-death-threats/4418556
-manual link added (reserve): https://www.dinakaran.com/news/molestation-young-woman-bus-nepal-brothers-arrested/amp
-manual link added: https://www.hindutamil.in/news/tamilnadu/government-bus-in-coimbatore-captivates-passengers-with-green-themed-decor
-manual link added: https://www.thanthitv.com/news/breaking/coimbatore-atrocity-swathis-male-friend-questioned
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/demand-for-renaming-of-apartment-public-drinking-water-connections-in-the-name-of-the-association/4419038
+manual link added (reserve): https://www.dinamani.com/all-editions/edition-coimbatore/2027/Jan/01/two-plus-2-students-killed-after-being-hit-by-a-car-in-coimbatore
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/failure-to-moisturize-the-base-can-cause-black-fungus-to-spread/4419029
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/inspectors-transferred/4418842
+manual link added: https://www.hindutamil.in/news/crime/two-children-killed-in-road-accident-at-coimbatore
 candidate filter: collected=5
 to write: 5 Coimbatore district candidates (max 2 stories)
 round: top 2 of 5 candidates
 candidates waiting: 5 Coimbatore; time left 79 min
-try (N) manual=True: https://www.thanthitv.com/news/breaking/coimbatore-atrocity-
-try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/government-bus-in-c
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+try (N) manual=True: https://www.hindutamil.in/news/crime/two-children-killed-in-
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+auto images: 0 of 1 stories ({})
 posting job started at once
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 78 min
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 76 min
 filed: 2 Coimbatore district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":2} 
+All News sheet: {"ok":true,"added":4,"updated":1} 
 stories: 2
