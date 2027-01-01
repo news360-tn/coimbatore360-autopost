@@ -1,89 +1,165 @@
-writing [N]: பொள்ளாச்சி மேற்கு புறவழிச்சாலையில் கவனம்! விபத்துகளை தவிர்க்
+writing [N]: புத்தாண்டு இரவுப் பணிக்கு புறப்பட்ட தலைமைக் காவலா் விபத்தில்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-writing [N]: சேவல் சூதாட்டம் நெகத்தில் 6 பேர் கைது
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
-ok gemini/gemini-3.6-flash (42s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-attempt 1 gemini/gemini-3.6-flash: 0 problems
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - நெகமம் அருகே சேவல் சூதாட்டம்: 6 பேர் கைது, 1 சேவல் மற்றும் ரூ.1,500 பணம் பறிமுதல
+writing [N]: புலி உயிரிழப்பு: 2 பேர் கைது
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (6s)
+writing [N]: அடுக்குமாடி பொது குடிநீர் இணைப்பைசங்கத்தின் பெயரில் மாற்ற வல
+ok gemini/gemini-3-flash-preview (14s)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 3 problems
+  The slides_spec claims the tiger died on December 28, but the article states the tiger died on Monday (December 28) and was found on January 1, while the investigation confirmed it died on the Monday (December 28) when it got caught in the trap. The caption incorrectly lists the date of the event as January 1, 2027.
+  The slides_spec mentions 'போலீசார்' (Police) are searching for the absconding person, but the article states the 'வனத்துறையினர்' (Forest Department) are searching for him.
+  The caption lists the date as January 1, 2027, which is the date the tiger was found, not the date of the incident (death) or the date of the article (January 2, 2027).
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  fact-check: The slides_spec claims the tiger died on December 28, but the article states the tiger died on Monday (December 28) and was found on January 1, while the investigation confirmed it died on the Monday (December 28) when it got caught in the trap. The caption incorrectly lists the date of the event as January 1, 2027.
+  fact-check: The slides_spec mentions 'போலீசார்' (Police) are searching for the absconding person, but the article states the 'வனத்துறையினர்' (Forest Department) are searching for him.
+  fact-check: The caption lists the date as January 1, 2027, which is the date the tiger was found, not the date of the incident (death) or the date of the article (January 2, 2027).
+ok gemini/gemini-3-flash-preview (15s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  hl2 is 33 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 83 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('அதற்கு டேரிப் 1டி மற்றும் 1இ என்று குறிப்பிட்டு மின் இணைப்பை')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (0s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  known issue person_named_in_crime: a private person is named in a crime news (கருப்பசாமி, ராஜன், சுப்பிரமணி) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (33 letters): 'சங்கப் பெயருக்கு மாற்றக் கோரிக்கை'
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('அடுக்குமாடி பொது குடிநீர் இணைப்பைசங்கத்தின் பெயரில் மாற்ற வலியுறுத்தல்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+ok gemini/gemini-3.1-flash-lite (0s)
+hl2 stays whole (33 letters): 'சங்கப் பெயருக்கு மாற்றக் கோரிக்கை'
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('அடுக்குமாடி பொது குடிநீர் இணைப்பைசங்கத்தின் பெயரில் மாற்ற வலியுறுத்தல்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+hl2 stays whole (33 letters): 'சங்கப் பெயருக்கு மாற்றக் கோரிக்கை'
+hl2 stays whole (33 letters): 'சங்கப் பெயருக்கு மாற்றக் கோரிக்கை'
+ok gemini/gemini-3.1-flash-lite (1s)
+proofread rejected (2 problems)
+  reel_script has 53 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - சிறுமுகை அருகே சுருக்கு கம்பியில் சிக்கி புலி உயிரிழப்பு: 2 பேர் கைது
+ok gemini/gemini-3.1-flash-lite (2s)
+hl2 stays whole (33 letters): 'சங்கப் பெயருக்கு மாற்றக் கோரிக்கை'
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - கோவையில் அடுக்குமாடி குடியிருப்புகளின் பொது குடிநீர் இணைப்பை சங்கப் பெயருக்கு மா
+ok gemini/gemini-3-flash-preview (9s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  caption needs 5 hashtags (Instagram max), has 7
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): மேட்டுப்பாளையம் ('புத்தாண்டு இரவுப் பணிக்கு வீட்டில் இருந்து வியாழக்கிழமை இரவு'); கருமத்தம்பட்டி ('புத்தாண்டு இரவுப் பணிக்கு வீட்டில் இருந்து வியாழக்கிழமை இரவு')
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (1 problems)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): மேட்டுப்பாளையம் ('புத்தாண்டு இரவுப் பணிக்கு வீட்டில் இருந்து வியாழக்கிழமை இரவு'); கருமத்தம்பட்டி ('புத்தாண்டு இரவுப் பணிக்கு வீட்டில் இருந்து வியாழக்கிழமை இரவு')
+viral: voice send line, caption - மதுக்கரை அருகே லாரி மோதி தலைமைக் காவலர் உயிரிழப்பு: புத்தாண்டு கொண்டாட்டத்தை ரத்
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
+ok gemini/gemini-3-flash-preview (22s)
 picture library: the private copy is used
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: lib_cash_seized_1.jpg 50, lib_handcuffs_table_2.jpg 55, lib_arrest_escort_1.jpg 50
-ok gemini/gemini-3.6-flash (46s)
-attempt 1 gemini/gemini-3.6-flash: 3 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 18 ('பொள்ளாச்சி நகரில் நெரிசலை கட்டுப்படுத்த, மேற்கு புறவழிச்சாலை'); 10 ('இந்த சாலை, கோவை ரோடு ஆச்சிப்பட்டி சக்தி மில் அருகே துவங்கி, ')
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
-  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 18 ('பொள்ளாச்சி நகரில் நெரிசலை கட்டுப்படுத்த, மேற்கு புறவழிச்சாலை'); 10 ('இந்த சாலை, கோவை ரோடு ஆச்சிப்பட்டி சக்தி மில் அருகே துவங்கி, ')
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 18 ('பொள்ளாச்சி நகரில் நெரிசலை கட்டுப்படுத்த, மேற்கு புறவழிச்சாலை')
-library check, gemini-3.5-flash-lite: RuntimeError 503
-ok gemini/gemini-3.1-flash-lite (2s)
-hl2 stays whole (29 letters): 'சக்தி மில் அருகே தொடர் ஆபத்து'
-proofread by gemini/gemini-3.1-flash-lite: 2 problems
-viral: voice send line, caption - பொள்ளாச்சி மேற்கு புறவழிச்சாலை சந்திப்பில் விபத்து: ரவுண்டானா அமைக்க கோரிக்கை
-opening check: th_arrest_6.jpg 65, th_crime_3.jpg 70, th_crime_5.jpg 75, th_crime_7.jpg 78, th_arrest_1.jpg 92, th_arrest_2.jpg 92, th_crime_4.jpg 90, th_arrest_3.jpg 88
-ok gemini/gemini-3-flash-preview (10s)
-image match: True The illustration depicts a rooster with piles of cash, which directly relates to the rooster gambling story. The text on
-image match: True The illustration depicts police personnel walking towards a police vehicle, which suits the story about a police arrest 
-images made: 3 for 'Six arrested for rooster gambling at And'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0041","first":"RN-1741"}
+ok gemini/gemini-3-flash-preview (18s)
+library check: lib_handcuffs_table_2.jpg 65, tn_death_condolence_01.jpg 50, tn_leopard_tiger_02.jpg 70, lib_arrest_escort_1.jpg 70
+library check, gemini-3.5-flash-lite: TypeError list indices must be integers or slices,
+opening check: th_arrest_6.jpg 0, th_crime_3.jpg 0, th_crime_7.jpg 0, th_arrest_1.jpg 0, th_arrest_2.jpg 0, th_crime_4.jpg 0, th_arrest_3.jpg 0, th_arrest_4.jpg 0
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+ok gemini/gemini-3-flash-preview (17s)
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True Forest officials/rangers overlooking a scenic landscape with a vehicle match the context of an investigation story in Ta
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene shows wire snares in the foreground and a forest guard/police figure in the background, which directly suits a
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The illustration depicts forest department personnel and a jeep in a hilly terrain typical of Tamil Nadu, which suits a 
+images made: 3 for 'Tiger found dead in snare near Sirumugai'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0438","first":"RN-1743"}
 posting job started at once
-library check: nothing fits
-opening check: th_accident_5.jpg 85, th_accident_7.jpg 80, th_accident_8.jpg 85, th_accident_1.jpg 82, th_accident_2.jpg 85, th_accident_3.jpg 80, th_accident_4.jpg 85, th_accident_6.jpg 80
-image match: True The scene shows a road sign related to an accident-prone bypass, matching the news story, but the sign contains gibberis
+library check: tn_death_condolence_01.jpg 75
+writing [N]: கால் மாற்றி ஆப்பரேஷன் 2 டாக்டர்கள் ‘சஸ்பெண்ட்’
+opening check: th_accident_7.jpg 75, th_accident_8.jpg 40, th_accident_1.jpg 60, th_accident_2.jpg 65, th_accident_3.jpg 70, th_accident_4.jpg 72, th_accident_6.jpg 85
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene correctly depicts a road accident involving a motorcycle and helmet behind a truck, matching the news story. H
 image match: refused - garbled letters on a board
-image match: True The scene matches the story topic of a road and roundabout issue, but the sign clearly displays misspelled and garbled w
-image match: refused - garbled letters on a board
-image match: True The illustration depicts a road junction suitable for a news story about accidents and road widening at a bypass entranc
-images made: 3 for 'Frequent accidents at Pollachi West Bypa'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0041","first":"RN-1742"}
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+ok gemini/gemini-3-flash-preview (28s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  slide 1 line 2 longer than 60 characters
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+second try not made for 'Head constable dies in road accident nea' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
+ok gemini/gemini-3.1-flash-lite (1s)
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - திருநெல்வேலி அரசு மருத்துவமனையில் மாணவருக்கு கால் மாறி அறுவை சிகிச்சை: 2 டாக்டர்
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
+image match: True The illustration depicts a road accident scene involving police and vehicles, which is appropriate for the news story. T
+images made: 3 for 'Head constable dies in road accident nea'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0439","first":"RN-1744"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270102-0439","first":"RN-1745"}
+ok gemini/gemini-3-flash-preview (20s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270102-0439","first":"RN-1746"}
 earlier stories still waiting for images: []
 instagram check: 46 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/tidbits-1-do-you-get-white-on-your-tongue-in-the-morning-don-t-let-it-get-out-of-the-way/4419706
 manual link added (reserve): https://www.dinakaran.com/news/swathi-murder-case-andhra-youth-gives-sensational-statement/amp
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/tiger-death-2-people-arrested/4419642
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/foot-transplant-operation-2-doctors-suspended/4419601
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/6-people-at-rooster-casino-arrested/4419169
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/attention-pollachi-west-bypass-steps-needed-to-avoid-accidents/4419074
-candidate filter: collected=5
-to write: 5 Coimbatore district candidates (max 2 stories)
-round: top 2 of 5 candidates
-candidates waiting: 5 Coimbatore; time left 79 min
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-news/tiger-dies-after-being-caught-in-a-snakebite-2-arrested/4419633
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/foot-transplant-operation-2-doctors-suspended/4419601
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/demand-for-renaming-of-apartment-public-drinking-water-connections-in-the-name-of-the-association/4419038
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/tiger-death-2-people-arrested/4419642
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2027/Jan/01/head-constable-dies-in-accident-while-heading-to-work-on-new-years-eve
+candidate filter: collected=7
+to write: 7 Coimbatore district candidates (max 4 stories)
+round: top 4 of 7 candidates
+candidates waiting: 7 Coimbatore; time left 79 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 76 min
-filed: 2 Coimbatore district stories (target 2), reels only
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 5})
+auto images: 0 of 1 stories ({'fal-ai/flux/schnell': 5})
+auto images: 0 of 1 stories ({'fal-ai/flux/schnell': 5})
+candidate loop ended: left 3, tried={'N': 4}, done={'N': 4}, time left 76 min
+filed: 4 Coimbatore district stories (target 4), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":4,"updated":1} 
-stories: 2
+All News sheet: {"ok":true,"added":3,"updated":4} 
+stories: 4
