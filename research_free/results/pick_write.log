@@ -1,7 +1,11 @@
-writing [N]: தடுப்புச் சுவரில் இருசக்கர வாகனம் மோதி ஒருவா் உயிரிழப்பு
+writing [N]: கர்ப்பிணி வக்கீலை கொன்றது ஏன்? பெண் போலீஸ் தீபா வாக்குமூலம்
+writing [N]: நெடுஞ்சாலைத்துறை ஊழியர் ஆர்ப்பாட்டம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+writing [N]: ரோட்டில் தவறி விழுந்த பாதசாரி பலி
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-writing [N]: லாரியில் சிக்கி போலீஸ் ஏட்டு உயிரிழப்பு
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
     "code": 503,
@@ -10,87 +14,201 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.6-flash for 3 min
+ok gemini/gemini-3.6-flash (16s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  event place wrong (இடம் தவறு) in 📍 இடம்: 'சின்னேரிபாளையம்' is where the people in the news live / were going ('சின்னேரிபாளையம் நோக்கி'); the article says it happened at நெகமம் / விழுந்ததில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'சின்னேரிபாளையம்' only as 'X-ஐச் சேர்ந்த' in the story
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - நெகமம் அருகே ரோட்டில் விழுந்த தொழிலாளி பலி
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+ok gemini/gemini-3.6-flash (12s)
+picture library: the private copy is used
+library check: nothing fits
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+image match: True The illustration depicts a police presence on an Indian road, which is contextually suitable for a news story involving 
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.5-flash for 3 min
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.6-flash for 3 min
-ok gemini/gemini-3-flash-preview (8s)
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3.6-flash (28s)
+attempt 1 gemini/gemini-3.6-flash: 4 problems
+  not as in the article: slide 1 line 3 tells a proof (உறுதி), the article does not - tell only what the article says
+  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30, ('உக்கடம் போலீசார் விசாரணையில் முகமது ஆஷிக், இவரது நண்பர்கள் ஆ')
+  known issue confession_told: a confession to the police is told ('வாக்குமூல') - no court has weighed it: leave out what the accused is said to have admitted and how; tell the event, the arrest and what the police are doing - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 5 problems
+  not as in the article: slide 1 line 3 tells a proof (உறுதி), the article does not - tell only what the article says
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('தெற்கு உக்கடம், பிலால் எஸ்டேட் முகமது ஆஷிக், 35.'); 30, ('உக்கடம் போலீசார் விசாரணையில் முகமது ஆஷிக், இவரது நண்பர்கள் ஆ')
+  known issue person_named_in_crime: a private person is named in a crime news (ஆஷிக், சூர்யகுமார், முகமது) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+image match: True The scene shows a road, which fits a story about a road accident, and there are no large misspelled signs.
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 2 gemini/gemini-3.1-flash-lite: 4 -> 4 problems
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('தெற்கு உக்கடம், பிலால் எஸ்டேட் முகமது ஆஷிக், 35.'); 30, ('உக்கடம் போலீசார் விசாரணையில் முகமது ஆஷிக், இவரது நண்பர்கள் ஆ')
+  known issue person_named_in_crime: a private person is named in a crime news (சூர்யகுமார், ரூபன், ஆஷிக்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+image match: True The scene depicts a hospital building which suits the story about a hospital, but the signage contains garbled, meaningl
+image match: refused - garbled letters on a board
+image match: True The scene depicts a government hospital, which suits the story about a hospital admission, but the text on the buildings
+image match: refused - garbled letters on a board
+images made: 3 for 'Coolie worker who sustained head injurie'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0849","first":"RN-1729"}
+posting job started at once
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (15s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  caption needs 5 hashtags (Instagram max), has 6
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (42 letters): 'கோவையில் நெடுஞ்சாலைத்துறை ஊழியர் போராட்டம்'
+hl2 stays whole (31 letters): '50 நேரடி நியமனங்களை ரத்து செய்க'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
+hl1 stays whole (42 letters): 'கோவையில் நெடுஞ்சாலைத்துறை ஊழியர் போராட்டம்'
+hl2 stays whole (31 letters): '50 நேரடி நியமனங்களை ரத்து செய்க'
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (42 letters): 'கோவையில் நெடுஞ்சாலைத்துறை ஊழியர் போராட்டம்'
+hl2 stays whole (31 letters): '50 நேரடி நியமனங்களை ரத்து செய்க'
+proofread rejected (2 problems)
+  slide 2 title longer than 18 characters
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - கோவையில் நெடுஞ்சாலைத்துறை ஊழியர்கள் ஆர்ப்பாட்டம்: 50 நேரடி நியமனங்களை ரத்து செய்
+ok gemini/gemini-3-flash-preview (9s)
+ok gemini/gemini-3-flash-preview (26s)
+attempt 2 gemini/gemini-3-flash-preview: 3 problems
+  not as in the article: caption tells a proof (உறுதி), the article does not - tell only what the article says
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30, ('உக்கடம் போலீசார் விசாரணையில் முகமது ஆஷிக், இவரது நண்பர்கள் ஆ')
+  known issue confession_told: a confession to the police is told ('வாக்குமூல') - no court has weighed it: leave out what the accused is said to have admitted and how; tell the event, the arrest and what the police are doing - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 4 problems
+  not as in the article: caption tells a proof (உறுதி), the article does not - tell only what the article says
+  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('தெற்கு உக்கடம், பிலால் எஸ்டேட் முகமது ஆஷிக், 35.'); 30, ('உக்கடம் போலீசார் விசாரணையில் முகமது ஆஷிக், இவரது நண்பர்கள் ஆ')
+  known issue person_named_in_crime: a private person is named in a crime news (தீபா, சூர்யகுமார், ரூபன், முகமது) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-0850","first":"RN-1730"}
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 3 -> 4 problems
+  not as in the article: caption tells a proof (உறுதி), the article does not - tell only what the article says
+  reel_script has 51 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('தெற்கு உக்கடம், பிலால் எஸ்டேட் முகமது ஆஷிக், 35.'); 30 ('இவரது மனைவி வக்கீல் தப்சுன் பானு, 30.'); 30, ('உக்கடம் போலீசார் விசாரணையில் முகமது ஆஷிக், இவரது நண்பர்கள் ஆ')
+  known issue person_named_in_crime: a private person is named in a crime news (தீபா, சூர்யகுமார், ரூபன், முகமது) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+ok gemini/gemini-3-flash-preview (14s)
+attempt 3 gemini/gemini-3-flash-preview: 4 problems
+  not as in the article: caption tells a proof (உறுதி), the article does not - tell only what the article says
+  reel_script has 78 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30, ('உக்கடம் போலீசார் விசாரணையில் முகமது ஆஷிக், இவரது நண்பர்கள் ஆ')
+  known issue confession_told: a confession to the police is told ('வாக்குமூல') - no court has weighed it: leave out what the accused is said to have admitted and how; tell the event, the arrest and what the police are doing - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 5 problems
+  not as in the article: slide 1 line 2 tells a proof (உறுதி), the article does not - tell only what the article says
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30, ('உக்கடம் போலீசார் விசாரணையில் முகமது ஆஷிக், இவரது நண்பர்கள் ஆ')
+  known issue person_named_in_crime: a private person is named in a crime news (சூர்யகுமார், ரூபன், தீபா, முகமது) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+  known issue confession_told: a confession to the police is told ('வாக்குமூல') - no court has weighed it: leave out what the accused is said to have admitted and how; tell the event, the arrest and what the police are doing - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 4 -> 5 problems
+  not as in the article: slide 1 line 2 tells a proof (உறுதி), the article does not - tell only what the article says
+  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('தெற்கு உக்கடம், பிலால் எஸ்டேட் முகமது ஆஷிக், 35.'); 30, ('உக்கடம் போலீசார் விசாரணையில் முகமது ஆஷிக், இவரது நண்பர்கள் ஆ')
+  known issue person_named_in_crime: a private person is named in a crime news (சூர்யகுமார், ரூபன், தீபா, முகமது) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+  known issue confession_told: a confession to the police is told ('வாக்குமூல') - no court has weighed it: leave out what the accused is said to have admitted and how; tell the event, the arrest and what the police are doing - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 4533, cached 0, cache write 0, out 1483)
+claude repair 1 anthropic/claude-haiku-5-5: 4 -> 4 problems
+  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30, ('உக்கடம் போலீசார் விசாரணையில் முகமது ஆஷிக், இவரது நண்பர்கள் ஆ')
+  known issue person_named_in_crime: a private person is named in a crime news (ஆஷிக், சூர்யகுமார், ரூபன்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+  known issue confession_told: a confession to the police is told ('வாக்குமூல') - no court has weighed it: leave out what the accused is said to have admitted and how; tell the event, the arrest and what the police are doing - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 2277, cached 0, cache write 25560, out 2472)
+hl1 stays whole (43 letters): 'உக்கடத்தில் வக்கீல் கொலை வழக்கில் திருப்பம்'
+claude rewrite anthropic/claude-haiku-5-5: 2 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30, ('உக்கடம் போலீசார் விசாரணையில் முகமது ஆஷிக், இவரது நண்பர்கள் ஆ')
+  known issue confession_told: a confession to the police is told ('வாக்குமூல') - no court has weighed it: leave out what the accused is said to have admitted and how; tell the event, the arrest and what the police are doing - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (43 letters): 'உக்கடத்தில் வக்கீல் கொலை வழக்கில் திருப்பம்'
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 3 problems
+  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('தெற்கு உக்கடம், பிலால் எஸ்டேட் முகமது ஆஷிக், 35.'); 30 ('இவரது மனைவி வக்கீல் தப்சுன் பானு, 30.'); 30, ('உக்கடம் போலீசார் விசாரணையில் முகமது ஆஷிக், இவரது நண்பர்கள் ஆ')
+  known issue person_named_in_crime: a private person is named in a crime news (ஆஷிக், சூர்யகுமார், ரூபன், தீபா) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5 (paid call 3 of this run: in 4471, cached 0, cache write 0, out 1828)
+hl1 stays whole (43 letters): 'உக்கடத்தில் வக்கீல் கொலை வழக்கில் திருப்பம்'
+claude repair 1 anthropic/claude-haiku-5-5: 2 -> 2 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30, ('உக்கடம் போலீசார் விசாரணையில் முகமது ஆஷிக், இவரது நண்பர்கள் ஆ')
+  known issue person_named_in_crime: a private person is named in a crime news (சூர்யகுமார், ரூபன், முகமது, ஆஷிக்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+hl1 stays whole (43 letters): 'உக்கடத்தில் வக்கீல் கொலை வழக்கில் திருப்பம்'
+ok gemini/gemini-3.1-flash-lite (2s)
+hl1 stays whole (43 letters): 'உக்கடத்தில் வக்கீல் கொலை வழக்கில் திருப்பம்'
+hl2 stays whole (29 letters): 'பெண் போலீஸ் உட்பட 3 பேர் கைது'
+proofread rejected (4 problems)
+  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30, ('உக்கடம் போலீசார் விசாரணையில் முகமது ஆஷிக், இவரது நண்பர்கள் ஆ')
+  known issue person_named_in_crime: a private person is named in a crime news (தீபா, முகமது, ஆஷிக், சூர்யகுமார்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+viral: caption - கோவை உக்கடத்தில் கர்ப்பிணி வக்கீல் கொலை: பெண் போலீஸ் உட்பட 3 பேர் கைது
+ok gemini/gemini-3-flash-preview (7s)
+viral: caption - கோவை உக்கடத்தில் கர்ப்பிணி வக்கீல் கொலை: பெண் போலீஸ் உட்பட 3 பேர் கைது
+writing [N]: விற்பனைக்கு 4 கிலோ கஞ்சா வைத்திருந்த பிகாா் இளைஞா்கள் நான்கு
+ok gemini/gemini-3-flash-preview (23s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 attempt 1 gemini/gemini-3-flash-preview: 0 problems
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (30 letters): 'தடுப்புச் சுவரில் மோதி விபத்து'
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The caption incorrectly lists the date of the incident/death as December 29, whereas the article states the death occurred on Wednesday (December 30, 2026, based on the article's context of the accident happening on the 29th).
+ok gemini/gemini-3.1-flash-lite (2s)
+hl2 stays whole (29 letters): 'பிகார் வாலிபர்கள் 4 பேர் கைது'
 proofread rejected (1 problems)
-  fact-check: The caption incorrectly lists the date of the incident/death as December 29, whereas the article states the death occurred on Wednesday (December 30, 2026, based on the article's context of the accident happening on the 29th).
-viral: caption - கோவையில் தடுப்புச் சுவரில் பைக் மோதி ஒருவர் உயிரிழப்பு: நஞ்சுண்டாபுரம் சாலையில் 
-ok gemini/gemini-3-flash-preview (10s)
-picture library: the private copy is used
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: lib_bike_accident_1.jpg 95, tn_death_condolence_01.jpg 60
-opening check: th_accident_3.jpg 70, th_accident_4.jpg 65, th_accident_5.jpg 65, th_accident_6.jpg 95, th_accident_7.jpg 70, th_accident_8.jpg 60, th_accident_1.jpg 90, th_accident_2.jpg 70
-image match: True The illustration depicts a two-wheeler rider on a road with a median, which matches the news story subject about a two-w
-images made: 3 for 'One dead after two-wheeler hits median o'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0838","first":"RN-1727"}
-posting job started at once
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3-flash-preview (9s)
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  reel_script has 84 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption needs 5 hashtags (Instagram max), has 6
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 40 ('போடிபாளையம்: கோவை, செட்டிபாளையம் போலீஸ் ஸ்டேஷன் ஏட்டு ஜவகர் ')
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 40 ('போடிபாளையம்: கோவை, செட்டிபாளையம் போலீஸ் ஸ்டேஷன் ஏட்டு ஜவகர் ')
-ok gemini/gemini-3.1-flash-lite (0s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 40 ('போடிபாளையம்: கோவை, செட்டிபாளையம் போலீஸ் ஸ்டேஷன் ஏட்டு ஜவகர் ')
-ok gemini/gemini-3.1-flash-lite (1s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: voice send line, caption - போடிபாளையம் அருகே லாரி மோதி போலீஸ் ஏட்டு உயிரிழப்பு: பணிக்குச் சென்றபோது சோகம்
-ok gemini/gemini-3-flash-preview (5s)
-library check: tn_death_condolence_01.jpg 65
-opening check: th_accident_3.jpg 85, th_accident_4.jpg 0, th_accident_5.jpg 78, th_accident_7.jpg 65, th_accident_8.jpg 0, th_accident_1.jpg 0, th_accident_2.jpg 70
-image match: True The scene shows a motorcycle headlight, scattered debris, and a police cap on a road, which suits a road accident involv
-image match: refused - garbled letters on a board
-image match: True The scene depicts a motorcycle accident with a police hat on the ground, which suits the story. However, the text on the
-image match: refused - garbled letters on a board
-image match: True The illustration depicts a road with traffic cones and police tape, which suits the story of a road accident, and there 
-images made: 3 for 'Police Head Constable Jawahar Boopathi d'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0839","first":"RN-1728"}
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - நல்லாம்பாளையத்தில் 4 கிலோ கஞ்சா பறிமுதல்: பிகார் மாநிலத்தைச் சேர்ந்த 4 பேர் கைது
+ok gemini/gemini-3-flash-preview (6s)
+library check: lib_ganja_seized_1.jpg 85, lib_handcuffs_table_2.jpg 45, tn_ganja_01.jpg 80
+opening check: th_drugs_2.jpg 85, th_drugs_3.jpg 40, th_drugs_4.jpg 88, th_drugs_1.jpg 88
+image match: True The illustration depicts packaged contraband (ganja), matching the news story about a seizure of 4 kg of ganja, and has 
+image match: True The illustration depicts a police jeep and officers walking in a dry terrain that fits the context of police action in a
+images made: 3 for '4 kg Ganja seized in Nallampalayam, Coim'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0852","first":"RN-1731"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/inspectors-transferred/4418842
+manual link added (reserve): https://www.thanthitv.com/news/breaking/coimbatore-atrocity-swathis-male-friend-questioned
 manual link added (reserve): https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/31/four-youths-from-bihar-arrested-for-possessing-4-kg-of-ganja-for-sale
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/pregnant-lawyer-killed-why-woman-cop-deepa-confesses/4418852
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/4418560/pedestrian-killed-in-road-mishap
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/policeman-dies-after-being-hit-by-truck/4418868
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/31/தடுப்புச்-சுவரில்-இருசக்கர-வாகனம்-மோதி-ஒருவா்-உயிரிழப்பு
-candidate filter: collected=5
-to write: 5 Coimbatore district candidates (max 2 stories)
-round: top 2 of 5 candidates
-candidates waiting: 5 Coimbatore; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/4418560/pedestrian-killed-in-road-mishap
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/pregnant-lawyer-killed-why-woman-cop-deepa-confesses/4418852
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/highway-workers-stage-protest/4418758
+candidate filter: collected=6
+to write: 6 Coimbatore district candidates (max 3 stories)
+round: top 3 of 6 candidates
+candidates waiting: 6 Coimbatore; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
-posting job started at once
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 77 min
-filed: 2 Coimbatore district stories (target 2), reels only
+posting job started at once
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+NOT filed (N) கர்ப்பிணி வக்கீலை கொன்றது ஏன்? பெண் போலீஸ் தீபா வா: duplicate after write
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 2, tried={'N': 4}, done={'N': 3}, time left 75 min
+filed: 3 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":5,"updated":0} 
-stories: 2
+All News sheet: {"ok":true,"added":3,"updated":3} 
+stories: 3
