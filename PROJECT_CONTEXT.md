@@ -137,6 +137,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `c3cd932` | LINK line asks only for a comment |
+| 2027-01-02 | `bacf4ec` | link messages |
+| 2027-01-02 | `f67fd72` | powercut: notices written |
+| 2027-01-02 | `33a7d71` | autofix: corrected held news |
+| 2027-01-02 | `f7ec28d` | link messages |
+| 2027-01-02 | `19d1c76` | stories shared / Instagram pause |
+| 2027-01-02 | `cfc84ea` | powercut: notices written |
+| 2027-01-02 | `f3daf0a` | link messages |
+| 2027-01-02 | `03f079a` | autofix: corrected held news |
+| 2027-01-02 | `7062bd5` | posted RN-1759 |
+| 2027-01-02 | `025c1ad` | link messages |
 | 2027-01-02 | `105a4c1` | Crime told as an allegation until a court decides; the first sentence ends with the event; how-to columns are no news; every news in the 4 PM mail has its reason |
 | 2027-01-02 | `b45d75f` | powercut: notices written |
 | 2027-01-02 | `ce0ba38` | stories shared / Instagram pause |
@@ -156,15 +167,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `461c21f` | posted RN-1757 |
 | 2027-01-02 | `36d384c` | link messages |
 | 2027-01-02 | `16a830b` | News score: only the views decide, what goes far now counts at once |
-| 2027-01-02 | `a884107` | powercut: notices written |
-| 2027-01-02 | `3628a66` | facebook RN-1756 |
-| 2027-01-02 | `8d6c4eb` | posted RN-1756 |
-| 2027-01-02 | `5dcbc10` | pick: written and posted |
-| 2027-01-02 | `2a91cc4` | pick: picked news saved |
-| 2027-01-02 | `e0245fb` | pick: picked news saved |
-| 2027-01-02 | `f46f2ab` | pick: list sent |
-| 2027-01-02 | `f17f710` | stories shared / Instagram pause |
-| 2027-01-02 | `7a1dc60` | autofix: corrected held news |
-| 2027-01-02 | `df1c007` | A village whose name ends in the name of another town is no other district (Karur RN-910) |
-| 2027-01-02 | `c249a9b` | powercut: notices written |
 <!-- recent-changes:end -->
