@@ -2263,7 +2263,8 @@ class OnlyWatchedNews(unittest.TestCase):
         real = collect._selection
         collect._selection = lambda: {"skip_low_interest": False}
         try:
-            self.assertEqual("", collect.low_interest("சுவையான ஆப்பிள் ரப்டி தயாரிப்பது எப்படி?"))
+            self.assertEqual("", collect.low_interest("கோவை எக்கி பம்ப்ஸுக்கு சர்வதேச சிறப்பு அங்கீகார விருது"))
+            self.assertIn("advice", collect.low_interest("சுவையான ஆப்பிள் ரப்டி தயாரிப்பது எப்படி?"))      # owner 2 Jan 2027: a recipe is no news, with the switch off too
         finally:
             collect._selection = real
 
