@@ -1,131 +1,58 @@
-writing [N]: சொத்து மதிப்பு கணக்கீடு சுலபம் அல்ல
-writing [N]: புத்தாண்டு கொண்டாடி விட்டு திரும்பிய வாலிபர் மர்மசாவு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+writing [N]: ஆனைமலை புலிகள் காப்பக கள இயக்குநா் பணியிடமாற்றம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3.6-flash (49s)
-attempt 1 gemini/gemini-3.6-flash: 3 problems
-  reel_script never says the place 'கோவை' - say WHERE it happened (shorter must not mean incomplete)
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோவை' and the news itself, e.g. 'கோவை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-  first screen: the headline / hl1 asks a question - tell the fact itself
-ok gemini/gemini-3.1-flash-lite (1s)
+writing [N]: களை இழந்ததா கிராஸ்கட் ரோடு
+ok gemini/gemini-3.6-flash (54s)
+ok gemini/gemini-3.6-flash (56s)
 ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The article does not mention Coimbatore or any specific location, but the draft repeatedly claims this information is from Coimbatore.
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
-  fact-check: The article does not mention Coimbatore or any specific location, but the draft repeatedly claims this information is from Coimbatore.
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+attempt 1 gemini/gemini-3.6-flash: 0 problems
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  copied sentences: the caption repeats 16 words in a row of the article - tell the same facts in your own short sentences
 ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  not grounded: location 'குறிப்பிடப்படவில்லை' is not a place: write the town or village the article names (never 'விவரம் இல்லை' / unknown)
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-no connection to gemini/gemini-3.6-flash after 3 tries - skipped for 3 min
-ok gemini/gemini-3.5-flash (51s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The draft reveals the name of the victim (பிரகாஷ்குமார்) in a death news, which is a private person.
-attempt 1 gemini/gemini-3.5-flash: 1 problems
-  fact-check: The draft reveals the name of the victim (பிரகாஷ்குமார்) in a death news, which is a private person.
-ok gemini/gemini-3.1-flash-lite (1s)
-repair not done: the repair changed nothing
-ok gemini/gemini-3.1-flash-lite (1s)
-repair not done: the repair changed nothing
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-ok gemini/gemini-3.6-flash (47s)
-attempt 2 gemini/gemini-3.6-flash: 2 problems
-  reel_script never says the place 'கோவை' - say WHERE it happened (shorter must not mean incomplete)
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோவை' and the news itself, e.g. 'கோவை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok gemini/gemini-3.1-flash-lite (0s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 2 problems
-  The article does not mention Coimbatore or that engineers in Coimbatore specifically provided this explanation.
-  The article does not state that property valuation is 'essential' for 'insurance' or 'land acquisition' in the sense of a requirement for the owner, but lists these as purposes for which valuation is done; however, the inclusion of 'Coimbatore' in the draft is an invented detail.
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  fact-check: The article does not mention Coimbatore or that engineers in Coimbatore specifically provided this explanation.
-  fact-check: The article does not state that property valuation is 'essential' for 'insurance' or 'land acquisition' in the sense of a requirement for the owner, but lists these as purposes for which valuation is done; however, the inclusion of 'Coimbatore' in the draft is an invented detail.
-ok gemini/gemini-3.1-flash-lite (0s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok gemini/gemini-3.1-flash-lite (1s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: caption - வீடு, கட்டடங்களின் அசல் மதிப்பை கணக்கிடுவது எப்படி?: பொறியாளர்கள் விளக்கம்
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.5-flash for 3 min
-ok gemini/gemini-3-flash-preview (10s)
-hl2 stays whole (33 letters): 'உடலில் காயங்கள்: போலீசார் விசாரணை'
-attempt 2 gemini/gemini-3-flash-preview: 2 problems
-  reel_script has 78 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption needs 5 hashtags (Instagram max), has 6
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (33 letters): 'உடலில் காயங்கள்: போலீசார் விசாரணை'
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 19 ('புதுச்சேரியை சேர்ந்தவர் பிரகாஷ்குமார், 19.')
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (33 letters): 'உடலில் காயங்கள்: போலீசார் விசாரணை'
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 19 ('புதுச்சேரியை சேர்ந்தவர் பிரகாஷ்குமார், 19.')
-hl2 stays whole (33 letters): 'உடலில் காயங்கள்: போலீசார் விசாரணை'
-hl2 stays whole (33 letters): 'உடலில் காயங்கள்: போலீசார் விசாரணை'
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok gemini/gemini-3.1-flash-lite (2s)
-hl2 stays whole (33 letters): 'உடலில் காயங்கள்: போலீசார் விசாரணை'
+hl2 stays whole (36 letters): 'வாடிக்கையாளர் கூட்டம் குறைந்து வேதனை'
+ok gemini/gemini-3.1-flash-lite (0s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - கோவை கிராஸ்கட் ரோட்டில் நடைபாதை கடைகள் அகற்றம்: வாடிக்கையாளர்கள் வருகை குறைந்ததா
+ok gemini/gemini-3.1-flash-lite (7s)
 proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: caption - கோவையில் புத்தாண்டு கொண்டாடிவிட்டு திரும்பிய வாலிபர் மர்மமான முறையில் உயிரிழப்பு
-ok gemini/gemini-3-flash-preview (7s)
+viral: caption - ஆனைமலை புலிகள் காப்பகத்தின் புதிய கள இயக்குநராக எஸ்.ஆனந்த் ஐ.எஃப்.எஸ். நியமனம்
+ok gemini/gemini-3.6-flash (38s)
 picture library: the private copy is used
+library check: nothing fits
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: tn_death_condolence_01.jpg 0
-image match: True The illustration depicts a police jeep, police officers, and a residential street, which matches the context of a police
-ok gemini/gemini-3.5-flash (51s)
-image match: True The scene depicts a hospital entrance with an ambulance and onlookers, which fits the news story about a youth found dea
-image match: refused - garbled letters on a board
-image match: True The scene shows an ambulance and hospital building which suits an investigation of a youth found dead with injuries, but
-image match: refused - garbled letters on a board
-image match: True The illustration depicts a typical semi-urban Indian road scene with mountains in the background, which is a suitable se
-images made: 3 for '19-year-old youth found dead with injuri'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-1515","first":"RN-1756"}
+image match: True The scene shows an Indian street with people and buses, matching the article about Coimbatore's Cross Cut Road, and text
+image match: True The scene shows a modern pedestrian walkway between commercial showrooms, fitting a story about pavement shops and showr
+ok gemini/gemini-3.6-flash (40s)
+image match: True The scene shows Indian traffic police officers on a street in India, which suits a news story about local civic/traffic 
+images made: 3 for 'Pavement shops evicted from Coimbatore C'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-1637","first":"RN-1758"}
 posting job started at once
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270102-1515","first":"RN-1757"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270102-1637","first":"RN-1759"}
 earlier stories still waiting for images: []
 instagram check: 46 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/69-beneficiaries-selected-under-victory-house-scheme/4419040
-manual link added (reserve): https://www.dinamani.com/tamilnadu/2027/Jan/02/transfer-of-the-field-director-of-anamalai-tiger-reserve
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/lost-weeds-crossroads-road/4419538
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/young-man-dies-after-returning-from-new-year-s-eve-party/4419611
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/asset-value-calculation-is-not-easy/4419107
-candidate filter: collected=5
-to write: 5 Coimbatore district candidates (max 2 stories)
-round: top 2 of 5 candidates
-candidates waiting: 5 Coimbatore; time left 79 min
+manual link added: https://www.dinamani.com/tamilnadu/2027/Jan/02/transfer-of-the-field-director-of-anamalai-tiger-reserve
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/lost-weeds-crossroads-road/4419538
+candidate filter: collected=2
+to write: 2 Coimbatore district candidates (max 2 stories)
+round: top 2 of 2 candidates
+candidates waiting: 2 Coimbatore; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+try (N) manual=True: https://www.dinamani.com/tamilnadu/2027/Jan/02/transfer-of-t
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
 posting job started at once
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 75 min
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 77 min
 filed: 2 Coimbatore district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":4} 
+All News sheet: {"ok":true,"added":0,"updated":2} 
 stories: 2
