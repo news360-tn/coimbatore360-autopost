@@ -134,6 +134,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `2a67b61` | News score: the type is decided by what happened, few posts do not take the top, useful news has a fair chance; politics rule corrected |
+| 2027-01-02 | `bb42ba9` | autofix: corrected held news |
+| 2027-01-02 | `2ecb6a7` | powercut: notices written |
+| 2027-01-02 | `4504c24` | autofix: corrected held news |
+| 2027-01-02 | `3f92ea7` | powercut: notices written |
+| 2027-01-02 | `884b7cd` | link messages |
 | 2027-01-02 | `8432697` | News score: a termite is no elephant, an accident of a liquor shop's worker is an accident |
 | 2027-01-02 | `89f055e` | powercut: notices written |
 | 2027-01-02 | `249883e` | autofix: corrected held news |
@@ -158,10 +164,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `7b501b6` | Errors are cleaned before they are printed or saved; LINK answers only a new request, waits 15 minutes after any error, one failing request holds up nobody; news waiting for pictures count in the day's plan |
 | 2027-01-02 | `f567000` | autofix: corrected held news |
 | 2027-01-02 | `cb4e01a` | powercut: notices written |
-| 2027-01-02 | `0bc9c7c` | powercut: notices written |
-| 2027-01-02 | `7dc325a` | link messages |
-| 2027-01-02 | `3d79243` | Crime news: the accused person only by town, never the area, street or age; accident news without the driver's name |
-| 2027-01-02 | `202b5b9` | autofix: corrected held news |
-| 2027-01-02 | `8f146e7` | powercut: notices written |
-| 2027-01-02 | `a0b95e0` | autofix: corrected held news |
 <!-- recent-changes:end -->
