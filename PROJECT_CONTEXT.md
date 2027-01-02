@@ -137,6 +137,24 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `105a4c1` | Crime told as an allegation until a court decides; the first sentence ends with the event; how-to columns are no news; every news in the 4 PM mail has its reason |
+| 2027-01-02 | `b45d75f` | powercut: notices written |
+| 2027-01-02 | `ce0ba38` | stories shared / Instagram pause |
+| 2027-01-02 | `5c071b0` | facebook RN-1758 |
+| 2027-01-02 | `308d7b8` | posted RN-1758 |
+| 2027-01-02 | `ec1da70` | pick: written and posted |
+| 2027-01-02 | `93e10ce` | pick: picked news saved |
+| 2027-01-02 | `8ce5ac9` | pick: picked news saved |
+| 2027-01-02 | `fa4152b` | pick: list sent |
+| 2027-01-02 | `07b5de8` | powercut: notices written |
+| 2027-01-02 | `647c0e0` | autofix: corrected held news |
+| 2027-01-02 | `7426f43` | powercut: notices written |
+| 2027-01-02 | `4a51dca` | link messages |
+| 2027-01-02 | `3bb3251` | powercut: notices written |
+| 2027-01-02 | `db6f3a4` | link messages |
+| 2027-01-02 | `aaab4b5` | autofix: corrected held news |
+| 2027-01-02 | `461c21f` | posted RN-1757 |
+| 2027-01-02 | `36d384c` | link messages |
 | 2027-01-02 | `16a830b` | News score: only the views decide, what goes far now counts at once |
 | 2027-01-02 | `a884107` | powercut: notices written |
 | 2027-01-02 | `3628a66` | facebook RN-1756 |
@@ -149,22 +167,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `7a1dc60` | autofix: corrected held news |
 | 2027-01-02 | `df1c007` | A village whose name ends in the name of another town is no other district (Karur RN-910) |
 | 2027-01-02 | `c249a9b` | powercut: notices written |
-| 2027-01-02 | `7d16b4c` | Project notes: the fixes of the review of 2 January |
-| 2027-01-02 | `e0dc9c8` | Child check: the older, stricter messages come first; tests follow the new rules |
-| 2027-01-02 | `ef43e84` | Fixes after the review of 2 January: no sensitive news without a judged answer, the home of an accused person only by town, pick offers only what will be posted |
-| 2027-01-02 | `9ffb878` | powercut: notices written |
-| 2027-01-02 | `2a67b61` | News score: the type is decided by what happened, few posts do not take the top, useful news has a fair chance; politics rule corrected |
-| 2027-01-02 | `bb42ba9` | autofix: corrected held news |
-| 2027-01-02 | `2ecb6a7` | powercut: notices written |
-| 2027-01-02 | `4504c24` | autofix: corrected held news |
-| 2027-01-02 | `3f92ea7` | powercut: notices written |
-| 2027-01-02 | `884b7cd` | link messages |
-| 2027-01-02 | `8432697` | News score: a termite is no elephant, an accident of a liquor shop's worker is an accident |
-| 2027-01-02 | `89f055e` | powercut: notices written |
-| 2027-01-02 | `249883e` | autofix: corrected held news |
-| 2027-01-02 | `19a1394` | stories shared / Instagram pause |
-| 2027-01-02 | `435a11b` | News score: word rules corrected after the first live round (drug tablets, fire-walking festival, a collector's name); hanging is found in both spellings |
-| 2027-01-02 | `40d32f7` | Rule gate: an old row of the queue is not told in the 4 PM mail; the log says that a news passed |
-| 2027-01-02 | `2937b06` | First screen: an opening line that ends in a bare accident, or has 4 very short words, is asked for the whole matter |
-| 2027-01-02 | `5e056a7` | link messages |
 <!-- recent-changes:end -->
