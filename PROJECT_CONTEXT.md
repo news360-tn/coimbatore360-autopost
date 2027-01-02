@@ -134,6 +134,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `8386d25` | First screen of a news: small place first, the whole matter in 5-6 words, how many people, the matter of a meeting, no hype; cover request shows the matter and its vehicle |
 | 2027-01-02 | `7736b50` | Rule gate: a news that breaks a rule of Meta, the law or the press is not posted; last check on the final words, held news in the 4 PM mail |
 | 2027-01-02 | `ab51188` | News score: errors of the web are cleaned before they are printed |
 | 2027-01-02 | `7ae92eb` | link messages |
@@ -163,5 +164,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `aa9a848` | powercut: notices written |
 | 2027-01-02 | `2f89914` | link messages |
 | 2027-01-02 | `de42202` | stories shared / Instagram pause |
-| 2027-01-02 | `c96f163` | autofix: corrected held news |
 <!-- recent-changes:end -->
