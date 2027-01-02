@@ -134,6 +134,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `8432697` | News score: a termite is no elephant, an accident of a liquor shop's worker is an accident |
+| 2027-01-02 | `89f055e` | powercut: notices written |
+| 2027-01-02 | `249883e` | autofix: corrected held news |
+| 2027-01-02 | `19a1394` | stories shared / Instagram pause |
 | 2027-01-02 | `435a11b` | News score: word rules corrected after the first live round (drug tablets, fire-walking festival, a collector's name); hanging is found in both spellings |
 | 2027-01-02 | `40d32f7` | Rule gate: an old row of the queue is not told in the 4 PM mail; the log says that a news passed |
 | 2027-01-02 | `2937b06` | First screen: an opening line that ends in a bare accident, or has 4 very short words, is asked for the whole matter |
@@ -160,8 +164,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `202b5b9` | autofix: corrected held news |
 | 2027-01-02 | `8f146e7` | powercut: notices written |
 | 2027-01-02 | `a0b95e0` | autofix: corrected held news |
-| 2027-01-02 | `ee0e1df` | link messages |
-| 2027-01-02 | `b770269` | Faults of 1 January fixed; LINK and SOURCE: one look in 15 minutes, one person every 5 minutes; closing line fits the news |
-| 2027-01-02 | `b8d3903` | powercut: notices written |
-| 2027-01-02 | `e1de2a7` | link messages |
 <!-- recent-changes:end -->
