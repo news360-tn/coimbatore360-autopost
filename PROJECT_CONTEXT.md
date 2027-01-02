@@ -133,6 +133,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `7736b50` | Rule gate: a news that breaks a rule of Meta, the law or the press is not posted; last check on the final words, held news in the 4 PM mail |
 | 2027-01-02 | `ab51188` | News score: errors of the web are cleaned before they are printed |
 | 2027-01-02 | `7ae92eb` | link messages |
 | 2027-01-02 | `7c84ed1` | News score by type: every page learns its own table from its own views, the best news first; one event once; no political news; suicide news only with the police in the report |
@@ -162,5 +163,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `2f89914` | link messages |
 | 2027-01-02 | `de42202` | stories shared / Instagram pause |
 | 2027-01-02 | `c96f163` | autofix: corrected held news |
-| 2027-01-02 | `97be787` | facebook RN-1749 |
 <!-- recent-changes:end -->
