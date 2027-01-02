@@ -135,6 +135,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `16a830b` | News score: only the views decide, what goes far now counts at once |
+| 2027-01-02 | `a884107` | powercut: notices written |
+| 2027-01-02 | `3628a66` | facebook RN-1756 |
+| 2027-01-02 | `8d6c4eb` | posted RN-1756 |
+| 2027-01-02 | `5dcbc10` | pick: written and posted |
+| 2027-01-02 | `2a91cc4` | pick: picked news saved |
+| 2027-01-02 | `e0245fb` | pick: picked news saved |
+| 2027-01-02 | `f46f2ab` | pick: list sent |
+| 2027-01-02 | `f17f710` | stories shared / Instagram pause |
+| 2027-01-02 | `7a1dc60` | autofix: corrected held news |
 | 2027-01-02 | `df1c007` | A village whose name ends in the name of another town is no other district (Karur RN-910) |
 | 2027-01-02 | `c249a9b` | powercut: notices written |
 | 2027-01-02 | `7d16b4c` | Project notes: the fixes of the review of 2 January |
@@ -155,14 +165,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `40d32f7` | Rule gate: an old row of the queue is not told in the 4 PM mail; the log says that a news passed |
 | 2027-01-02 | `2937b06` | First screen: an opening line that ends in a bare accident, or has 4 very short words, is asked for the whole matter |
 | 2027-01-02 | `5e056a7` | link messages |
-| 2027-01-02 | `e34671b` | News score: the gas price is no fire, a cake that is cut is no stabbing |
-| 2027-01-02 | `4418eb9` | posted RN-1752 |
-| 2027-01-02 | `49626c0` | pick: written and posted |
-| 2027-01-02 | `df7accb` | pick: picked news saved |
-| 2027-01-02 | `8d1fba8` | stories shared / Instagram pause |
-| 2027-01-02 | `43dc31f` | pick: picked news saved |
-| 2027-01-02 | `28f6169` | pick: list sent |
-| 2027-01-02 | `8386d25` | First screen of a news: small place first, the whole matter in 5-6 words, how many people, the matter of a meeting, no hype; cover request shows the matter and its vehicle |
-| 2027-01-02 | `7736b50` | Rule gate: a news that breaks a rule of Meta, the law or the press is not posted; last check on the final words, held news in the 4 PM mail |
-| 2027-01-02 | `ab51188` | News score: errors of the web are cleaned before they are printed |
 <!-- recent-changes:end -->
