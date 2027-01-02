@@ -135,6 +135,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `7d16b4c` | Project notes: the fixes of the review of 2 January |
+| 2027-01-02 | `e0dc9c8` | Child check: the older, stricter messages come first; tests follow the new rules |
+| 2027-01-02 | `ef43e84` | Fixes after the review of 2 January: no sensitive news without a judged answer, the home of an accused person only by town, pick offers only what will be posted |
+| 2027-01-02 | `9ffb878` | powercut: notices written |
 | 2027-01-02 | `2a67b61` | News score: the type is decided by what happened, few posts do not take the top, useful news has a fair chance; politics rule corrected |
 | 2027-01-02 | `bb42ba9` | autofix: corrected held news |
 | 2027-01-02 | `2ecb6a7` | powercut: notices written |
@@ -161,8 +165,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `ab51188` | News score: errors of the web are cleaned before they are printed |
 | 2027-01-02 | `7ae92eb` | link messages |
 | 2027-01-02 | `7c84ed1` | News score by type: every page learns its own table from its own views, the best news first; one event once; no political news; suicide news only with the police in the report |
-| 2027-01-02 | `028b191` | powercut: notices written |
-| 2027-01-02 | `7b501b6` | Errors are cleaned before they are printed or saved; LINK answers only a new request, waits 15 minutes after any error, one failing request holds up nobody; news waiting for pictures count in the day's plan |
-| 2027-01-02 | `f567000` | autofix: corrected held news |
-| 2027-01-02 | `cb4e01a` | powercut: notices written |
 <!-- recent-changes:end -->
